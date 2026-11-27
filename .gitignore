@@ -1,0 +1,22 @@
+# 本机开发状态
+/.agent/
+/logs/
+/handoff/CHAT_HANDOFF_MASTER.md
+/handoff/CURRENT_STATUS.md
+/handoff/NEXT_STEPS.md
+/handoff/NEW_CHAT_STARTER.md
+/asset_records/screenshots/
+.env
+.env.*
+!.env.example
+*.user
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+
+# 运行与取证产物
+_runtime/
+runs/
+*.tga
+*.log
