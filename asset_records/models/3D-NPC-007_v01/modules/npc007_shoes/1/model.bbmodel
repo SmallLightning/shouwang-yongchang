@@ -1,0 +1,4110 @@
+{
+ "meta": {
+  "format_version": "5.0",
+  "model_format": "free",
+  "box_uv": false
+ },
+ "name": "npc007_shoes",
+ "resolution": {
+  "width": 239,
+  "height": 33
+ },
+ "elements": [
+  {
+   "name": "Sole L 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.76,
+    0,
+    -2.13
+   ],
+   "to": [
+    -3.58,
+    0.45,
+    1.07
+   ],
+   "autouv": 0,
+   "color": 9,
+   "origin": [
+    -3.67,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      106,
+      31,
+      107,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      23,
+      28,
+      32,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      109,
+      31,
+      110,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      34,
+      28,
+      43,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      132,
+      1,
+      133,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      129,
+      1,
+      130,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "0696d264-def7-5bb2-96a6-95c8733175eb"
+  },
+  {
+   "name": "Sole L 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.58,
+    0,
+    -2.306
+   ],
+   "to": [
+    -3.36,
+    0.45,
+    1.246
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    -3.47,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      112,
+      31,
+      113,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      226,
+      24,
+      236,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      115,
+      31,
+      116,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      94,
+      24,
+      104,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      68,
+      1,
+      69,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      65,
+      1,
+      66,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "d13bf62f-674b-5e3e-ad80-ebe88a15d5cd"
+  },
+  {
+   "name": "Sole L 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.36,
+    0,
+    -2.45
+   ],
+   "to": [
+    -1.14,
+    0.45,
+    1.39
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    -2.25,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      46,
+      31,
+      52,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      106,
+      24,
+      116,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      54,
+      31,
+      60,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      118,
+      24,
+      128,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      7,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      57,
+      1,
+      63,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "b127cbce-2597-5df9-9546-e88adf0fe66c"
+  },
+  {
+   "name": "Sole L 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.14,
+    0,
+    -2.306
+   ],
+   "to": [
+    -0.92,
+    0.45,
+    1.246
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    -1.03,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      118,
+      31,
+      119,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      130,
+      24,
+      140,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      121,
+      31,
+      122,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      142,
+      24,
+      152,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      74,
+      1,
+      75,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      71,
+      1,
+      72,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "c3e8dd7e-de3f-563c-b33c-f2cce838e77b"
+  },
+  {
+   "name": "Sole L 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -0.92,
+    0,
+    -2.13
+   ],
+   "to": [
+    -0.74,
+    0.45,
+    1.07
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    -0.83,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      124,
+      31,
+      125,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      45,
+      28,
+      54,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      127,
+      31,
+      128,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      56,
+      28,
+      65,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      138,
+      1,
+      139,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      135,
+      1,
+      136,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "f36a7721-335d-5e97-a79c-f96af12c7452"
+  },
+  {
+   "name": "Shoe toe L 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.65,
+    0.45,
+    -2.052
+   ],
+   "to": [
+    -3.488,
+    1.13,
+    1.002
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    -3.569,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      70,
+      24,
+      71,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      213,
+      13,
+      221,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      73,
+      24,
+      74,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      223,
+      13,
+      231,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      201,
+      1,
+      202,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      198,
+      1,
+      199,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "ea94ea80-ba43-558c-81f5-36f832a4c93a"
+  },
+  {
+   "name": "Shoe toe L 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.488,
+    0.45,
+    -2.2104
+   ],
+   "to": [
+    -3.29,
+    1.13,
+    1.1604
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    -3.389,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      76,
+      24,
+      77,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      202,
+      13,
+      211,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      79,
+      24,
+      80,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      125,
+      13,
+      134,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      120,
+      1,
+      121,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      117,
+      1,
+      118,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "06390a00-cabd-5670-9821-339fc613ce3f"
+  },
+  {
+   "name": "Shoe toe L 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.29,
+    0.45,
+    -2.34
+   ],
+   "to": [
+    -1.21,
+    1.13,
+    1.29
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    -2.25,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      61,
+      20,
+      67,
+      22
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      77,
+      13,
+      87,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      69,
+      20,
+      75,
+      22
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      89,
+      13,
+      99,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      49,
+      1,
+      55,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      41,
+      1,
+      47,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "d274eb2e-1d15-5665-9e82-3c9da255b360"
+  },
+  {
+   "name": "Shoe toe L 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.21,
+    0.45,
+    -2.2104
+   ],
+   "to": [
+    -1.012,
+    1.13,
+    1.1604
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    -1.111,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      82,
+      24,
+      83,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      136,
+      13,
+      145,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      85,
+      24,
+      86,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      147,
+      13,
+      156,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      126,
+      1,
+      127,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      123,
+      1,
+      124,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "a338be57-5014-5a3c-97fd-44feb9edf130"
+  },
+  {
+   "name": "Shoe toe L 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.012,
+    0.45,
+    -2.052
+   ],
+   "to": [
+    -0.85,
+    1.13,
+    1.002
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    -0.931,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      88,
+      24,
+      89,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      1,
+      20,
+      9,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      91,
+      24,
+      92,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      20,
+      19,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      207,
+      1,
+      208,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      204,
+      1,
+      205,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "69d9b781-08e1-5a5f-b549-5c8e1bb204f7"
+  },
+  {
+   "name": "Cloth instep L 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.49,
+    1.13,
+    -1.772
+   ],
+   "to": [
+    -3.3505,
+    1.66,
+    0.962
+   ],
+   "autouv": 0,
+   "color": 7,
+   "origin": [
+    -3.4203,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      178,
+      31,
+      179,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      213,
+      28,
+      220,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      181,
+      31,
+      182,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      222,
+      28,
+      229,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      216,
+      1,
+      217,
+      8
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      213,
+      1,
+      214,
+      8
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "bc953ec9-144a-5220-898d-6811a70ebdf0"
+  },
+  {
+   "name": "Cloth instep L 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.3505,
+    1.13,
+    -1.9084
+   ],
+   "to": [
+    -3.18,
+    1.66,
+    1.0984
+   ],
+   "autouv": 0,
+   "color": 8,
+   "origin": [
+    -3.2652,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      184,
+      31,
+      185,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      183,
+      28,
+      191,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      187,
+      31,
+      188,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      193,
+      28,
+      201,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      189,
+      1,
+      190,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      186,
+      1,
+      187,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "a2a2f85b-9741-5761-82bb-6a4a6c1f5b23"
+  },
+  {
+   "name": "Cloth instep L 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.18,
+    1.13,
+    -2.02
+   ],
+   "to": [
+    -1.32,
+    1.66,
+    1.21
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    -2.25,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      78,
+      31,
+      83,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      1,
+      28,
+      10,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      85,
+      31,
+      90,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      28,
+      21,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      96,
+      1,
+      101,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      89,
+      1,
+      94,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "33ba1af4-007e-5e4d-b433-2030f52c5315"
+  },
+  {
+   "name": "Cloth instep L 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.32,
+    1.13,
+    -1.9084
+   ],
+   "to": [
+    -1.1495,
+    1.66,
+    1.0984
+   ],
+   "autouv": 0,
+   "color": 7,
+   "origin": [
+    -1.2348,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      190,
+      31,
+      191,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      203,
+      28,
+      211,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      193,
+      31,
+      194,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      133,
+      28,
+      141,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      195,
+      1,
+      196,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      192,
+      1,
+      193,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "b2134c54-fa70-595a-a918-339ec5e6e9ec"
+  },
+  {
+   "name": "Cloth instep L 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.1495,
+    1.13,
+    -1.772
+   ],
+   "to": [
+    -1.01,
+    1.66,
+    0.962
+   ],
+   "autouv": 0,
+   "color": 8,
+   "origin": [
+    -1.0797,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      196,
+      31,
+      197,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      231,
+      28,
+      238,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      199,
+      31,
+      200,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      1,
+      31,
+      8,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      222,
+      1,
+      223,
+      8
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      219,
+      1,
+      220,
+      8
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "50d16ee5-c9bf-5f9f-8d5a-e686ad8f0a17"
+  },
+  {
+   "name": "Shoe heel upper L 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.44,
+    1.66,
+    -0.578
+   ],
+   "to": [
+    -3.332,
+    2.27,
+    0.848
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    -3.386,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      46,
+      24,
+      47,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      149,
+      20,
+      153,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      49,
+      24,
+      50,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      155,
+      20,
+      159,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      32,
+      13,
+      33,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      29,
+      13,
+      30,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "5bf6b5f8-ab06-5f69-9945-6d7c82394d87"
+  },
+  {
+   "name": "Shoe heel upper L 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.332,
+    1.66,
+    -0.6836
+   ],
+   "to": [
+    -3.2,
+    2.27,
+    0.9536
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    -3.266,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      52,
+      24,
+      53,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      161,
+      20,
+      165,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      55,
+      24,
+      56,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      167,
+      20,
+      171,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      38,
+      13,
+      39,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      35,
+      13,
+      36,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "06f21600-8408-5aa3-a822-9a744eba2e94"
+  },
+  {
+   "name": "Shoe heel upper L 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -3.2,
+    1.66,
+    -0.77
+   ],
+   "to": [
+    -1.3,
+    2.27,
+    1.04
+   ],
+   "autouv": 0,
+   "color": 9,
+   "origin": [
+    -2.25,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      100,
+      20,
+      105,
+      22
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      93,
+      20,
+      98,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      107,
+      20,
+      112,
+      22
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      114,
+      20,
+      119,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      13,
+      6,
+      18
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      22,
+      13,
+      27,
+      18
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "7c4445f3-a98f-53d1-8684-04c6072cb118"
+  },
+  {
+   "name": "Shoe heel upper L 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.3,
+    1.66,
+    -0.6836
+   ],
+   "to": [
+    -1.168,
+    2.27,
+    0.9536
+   ],
+   "autouv": 0,
+   "color": 7,
+   "origin": [
+    -1.234,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      58,
+      24,
+      59,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      173,
+      20,
+      177,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      61,
+      24,
+      62,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      179,
+      20,
+      183,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      44,
+      13,
+      45,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      41,
+      13,
+      42,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "ff0c7429-ba62-516c-80b5-ba2fd7b446a8"
+  },
+  {
+   "name": "Shoe heel upper L 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -1.168,
+    1.66,
+    -0.578
+   ],
+   "to": [
+    -1.06,
+    2.27,
+    0.848
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    -1.114,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      64,
+      24,
+      65,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      185,
+      20,
+      189,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      67,
+      24,
+      68,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      191,
+      20,
+      195,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      50,
+      13,
+      51,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      47,
+      13,
+      48,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "8e89b0e0-116e-54a3-8c2d-2b8e6e260ab1"
+  },
+  {
+   "name": "Sole R 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    0.74,
+    0,
+    -2.13
+   ],
+   "to": [
+    0.92,
+    0.45,
+    1.07
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    0.83,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      154,
+      31,
+      155,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      89,
+      28,
+      98,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      157,
+      31,
+      158,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      100,
+      28,
+      109,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      156,
+      1,
+      157,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      153,
+      1,
+      154,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "b984fa8b-f65a-58fd-98aa-b28f0a6601c8"
+  },
+  {
+   "name": "Sole R 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    0.92,
+    0,
+    -2.306
+   ],
+   "to": [
+    1.14,
+    0.45,
+    1.246
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    1.03,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      160,
+      31,
+      161,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      154,
+      24,
+      164,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      163,
+      31,
+      164,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      166,
+      24,
+      176,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      80,
+      1,
+      81,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      77,
+      1,
+      78,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "2ac0686d-1184-55f5-a119-b6d0c2c2eae6"
+  },
+  {
+   "name": "Sole R 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.14,
+    0,
+    -2.45
+   ],
+   "to": [
+    3.36,
+    0.45,
+    1.39
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    2.25,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      62,
+      31,
+      68,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      178,
+      24,
+      188,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      70,
+      31,
+      76,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      190,
+      24,
+      200,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      33,
+      1,
+      39,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      25,
+      1,
+      31,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "0e984354-890d-5ef5-b100-8b3a3095701d"
+  },
+  {
+   "name": "Sole R 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.36,
+    0,
+    -2.306
+   ],
+   "to": [
+    3.58,
+    0.45,
+    1.246
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    3.47,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      166,
+      31,
+      167,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      202,
+      24,
+      212,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      169,
+      31,
+      170,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      214,
+      24,
+      224,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      86,
+      1,
+      87,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      83,
+      1,
+      84,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "7ddbd594-a04a-5880-ae5b-3614122f55ea"
+  },
+  {
+   "name": "Sole R 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.58,
+    0,
+    -2.13
+   ],
+   "to": [
+    3.76,
+    0.45,
+    1.07
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    3.67,
+    0.225,
+    -0.53
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      172,
+      31,
+      173,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      111,
+      28,
+      120,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      175,
+      31,
+      176,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      122,
+      28,
+      131,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      162,
+      1,
+      163,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      159,
+      1,
+      160,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "de99eaab-13a7-58a4-aaa3-bcf7755fc3ca"
+  },
+  {
+   "name": "Shoe toe R 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    0.85,
+    0.45,
+    -2.052
+   ],
+   "to": [
+    1.012,
+    1.13,
+    1.002
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    0.931,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      22,
+      24,
+      23,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21,
+      20,
+      29,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      25,
+      24,
+      26,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      31,
+      20,
+      39,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      177,
+      1,
+      178,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      174,
+      1,
+      175,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "f0192afa-a0c1-541b-8287-1508ab8ac8f4"
+  },
+  {
+   "name": "Shoe toe R 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.012,
+    0.45,
+    -2.2104
+   ],
+   "to": [
+    1.21,
+    1.13,
+    1.1604
+   ],
+   "autouv": 0,
+   "color": 6,
+   "origin": [
+    1.111,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      28,
+      24,
+      29,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      158,
+      13,
+      167,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      31,
+      24,
+      32,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      169,
+      13,
+      178,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      144,
+      1,
+      145,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      141,
+      1,
+      142,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "74fc5303-b557-5993-a99e-8c1986cbdb63"
+  },
+  {
+   "name": "Shoe toe R 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.21,
+    0.45,
+    -2.34
+   ],
+   "to": [
+    3.29,
+    1.13,
+    1.29
+   ],
+   "autouv": 0,
+   "color": 9,
+   "origin": [
+    2.25,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      77,
+      20,
+      83,
+      22
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      101,
+      13,
+      111,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      85,
+      20,
+      91,
+      22
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      113,
+      13,
+      123,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      17,
+      1,
+      23,
+      11
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      1,
+      15,
+      11
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "3e231cd5-a8b0-5eaa-b000-9420d94e0f66"
+  },
+  {
+   "name": "Shoe toe R 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.29,
+    0.45,
+    -2.2104
+   ],
+   "to": [
+    3.488,
+    1.13,
+    1.1604
+   ],
+   "autouv": 0,
+   "color": 7,
+   "origin": [
+    3.389,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      34,
+      24,
+      35,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      180,
+      13,
+      189,
+      15
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      37,
+      24,
+      38,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      191,
+      13,
+      200,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      150,
+      1,
+      151,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      147,
+      1,
+      148,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "039c6a7f-45ed-57b2-91e8-7a27040b697f"
+  },
+  {
+   "name": "Shoe toe R 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.488,
+    0.45,
+    -2.052
+   ],
+   "to": [
+    3.65,
+    1.13,
+    1.002
+   ],
+   "autouv": 0,
+   "color": 1,
+   "origin": [
+    3.569,
+    0.79,
+    -0.525
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      40,
+      24,
+      41,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      41,
+      20,
+      49,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      43,
+      24,
+      44,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      51,
+      20,
+      59,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      183,
+      1,
+      184,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      180,
+      1,
+      181,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "6d5180e6-ae64-5953-816e-a8a6c0e28ab2"
+  },
+  {
+   "name": "Cloth instep R 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.01,
+    1.13,
+    -1.772
+   ],
+   "to": [
+    1.1495,
+    1.66,
+    0.962
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    1.0797,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      130,
+      31,
+      131,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      10,
+      31,
+      17,
+      32
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      133,
+      31,
+      134,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      19,
+      31,
+      26,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      228,
+      1,
+      229,
+      8
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      225,
+      1,
+      226,
+      8
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "1d959d19-276f-5960-9639-2dee8cf8ebb9"
+  },
+  {
+   "name": "Cloth instep R 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.1495,
+    1.13,
+    -1.9084
+   ],
+   "to": [
+    1.32,
+    1.66,
+    1.0984
+   ],
+   "autouv": 0,
+   "color": 8,
+   "origin": [
+    1.2348,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      136,
+      31,
+      137,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      143,
+      28,
+      151,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      139,
+      31,
+      140,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      153,
+      28,
+      161,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      165,
+      1,
+      166,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      210,
+      1,
+      211,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "9afdb96d-10e8-5451-aa8c-cb9aa7a54331"
+  },
+  {
+   "name": "Cloth instep R 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.32,
+    1.13,
+    -2.02
+   ],
+   "to": [
+    3.18,
+    1.66,
+    1.21
+   ],
+   "autouv": 0,
+   "color": 1,
+   "origin": [
+    2.25,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      92,
+      31,
+      97,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      67,
+      28,
+      76,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      99,
+      31,
+      104,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      78,
+      28,
+      87,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      110,
+      1,
+      115,
+      10
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      103,
+      1,
+      108,
+      10
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "0db052b4-14f5-5814-99a6-e3f60ccc4e0a"
+  },
+  {
+   "name": "Cloth instep R 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.18,
+    1.13,
+    -1.9084
+   ],
+   "to": [
+    3.3505,
+    1.66,
+    1.0984
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    3.2652,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      142,
+      31,
+      143,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      163,
+      28,
+      171,
+      29
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      145,
+      31,
+      146,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      173,
+      28,
+      181,
+      29
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      171,
+      1,
+      172,
+      9
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      168,
+      1,
+      169,
+      9
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "74491a25-7d69-5e25-a062-07e488837517"
+  },
+  {
+   "name": "Cloth instep R 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.3505,
+    1.13,
+    -1.772
+   ],
+   "to": [
+    3.49,
+    1.66,
+    0.962
+   ],
+   "autouv": 0,
+   "color": 8,
+   "origin": [
+    3.4203,
+    1.395,
+    -0.405
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      148,
+      31,
+      149,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      28,
+      31,
+      35,
+      32
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      151,
+      31,
+      152,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      37,
+      31,
+      44,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      234,
+      1,
+      235,
+      8
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      231,
+      1,
+      232,
+      8
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "f670de71-5da2-58c7-9e3f-f96526199257"
+  },
+  {
+   "name": "Shoe heel upper R 1",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.06,
+    1.66,
+    -0.578
+   ],
+   "to": [
+    1.168,
+    2.27,
+    0.848
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    1.114,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      237,
+      1,
+      238,
+      3
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      197,
+      20,
+      201,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      1,
+      24,
+      2,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      203,
+      20,
+      207,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      56,
+      13,
+      57,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      53,
+      13,
+      54,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "1b8504f5-feac-57fa-97b0-29995cecdb66"
+  },
+  {
+   "name": "Shoe heel upper R 2",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.168,
+    1.66,
+    -0.6836
+   ],
+   "to": [
+    1.3,
+    2.27,
+    0.9536
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    1.234,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      24,
+      5,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      209,
+      20,
+      213,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      7,
+      24,
+      8,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      215,
+      20,
+      219,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      62,
+      13,
+      63,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      59,
+      13,
+      60,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "d6cd7fea-e735-5bfa-8d94-a6a852ae54bf"
+  },
+  {
+   "name": "Shoe heel upper R 3",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    1.3,
+    1.66,
+    -0.77
+   ],
+   "to": [
+    3.2,
+    2.27,
+    1.04
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    2.25,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      128,
+      20,
+      133,
+      22
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      121,
+      20,
+      126,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      135,
+      20,
+      140,
+      22
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      142,
+      20,
+      147,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      15,
+      13,
+      20,
+      18
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      8,
+      13,
+      13,
+      18
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "962cad95-9188-5edc-b25c-ee1c01693b9f"
+  },
+  {
+   "name": "Shoe heel upper R 4",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.2,
+    1.66,
+    -0.6836
+   ],
+   "to": [
+    3.332,
+    2.27,
+    0.9536
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    3.266,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10,
+      24,
+      11,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      221,
+      20,
+      225,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      13,
+      24,
+      14,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      227,
+      20,
+      231,
+      22
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      68,
+      13,
+      69,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      65,
+      13,
+      66,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "46c9f0fe-613c-5210-aba9-1a9cc31fcdb1"
+  },
+  {
+   "name": "Shoe heel upper R 5",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3.332,
+    1.66,
+    -0.578
+   ],
+   "to": [
+    3.44,
+    2.27,
+    0.848
+   ],
+   "autouv": 0,
+   "color": 7,
+   "origin": [
+    3.386,
+    1.965,
+    0.135
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      16,
+      24,
+      17,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      233,
+      20,
+      237,
+      22
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      19,
+      24,
+      20,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      233,
+      13,
+      237,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      74,
+      13,
+      75,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      71,
+      13,
+      72,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "41d55580-9f57-5212-9b95-0ddd86b0201e"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Root",
+   "uuid": "8a173059-b4c7-5c26-b21a-b327d789c49c",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Hips",
+   "uuid": "cb044023-80f1-5dab-94ae-dbbfd1098594",
+   "origin": [
+    0,
+    14.9,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Spine",
+   "uuid": "f43d4395-50cf-5aa7-8804-48173c88a99e",
+   "origin": [
+    0,
+    16.16,
+    0.04
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Chest",
+   "uuid": "8ee5e262-7cb2-5dfb-9fe5-383a79521a02",
+   "origin": [
+    0,
+    18.99,
+    0.06
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Neck",
+   "uuid": "1a311a0f-d322-570c-ac06-a81b9cbff17e",
+   "origin": [
+    0,
+    23.02,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Head",
+   "uuid": "6cba9f5c-089b-5261-af43-1bb956031481",
+   "origin": [
+    0,
+    24.02,
+    -0.08
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HairRoot",
+   "uuid": "d8a272b5-8a1a-55a4-b6b2-b3fca43a0e2f",
+   "origin": [
+    0,
+    29.22,
+    -0.08
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Ponytail",
+   "uuid": "ecc86053-6a52-5cb3-b498-4b236dce7d37",
+   "origin": [
+    0,
+    29.3,
+    2.72
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "CapeRoot",
+   "uuid": "50686132-d283-5e88-8c5a-6761545500b8",
+   "origin": [
+    -3.7,
+    22.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Jade",
+   "uuid": "7d6db7b9-f27d-56f3-8106-f64c3aecba17",
+   "origin": [
+    -1.55,
+    21,
+    -2.34
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShoulderL",
+   "uuid": "c4c30182-bad6-5655-8690-161989686b87",
+   "origin": [
+    -3.49,
+    21.68,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "UpperArmL",
+   "uuid": "83b1ad5f-661d-5878-8e94-c88d5abbd1e0",
+   "origin": [
+    -4.16,
+    21.72,
+    0.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ForearmL",
+   "uuid": "ae96aaa9-ca4a-5934-9512-7a4bf7306562",
+   "origin": [
+    -4.77,
+    18.39,
+    -0.045
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HandL",
+   "uuid": "abe97c6e-3dac-506a-830f-fd5976ade0d1",
+   "origin": [
+    -5.13,
+    14.93,
+    -0.06
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShoulderR",
+   "uuid": "40e9c561-13f0-5853-a2d1-fece88c9ac29",
+   "origin": [
+    3.49,
+    21.68,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "UpperArmR",
+   "uuid": "2c4c683c-e92d-5a0f-ad39-e68ddc656d4b",
+   "origin": [
+    4.16,
+    21.72,
+    0.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ForearmR",
+   "uuid": "e858c9b0-21ae-52f1-8f03-d4cfd454bab0",
+   "origin": [
+    4.77,
+    18.39,
+    -0.045
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HandR",
+   "uuid": "90d58eb7-ae24-5f94-a867-5489c7559b3e",
+   "origin": [
+    5.13,
+    14.93,
+    -0.06
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Tassel",
+   "uuid": "25bf8129-c262-5955-ab82-6fdd23606684",
+   "origin": [
+    -3.16,
+    15.37,
+    -2.95
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ThighL",
+   "uuid": "66c041b4-087e-5bf5-a372-382889c4614b",
+   "origin": [
+    -2.0475,
+    14.79,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShinL",
+   "uuid": "8a4a93e4-f1ef-5a08-ae1c-94cefb7628ad",
+   "origin": [
+    -2.16,
+    7.96,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "FootL",
+   "uuid": "d000cde6-a873-566d-941b-43b3775c3b04",
+   "origin": [
+    -2.25,
+    2.28,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "SkirtL",
+   "uuid": "21cf09e5-9b0a-5db0-b546-53c1ccf93ba0",
+   "origin": [
+    -0.12,
+    15.47,
+    -2.96
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ThighR",
+   "uuid": "7c9ff647-8e75-5f26-853e-8372a0178067",
+   "origin": [
+    2.0475,
+    14.79,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShinR",
+   "uuid": "20cf4d21-e313-5fc4-869c-40208784fe46",
+   "origin": [
+    2.16,
+    7.96,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "FootR",
+   "uuid": "46ec844f-81ee-555c-bb3b-5691d85b50cc",
+   "origin": [
+    2.25,
+    2.28,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "SkirtR",
+   "uuid": "70a1c183-f6b6-55d0-a108-fd44a1b2227d",
+   "origin": [
+    0,
+    15.71,
+    -3.07
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "npc007_shoes~Foot_L~FootL",
+   "uuid": "725258df-1ef0-5d03-b95d-63bece502a1e",
+   "origin": [
+    -2.25,
+    2.28,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "isOpen": false
+  },
+  {
+   "name": "npc007_shoes~Foot_R~FootR",
+   "uuid": "950fc0fe-4d41-53c3-a4d9-1bc965566815",
+   "origin": [
+    2.25,
+    2.28,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "isOpen": false
+  }
+ ],
+ "outliner": [
+  {
+   "uuid": "8a173059-b4c7-5c26-b21a-b327d789c49c",
+   "children": [
+    {
+     "uuid": "cb044023-80f1-5dab-94ae-dbbfd1098594",
+     "children": [
+      {
+       "uuid": "f43d4395-50cf-5aa7-8804-48173c88a99e",
+       "children": [
+        {
+         "uuid": "8ee5e262-7cb2-5dfb-9fe5-383a79521a02",
+         "children": [
+          {
+           "uuid": "1a311a0f-d322-570c-ac06-a81b9cbff17e",
+           "children": [
+            {
+             "uuid": "6cba9f5c-089b-5261-af43-1bb956031481",
+             "children": [
+              {
+               "uuid": "d8a272b5-8a1a-55a4-b6b2-b3fca43a0e2f",
+               "children": []
+              },
+              {
+               "uuid": "ecc86053-6a52-5cb3-b498-4b236dce7d37",
+               "children": []
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "50686132-d283-5e88-8c5a-6761545500b8",
+           "children": []
+          },
+          {
+           "uuid": "7d6db7b9-f27d-56f3-8106-f64c3aecba17",
+           "children": []
+          },
+          {
+           "uuid": "c4c30182-bad6-5655-8690-161989686b87",
+           "children": [
+            {
+             "uuid": "83b1ad5f-661d-5878-8e94-c88d5abbd1e0",
+             "children": [
+              {
+               "uuid": "ae96aaa9-ca4a-5934-9512-7a4bf7306562",
+               "children": [
+                {
+                 "uuid": "abe97c6e-3dac-506a-830f-fd5976ade0d1",
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "40e9c561-13f0-5853-a2d1-fece88c9ac29",
+           "children": [
+            {
+             "uuid": "2c4c683c-e92d-5a0f-ad39-e68ddc656d4b",
+             "children": [
+              {
+               "uuid": "e858c9b0-21ae-52f1-8f03-d4cfd454bab0",
+               "children": [
+                {
+                 "uuid": "90d58eb7-ae24-5f94-a867-5489c7559b3e",
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "25bf8129-c262-5955-ab82-6fdd23606684",
+       "children": []
+      },
+      {
+       "uuid": "66c041b4-087e-5bf5-a372-382889c4614b",
+       "children": [
+        {
+         "uuid": "8a4a93e4-f1ef-5a08-ae1c-94cefb7628ad",
+         "children": [
+          {
+           "uuid": "d000cde6-a873-566d-941b-43b3775c3b04",
+           "children": [
+            {
+             "uuid": "725258df-1ef0-5d03-b95d-63bece502a1e",
+             "children": [
+              "0696d264-def7-5bb2-96a6-95c8733175eb",
+              "d13bf62f-674b-5e3e-ad80-ebe88a15d5cd",
+              "b127cbce-2597-5df9-9546-e88adf0fe66c",
+              "c3e8dd7e-de3f-563c-b33c-f2cce838e77b",
+              "f36a7721-335d-5e97-a79c-f96af12c7452",
+              "ea94ea80-ba43-558c-81f5-36f832a4c93a",
+              "06390a00-cabd-5670-9821-339fc613ce3f",
+              "d274eb2e-1d15-5665-9e82-3c9da255b360",
+              "a338be57-5014-5a3c-97fd-44feb9edf130",
+              "69d9b781-08e1-5a5f-b549-5c8e1bb204f7",
+              "bc953ec9-144a-5220-898d-6811a70ebdf0",
+              "a2a2f85b-9741-5761-82bb-6a4a6c1f5b23",
+              "33ba1af4-007e-5e4d-b433-2030f52c5315",
+              "b2134c54-fa70-595a-a918-339ec5e6e9ec",
+              "50d16ee5-c9bf-5f9f-8d5a-e686ad8f0a17",
+              "5bf6b5f8-ab06-5f69-9945-6d7c82394d87",
+              "06f21600-8408-5aa3-a822-9a744eba2e94",
+              "7c4445f3-a98f-53d1-8684-04c6072cb118",
+              "ff0c7429-ba62-516c-80b5-ba2fd7b446a8",
+              "8e89b0e0-116e-54a3-8c2d-2b8e6e260ab1"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "21cf09e5-9b0a-5db0-b546-53c1ccf93ba0",
+       "children": []
+      },
+      {
+       "uuid": "7c9ff647-8e75-5f26-853e-8372a0178067",
+       "children": [
+        {
+         "uuid": "20cf4d21-e313-5fc4-869c-40208784fe46",
+         "children": [
+          {
+           "uuid": "46ec844f-81ee-555c-bb3b-5691d85b50cc",
+           "children": [
+            {
+             "uuid": "950fc0fe-4d41-53c3-a4d9-1bc965566815",
+             "children": [
+              "b984fa8b-f65a-58fd-98aa-b28f0a6601c8",
+              "2ac0686d-1184-55f5-a119-b6d0c2c2eae6",
+              "0e984354-890d-5ef5-b100-8b3a3095701d",
+              "7ddbd594-a04a-5880-ae5b-3614122f55ea",
+              "de99eaab-13a7-58a4-aaa3-bcf7755fc3ca",
+              "f0192afa-a0c1-541b-8287-1508ab8ac8f4",
+              "74fc5303-b557-5993-a99e-8c1986cbdb63",
+              "3e231cd5-a8b0-5eaa-b000-9420d94e0f66",
+              "039c6a7f-45ed-57b2-91e8-7a27040b697f",
+              "6d5180e6-ae64-5953-816e-a8a6c0e28ab2",
+              "1d959d19-276f-5960-9639-2dee8cf8ebb9",
+              "9afdb96d-10e8-5451-aa8c-cb9aa7a54331",
+              "0db052b4-14f5-5814-99a6-e3f60ccc4e0a",
+              "74491a25-7d69-5e25-a062-07e488837517",
+              "f670de71-5da2-58c7-9e3f-f96526199257",
+              "1b8504f5-feac-57fa-97b0-29995cecdb66",
+              "d6cd7fea-e735-5bfa-8d94-a6a852ae54bf",
+              "962cad95-9188-5edc-b25c-ee1c01693b9f",
+              "46c9f0fe-613c-5210-aba9-1a9cc31fcdb1",
+              "41d55580-9f57-5212-9b95-0ddd86b0201e"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "70a1c183-f6b6-55d0-a108-fd44a1b2227d",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "name": "albedo.png",
+   "path": "",
+   "folder": "",
+   "namespace": "",
+   "id": "0",
+   "group": "",
+   "scope": 0,
+   "width": 239,
+   "height": 33,
+   "uv_width": 239,
+   "uv_height": 33,
+   "particle": false,
+   "use_as_default": false,
+   "layers_enabled": false,
+   "sync_to_project": "",
+   "file_format": "png",
+   "render_mode": "default",
+   "render_sides": "auto",
+   "wrap_mode": "limited",
+   "pbr_channel": "color",
+   "fps": 7,
+   "force_translucent": false,
+   "frame_time": 1,
+   "frame_order_type": "loop",
+   "frame_order": "",
+   "frame_interpolate": false,
+   "visible": true,
+   "internal": true,
+   "saved": false,
+   "uuid": "dd286f0d-ccea-5f8a-a880-2a6f0743690e",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAO8AAAAhCAYAAAAxkvx9AAADw0lEQVR4nO2cT2/TMBTA88eZ0GArRQgJTUKMI0LaGFScERIXhLjzMfgenDgh8QHgwg2BOCAkzghxgI5ujGqMwy6DwaimpktQy9I6UezYtV9jJ+8nTW2d+Pn5Jc/Pz3HmPnxwP3Y4PHn1kXfYOXVyPvU7CILU75uXz40+9//0UuWNhf/1ziym68u23zzdGH2GYZh7/PbK0vh7Vocsy0tnx9/3fk/OpXWULefpn7UdzcHfnnK9xDZDfv7az61/41JTqv90f2g5dLsq8p++2yiUOcvyJsOGrHIaCN2Ooom7ermtIghiPOSgd6hNGB11k0iYyPd9LxX5kvI5ojZ+sCJuwo/dvXGkz+qQhbZFUi+rI6ucrqvaJ2jo60TrLdJ/WVjybbKXqRBIxx2SOMvQeYZ/RVNXCH0SPSB1oGUWpQKzomhgKxOWvQjJvyVZ5bLIyjfZhkS3k7A6C+08PJ3K0MEWkrUHnXZWYTAYSJUHkjrIymdRllNvfPmsP/KKdGgWzlN0MWkd6krezAhqxlCWnQOAgcU0tDmv6EgE6Tx5U/fGwuK43awOvJuXpV9dnF5XRDYxnagKBMppkwuY5yS088wy56Z/F0V+1k0n6+y2IuJ0KlNHXfYKDc5JodE6beaNvCznUR2NTcm5TYwwdZg6Qju1yTYkVVosMiHntg2IGUP6OhBrBjsd7Gx/c6x0XpnFIt3OY0LOjaiz3v5klBl3tp16TZuRckbiaW689TasDtDy64zbarViyP21PMrar6pS3pfMpTzPlzo/io5A5UPpIqNHleXO6rptdtq4txlBbAWnzZJE1FsdgjWMkg+ni7ge1Zart33PY+/7xh3hCGIpGHkl6W5N3jdFkDLByIsglkLq9OgEQaqEu7K6Gutc2hZdVi9Lnuu63ONhwathQcF7pUX1PU7zvk+mkkt8fyr7zbI91vXB86ezz9ZmB6fNCGIrRHwZXGxp23R5RZE3iiLQ456PywyIHvBOQhBLIQ4Vieh8js55pMpdV4+c43L/OL8qOj+KYy3tDh+Kq8ihH6rn6+k4d69fdGToh3L/omUukFuHRPl22efx8zejT4y8CGIpII+K6LwP4js0tuuP1APcYVUCj569LqNZpK7PeWVfY7p15TxIjiCTH8jIffG+K3xule3w8sP3SjzPj0qSp6tNkfYw50UQS0HnRRBLca+uXYu1hHBdUwEBOXfWLnCP9w773OPzJ+aU6r9t7061rZC3tZJX715rOVc3uh8q5XR/VB/t5ZXbrn/3a8cxEYy8CGIp6LwI4tjJP6fH0e/XRVBCAAAAAElFTkSuQmCC"
+  }
+ ],
+ "animations": []
+}

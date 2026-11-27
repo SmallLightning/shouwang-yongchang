@@ -94,9 +94,9 @@ assets/
 | 3D-NPC-003 | 王叔杲 | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-004 | 王叔果 | 独立头脸、发型、服饰 | P2 | 筑堡 | 基础骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-005 | 老船家 | 老年体型、服饰、船具 | P1 | 第一章 | 居民骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-006 | 农户 | 布衣、农具 | P1 | 第一章 | 居民骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-007 | 商贩 | 布衣、货物 | P1 | 第一章 | 居民骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-008 | 铁匠 | 围裙、工具 | P1 | 第一章 | 居民骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-006 | [农户 v01](../asset_records/models/3D-NPC-006_v01/REPORT.md) | 布衣、农具 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-007 | [商贩 v01](../asset_records/models/3D-NPC-007_v01/REPORT.md) | 布衣、货物 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-008 | [铁匠 v01](../asset_records/models/3D-NPC-008_v01/REPORT.md) | 围裙、工具 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-009 | [成年男性基础 v08](../asset_records/models/3D-NPC-009_v08/REPORT.md) | 头脸、身体、四肢 | P0 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-010 | 成年女性基础 | 头脸、身体、四肢 | P1 | 第一章 | 换装母体 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-011 | 老人基础 | 男女体型、头脸 | P1 | 第一章 | 换装母体 | 规划 | 柯（TEAM-ASSET-001-A） |

@@ -1,0 +1,29 @@
+{
+ "id": "npc008_shoes",
+ "version": "1",
+ "author": "Octidote",
+ "slot": "shoes",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-fit-008-r01",
+ "compatible_body": "yc-npc-008-r01",
+ "covers": [
+  "FootL.foot",
+  "FootR.foot"
+ ],
+ "replacements": {
+  "FootL.foot": "Shoe toe L 3",
+  "FootR.foot": "Shoe toe R 3"
+ },
+ "retain": [],
+ "requires": [
+  "body"
+ ]
+}
