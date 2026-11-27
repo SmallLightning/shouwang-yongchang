@@ -1,0 +1,123 @@
+{
+  "source": "GLB pose reconstruction, normalized soles and same root curves as Dora",
+  "fixedExistingClips": 8,
+  "joints": 27,
+  "vertices": 5400,
+  "seamMaxErrors": {
+    "start": [
+      1.1920929132713809e-08,
+      6.510978378670984e-08
+    ],
+    "stop": [
+      1.580726660677101e-07,
+      1.1920929132713809e-08
+    ]
+  },
+  "segments": {
+    "start": {
+      "duration": 0.7799999713897705,
+      "soleRangesH": {
+        "L": [
+          -0.00010868543614947535,
+          0.03727999839483888
+        ],
+        "R": [
+          -6.186453883062842e-05,
+          8.108507739549861e-09
+        ]
+      },
+      "plantedWindows": {
+        "L": [
+          {
+            "phase": "flat",
+            "fromSeconds": 0,
+            "toSeconds": 0.22,
+            "maxSoleErrorH": 6.216302153290246e-05,
+            "driftH": 3.215013509645648e-06
+          },
+          {
+            "phase": "toe",
+            "fromSeconds": 0.22,
+            "toSeconds": 0.31,
+            "maxSoleErrorH": 0.00010897581562617854,
+            "driftH": 9.980505815859742e-05
+          }
+        ],
+        "R": [
+          {
+            "phase": "flat",
+            "fromSeconds": 0,
+            "toSeconds": 0.7162000000000001,
+            "maxSoleErrorH": 5.623367077618482e-05,
+            "driftH": 3.362813433416961e-05
+          },
+          {
+            "phase": "toe",
+            "fromSeconds": 0.7162000000000001,
+            "toSeconds": 0.78,
+            "maxSoleErrorH": 2.1448091913526793e-05,
+            "driftH": 1.7456476360921958e-05
+          }
+        ]
+      },
+      "travelH": 0.12128878281622915
+    },
+    "stop": {
+      "duration": 0.9200000166893005,
+      "soleRangesH": {
+        "L": [
+          -6.059304085631891e-05,
+          9.586792891403592e-09
+        ],
+        "R": [
+          -5.265545419557713e-05,
+          0.031001797256804516
+        ]
+      },
+      "plantedWindows": {
+        "L": [
+          {
+            "phase": "heel",
+            "fromSeconds": 0,
+            "toSeconds": 0.087,
+            "maxSoleErrorH": 6.0691687715875836e-05,
+            "driftH": 1.2308355443232943e-05
+          },
+          {
+            "phase": "flat",
+            "fromSeconds": 0.087,
+            "toSeconds": 0.92,
+            "maxSoleErrorH": 4.969084048074392e-05,
+            "driftH": 3.365101988186958e-05
+          }
+        ],
+        "R": [
+          {
+            "phase": "toe",
+            "fromSeconds": 0,
+            "toSeconds": 0.11599999999999996,
+            "maxSoleErrorH": 3.430536362610091e-05,
+            "driftH": 0.00017071236634725456
+          },
+          {
+            "phase": "heel",
+            "fromSeconds": 0.645,
+            "toSeconds": 0.775,
+            "maxSoleErrorH": 3.061441842149969e-05,
+            "driftH": 1.3354709396271036e-05
+          },
+          {
+            "phase": "flat",
+            "fromSeconds": 0.775,
+            "toSeconds": 0.92,
+            "maxSoleErrorH": 5.260166614894149e-05,
+            "driftH": 8.813697579823643e-07
+          }
+        ]
+      },
+      "travelH": 0.15871121718377088
+    }
+  },
+  "maxSoleErrorH": 0.00010897581562617854,
+  "maxPlantedDriftH": 0.00017071236634725456
+}
