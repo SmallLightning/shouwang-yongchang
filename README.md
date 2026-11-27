@@ -12,6 +12,8 @@
 
 ## 分支与组员任务
 
+当前分支为建模清单。组员从[建模指南](docs/TEAM_MODELING_TASK_GUIDE.md)开始，按 Issue 领取[清单](docs/3D_ASSET_CATALOG.md)中的资产。从[四类参照](docs/3D_ASSET_PILOT_PLAN.md)看风格和结构，[木箱 v01](asset_records/models/3D-FUR-005_v01/REPORT.md)可用来核对交付形式。
+
 - [建模清单分支](https://github.com/SmallLightning/shouwang-yongchang/tree/modeling-list)汇总资产清单、任务流程、四张类型参照和木箱试件。领任务时以 Issue 指定的分支为准。
 - 组员按任务卡从指定分支建立个人任务分支，提交 PR，附测试与报告。浮风验收和合并。
 - 美术资产任务在仓库目录打开 Codex 后可调用 `$yongchang-asset-workflow`。首次准备工具、出图、建模和交付的步骤见建模清单分支的组员指南。
