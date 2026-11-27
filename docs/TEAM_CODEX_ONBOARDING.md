@@ -16,7 +16,7 @@
 
 显示名只用于记下任务包入口。完成第 3 节的总设计阅读与回报后，再打开个人任务或选具体资产。让成员自行登录 GitHub、接受负责人发出的邀请。核对他实际登录的 GitHub 账号与仓库访问，账号名称以本人或负责人提供的为准。团队不会发送共用凭据。身份有歧义时只问是哪一个队内名，再定位包。
 
-仓库为私有的 [SmallLightning/shouwang-yongchang](https://github.com/SmallLightning/shouwang-yongchang)。`main` 是游戏基础版本，`modeling-list` 是本批建模与复核基线。五个 Issue 目前为草稿，各包本地候选目录的 `ISSUE_DRAFT.md` 是入口。只有确认发布后，才使用实际 Issue 编号及链接。收到负责人提供的本地候选副本时，可在该副本只读核对任务；开始提交工作用批准的基线。
+仓库为私有的 [SmallLightning/shouwang-yongchang](https://github.com/SmallLightning/shouwang-yongchang)。`main` 是游戏基础版本，`modeling-list` 是本批建模与复核基线。五个任务已发布，按上表的队内显示名查对应 Issue。[A #1](https://github.com/SmallLightning/shouwang-yongchang/issues/1) · [B #2](https://github.com/SmallLightning/shouwang-yongchang/issues/2) · [C #3](https://github.com/SmallLightning/shouwang-yongchang/issues/3) · [D #4](https://github.com/SmallLightning/shouwang-yongchang/issues/4) · [E #5](https://github.com/SmallLightning/shouwang-yongchang/issues/5)。登录自己的账号后核对访问权限，从已发布基线开工。
 
 ## 2. 首次在成员本机配置
 

@@ -23,4 +23,6 @@
 
 逐项制作说明：[A 居民](A/PRODUCTION.md) · [B 军事](B/PRODUCTION.md) · [C 建筑](C/PRODUCTION.md) · [D 环境](D/PRODUCTION.md) · [E 道具](E/PRODUCTION.md)。
 
-每个包有 PROMPT、ACCEPTANCE、逐条资产表、制作说明和 Issue 草稿。任务在个人分支完成，PR 指向 `modeling-list`。由泠朔复核，浮风批准合并。游戏线确认运行时接入和碰撞。仓库用户名、写权限由负责人核实。当前文件为发布候选。
+**正式任务 Issue**　[A #1](https://github.com/SmallLightning/shouwang-yongchang/issues/1) · [B #2](https://github.com/SmallLightning/shouwang-yongchang/issues/2) · [C #3](https://github.com/SmallLightning/shouwang-yongchang/issues/3) · [D #4](https://github.com/SmallLightning/shouwang-yongchang/issues/4) · [E #5](https://github.com/SmallLightning/shouwang-yongchang/issues/5)。
+
+每个包有 PROMPT、ACCEPTANCE、逐条资产表和制作说明。任务在个人分支完成，PR 指向 `modeling-list`。由泠朔复核，浮风批准合并。游戏线确认运行时接入和碰撞。成员真实账号及权限由浮风核实。

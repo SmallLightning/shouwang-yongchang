@@ -13,10 +13,10 @@
 - 只读模拟 Koi7 从总设计走到王沛的 1H 占位、接近点、人物档案、分板参照和模块交付，再模拟 Jasmine 找到主石桥的实例、地图、坡度、桥走带、参照和交付。未新增模型、图像或游戏测试。
 - 完整候选基线使用 origin/modeling-list 的 c4ec5d9。R1 的 131 文件和补丁已按原字节保存。候选文件清单、完整补丁与 R1→R2 增量随本机审阅件交付。
 
-## 可发布范围和最后确认
+## 发布结果
 
 文档与契约的两处阻断已解除，五个任务包可以一并发布。组员可并行推进具体任务，已列为冻结的局部接口由游戏线和设计负责人核对，其他件照常。
 
-1. 浮风批准发布范围及推送。推送后核对私有仓库中的任务卡、开工附件、契约路径及相对链接，确认五人真实 GitHub 登录名、访问和 PR 权限。Issue 草稿只使用待发布文档路径，还没有 Issue 编号。
+1. 建模包已发布至 `modeling-list`，内容提交为 `f62f90c11f65f83e1f5ac336583296baa4a47a55`。从远端复核关键文档及链接后发布 Issue，五条均已开放。[A #1](https://github.com/SmallLightning/shouwang-yongchang/issues/1) · [B #2](https://github.com/SmallLightning/shouwang-yongchang/issues/2) · [C #3](https://github.com/SmallLightning/shouwang-yongchang/issues/3) · [D #4](https://github.com/SmallLightning/shouwang-yongchang/issues/4) · [E #5](https://github.com/SmallLightning/shouwang-yongchang/issues/5)。
 2. 优先确认木箱的 17 个非箱占位映射、仓管和河岸哨员的正式资产身份、窗洞/窗碰撞、通用泥路和建筑样片转接。待定历史形制、正式造型、尺寸或锚点仍按任务卡审阅。以上只冻结相关接口。
-3. 当前交付留在本地，等待浮风最后发布确认。候选未提交、推送、合并或发布 Issue。
+3. 仓库分享、邀请、组员通知及 GitHub 账号核实由浮风处理。五条 Issue 均未分配账号。任务 PR 继续以 `modeling-list` 为目标。
