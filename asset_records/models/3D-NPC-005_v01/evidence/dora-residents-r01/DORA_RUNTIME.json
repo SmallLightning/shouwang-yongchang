@@ -1,0 +1,113 @@
+{
+  "models": {
+    "005": {
+      "heightH": 0.99868547,
+      "solesY": 0.0,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "c2df333a4f61235780db5de8251fcb21569a2e5b6541b6a7c109a3518b68b637"
+    },
+    "001": {
+      "heightH": 0.99999999,
+      "solesY": 2e-08,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "e42a09dbdf098e2f1de0074634eec9fa0e64031b48b3beac3ab61bfba0142b0c"
+    },
+    "002": {
+      "heightH": 1.0,
+      "solesY": 1e-08,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "e396caaf5bc47a84e82f3698e341823ad86afa78b1f6b772d9e5ef29d3e9a7e6"
+    },
+    "003": {
+      "heightH": 0.99999998,
+      "solesY": 0.0,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "10f10c2a73ae2f43a28ecdc1f4f1587540c1268b1052dea19609143a6b4b3a70"
+    }
+  },
+  "playedLengths": {
+    "005": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.48,
+      "TurnHead": 1.16,
+      "Walk": 1.36
+    },
+    "001": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.48,
+      "TurnHead": 1.16,
+      "Walk": 1.18
+    },
+    "002": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.48,
+      "TurnHead": 1.16,
+      "Walk": 1.04
+    },
+    "003": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.48,
+      "TurnHead": 1.16,
+      "Walk": 1.22
+    }
+  },
+  "nativeFrames": 481,
+  "uniqueFramesUsed": 480,
+  "outputFrames": 480,
+  "fps": 24,
+  "duration": 20.0,
+  "video_sha256": "9f8a24726a72168c66a962817627996cf38283b02d5e268729fbc84d75d33fcf",
+  "shots": [
+    {
+      "name": "Lineup",
+      "nativeStartSeconds": 0.004754,
+      "frame": 0
+    },
+    {
+      "name": "Boatman",
+      "nativeStartSeconds": 3.124504,
+      "frame": 75
+    },
+    {
+      "name": "WangPei",
+      "nativeStartSeconds": 6.373138,
+      "frame": 153
+    },
+    {
+      "name": "WangDe",
+      "nativeStartSeconds": 9.623374,
+      "frame": 231
+    },
+    {
+      "name": "WangShugao",
+      "nativeStartSeconds": 12.873935,
+      "frame": 309
+    },
+    {
+      "name": "WalkCheck",
+      "nativeStartSeconds": 16.121289,
+      "frame": 387
+    },
+    {
+      "name": "Final",
+      "nativeStartSeconds": 18.581762,
+      "frame": 446
+    }
+  ]
+}
