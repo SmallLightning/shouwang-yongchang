@@ -1,0 +1,1920 @@
+{
+ "meta": {
+  "format_version": "5.0",
+  "model_format": "free",
+  "box_uv": false
+ },
+ "name": "shoe_C",
+ "resolution": {
+  "width": 78,
+  "height": 46
+ },
+ "elements": [
+  {
+   "type": "cube",
+   "name": "Shoes/vamp",
+   "uuid": "b74975ed-c975-5794-92c3-2720c9317f40",
+   "box_uv": false,
+   "origin": [
+    -2,
+    1.1,
+    -0.72
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    }
+   },
+   "from": [
+    -3.34,
+    0.15500000000000014,
+    -2.7350000000000003
+   ],
+   "to": [
+    -0.6599999999999999,
+    2.045,
+    1.2950000000000002
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/front welt",
+   "uuid": "0bf8c7a3-9f03-5313-b452-4aeda76b9ed3",
+   "box_uv": false,
+   "origin": [
+    -2,
+    0.19,
+    -2.645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    -3.41,
+    0.0,
+    -2.82
+   ],
+   "to": [
+    -0.5900000000000001,
+    0.38,
+    -2.47
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/heel welt",
+   "uuid": "9c69bd6d-ba78-5f9f-9f60-37167b28e2b2",
+   "box_uv": false,
+   "origin": [
+    -2,
+    0.19,
+    1.265
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    -3.41,
+    0.0,
+    1.17
+   ],
+   "to": [
+    -0.5900000000000001,
+    0.38,
+    1.3599999999999999
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/inner welt",
+   "uuid": "605c2264-eb15-5e3c-ae9b-41b07575fce6",
+   "box_uv": false,
+   "origin": [
+    -3.3,
+    0.19,
+    -0.65
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    -3.4099999999999997,
+    0.0,
+    -2.47
+   ],
+   "to": [
+    -3.19,
+    0.38,
+    1.17
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/outer welt",
+   "uuid": "317dc824-c6de-5af2-a1fd-30a30991d1e8",
+   "box_uv": false,
+   "origin": [
+    -0.7,
+    0.19,
+    -0.65
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    -0.8099999999999999,
+    0.0,
+    -2.47
+   ],
+   "to": [
+    -0.59,
+    0.38,
+    1.17
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/gaiter",
+   "uuid": "84a361d4-681a-50a0-9c60-fca74ede1433",
+   "box_uv": false,
+   "origin": [
+    -2,
+    3.87,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    }
+   },
+   "from": [
+    -3.21,
+    2.095,
+    -1.435
+   ],
+   "to": [
+    -0.79,
+    5.645,
+    1.435
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/binding",
+   "uuid": "b6deb1cd-41b1-5c70-825c-3a4cde21b2fd",
+   "box_uv": false,
+   "origin": [
+    -2,
+    5.4,
+    -0.02
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    }
+   },
+   "from": [
+    -3.25,
+    5.195,
+    -1.5050000000000001
+   ],
+   "to": [
+    -0.75,
+    5.605,
+    1.465
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/vamp",
+   "uuid": "0f112122-41e4-517b-8f67-61fdf5705583",
+   "box_uv": false,
+   "origin": [
+    2,
+    1.1,
+    -0.72
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      64,
+      0,
+      78,
+      14
+     ]
+    }
+   },
+   "from": [
+    0.6599999999999999,
+    0.15500000000000014,
+    -2.7350000000000003
+   ],
+   "to": [
+    3.34,
+    2.045,
+    1.2950000000000002
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/front welt",
+   "uuid": "eec2d8bd-f84d-5891-ab2e-2e04f8128cd9",
+   "box_uv": false,
+   "origin": [
+    2,
+    0.19,
+    -2.645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    0.5900000000000001,
+    0.0,
+    -2.82
+   ],
+   "to": [
+    3.41,
+    0.38,
+    -2.47
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/heel welt",
+   "uuid": "b7a97648-acd6-55a5-bcb1-10bbfa0f8419",
+   "box_uv": false,
+   "origin": [
+    2,
+    0.19,
+    1.265
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    0.5900000000000001,
+    0.0,
+    1.17
+   ],
+   "to": [
+    3.41,
+    0.38,
+    1.3599999999999999
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/inner welt",
+   "uuid": "209a70a3-ae7e-5308-922b-d42ef6caf9e9",
+   "box_uv": false,
+   "origin": [
+    0.7,
+    0.19,
+    -0.65
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    0.59,
+    0.0,
+    -2.47
+   ],
+   "to": [
+    0.8099999999999999,
+    0.38,
+    1.17
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/outer welt",
+   "uuid": "b85b1e17-fa74-5a28-96ed-a2410f20ec67",
+   "box_uv": false,
+   "origin": [
+    3.3,
+    0.19,
+    -0.65
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      0,
+      32,
+      14,
+      46
+     ]
+    }
+   },
+   "from": [
+    3.19,
+    0.0,
+    -2.47
+   ],
+   "to": [
+    3.4099999999999997,
+    0.38,
+    1.17
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/gaiter",
+   "uuid": "6777fb6d-c21f-501f-bf69-9de0e412d954",
+   "box_uv": false,
+   "origin": [
+    2,
+    3.87,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    }
+   },
+   "from": [
+    0.79,
+    2.095,
+    -1.435
+   ],
+   "to": [
+    3.21,
+    5.645,
+    1.435
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Shoes/binding",
+   "uuid": "599fc13b-42b6-5f60-b2c7-06c6faaf9196",
+   "box_uv": false,
+   "origin": [
+    2,
+    5.4,
+    -0.02
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "faces": {
+    "up": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "down": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "east": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "west": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "north": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    },
+    "south": {
+     "texture": 0,
+     "uv": [
+      32,
+      16,
+      46,
+      30
+     ]
+    }
+   },
+   "from": [
+    0.75,
+    5.195,
+    -1.5050000000000001
+   ],
+   "to": [
+    3.25,
+    5.605,
+    1.465
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Root",
+   "uuid": "8a173059-b4c7-5c26-b21a-b327d789c49c",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Hips",
+   "uuid": "cb044023-80f1-5dab-94ae-dbbfd1098594",
+   "origin": [
+    0,
+    14.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Spine",
+   "uuid": "f43d4395-50cf-5aa7-8804-48173c88a99e",
+   "origin": [
+    0,
+    16.1,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Chest",
+   "uuid": "8ee5e262-7cb2-5dfb-9fe5-383a79521a02",
+   "origin": [
+    0,
+    18.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Neck",
+   "uuid": "1a311a0f-d322-570c-ac06-a81b9cbff17e",
+   "origin": [
+    0,
+    24,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Head",
+   "uuid": "6cba9f5c-089b-5261-af43-1bb956031481",
+   "origin": [
+    0,
+    24.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HairRoot",
+   "uuid": "d8a272b5-8a1a-55a4-b6b2-b3fca43a0e2f",
+   "origin": [
+    0,
+    32.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Ponytail",
+   "uuid": "ecc86053-6a52-5cb3-b498-4b236dce7d37",
+   "origin": [
+    0,
+    33.55,
+    2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "CapeRoot",
+   "uuid": "50686132-d283-5e88-8c5a-6761545500b8",
+   "origin": [
+    -3.7,
+    22.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Jade",
+   "uuid": "7d6db7b9-f27d-56f3-8106-f64c3aecba17",
+   "origin": [
+    -1.55,
+    21,
+    -2.34
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Tassel",
+   "uuid": "25bf8129-c262-5955-ab82-6fdd23606684",
+   "origin": [
+    2.5,
+    15.3,
+    -2.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShoulderL",
+   "uuid": "c4c30182-bad6-5655-8690-161989686b87",
+   "origin": [
+    -2.8,
+    22.7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "UpperArmL",
+   "uuid": "83b1ad5f-661d-5878-8e94-c88d5abbd1e0",
+   "origin": [
+    -4.1,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ForearmL",
+   "uuid": "ae96aaa9-ca4a-5934-9512-7a4bf7306562",
+   "origin": [
+    -4.75,
+    17.9,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HandL",
+   "uuid": "abe97c6e-3dac-506a-830f-fd5976ade0d1",
+   "origin": [
+    -4.98,
+    14,
+    -0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ThighL",
+   "uuid": "66c041b4-087e-5bf5-a372-382889c4614b",
+   "origin": [
+    -2.0,
+    14.25,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShinL",
+   "uuid": "8a4a93e4-f1ef-5a08-ae1c-94cefb7628ad",
+   "origin": [
+    -2.0,
+    6.6,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "FootL",
+   "uuid": "d000cde6-a873-566d-941b-43b3775c3b04",
+   "origin": [
+    -2.0,
+    2.33,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "SkirtL",
+   "uuid": "21cf09e5-9b0a-5db0-b546-53c1ccf93ba0",
+   "origin": [
+    -2.25,
+    14.75,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShoulderR",
+   "uuid": "40e9c561-13f0-5853-a2d1-fece88c9ac29",
+   "origin": [
+    2.8,
+    22.7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "UpperArmR",
+   "uuid": "2c4c683c-e92d-5a0f-ad39-e68ddc656d4b",
+   "origin": [
+    4.1,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ForearmR",
+   "uuid": "e858c9b0-21ae-52f1-8f03-d4cfd454bab0",
+   "origin": [
+    4.75,
+    17.9,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HandR",
+   "uuid": "90d58eb7-ae24-5f94-a867-5489c7559b3e",
+   "origin": [
+    4.98,
+    14,
+    -0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ThighR",
+   "uuid": "7c9ff647-8e75-5f26-853e-8372a0178067",
+   "origin": [
+    2.0,
+    14.25,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShinR",
+   "uuid": "20cf4d21-e313-5fc4-869c-40208784fe46",
+   "origin": [
+    2.0,
+    6.6,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "FootR",
+   "uuid": "46ec844f-81ee-555c-bb3b-5691d85b50cc",
+   "origin": [
+    2.0,
+    2.33,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "SkirtR",
+   "uuid": "70a1c183-f6b6-55d0-a108-fd44a1b2227d",
+   "origin": [
+    2.25,
+    14.75,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "shoe_C~Shoes~FootL",
+   "uuid": "45b35ac4-8921-5598-a11a-fce428cca434",
+   "origin": [
+    -2.0,
+    2.33,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "shoe_C~Shoes~ShinL",
+   "uuid": "bf281eff-5c86-54c9-820d-2ccb502d3043",
+   "origin": [
+    -2.0,
+    6.6,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "shoe_C~Shoes~FootR",
+   "uuid": "21cbd4b7-9aea-5d15-a823-2daeb0a5b491",
+   "origin": [
+    2.0,
+    2.33,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "shoe_C~Shoes~ShinR",
+   "uuid": "03610fe0-d80b-5400-91a1-0e9ace259a89",
+   "origin": [
+    2.0,
+    6.6,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  }
+ ],
+ "outliner": [
+  {
+   "uuid": "8a173059-b4c7-5c26-b21a-b327d789c49c",
+   "children": [
+    {
+     "uuid": "cb044023-80f1-5dab-94ae-dbbfd1098594",
+     "children": [
+      {
+       "uuid": "f43d4395-50cf-5aa7-8804-48173c88a99e",
+       "children": [
+        {
+         "uuid": "8ee5e262-7cb2-5dfb-9fe5-383a79521a02",
+         "children": [
+          {
+           "uuid": "1a311a0f-d322-570c-ac06-a81b9cbff17e",
+           "children": [
+            {
+             "uuid": "6cba9f5c-089b-5261-af43-1bb956031481",
+             "children": [
+              {
+               "uuid": "d8a272b5-8a1a-55a4-b6b2-b3fca43a0e2f",
+               "children": []
+              },
+              {
+               "uuid": "ecc86053-6a52-5cb3-b498-4b236dce7d37",
+               "children": []
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "50686132-d283-5e88-8c5a-6761545500b8",
+           "children": []
+          },
+          {
+           "uuid": "7d6db7b9-f27d-56f3-8106-f64c3aecba17",
+           "children": []
+          },
+          {
+           "uuid": "c4c30182-bad6-5655-8690-161989686b87",
+           "children": [
+            {
+             "uuid": "83b1ad5f-661d-5878-8e94-c88d5abbd1e0",
+             "children": [
+              {
+               "uuid": "ae96aaa9-ca4a-5934-9512-7a4bf7306562",
+               "children": [
+                {
+                 "uuid": "abe97c6e-3dac-506a-830f-fd5976ade0d1",
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "40e9c561-13f0-5853-a2d1-fece88c9ac29",
+           "children": [
+            {
+             "uuid": "2c4c683c-e92d-5a0f-ad39-e68ddc656d4b",
+             "children": [
+              {
+               "uuid": "e858c9b0-21ae-52f1-8f03-d4cfd454bab0",
+               "children": [
+                {
+                 "uuid": "90d58eb7-ae24-5f94-a867-5489c7559b3e",
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "25bf8129-c262-5955-ab82-6fdd23606684",
+       "children": []
+      },
+      {
+       "uuid": "66c041b4-087e-5bf5-a372-382889c4614b",
+       "children": [
+        {
+         "uuid": "8a4a93e4-f1ef-5a08-ae1c-94cefb7628ad",
+         "children": [
+          {
+           "uuid": "d000cde6-a873-566d-941b-43b3775c3b04",
+           "children": [
+            {
+             "uuid": "45b35ac4-8921-5598-a11a-fce428cca434",
+             "children": [
+              "b74975ed-c975-5794-92c3-2720c9317f40",
+              "0bf8c7a3-9f03-5313-b452-4aeda76b9ed3",
+              "9c69bd6d-ba78-5f9f-9f60-37167b28e2b2",
+              "605c2264-eb15-5e3c-ae9b-41b07575fce6",
+              "317dc824-c6de-5af2-a1fd-30a30991d1e8"
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "bf281eff-5c86-54c9-820d-2ccb502d3043",
+           "children": [
+            "84a361d4-681a-50a0-9c60-fca74ede1433",
+            "b6deb1cd-41b1-5c70-825c-3a4cde21b2fd"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "21cf09e5-9b0a-5db0-b546-53c1ccf93ba0",
+       "children": []
+      },
+      {
+       "uuid": "7c9ff647-8e75-5f26-853e-8372a0178067",
+       "children": [
+        {
+         "uuid": "20cf4d21-e313-5fc4-869c-40208784fe46",
+         "children": [
+          {
+           "uuid": "46ec844f-81ee-555c-bb3b-5691d85b50cc",
+           "children": [
+            {
+             "uuid": "21cbd4b7-9aea-5d15-a823-2daeb0a5b491",
+             "children": [
+              "0f112122-41e4-517b-8f67-61fdf5705583",
+              "eec2d8bd-f84d-5891-ab2e-2e04f8128cd9",
+              "b7a97648-acd6-55a5-bcb1-10bbfa0f8419",
+              "209a70a3-ae7e-5308-922b-d42ef6caf9e9",
+              "b85b1e17-fa74-5a28-96ed-a2410f20ec67"
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "03610fe0-d80b-5400-91a1-0e9ace259a89",
+           "children": [
+            "6777fb6d-c21f-501f-bf69-9de0e412d954",
+            "599fc13b-42b6-5f60-b2c7-06c6faaf9196"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "70a1c183-f6b6-55d0-a108-fd44a1b2227d",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "name": "albedo.png",
+   "path": "",
+   "folder": "",
+   "namespace": "",
+   "id": "0",
+   "group": "",
+   "scope": 0,
+   "width": 78,
+   "height": 46,
+   "uv_width": 78,
+   "uv_height": 46,
+   "particle": false,
+   "use_as_default": false,
+   "layers_enabled": false,
+   "sync_to_project": "",
+   "file_format": "png",
+   "render_mode": "default",
+   "render_sides": "auto",
+   "wrap_mode": "limited",
+   "pbr_channel": "color",
+   "fps": 7,
+   "force_translucent": false,
+   "frame_time": 1,
+   "frame_order_type": "loop",
+   "frame_order": "",
+   "frame_interpolate": false,
+   "visible": true,
+   "internal": true,
+   "saved": false,
+   "uuid": "a2713136-5371-5c97-813d-cc5520093f40",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE4AAAAuCAYAAACGXi9HAAABAklEQVR4nO3YoWpCYRiH8XPkpK9rFg3LsmIRdhjM5k2M3YJRdge7AzF5BzabKwYNg4FFtJjsXxsbCLuB5wXLeX7lpL8ennDCW46H9W8BLZYfRcR8tQnt91+H0P54OuNtK/TPDWY4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhoCrnjIYppduzqfvq/weo1NB9+f70gs9K/Xbspb9/rqH9c90N7Tu9B7z1GwcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkPe47D3urve4al3ic1zxOH0tIj7fZqH9aDII7S+7Ld76jYMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHtcZve4P1NSRqQGTtmBAAAAAElFTkSuQmCC"
+  }
+ ],
+ "animations": []
+}

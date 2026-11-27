@@ -32,3 +32,15 @@
 ## 团队
 
 浮风（fufeng）负责最终设计与验收。泠朔协助设计、任务拆解与复核。组员为 Koi7、zzzbhhh、柯、Jasmine、zzzkf。
+
+## 建模生产与 GitHub 工作流
+
+[组员 Codex 一键开工文件](docs/TEAM_CODEX_ONBOARDING.md)可直接作为附件交给组员 Codex。
+
+建模开工先完成[总设计阅读与首次回报](docs/TEAM_CODEX_ONBOARDING.md#3-总设计必读首次回报和个人任务)。
+
+[TEAM-ASSET-001 五人任务入口](tasks/TEAM-ASSET-001/README.md)汇总任务卡、192 项制作说明、P0/P1 优先范围、模型交付和灰模接口。[人物及共享模块档案](docs/character_design/README.md)附有按角色拆分的参照图提示词。
+
+- [3D 资产总目录 v0.2](docs/3D_ASSET_CATALOG.md)
+- [3D 资产生产规范](docs/3D_ASSET_PRODUCTION_STANDARD.md)
+- [GitHub 工作流](docs/GITHUB_WORKFLOW.md)
