@@ -35,7 +35,13 @@
 
 ## 建模生产与 GitHub 工作流
 
-[组员 Codex 一键开工文件](docs/TEAM_CODEX_ONBOARDING.md)可直接作为附件交给组员 Codex。
+### 发给组员 Codex 的统一开工提示词
+
+接受仓库邀请后，五位组员把下面这一段复制到自己的 Codex 新聊天即可。Codex 从 GitHub 读取[完整开工指南](docs/TEAM_CODEX_ONBOARDING.md)。
+
+```text
+请按《守望·永昌》的建模流程带我开工。先问我「你是哪个组员？请提供 GitHub 用户名或微信网名（队内显示名）。」等我回答后再操作仓库。如果我已经明确给了身份，就不用再问。核对我实际登录的 GitHub 账号和仓库权限，从私有仓库 https://github.com/SmallLightning/shouwang-yongchang 的最新 modeling-list 分支读取完整的 docs/TEAM_CODEX_ONBOARDING.md，再按最新版身份表确认我唯一对应的任务包，严格执行开工流程。已有本地副本时，先核对 origin、当前分支和工作区，保留已有工作。若无法访问，请提示我先接受邀请或登录正确账号。若读不到文件，说明原因，不要猜测内容。
+```
 
 建模开工先完成[总设计阅读与首次回报](docs/TEAM_CODEX_ONBOARDING.md#3-总设计必读首次回报和个人任务)。
 

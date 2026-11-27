@@ -5,7 +5,7 @@ description: 按《守望·永昌》的任务卡生成小体素资产参照、�
 
 # 《守望·永昌》资产工作流
 
-先执行 docs/TEAM_CODEX_ONBOARDING.md 顶部的身份询问或复述匹配规则。唯一匹配后核对当前 GitHub 登录和私有仓库权限，再从实际任务分支根目录打开开工文件。按第 3 节顺序读总设计和协作规范，回报守望主题、1556 开放聚落、真实 3D、共用三视角、灰模接口、顾溯川归属及史实与虚构边界。后续决策优先，探索相机用 D044 固定轻微透视。确认后读本包 PROMPT、ACCEPTANCE、ASSETS、PRODUCTION，按分工选真实资产 ID。人物再读 docs/character_design/ 的档案和专属提示词。顾溯川由浮风本人制作。
+用根目录 README 的统一开工提示词启动。先取得成员自报身份，再核对当前 GitHub 登录和私有仓库权限，从最新版 modeling-list 完整读取 docs/TEAM_CODEX_ONBOARDING.md，按身份表确认唯一匹配。按第 3 节顺序读总设计和协作规范，回报守望主题、1556 开放聚落、真实 3D、共用三视角、灰模接口、顾溯川归属及史实与虚构边界。后续决策优先，探索相机用 D044 固定轻微透视。确认后读本包 PROMPT、ACCEPTANCE、ASSETS、PRODUCTION，按分工选真实资产 ID。人物再读 docs/character_design/ 的档案和专属提示词。顾溯川由浮风本人制作。
 
 已登记实例从 tasks/TEAM-ASSET-001/YC012A_CONTRACT_REVIEW.md 定位 YC012A_TEAM_CONTRACT.json 的 byAsset、visual_variants 和 building_instances。使用逐实例尺寸、锚点和分件，保留逻辑碰撞、剧情触发与 1H。其余规格用原规划或 TBD，未核只暂停受影响的接口。五包并行。
 

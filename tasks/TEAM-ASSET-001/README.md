@@ -16,7 +16,7 @@
 258 条目录 ID 各有唯一归属。五包共 192 条，其中 131 条为 P0/P1 优先必做范围，61 条为后续候选。必做范围含复用登记、参考、结构或标准，比赛截点按已验收可接入交付收口。顾溯川本人模型、共享接口及游戏线条目分别列出。先做已具备条件的关键资产。第一章为 **1556 开放聚落**，后期城防按相应阶段启用。顾溯川现有原 GLB 留用。[顾溯川专属 8 项及接口边界](../../docs/character_design/README.md#浮风负责的顾溯川专属模型)。
 
 - [全量分配表](ASSET_ASSIGNMENTS.csv) · [全量替换规划](ASSET_CONTRACT_CANDIDATE.json) · [YC-012A 逐实例建模规格](YC012A_TEAM_CONTRACT.json) · [38 项灰模对照与待核接口](YC012A_CONTRACT_REVIEW.md) · [设计与接入依据](BASELINES.md)
-- [发给组员 Codex 的完整开工文件](../../docs/TEAM_CODEX_ONBOARDING.md) · [已填写的角色档案](../../docs/character_design/README.md) · [角色工作稿模板](ROLE_DESIGN_CARD.md)
+- [统一开工提示词](../../README.md#发给组员-codex-的统一开工提示词) · [完整开工指南](../../docs/TEAM_CODEX_ONBOARDING.md) · [已填写的角色档案](../../docs/character_design/README.md) · [角色工作稿模板](ROLE_DESIGN_CARD.md)
 - [组员指南](../../docs/TEAM_MODELING_TASK_GUIDE.md) · [团队生产规范](../../docs/3D_ASSET_PRODUCTION_STANDARD.md) · [GitHub 工作流](../../docs/GITHUB_WORKFLOW.md)
 - [角色母版精简包](../../asset_records/standards/ASSET-BASE-001-R1/README.md) · [木箱静态样板](../../asset_records/models/3D-FUR-005_v01/REPORT.md)
 - [组员开工通知草稿](TEAM_MESSAGE_DRAFT.md) · [R1 审阅报告](REPORT.md) · [R2 发布前报告](REPORT_R2.md)

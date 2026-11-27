@@ -4,7 +4,7 @@
 
 - [共用人物风格、体型、覆盖与审批](STYLE.md)
 - [居民与剧情人物](residents.md) · [军事人物与敌方角色](military.md) · [基础人体、发型、衣装及共享模块](modules.md)
-- [五人任务卡](../../tasks/TEAM-ASSET-001/README.md) · [一键开工附件](../TEAM_CODEX_ONBOARDING.md) · [历史改编边界](../HISTORICAL_ADAPTATION_GUIDELINES.md)
+- [五人任务卡](../../tasks/TEAM-ASSET-001/README.md) · [仓库开工指南](../TEAM_CODEX_ONBOARDING.md) · [历史改编边界](../HISTORICAL_ADAPTATION_GUIDELINES.md)
 
 | 组别 | 角色或人物状态档案 | 设计入口 |
 | --- | --- | --- |

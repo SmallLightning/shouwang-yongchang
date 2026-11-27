@@ -14,4 +14,4 @@
 - R1 裸身 33.585 BB 对应 GLB 2.0990625 单位是技术样片。游戏 1H 与角色碰撞按接入线基准，比例确认前保留脚底、局部枢轴和源朝向记录。
 - 实际装配 ID、slot、骨轴及覆盖区域以母版版本和 module.json 一致值为准。设计档案的头、发、鞋等称谓是部件设计分法。基础槽通常沿用 body、head、hair、outfit，辅助槽读对应实际样本。申报新槽前先检查脚本与审批。
 - 每件兼容模块交 model.bbmodel、albedo.png、module.json。接入人用母版工作副本收集获批版本，跑 lint 和自动图集。导出后检查脚底、领颈、屈肘、交叉手、跨步及实际玩法要求。碰撞、剧情和动画行为由游戏线接入。
-- [历史改编边界](../HISTORICAL_ADAPTATION_GUIDELINES.md)与[一键开工附件](../TEAM_CODEX_ONBOARDING.md)包含审图和版式要求。
+- [历史改编边界](../HISTORICAL_ADAPTATION_GUIDELINES.md)与[仓库开工指南](../TEAM_CODEX_ONBOARDING.md)包含审图和版式要求。

@@ -95,5 +95,5 @@
 交付：同版本 BBMODEL、GLB、预览、REPORT、所需外部贴图
 ```
 
-本专项 TEAM-ASSET-001 由每位组员使用自己的 Codex 和 Blockbench MCP 完成，按[一键开工文件](TEAM_CODEX_ONBOARDING.md)自检。Codex 使用团队试做采用的 `blockbench-mcp-modeling`、`blockbench-pixel-art` 和 `blockbench-model-bridge`，把任务卡和参考图一起交给它。确认参照后，在同一个聊天实际打开批准 PNG 再建模。Dora 实机按任务卡执行。
+本专项 TEAM-ASSET-001 由每位组员使用自己的 Codex 和 Blockbench MCP 完成，按[一键开工文件](TEAM_CODEX_ONBOARDING.md)自检。Codex 使用团队试做采用的 `blockbench-mcp-modeling`、`blockbench-pixel-art` 和 `blockbench-model-bridge`，由 Codex 从仓库直接读取任务卡和团队参照图。确认参照后，在同一个聊天实际打开批准 PNG 再建模。Dora 实机按任务卡执行。
 
