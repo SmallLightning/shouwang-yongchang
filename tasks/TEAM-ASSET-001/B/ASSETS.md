@@ -1,5 +1,7 @@
 # TEAM-ASSET-001-B · 军事人物与装备资产表
 
+任务包负责人 **zzzbhhh**，GitHub `Hbzzz`。身份按[开工文件](../../../docs/TEAM_CODEX_ONBOARDING.md)核对。
+
 本包共 26 条。P0/P1 15 条，优先完成主件、比例样件和必须复用登记；P2/P3 11 条保留待推进。点击每个资产 ID 打开该件的制作说明、参考板要求、验收和交付位置，也可直接看[本包逐项制作说明](PRODUCTION.md)。尺寸与接入字段逐条见[机读契约](../ASSET_CONTRACT_CANDIDATE.json)，其他包分工见[全量分配](../ASSET_ASSIGNMENTS.csv)。
 
 | 资产 ID | 资产 | 优先级 | 使用阶段 | 内容与分件 | 制作或复用方式 |

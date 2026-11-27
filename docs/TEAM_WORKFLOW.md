@@ -3,11 +3,11 @@
 ## 1. 团队成员
 - 项目负责人：浮风（fufeng）
 - 设计与协调：泠朔
-- 成员A：Koi7
-- 成员B：zzzbhhh
-- 成员C：柯
-- 成员D：Jasmine
-- 成员E：zzzkf
+- 成员A：柯（GitHub `Octidote`）
+- 成员B：zzzbhhh（GitHub `Hbzzz`）
+- 成员C：Koi7（GitHub `duyuxuan922`）
+- 成员D：Jasmine（GitHub `Seg1206`）
+- 成员E：zzzkf（GitHub `ZhouKefan`）
 
 ## 2. 协作模式
 中央设计＋任务分发＋Git任务分支＋接力开发。

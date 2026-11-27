@@ -1,5 +1,7 @@
 # TEAM-ASSET-001-C · 逐项制作说明
 
+任务包负责人 **Koi7**，GitHub `duyuxuan922`。身份按[开工文件](../../../docs/TEAM_CODEX_ONBOARDING.md)核对。
+
 本包有 47 条逐项说明。P0/P1 有 27 条，P2/P3 有 20 条。先做本包已具备条件的 P0/P1。留有复用、工艺样件或标准入口的条目按说明交证据。
 
 [本包资产表](ASSETS.md) · [设计依据和灰模接口](../BASELINES.md) · [机读契约](../ASSET_CONTRACT_CANDIDATE.json) · [一键开工文件](../../../docs/TEAM_CODEX_ONBOARDING.md) · [四类参照](../../../docs/3D_ASSET_PILOT_PLAN.md)

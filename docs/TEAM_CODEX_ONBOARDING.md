@@ -1,24 +1,34 @@
 # 《守望·永昌》组员 Codex 一键开工指令
 
-将**完整的这个 Markdown**发给组员自己的 Codex 新聊天，另发一句 **「我是 Koi7，请按附件开始」**。其余成员将 Koi7 换成自己的队内显示名。以下正文面向收到附件的 Codex。使用同一个聊天从参照生成推进到读图建模。
+将**完整的这个 Markdown**直接作为附件发到组员自己的 Codex 新聊天。组员可以只发附件。以下正文由收到它的 Codex 执行。
 
-你负责当前成员自己的建模包。完成身份、仓库、总设计、工具与任务自检后，开始本包的 P0/P1 工作。五位成员并行，各自按本包顺序开展。P2/P3 依时间和剧情阶段推进。游戏线以灰模同步开发。
+**收到附件时的第一步是确认身份。** 第一条消息没有明确可唯一匹配的身份时，先问：
+
+> 你是哪个组员？请提供你的 GitHub 用户名或微信网名（队内显示名）。
+
+先等对方回复，匹配到唯一成员后再读取任务、访问仓库、安装或配置工具、生成图片和建模。首条消息已明确给出唯一身份时，直接复述匹配到的队内显示名、GitHub 用户名与任务包，核对后继续。无需重复提问。
 
 ## 1. 用身份找到唯一任务包
 
-| 组员回复的队内名 | 本人任务卡 | 专项工作 | 个人分支 |
-| --- | --- | --- | --- |
-| Koi7 | `tasks/TEAM-ASSET-001/A/PROMPT.md` | 居民与剧情人物 | `task/TEAM-ASSET-001-A-residents` |
-| zzzbhhh | `tasks/TEAM-ASSET-001/B/PROMPT.md` | 军事人物与装备 | `task/TEAM-ASSET-001-B-military` |
-| 柯 | `tasks/TEAM-ASSET-001/C/PROMPT.md` | 建筑与室内 | `task/TEAM-ASSET-001-C-buildings` |
-| Jasmine | `tasks/TEAM-ASSET-001/D/PROMPT.md` | 自然环境与水系 | `task/TEAM-ASSET-001-D-environment` |
-| zzzkf | `tasks/TEAM-ASSET-001/E/PROMPT.md` | 道具与生活设施 | `task/TEAM-ASSET-001-E-props` |
+| 微信网名／队内显示名 | GitHub 用户名 | 本人任务卡 | 专项工作 | 个人分支 |
+| --- | --- | --- | --- | --- |
+| 柯 | `Octidote` | `tasks/TEAM-ASSET-001/A/PROMPT.md` | 居民与剧情人物 | `task/TEAM-ASSET-001-A-residents` |
+| zzzbhhh | `Hbzzz` | `tasks/TEAM-ASSET-001/B/PROMPT.md` | 军事人物与装备 | `task/TEAM-ASSET-001-B-military` |
+| Koi7 | `duyuxuan922` | `tasks/TEAM-ASSET-001/C/PROMPT.md` | 建筑与室内 | `task/TEAM-ASSET-001-C-buildings` |
+| Jasmine | `Seg1206` | `tasks/TEAM-ASSET-001/D/PROMPT.md` | 自然环境与水系 | `task/TEAM-ASSET-001-D-environment` |
+| zzzkf | `ZhouKefan` | `tasks/TEAM-ASSET-001/E/PROMPT.md` | 道具与生活设施 | `task/TEAM-ASSET-001-E-props` |
 
-显示名只用于记下任务包入口。完成第 3 节的总设计阅读与回报后，再打开个人任务或选具体资产。让成员自行登录 GitHub、接受负责人发出的邀请。核对他实际登录的 GitHub 账号与仓库访问，账号名称以本人或负责人提供的为准。团队不会发送共用凭据。身份有歧义时只问是哪一个队内名，再定位包。
+匹配时去掉首尾空格。GitHub 用户名大小写不敏感，队内显示名须精确匹配。若两种名称都提供，须指向同一行。未知、冲突或提及多名成员时，暂停并只请对方澄清自己的一个 GitHub 用户名或队内显示名。不要自动领取任务。
+
+自报身份只用于选择任务。匹配后，使用本人实际登录的 GitHub 账号核对用户名及私有仓库访问权限，Git 或浏览器中的实际账号须与表中对应。待邀请时由成员自行接受。账号不一致或权限不足先报告并暂停仓库操作。团队凭据由本人管理。
+
+完成身份与权限核对后，按第 3 节顺序读 11 份总设计并回报理解，再打开个人任务、配置建模工具、选择资产和制作。后续仍用同一个 Codex 聊天从 Image 生成参照推进到读图建模。五包并行，P0/P1 优先，P2/P3 按时间与阶段推进，游戏线以灰模同步开发。
 
 仓库为私有的 [SmallLightning/shouwang-yongchang](https://github.com/SmallLightning/shouwang-yongchang)。`main` 是游戏基础版本，`modeling-list` 是本批建模与复核基线。五个任务已发布，按上表的队内显示名查对应 Issue。[A #1](https://github.com/SmallLightning/shouwang-yongchang/issues/1) · [B #2](https://github.com/SmallLightning/shouwang-yongchang/issues/2) · [C #3](https://github.com/SmallLightning/shouwang-yongchang/issues/3) · [D #4](https://github.com/SmallLightning/shouwang-yongchang/issues/4) · [E #5](https://github.com/SmallLightning/shouwang-yongchang/issues/5)。登录自己的账号后核对访问权限，从已发布基线开工。
 
 ## 2. 首次在成员本机配置
+
+先完成身份匹配。先做下列 Git 与账号自检，读完第 3 节总设计并回报理解后，再回来配置建模工具。
 
 先盘点已有工具。可用工具继续用；某一步确实需要成员安装授权、登录、点击或提供 PNG 时，报出具体缺项并请成员完成那一步。用成员自己电脑查到的路径。每个步骤按实际结果报告。
 
@@ -33,7 +43,7 @@ git ls-remote --heads https://github.com/SmallLightning/shouwang-yongchang.git
 
 终端找不到 Git 时，请成员确认安装权限，再从 [Git 官方安装页](https://git-scm.com/install/windows) 安装；GitHub CLI 可选，从 [GitHub CLI 官网](https://cli.github.com/) 获取。
 
-已有 GitHub CLI 时，可用 `gh --version` 和 `gh auth status` 检查本人账号。`gh` 用于快捷操作，Git 命令和浏览器 GitHub 页面也可完成提交。若 Git 访问被拒绝，确认已接受邀请，再由成员用自己的账号登录。认证和安装操作遵循本机提示。
+已有 GitHub CLI 时，用 `gh api user --jq .login` 确认当前 API 登录名。也可在 GitHub 网页点击头像，核对登录名，再确认能访问私有仓库。`gh` 用于快捷操作，Git 命令和浏览器 GitHub 页面也可完成提交。若 Git 访问被拒绝，确认已接受邀请，再由成员用自己的账号登录。认证和安装操作遵循本机提示。
 
 从成员选定的开发目录打开干净副本：
 
@@ -128,7 +138,7 @@ codex mcp list
 
 接着打开本人 `PROMPT.md`、`ACCEPTANCE.md` 和 `ASSETS.md`。读组员指南、团队 Skill、资产总目录 v0.2、逐项制作说明及该资产契约。人物进一步查[已填写的档案和专属出图提示词](character_design/README.md)，核对历史依据、角色母体和骨架。资料入口为[五人任务索引](../tasks/TEAM-ASSET-001/README.md)。报出通过自检后的首个真实资产 ID。五人并行。
 
-确认状态无冲突后，从 `modeling-list` 切到该包个人分支。以下以 Koi7 为例，其他人用第 1 节对应名称。远程或本地已有同名分支时先确认归属及进度。
+确认状态无冲突后，从 `modeling-list` 切到该包个人分支。以下以柯为例，其他人用第 1 节对应名称。远程或本地已有同名分支时先确认归属及进度。
 
 ```powershell
 git status --short --branch
@@ -262,4 +272,4 @@ git push -u origin task/TEAM-ASSET-001-A-residents
 
 ## 7. 首次执行回报
 
-先回报识别的身份、实际可访问仓库与分支、三套 Skill、MCP 实测和出图工具。按第 3 节逐一读总设计并回报对项目的理解，再选首个 ID。报告该 ID 的任务卡、实际灰模实例或 TBD、预期参考板与交付路径。每项阻断说明已有依据、需要谁补什么，以及可继续的规格、参考或独立部件。引用本地文件时使用成员电脑实际路径。
+先复述匹配的身份，再核对实际登录名、可访问仓库与分支。按第 3 节逐一读总设计并回报对项目的理解，再核对三套 Skill、MCP 和出图工具、选择首个 ID。报告该 ID 的任务卡、实际灰模实例或 TBD、预期参考板与交付路径。每项阻断说明已有依据、需要谁补什么，以及可继续的规格、参考或独立部件。引用本地文件时使用成员电脑实际路径。

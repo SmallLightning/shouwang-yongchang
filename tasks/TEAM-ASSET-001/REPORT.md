@@ -1,5 +1,7 @@
 # TEAM-ASSET-001-R1 · 发布前审阅
 
+> 历史记录。以下保留当时的分工、实测人员及发布状态。当前负责人见[团队任务入口](README.md)。
+
 ## 审阅入口
 
 - [五人任务入口](README.md) · [发给组员 Codex 的一键开工附件](../../docs/TEAM_CODEX_ONBOARDING.md)

@@ -2,13 +2,13 @@
 
 五包并行启动。各组同一时间开始按各自任务卡准备参照、灰模和独立部件，按 P0/P1 优先、P2/P3 延期或时间允许再做。先确认每件资产的关键参数。尺寸缺项只暂停直接依赖该值的部件。同一队员可继续其他部件，对已准备好规格的项目无需等待其他包。游戏线使用同尺寸灰模或既有模型代理继续开发，以资产 ID 和替换契约接入成果。
 
-| 任务 | 负责人显示名 | 范围 | 总条目 | P0/P1 必做优先 | P2/P3 后续 |
+| 任务 | 负责人／GitHub | 范围 | 总条目 | P0/P1 必做优先 | P2/P3 后续 |
 | --- | --- | --- | ---: | ---: | ---: |
-| [TEAM-ASSET-001-A](./A/PROMPT.md) | Koi7 | 居民与剧情人物 | 23 | 20 | 3 |
-| [TEAM-ASSET-001-B](./B/PROMPT.md) | zzzbhhh | 军事人物与装备 | 26 | 15 | 11 |
-| [TEAM-ASSET-001-C](./C/PROMPT.md) | 柯 | 建筑与室内 | 47 | 27 | 20 |
-| [TEAM-ASSET-001-D](./D/PROMPT.md) | Jasmine | 自然环境与水系 | 42 | 31 | 11 |
-| [TEAM-ASSET-001-E](./E/PROMPT.md) | zzzkf | 道具与生活设施 | 54 | 38 | 16 |
+| [TEAM-ASSET-001-A](./A/PROMPT.md) | 柯 / `Octidote` | 居民与剧情人物 | 23 | 20 | 3 |
+| [TEAM-ASSET-001-B](./B/PROMPT.md) | zzzbhhh / `Hbzzz` | 军事人物与装备 | 26 | 15 | 11 |
+| [TEAM-ASSET-001-C](./C/PROMPT.md) | Koi7 / `duyuxuan922` | 建筑与室内 | 47 | 27 | 20 |
+| [TEAM-ASSET-001-D](./D/PROMPT.md) | Jasmine / `Seg1206` | 自然环境与水系 | 42 | 31 | 11 |
+| [TEAM-ASSET-001-E](./E/PROMPT.md) | zzzkf / `ZhouKefan` | 道具与生活设施 | 54 | 38 | 16 |
 | — | 游戏线 | 运行时与非模型 | 56 | — | — |
 | — | 浮风与泠朔 | 共享骨架与贴图图集 | 2 | — | — |
 | — | 浮风（本人） | 顾溯川专属模型 | 8 | — | — |
@@ -25,4 +25,4 @@
 
 **正式任务 Issue**　[A #1](https://github.com/SmallLightning/shouwang-yongchang/issues/1) · [B #2](https://github.com/SmallLightning/shouwang-yongchang/issues/2) · [C #3](https://github.com/SmallLightning/shouwang-yongchang/issues/3) · [D #4](https://github.com/SmallLightning/shouwang-yongchang/issues/4) · [E #5](https://github.com/SmallLightning/shouwang-yongchang/issues/5)。
 
-每个包有 PROMPT、ACCEPTANCE、逐条资产表和制作说明。任务在个人分支完成，PR 指向 `modeling-list`。由泠朔复核，浮风批准合并。游戏线确认运行时接入和碰撞。成员真实账号及权限由浮风核实。
+每个包有 PROMPT、ACCEPTANCE、逐条资产表和制作说明。任务在个人分支完成，PR 指向 `modeling-list`。由泠朔复核，浮风批准合并。游戏线确认运行时接入和碰撞。团队身份按[开工文件的身份表](../../docs/TEAM_CODEX_ONBOARDING.md#1-用身份找到唯一任务包)匹配。成员自行核对登录账号并接受邀请。
