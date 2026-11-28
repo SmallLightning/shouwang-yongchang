@@ -1,0 +1,270 @@
+{
+ "original_npc_sha256": "01d347206ca408d331ef2dba9c037f2b44dc3d4ffe554223d5b3160444dbf56f",
+ "colored_hand_library_sha256": "be1e7f088c065bbe5114252154d123240db1f9b2e3b1688c47ba21f6268ead1f",
+ "original_hand_elements_removed": [
+  "finger group L",
+  "finger group R",
+  "palm L",
+  "palm R",
+  "thumb L",
+  "thumb R",
+  "thumb base L",
+  "thumb base R"
+ ],
+ "restored_regions": [
+  "HandL.palm",
+  "HandL.thumb",
+  "HandR.palm",
+  "HandR.thumb"
+ ],
+ "tools": {
+  "build.py": "e21e1b47af4338b130bff5ee653f1dbea46e4be989e8fb15ab5baa711058fc02",
+  "lint.py": "3fd840ac4e4649c8f1f200b7c45a99787a71036c0dcad668b7580ea9656ff1d5",
+  "export.py": "d63f616fa9faa4d90b2326e03f735dd857653ffd29b7551033f277d0683b6d99",
+  "pack_glb.py": "390e12a672719659d42c067a7be735f574e59377e91fba6e5e52169fde42c324"
+ },
+ "checks": {
+  "SHR003Relaxed": {
+   "inputs": [
+    "npc009_body_shr003_socket@1",
+    "npc009_head@4",
+    "npc009_hair@2",
+    "npc009_outfit@2",
+    "npc009_shoes@2",
+    "npc009_belt@2",
+    "shr003_relaxed_hand@1"
+   ],
+   "cubes": 257,
+   "atlas": [
+    256,
+    256
+   ],
+   "faces_exact": 1542,
+   "core_joints": 27,
+   "animations": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend",
+    "Talk",
+    "WalkStart",
+    "WalkStop",
+    "WalkTurnRight90",
+    "WalkUpStairs4",
+    "WalkDownStairs4",
+    "WristFit"
+   ],
+   "removed_regions": [
+    "UpperArmL.upper sleeve",
+    "UpperArmR.upper sleeve",
+    "Chest.ribs",
+    "Chest.shoulder yoke",
+    "Spine.abdomen",
+    "FootL.foot",
+    "ShinL.calf",
+    "ThighL.upper leg",
+    "FootR.foot",
+    "ShinR.calf",
+    "ThighR.upper leg",
+    "Hips.pelvis"
+   ]
+  },
+  "SHR003RodBare": {
+   "inputs": [
+    "npc009_body_shr003_socket@1",
+    "npc009_head@4",
+    "npc009_hair@2",
+    "npc009_outfit@2",
+    "npc009_shoes@2",
+    "npc009_belt@2",
+    "shr003_rod_hand@1"
+   ],
+   "cubes": 267,
+   "atlas": [
+    256,
+    256
+   ],
+   "faces_exact": 1602,
+   "core_joints": 27,
+   "animations": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend",
+    "Talk",
+    "WalkStart",
+    "WalkStop",
+    "WalkTurnRight90",
+    "WalkUpStairs4",
+    "WalkDownStairs4",
+    "WristFit"
+   ],
+   "removed_regions": [
+    "UpperArmL.upper sleeve",
+    "UpperArmR.upper sleeve",
+    "Chest.ribs",
+    "Chest.shoulder yoke",
+    "Spine.abdomen",
+    "FootL.foot",
+    "ShinL.calf",
+    "ThighL.upper leg",
+    "FootR.foot",
+    "ShinR.calf",
+    "ThighR.upper leg",
+    "Hips.pelvis"
+   ]
+  },
+  "SHR003Rod": {
+   "inputs": [
+    "npc009_body_shr003_socket@1",
+    "npc009_head@4",
+    "npc009_hair@2",
+    "npc009_outfit@2",
+    "npc009_shoes@2",
+    "npc009_belt@2",
+    "shr003_rod_hand@1",
+    "shr003_rod_prop@1"
+   ],
+   "cubes": 268,
+   "atlas": [
+    256,
+    256
+   ],
+   "faces_exact": 1608,
+   "core_joints": 27,
+   "animations": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend",
+    "Talk",
+    "WalkStart",
+    "WalkStop",
+    "WalkTurnRight90",
+    "WalkUpStairs4",
+    "WalkDownStairs4",
+    "WristFit"
+   ],
+   "removed_regions": [
+    "UpperArmL.upper sleeve",
+    "UpperArmR.upper sleeve",
+    "Chest.ribs",
+    "Chest.shoulder yoke",
+    "Spine.abdomen",
+    "FootL.foot",
+    "ShinL.calf",
+    "ThighL.upper leg",
+    "FootR.foot",
+    "ShinR.calf",
+    "ThighR.upper leg",
+    "Hips.pelvis"
+   ]
+  },
+  "SHR003TrayBare": {
+   "inputs": [
+    "npc009_body_shr003_socket@1",
+    "npc009_head@4",
+    "npc009_hair@2",
+    "npc009_outfit@2",
+    "npc009_shoes@2",
+    "npc009_belt@2",
+    "shr003_tray_hand@1"
+   ],
+   "cubes": 257,
+   "atlas": [
+    256,
+    256
+   ],
+   "faces_exact": 1542,
+   "core_joints": 27,
+   "animations": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend",
+    "Talk",
+    "WalkStart",
+    "WalkStop",
+    "WalkTurnRight90",
+    "WalkUpStairs4",
+    "WalkDownStairs4",
+    "WristFit"
+   ],
+   "removed_regions": [
+    "UpperArmL.upper sleeve",
+    "UpperArmR.upper sleeve",
+    "Chest.ribs",
+    "Chest.shoulder yoke",
+    "Spine.abdomen",
+    "FootL.foot",
+    "ShinL.calf",
+    "ThighL.upper leg",
+    "FootR.foot",
+    "ShinR.calf",
+    "ThighR.upper leg",
+    "Hips.pelvis"
+   ]
+  },
+  "SHR003Tray": {
+   "inputs": [
+    "npc009_body_shr003_socket@1",
+    "npc009_head@4",
+    "npc009_hair@2",
+    "npc009_outfit@2",
+    "npc009_shoes@2",
+    "npc009_belt@2",
+    "shr003_tray_hand@1",
+    "shr003_tray_prop@1"
+   ],
+   "cubes": 262,
+   "atlas": [
+    256,
+    256
+   ],
+   "faces_exact": 1572,
+   "core_joints": 27,
+   "animations": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend",
+    "Talk",
+    "WalkStart",
+    "WalkStop",
+    "WalkTurnRight90",
+    "WalkUpStairs4",
+    "WalkDownStairs4",
+    "WristFit"
+   ],
+   "removed_regions": [
+    "UpperArmL.upper sleeve",
+    "UpperArmR.upper sleeve",
+    "Chest.ribs",
+    "Chest.shoulder yoke",
+    "Spine.abdomen",
+    "FootL.foot",
+    "ShinL.calf",
+    "ThighL.upper leg",
+    "FootR.foot",
+    "ShinR.calf",
+    "ThighR.upper leg",
+    "Hips.pelvis"
+   ]
+  }
+ }
+}
