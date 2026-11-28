@@ -516,7 +516,7 @@ assets/
 | 3D-SHR-001 | 独立头型库 | 男女、年龄与脸型候选 | P0 | 第一章 | body_templates；复用NPC-009至012 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-002 | 眉眼与表情贴图 | 眉眼、嘴型、可替换脸部图集 | P1 | 第一章 | texture_atlases；不承诺实时表情接口 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-003 | 基础手型库 | 自然手、握拳、握柄、持物 | P0 | 第一章 | body_templates；左右手与挂点 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-SHR-004 | 人体比例与标准姿态 | 成人及老人比例、A/T姿态选择 | P0 | 第一章 | body_templates；首件验证 | 规划 | 柯（TEAM-ASSET-001-A） |
+| 3D-SHR-004 | [人体比例与标准姿态 · 成人与老人样件 v01](../asset_records/models/3D-SHR-004_v01/REPORT.md) | 成人及老人比例、A/T姿态选择 | P0 | 第一章 | body_templates；首件验证 | 待复核（部分样件） | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-005 | 通用骨架与动作映射 | 关节层级、局部轴、绑定姿态、命名 | P0 | 第一章 | skeletons；不强行统一不同体型 | 规划 | 浮风与泠朔 |
 | 3D-SHR-006 | 布衣上装模块 | 交领、袖口、长短袖候选 | P1 | 第一章 | 共享服装库的细分交付 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-007 | 裤装与裙摆模块 | 裤脚、裙片、内衬 | P1 | 第一章 | 共享服装库的细分交付 | 规划 | 柯（TEAM-ASSET-001-A） |
