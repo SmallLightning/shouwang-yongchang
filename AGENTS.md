@@ -3,17 +3,29 @@
 ## 1. 项目基本信息
 - 游戏：守望·永昌
 - 引擎：Dora SSR 1.10.2（必须核实当前实际版本/API）
-- 视觉：高位斜俯瞰 2.5D 精致体素
+- 美术：真实3D精致小体素世界；日常主视角为第三人称自由镜头，剧情采用电影化演出，战役总览支持自由观察
 - 类型：历史叙事、日常探索、轻策略守城
 - 核心循环：备、守、结、续
 
-## 2. 开始任务前
+## 2. 设计优先级（所有后续任务与新聊天必须遵守）
+1. `docs/GAME_DESIGN.md`：游戏总设计案，最高整体设计依据。
+2. `docs/CAMERA_DIRECTION_AND_CINEMATIC_GUIDE.md`：镜头语言与电影化演出规范，仅次于游戏总设计案。任何后续场景、剧情、角色动作、音效、UI、任务书、提示词和交接都必须引用并遵守。
+3. `docs/CHAPTER_01.md`：第一章剧情与流程。
+4. `docs/DECISIONS.md`：决策记录；新决策优先于已标记 Superseded 的旧决策。
+5. `docs/PLACEHOLDER_ANIMATION_AUDIO_GUIDE.md`：示意模型动作、正式模型替换、音效和音乐指导。
+6. 当前任务的 PROMPT.md、ACCEPTANCE.md 与技术文档。
+
+旧文件若仍写固定斜俯瞰不可旋转、第一人称正式视角或固定北向战役镜头，以最新镜头规范和 D046 为准；不得沿用过时口径。
+
+## 3. 开始任务前
 必须依次阅读：
 1. README.md
 2. handoff/TEAM_STATUS.md
-3. docs/DECISIONS.md
-4. 对应任务的 PROMPT.md 与 ACCEPTANCE.md
-5. 任务涉及的技术/设计文档
+3. docs/GAME_DESIGN.md
+4. docs/CAMERA_DIRECTION_AND_CINEMATIC_GUIDE.md
+5. docs/DECISIONS.md
+6. 对应任务的 PROMPT.md 与 ACCEPTANCE.md
+7. 任务涉及的技术/设计文档
 
 必须先检查实际项目结构和现有代码。不得假设文件、接口或 API 存在。美术资产任务使用仓库的 `$yongchang-asset-workflow` Skill。
 

@@ -1,0 +1,48 @@
+-- Standalone south-bank pattern. Coordinates are H, not MAP-003 grid cells.
+local scale = require("Data.Chapter01.building_scale_lab_v01")
+
+return {
+    status="Proposed / Independent expanded block",
+    unitsPerHeight=scale.unitsPerHeight,
+    projection=scale.oldProjection,
+    actor=scale.actor,
+    bounds={-7.75,-6.25,7.62,6.55},
+    spawn={-3.9,.58},
+    shore={{-7.75,-4.70},{-5.65,-4.47},{-3.48,-4.39},{-1.22,-4.52},
+        {1.20,-4.74},{3.55,-4.69},{5.50,-4.43},{7.62,-4.16}},
+    roads={
+        {id="main", name="石板主街", width=1.48, points={{-7.75,.58},{7.62,.58}}},
+        {id="alley", name="院口支巷", width=1.22, points={{.55,.58},{.55,2.43}}},
+        {id="bank", name="临水步道", width=.92, points={{-7.5,-3.66},{.98,-3.91},{7.33,-3.68}}},
+        {id="bank_link", name="桥头方向短巷", width=.95, points={{.98,-3.91},{.98,-.15}}},
+    },
+    court={bounds={-2.9,2.43,3.37,6.42}, gate={.55,2.43}, gateWidth=1.16, wall=.13},
+    houses={
+        {id="row-1", type="shop", group="row", x=-5.36,y=-2.04,width=1.76,depth=1.64,
+            eave=1.56,ridge=2.05,plinth=.12,doorWidth=.80,doorHeight=1.24,
+            facing="south",ridgeAxis="across",streetAnchor={-5.36,.58},reason="铺面接主街西段"},
+        {id="row-2", type="shop", group="row", x=-3.60,y=-2.04,width=1.76,depth=1.64,
+            eave=1.56,ridge=2.05,plinth=.12,doorWidth=.80,doorHeight=1.24,
+            facing="south",ridgeAxis="across",streetAnchor={-3.60,.58},reason="铺面接主街中段"},
+        {id="row-3", type="shop", group="row", x=-1.84,y=-2.04,width=1.76,depth=1.64,
+            eave=1.56,ridge=2.05,plinth=.12,doorWidth=.80,doorHeight=1.24,
+            facing="south",ridgeAxis="across",streetAnchor={-1.84,.58},reason="接支巷前的主街"},
+        {id="detached", type="detached", group="east-plot", x=4.28,y=-2.12,width=2.65,depth=1.95,
+            eave=1.63,ridge=2.20,plinth=.12,doorWidth=.84,doorHeight=1.30,
+            facing="south",ridgeAxis="across",streetAnchor={4.28,.58},reason="主街东端留有独立台阶和站位"},
+        {id="court-main", type="yard-house", group="court", x=-1.94,y=4.54,width=2.02,depth=1.52,
+            eave=1.54,ridge=2.08,plinth=.12,doorWidth=.82,doorHeight=1.27,
+            facing="east",ridgeAxis="across",streetAnchor={.55,4.54},reason="从院内中轴向西抵达主屋"},
+        {id="court-wing", type="yard-wing", group="court", x=2.20,y=5.34,width=1.68,depth=1.30,
+            eave=1.47,ridge=1.87,plinth=.12,doorWidth=.76,doorHeight=1.23,
+            facing="west",ridgeAxis="depth",streetAnchor={.55,5.34},reason="向院心开门；屋脊沿东西轴"},
+    },
+    props={
+        {id="willow",kind="tree",x=6.55,y=-2.87,r=.19},
+        {id="yard-tree",kind="tree",x=3.00,y=3.30,r=.18},
+        {id="well",kind="well",x=-.60,y=5.69,r=.34},
+        {id="baskets",kind="baskets",x=-6.46,y=-.75,r=.29},
+        {id="goods",kind="cargo",x=-.55,y=-.72,r=.29},
+        {id="drying",kind="rack",x=-2.53,y=2.94,r=.24},
+    },
+}
