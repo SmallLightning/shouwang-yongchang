@@ -1,0 +1,243 @@
+{
+  "module_lints": 175,
+  "rebuilt_assemblies": 27,
+  "dora_capture_sha256": "71336f48eedc7a6ee68e9bbdf38fc4c80582eca1307a04bb388f159cdf87a5d4",
+  "dora_glb_checks": [
+    {
+      "asset": "3D-NPC-004",
+      "variant": "main",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-004_main.glb",
+      "sha256": "1d7828753b1761533e48a517a53e0044bba27c8c3310c8d36e5fa3d791d32b2b",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "TurnHead",
+        "MapReview"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": false,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-012",
+      "variant": "bare",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-012_bare.glb",
+      "sha256": "19ee21024883268b86b74c47cb9c01e3d4e3fe4370ebac15a9698821344e9956",
+      "animation_names": [
+        "ShortStep",
+        "BendKnee",
+        "Idle",
+        "Wave",
+        "TurnHead"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-015",
+      "variant": "main",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-015_main.glb",
+      "sha256": "629c1ea81d2ab259ec23786d0941be6cc5a578492b23fe1ea458e46ab8ad1928",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "RaiseHand",
+        "BendKnee",
+        "TurnHead",
+        "CrossArms",
+        "DeepBend",
+        "LookBack"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-004",
+      "variant": "spread_map",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-004_spread_map.glb",
+      "sha256": "8cbe4dd7b51b5140c80d50a025af88b312b9bf6f5364dbb8e7d51b023f53d1af",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "TurnHead",
+        "MapReview",
+        "MapHeld"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": false,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-012",
+      "variant": "bag",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-012_bag.glb",
+      "sha256": "1e0e5df4e29fb6618c947b56e9636585a9c8688c8337df72776d39e4377c0544",
+      "animation_names": [
+        "ShortStep",
+        "BendKnee",
+        "Idle",
+        "Wave",
+        "TurnHead"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-014",
+      "variant": "field",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-014_field.glb",
+      "sha256": "aedfa0f47214a0426175125b28a5631c7663b08f31c022db760732a19a3da90e",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "RaiseHand",
+        "BendKnee",
+        "TurnHead",
+        "CrossArms",
+        "DeepBend"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-014",
+      "variant": "merchant",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-014_merchant.glb",
+      "sha256": "8e4c88d633eaed34126ff3d7ff7cbe9b79636ff540584ffcf2d282edfe15afb7",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "RaiseHand",
+        "BendKnee",
+        "TurnHead",
+        "CrossArms",
+        "DeepBend"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-014",
+      "variant": "council",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-014_council.glb",
+      "sha256": "5039aed7e2e0fb3bfc2955d011dc59deb45511c9853a09e320395160f570d453",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "TurnHead",
+        "MapReview",
+        "BendKnee"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    },
+    {
+      "asset": "3D-NPC-014",
+      "variant": "smith",
+      "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-014_smith.glb",
+      "sha256": "21616f5e250d959c75f584035c82182de3e305a2dc8c4811946e51576a896f97",
+      "animation_names": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Gesture",
+        "RaiseHand",
+        "BendKnee",
+        "TurnHead",
+        "CrossArms",
+        "DeepBend"
+      ],
+      "joints": 27,
+      "materials": 1,
+      "mesh_primitives": 1,
+      "final_candidate": true,
+      "atlas_pixel_match": true
+    }
+  ],
+  "r01_expression_recompositions": [
+    "NPC-006/calm",
+    "NPC-006/smile",
+    "NPC-006/alert",
+    "NPC-007/calm",
+    "NPC-007/smile",
+    "NPC-007/alert"
+  ],
+  "farmer_smile_r02_changed_atlas_texels": 7,
+  "supplemental_review_samples": 52,
+  "supplemental_preview_images": 76,
+  "reviewed_asset_ids": [
+    "3D-NPC-001",
+    "3D-NPC-002",
+    "3D-NPC-003",
+    "3D-NPC-004",
+    "3D-NPC-005",
+    "3D-NPC-006",
+    "3D-NPC-007",
+    "3D-NPC-008",
+    "3D-NPC-009",
+    "3D-NPC-010",
+    "3D-NPC-011",
+    "3D-NPC-012",
+    "3D-NPC-013",
+    "3D-NPC-014",
+    "3D-NPC-015",
+    "3D-SHR-001",
+    "3D-SHR-002",
+    "3D-SHR-003",
+    "3D-SHR-004",
+    "3D-SHR-006",
+    "3D-SHR-007",
+    "3D-SHR-008",
+    "3D-SHR-009"
+  ],
+  "dora_replay": {
+    "engine": "1.10.2.7",
+    "model_loads": 9,
+    "shots": [
+      "Stand",
+      "Walk",
+      "Action",
+      "Wardrobe",
+      "WardrobeMove"
+    ],
+    "playback_events": 23,
+    "elapsed_s": 14.8142672,
+    "matches_capture_playback": true,
+    "capture_video_decode_pass": true,
+    "log": "tasks/TEAM-ASSET-001/A/review-r02/dora/DORA_REPLAY.txt"
+  }
+}
