@@ -1,0 +1,4442 @@
+{
+  "source": "PR #6 / 39e12ee2853b6ba825983a5c0cdbacdae779e7b9",
+  "note": "Asset-local unique feature rectangles [u0,v0,u1,v1], upper endpoints excluded.",
+  "sources": {
+    "006": {
+      "role": "农户",
+      "module": "npc006_head@1",
+      "skeleton": "yc-core-fit-006-r01",
+      "head_slot": "head",
+      "neck_retain": [],
+      "local_texture": [
+        240,
+        57
+      ],
+      "packed_offset": [
+        2,
+        176
+      ],
+      "head": [
+        0,
+        24.05,
+        -0.57
+      ],
+      "neck": [
+        0,
+        23.15,
+        -0.49
+      ],
+      "source_face_north": "-Z",
+      "stacked_faces": 54,
+      "cap_height_BB": 33.585,
+      "conceptual_head_height_at_128px": 40,
+      "rgb": {
+        "面颊": {
+          "element": "Cheek planes 3",
+          "face": "north",
+          "uv": [
+            96,
+            191,
+            111,
+            197
+          ],
+          "rgb": "#D2996C"
+        },
+        "额顶部": {
+          "element": "Forehead step 3",
+          "face": "up",
+          "uv": [
+            118,
+            177,
+            131,
+            188
+          ],
+          "rgb": "#DA9E6E"
+        },
+        "前颈": {
+          "element": "Neck 3",
+          "face": "north",
+          "uv": [
+            95,
+            93,
+            100,
+            95
+          ],
+          "rgb": "#D2996C"
+        },
+        "后颈": {
+          "element": "Neck 3",
+          "face": "south",
+          "uv": [
+            102,
+            93,
+            107,
+            95
+          ],
+          "rgb": "#C18D64"
+        },
+        "左手": {
+          "element": "Palm L 3",
+          "face": "north",
+          "uv": [
+            183,
+            83,
+            186,
+            86
+          ],
+          "rgb": "#D2996C"
+        },
+        "右手": {
+          "element": "Palm R 3",
+          "face": "north",
+          "uv": [
+            123,
+            83,
+            126,
+            86
+          ],
+          "rgb": "#D2996C"
+        }
+      },
+      "sha256": {
+        "modules/npc006_head/1/model.bbmodel": "8f6128ab767fcad4f288551a7b7fd36844bf81f62132e2776ed4cbf3071c6160",
+        "modules/npc006_head/1/albedo.png": "a948b0d4b13f40aa75adb73a2f3ccdba3a6fb2022076111b6a50cf34c01abb2c",
+        "modules/npc006_head/1/module.json": "639d39cb57210d7c4988d2376baec8b01fcf13502eac9f9a3edabb9127c870a4",
+        "packing.json": "ebfb852d95cf55edd5a31df74e34d2bec839529d12debe3484db26e70d4ed5e4",
+        "3D-NPC-006_v01.bbmodel": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7",
+        "atlas.png": "10af4b8855220b7d612e03f72cf822cdab910d3fe08562ad3cf117918143eb22"
+      },
+      "screenshots": {
+        "FACE.png": "574d4c25b80a4dc727fdf15fe4ecee8c997f22a095aeb42269da4b00ba5897bf",
+        "PREVIEW.png": "27905e03419e7213d5173ecac96f90f4b430924f0b65f6e056b93f7f205abbf7",
+        "TOP_AND_RIGHT.png": "66da764e300953e477898a6577e8b909dc18424c7d0b391f358eac114ffecca8",
+        "D044.png": "bfc018d4edbaf2be8ec8a096162b7ab573c001959d94dbfe31b9b73f1a499d35"
+      }
+    },
+    "007": {
+      "role": "商贩",
+      "module": "npc007_head@1",
+      "skeleton": "yc-core-fit-007-r01",
+      "head_slot": "head",
+      "neck_retain": [],
+      "local_texture": [
+        240,
+        60
+      ],
+      "packed_offset": [
+        2,
+        167
+      ],
+      "head": [
+        0,
+        24.02,
+        -0.08
+      ],
+      "neck": [
+        0,
+        23.02,
+        0
+      ],
+      "source_face_north": "-Z",
+      "stacked_faces": 102,
+      "cap_height_BB": 33.585,
+      "conceptual_head_height_at_128px": 40,
+      "rgb": {
+        "面颊": {
+          "element": "Cheek planes 3",
+          "face": "north",
+          "uv": [
+            96,
+            183,
+            111,
+            189
+          ],
+          "rgb": "#DFA781"
+        },
+        "额顶部": {
+          "element": "Forehead step 3",
+          "face": "up",
+          "uv": [
+            87,
+            168,
+            101,
+            180
+          ],
+          "rgb": "#E6AC84"
+        },
+        "前颈": {
+          "element": "Neck 3",
+          "face": "north",
+          "uv": [
+            119,
+            81,
+            124,
+            83
+          ],
+          "rgb": "#DFA781"
+        },
+        "后颈": {
+          "element": "Neck 3",
+          "face": "south",
+          "uv": [
+            126,
+            81,
+            131,
+            83
+          ],
+          "rgb": "#CD9A78"
+        },
+        "左手": {
+          "element": "Palm L 3",
+          "face": "north",
+          "uv": [
+            202,
+            70,
+            205,
+            73
+          ],
+          "rgb": "#DFA781"
+        },
+        "右手": {
+          "element": "Palm R 3",
+          "face": "north",
+          "uv": [
+            23,
+            76,
+            26,
+            79
+          ],
+          "rgb": "#DFA781"
+        }
+      },
+      "sha256": {
+        "modules/npc007_head/1/model.bbmodel": "44e1eba4946048085d1a27b8fad3c393f7191c43500c33a43fa4250ce722c76c",
+        "modules/npc007_head/1/albedo.png": "ec15de79821f8e5fcac8b7321edee846ccdd92b144766cc504a531005f4db01a",
+        "modules/npc007_head/1/module.json": "caaecdc1066ec1eeb4fd33dd3c9513963c837209d9dccfe3895206ca34808895",
+        "packing.json": "276473dbbdce390ac3f6161859e62ba430d094496144883d9c6def4fc92754c1",
+        "3D-NPC-007_v01.bbmodel": "a77db10edfba49a3b50374269cf6b28b0fa4a2ed8f645c0875ad54e703c032b0",
+        "atlas.png": "668ad79c9447652a70285a5e206d6415a18fa3c83279bc60aa3f04f993d3a6da"
+      },
+      "screenshots": {
+        "FACE.png": "2f9e19296b1b625ad1829b1a30554f7bb1408eeafc291caf07f3f80683b574f4",
+        "PREVIEW.png": "da2ee64ec4a5e9179960f2d345193b77d081286f983384bcbfd8e9857e0fb21f",
+        "TOP_AND_RIGHT.png": "2eb961b2816de58d81f9946b985b4547ef68af8cb4c08830152c8412f58807c6",
+        "D044.png": "39a99e3088117250d78f312c39b97c746bd8e6e29af5a924fb616704ab8078aa"
+      }
+    }
+  },
+  "faces": [
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "0bd2bb98-e3d9-53de-b6bd-9864ae1c8424",
+      "face": "north",
+      "uv": [
+        47,
+        45,
+        51,
+        47
+      ],
+      "packed_uv": [
+        49,
+        221,
+        53,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "0bd2bb98-e3d9-53de-b6bd-9864ae1c8424",
+      "face": "east",
+      "uv": [
+        130,
+        45,
+        131,
+        47
+      ],
+      "packed_uv": [
+        132,
+        221,
+        133,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "0bd2bb98-e3d9-53de-b6bd-9864ae1c8424",
+      "face": "south",
+      "uv": [
+        53,
+        45,
+        57,
+        47
+      ],
+      "packed_uv": [
+        55,
+        221,
+        59,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "0bd2bb98-e3d9-53de-b6bd-9864ae1c8424",
+      "face": "west",
+      "uv": [
+        133,
+        45,
+        134,
+        47
+      ],
+      "packed_uv": [
+        135,
+        221,
+        136,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "0bd2bb98-e3d9-53de-b6bd-9864ae1c8424",
+      "face": "up",
+      "uv": [
+        163,
+        49,
+        167,
+        50
+      ],
+      "packed_uv": [
+        165,
+        225,
+        169,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "0bd2bb98-e3d9-53de-b6bd-9864ae1c8424",
+      "face": "down",
+      "uv": [
+        157,
+        49,
+        161,
+        50
+      ],
+      "packed_uv": [
+        159,
+        225,
+        163,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "3ddf4084-be0a-5221-b09c-ca6c592bcafb",
+      "face": "north",
+      "uv": [
+        71,
+        45,
+        74,
+        47
+      ],
+      "packed_uv": [
+        73,
+        221,
+        76,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "3ddf4084-be0a-5221-b09c-ca6c592bcafb",
+      "face": "east",
+      "uv": [
+        142,
+        45,
+        143,
+        47
+      ],
+      "packed_uv": [
+        144,
+        221,
+        145,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "3ddf4084-be0a-5221-b09c-ca6c592bcafb",
+      "face": "south",
+      "uv": [
+        76,
+        45,
+        79,
+        47
+      ],
+      "packed_uv": [
+        78,
+        221,
+        81,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "3ddf4084-be0a-5221-b09c-ca6c592bcafb",
+      "face": "west",
+      "uv": [
+        145,
+        45,
+        146,
+        47
+      ],
+      "packed_uv": [
+        147,
+        221,
+        148,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "3ddf4084-be0a-5221-b09c-ca6c592bcafb",
+      "face": "up",
+      "uv": [
+        201,
+        49,
+        204,
+        50
+      ],
+      "packed_uv": [
+        203,
+        225,
+        206,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "3ddf4084-be0a-5221-b09c-ca6c592bcafb",
+      "face": "down",
+      "uv": [
+        196,
+        49,
+        199,
+        50
+      ],
+      "packed_uv": [
+        198,
+        225,
+        201,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "ded0c1bf-677a-58c6-9c27-4a64d1ddb9b3",
+      "face": "north",
+      "uv": [
+        48,
+        52,
+        49,
+        53
+      ],
+      "packed_uv": [
+        50,
+        228,
+        51,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "ded0c1bf-677a-58c6-9c27-4a64d1ddb9b3",
+      "face": "east",
+      "uv": [
+        172,
+        55,
+        173,
+        56
+      ],
+      "packed_uv": [
+        174,
+        231,
+        175,
+        232
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "ded0c1bf-677a-58c6-9c27-4a64d1ddb9b3",
+      "face": "south",
+      "uv": [
+        51,
+        52,
+        52,
+        53
+      ],
+      "packed_uv": [
+        53,
+        228,
+        54,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "ded0c1bf-677a-58c6-9c27-4a64d1ddb9b3",
+      "face": "west",
+      "uv": [
+        57,
+        52,
+        58,
+        53
+      ],
+      "packed_uv": [
+        59,
+        228,
+        60,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "ded0c1bf-677a-58c6-9c27-4a64d1ddb9b3",
+      "face": "up",
+      "uv": [
+        54,
+        52,
+        55,
+        53
+      ],
+      "packed_uv": [
+        56,
+        228,
+        57,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "ded0c1bf-677a-58c6-9c27-4a64d1ddb9b3",
+      "face": "down",
+      "uv": [
+        169,
+        55,
+        170,
+        56
+      ],
+      "packed_uv": [
+        171,
+        231,
+        172,
+        232
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "5e1988c3-68c4-5e6a-9280-040c729a5c22",
+      "face": "north",
+      "uv": [
+        115,
+        49,
+        119,
+        50
+      ],
+      "packed_uv": [
+        117,
+        225,
+        121,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "5e1988c3-68c4-5e6a-9280-040c729a5c22",
+      "face": "east",
+      "uv": [
+        157,
+        55,
+        158,
+        56
+      ],
+      "packed_uv": [
+        159,
+        231,
+        160,
+        232
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "5e1988c3-68c4-5e6a-9280-040c729a5c22",
+      "face": "south",
+      "uv": [
+        121,
+        49,
+        125,
+        50
+      ],
+      "packed_uv": [
+        123,
+        225,
+        127,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "5e1988c3-68c4-5e6a-9280-040c729a5c22",
+      "face": "west",
+      "uv": [
+        160,
+        55,
+        161,
+        56
+      ],
+      "packed_uv": [
+        162,
+        231,
+        163,
+        232
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "5e1988c3-68c4-5e6a-9280-040c729a5c22",
+      "face": "up",
+      "uv": [
+        127,
+        49,
+        131,
+        50
+      ],
+      "packed_uv": [
+        129,
+        225,
+        133,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "5e1988c3-68c4-5e6a-9280-040c729a5c22",
+      "face": "down",
+      "uv": [
+        109,
+        49,
+        113,
+        50
+      ],
+      "packed_uv": [
+        111,
+        225,
+        115,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "ae3bb79a-825a-5382-9f7b-572279d51604",
+      "face": "north",
+      "uv": [
+        59,
+        45,
+        63,
+        47
+      ],
+      "packed_uv": [
+        61,
+        221,
+        65,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "ae3bb79a-825a-5382-9f7b-572279d51604",
+      "face": "east",
+      "uv": [
+        136,
+        45,
+        137,
+        47
+      ],
+      "packed_uv": [
+        138,
+        221,
+        139,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "ae3bb79a-825a-5382-9f7b-572279d51604",
+      "face": "south",
+      "uv": [
+        65,
+        45,
+        69,
+        47
+      ],
+      "packed_uv": [
+        67,
+        221,
+        71,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "ae3bb79a-825a-5382-9f7b-572279d51604",
+      "face": "west",
+      "uv": [
+        139,
+        45,
+        140,
+        47
+      ],
+      "packed_uv": [
+        141,
+        221,
+        142,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "ae3bb79a-825a-5382-9f7b-572279d51604",
+      "face": "up",
+      "uv": [
+        175,
+        49,
+        179,
+        50
+      ],
+      "packed_uv": [
+        177,
+        225,
+        181,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "ae3bb79a-825a-5382-9f7b-572279d51604",
+      "face": "down",
+      "uv": [
+        169,
+        49,
+        173,
+        50
+      ],
+      "packed_uv": [
+        171,
+        225,
+        175,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "570c5a18-fe05-5cd3-852d-eee92640f315",
+      "face": "north",
+      "uv": [
+        81,
+        45,
+        84,
+        47
+      ],
+      "packed_uv": [
+        83,
+        221,
+        86,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "570c5a18-fe05-5cd3-852d-eee92640f315",
+      "face": "east",
+      "uv": [
+        148,
+        45,
+        149,
+        47
+      ],
+      "packed_uv": [
+        150,
+        221,
+        151,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "570c5a18-fe05-5cd3-852d-eee92640f315",
+      "face": "south",
+      "uv": [
+        86,
+        45,
+        89,
+        47
+      ],
+      "packed_uv": [
+        88,
+        221,
+        91,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "570c5a18-fe05-5cd3-852d-eee92640f315",
+      "face": "west",
+      "uv": [
+        151,
+        45,
+        152,
+        47
+      ],
+      "packed_uv": [
+        153,
+        221,
+        154,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "570c5a18-fe05-5cd3-852d-eee92640f315",
+      "face": "up",
+      "uv": [
+        211,
+        49,
+        214,
+        50
+      ],
+      "packed_uv": [
+        213,
+        225,
+        216,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "570c5a18-fe05-5cd3-852d-eee92640f315",
+      "face": "down",
+      "uv": [
+        206,
+        49,
+        209,
+        50
+      ],
+      "packed_uv": [
+        208,
+        225,
+        211,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "a6375564-bf11-541c-82e9-e1c41493c11e",
+      "face": "north",
+      "uv": [
+        66,
+        52,
+        67,
+        53
+      ],
+      "packed_uv": [
+        68,
+        228,
+        69,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "a6375564-bf11-541c-82e9-e1c41493c11e",
+      "face": "east",
+      "uv": [
+        63,
+        52,
+        64,
+        53
+      ],
+      "packed_uv": [
+        65,
+        228,
+        66,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "a6375564-bf11-541c-82e9-e1c41493c11e",
+      "face": "south",
+      "uv": [
+        69,
+        52,
+        70,
+        53
+      ],
+      "packed_uv": [
+        71,
+        228,
+        72,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "a6375564-bf11-541c-82e9-e1c41493c11e",
+      "face": "west",
+      "uv": [
+        75,
+        52,
+        76,
+        53
+      ],
+      "packed_uv": [
+        77,
+        228,
+        78,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "a6375564-bf11-541c-82e9-e1c41493c11e",
+      "face": "up",
+      "uv": [
+        72,
+        52,
+        73,
+        53
+      ],
+      "packed_uv": [
+        74,
+        228,
+        75,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "a6375564-bf11-541c-82e9-e1c41493c11e",
+      "face": "down",
+      "uv": [
+        60,
+        52,
+        61,
+        53
+      ],
+      "packed_uv": [
+        62,
+        228,
+        63,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "1811a633-71f5-570a-82ba-3ed451a7d951",
+      "face": "north",
+      "uv": [
+        139,
+        49,
+        143,
+        50
+      ],
+      "packed_uv": [
+        141,
+        225,
+        145,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "1811a633-71f5-570a-82ba-3ed451a7d951",
+      "face": "east",
+      "uv": [
+        163,
+        55,
+        164,
+        56
+      ],
+      "packed_uv": [
+        165,
+        231,
+        166,
+        232
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        3
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "1811a633-71f5-570a-82ba-3ed451a7d951",
+      "face": "south",
+      "uv": [
+        145,
+        49,
+        149,
+        50
+      ],
+      "packed_uv": [
+        147,
+        225,
+        151,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "1811a633-71f5-570a-82ba-3ed451a7d951",
+      "face": "west",
+      "uv": [
+        166,
+        55,
+        167,
+        56
+      ],
+      "packed_uv": [
+        168,
+        231,
+        169,
+        232
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        3
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "1811a633-71f5-570a-82ba-3ed451a7d951",
+      "face": "up",
+      "uv": [
+        151,
+        49,
+        155,
+        50
+      ],
+      "packed_uv": [
+        153,
+        225,
+        157,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "1811a633-71f5-570a-82ba-3ed451a7d951",
+      "face": "down",
+      "uv": [
+        133,
+        49,
+        137,
+        50
+      ],
+      "packed_uv": [
+        135,
+        225,
+        139,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        3
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "mouth",
+      "element": "Quiet mouth",
+      "uuid": "e357b4e5-8b2c-5d43-817b-cc633fc078ba",
+      "face": "north",
+      "uv": [
+        221,
+        49,
+        224,
+        50
+      ],
+      "packed_uv": [
+        223,
+        225,
+        226,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "mouth",
+      "element": "Quiet mouth",
+      "uuid": "e357b4e5-8b2c-5d43-817b-cc633fc078ba",
+      "face": "east",
+      "uv": [
+        78,
+        52,
+        79,
+        53
+      ],
+      "packed_uv": [
+        80,
+        228,
+        81,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "mouth",
+      "element": "Quiet mouth",
+      "uuid": "e357b4e5-8b2c-5d43-817b-cc633fc078ba",
+      "face": "south",
+      "uv": [
+        226,
+        49,
+        229,
+        50
+      ],
+      "packed_uv": [
+        228,
+        225,
+        231,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "mouth",
+      "element": "Quiet mouth",
+      "uuid": "e357b4e5-8b2c-5d43-817b-cc633fc078ba",
+      "face": "west",
+      "uv": [
+        81,
+        52,
+        82,
+        53
+      ],
+      "packed_uv": [
+        83,
+        228,
+        84,
+        229
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "mouth",
+      "element": "Quiet mouth",
+      "uuid": "e357b4e5-8b2c-5d43-817b-cc633fc078ba",
+      "face": "up",
+      "uv": [
+        231,
+        49,
+        234,
+        50
+      ],
+      "packed_uv": [
+        233,
+        225,
+        236,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-006_v01",
+      "group": "mouth",
+      "element": "Quiet mouth",
+      "uuid": "e357b4e5-8b2c-5d43-817b-cc633fc078ba",
+      "face": "down",
+      "uv": [
+        216,
+        49,
+        219,
+        50
+      ],
+      "packed_uv": [
+        218,
+        225,
+        221,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "c604fc29-5892-556a-9964-5f9b7abfcc1a",
+      "face": "north",
+      "uv": [
+        181,
+        36,
+        185,
+        39
+      ],
+      "packed_uv": [
+        183,
+        203,
+        187,
+        206
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "c604fc29-5892-556a-9964-5f9b7abfcc1a",
+      "face": "east",
+      "uv": [
+        9,
+        42,
+        10,
+        45
+      ],
+      "packed_uv": [
+        11,
+        209,
+        12,
+        212
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "c604fc29-5892-556a-9964-5f9b7abfcc1a",
+      "face": "south",
+      "uv": [
+        187,
+        36,
+        191,
+        39
+      ],
+      "packed_uv": [
+        189,
+        203,
+        193,
+        206
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "c604fc29-5892-556a-9964-5f9b7abfcc1a",
+      "face": "west",
+      "uv": [
+        12,
+        42,
+        13,
+        45
+      ],
+      "packed_uv": [
+        14,
+        209,
+        15,
+        212
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "c604fc29-5892-556a-9964-5f9b7abfcc1a",
+      "face": "up",
+      "uv": [
+        232,
+        51,
+        236,
+        52
+      ],
+      "packed_uv": [
+        234,
+        218,
+        238,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket -1",
+      "uuid": "c604fc29-5892-556a-9964-5f9b7abfcc1a",
+      "face": "down",
+      "uv": [
+        226,
+        51,
+        230,
+        52
+      ],
+      "packed_uv": [
+        228,
+        218,
+        232,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "d447090e-ab88-581c-a42c-5efca1b404f8",
+      "face": "north",
+      "uv": [
+        103,
+        47,
+        106,
+        49
+      ],
+      "packed_uv": [
+        105,
+        214,
+        108,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "d447090e-ab88-581c-a42c-5efca1b404f8",
+      "face": "east",
+      "uv": [
+        16,
+        51,
+        17,
+        53
+      ],
+      "packed_uv": [
+        18,
+        218,
+        19,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "d447090e-ab88-581c-a42c-5efca1b404f8",
+      "face": "south",
+      "uv": [
+        108,
+        47,
+        111,
+        49
+      ],
+      "packed_uv": [
+        110,
+        214,
+        113,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "d447090e-ab88-581c-a42c-5efca1b404f8",
+      "face": "west",
+      "uv": [
+        19,
+        51,
+        20,
+        53
+      ],
+      "packed_uv": [
+        21,
+        218,
+        22,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "d447090e-ab88-581c-a42c-5efca1b404f8",
+      "face": "up",
+      "uv": [
+        96,
+        55,
+        99,
+        56
+      ],
+      "packed_uv": [
+        98,
+        222,
+        101,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white -1",
+      "uuid": "d447090e-ab88-581c-a42c-5efca1b404f8",
+      "face": "down",
+      "uv": [
+        91,
+        55,
+        94,
+        56
+      ],
+      "packed_uv": [
+        93,
+        222,
+        96,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "3fb38341-99d8-57c8-8e54-e1bcf931b106",
+      "face": "north",
+      "uv": [
+        31,
+        51,
+        32,
+        53
+      ],
+      "packed_uv": [
+        33,
+        218,
+        34,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "3fb38341-99d8-57c8-8e54-e1bcf931b106",
+      "face": "east",
+      "uv": [
+        28,
+        51,
+        29,
+        53
+      ],
+      "packed_uv": [
+        30,
+        218,
+        31,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "3fb38341-99d8-57c8-8e54-e1bcf931b106",
+      "face": "south",
+      "uv": [
+        34,
+        51,
+        35,
+        53
+      ],
+      "packed_uv": [
+        36,
+        218,
+        37,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "3fb38341-99d8-57c8-8e54-e1bcf931b106",
+      "face": "west",
+      "uv": [
+        37,
+        51,
+        38,
+        53
+      ],
+      "packed_uv": [
+        39,
+        218,
+        40,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "3fb38341-99d8-57c8-8e54-e1bcf931b106",
+      "face": "up",
+      "uv": [
+        94,
+        58,
+        95,
+        59
+      ],
+      "packed_uv": [
+        96,
+        225,
+        97,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris -1",
+      "uuid": "3fb38341-99d8-57c8-8e54-e1bcf931b106",
+      "face": "down",
+      "uv": [
+        91,
+        58,
+        92,
+        59
+      ],
+      "packed_uv": [
+        93,
+        225,
+        94,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "802e50ef-3568-59a0-8149-dc5947a8e577",
+      "face": "north",
+      "uv": [
+        184,
+        51,
+        188,
+        52
+      ],
+      "packed_uv": [
+        186,
+        218,
+        190,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "802e50ef-3568-59a0-8149-dc5947a8e577",
+      "face": "east",
+      "uv": [
+        79,
+        58,
+        80,
+        59
+      ],
+      "packed_uv": [
+        81,
+        225,
+        82,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "802e50ef-3568-59a0-8149-dc5947a8e577",
+      "face": "south",
+      "uv": [
+        190,
+        51,
+        194,
+        52
+      ],
+      "packed_uv": [
+        192,
+        218,
+        196,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "802e50ef-3568-59a0-8149-dc5947a8e577",
+      "face": "west",
+      "uv": [
+        82,
+        58,
+        83,
+        59
+      ],
+      "packed_uv": [
+        84,
+        225,
+        85,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "802e50ef-3568-59a0-8149-dc5947a8e577",
+      "face": "up",
+      "uv": [
+        196,
+        51,
+        200,
+        52
+      ],
+      "packed_uv": [
+        198,
+        218,
+        202,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow -1",
+      "uuid": "802e50ef-3568-59a0-8149-dc5947a8e577",
+      "face": "down",
+      "uv": [
+        178,
+        51,
+        182,
+        52
+      ],
+      "packed_uv": [
+        180,
+        218,
+        184,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "adc23f36-bf31-5844-9f6a-0608cbd6317b",
+      "face": "north",
+      "uv": [
+        193,
+        36,
+        197,
+        39
+      ],
+      "packed_uv": [
+        195,
+        203,
+        199,
+        206
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "adc23f36-bf31-5844-9f6a-0608cbd6317b",
+      "face": "east",
+      "uv": [
+        15,
+        42,
+        16,
+        45
+      ],
+      "packed_uv": [
+        17,
+        209,
+        18,
+        212
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "adc23f36-bf31-5844-9f6a-0608cbd6317b",
+      "face": "south",
+      "uv": [
+        199,
+        36,
+        203,
+        39
+      ],
+      "packed_uv": [
+        201,
+        203,
+        205,
+        206
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "adc23f36-bf31-5844-9f6a-0608cbd6317b",
+      "face": "west",
+      "uv": [
+        18,
+        42,
+        19,
+        45
+      ],
+      "packed_uv": [
+        20,
+        209,
+        21,
+        212
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 3
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "adc23f36-bf31-5844-9f6a-0608cbd6317b",
+      "face": "up",
+      "uv": [
+        7,
+        55,
+        11,
+        56
+      ],
+      "packed_uv": [
+        9,
+        222,
+        13,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye socket 1",
+      "uuid": "adc23f36-bf31-5844-9f6a-0608cbd6317b",
+      "face": "down",
+      "uv": [
+        1,
+        55,
+        5,
+        56
+      ],
+      "packed_uv": [
+        3,
+        222,
+        7,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "7fa85989-bc72-5376-981c-2301d8232c6d",
+      "face": "north",
+      "uv": [
+        113,
+        47,
+        116,
+        49
+      ],
+      "packed_uv": [
+        115,
+        214,
+        118,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "7fa85989-bc72-5376-981c-2301d8232c6d",
+      "face": "east",
+      "uv": [
+        22,
+        51,
+        23,
+        53
+      ],
+      "packed_uv": [
+        24,
+        218,
+        25,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "7fa85989-bc72-5376-981c-2301d8232c6d",
+      "face": "south",
+      "uv": [
+        118,
+        47,
+        121,
+        49
+      ],
+      "packed_uv": [
+        120,
+        214,
+        123,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "7fa85989-bc72-5376-981c-2301d8232c6d",
+      "face": "west",
+      "uv": [
+        25,
+        51,
+        26,
+        53
+      ],
+      "packed_uv": [
+        27,
+        218,
+        28,
+        220
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "7fa85989-bc72-5376-981c-2301d8232c6d",
+      "face": "up",
+      "uv": [
+        66,
+        55,
+        69,
+        56
+      ],
+      "packed_uv": [
+        68,
+        222,
+        71,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Eye white 1",
+      "uuid": "7fa85989-bc72-5376-981c-2301d8232c6d",
+      "face": "down",
+      "uv": [
+        61,
+        55,
+        64,
+        56
+      ],
+      "packed_uv": [
+        63,
+        222,
+        66,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "c8f6b621-8c41-5235-87d4-08412a297ddc",
+      "face": "north",
+      "uv": [
+        174,
+        47,
+        175,
+        49
+      ],
+      "packed_uv": [
+        176,
+        214,
+        177,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "c8f6b621-8c41-5235-87d4-08412a297ddc",
+      "face": "east",
+      "uv": [
+        171,
+        47,
+        172,
+        49
+      ],
+      "packed_uv": [
+        173,
+        214,
+        174,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "c8f6b621-8c41-5235-87d4-08412a297ddc",
+      "face": "south",
+      "uv": [
+        177,
+        47,
+        178,
+        49
+      ],
+      "packed_uv": [
+        179,
+        214,
+        180,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "c8f6b621-8c41-5235-87d4-08412a297ddc",
+      "face": "west",
+      "uv": [
+        180,
+        47,
+        181,
+        49
+      ],
+      "packed_uv": [
+        182,
+        214,
+        183,
+        216
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 2
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "c8f6b621-8c41-5235-87d4-08412a297ddc",
+      "face": "up",
+      "uv": [
+        100,
+        58,
+        101,
+        59
+      ],
+      "packed_uv": [
+        102,
+        225,
+        103,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "eye",
+      "element": "Iris 1",
+      "uuid": "c8f6b621-8c41-5235-87d4-08412a297ddc",
+      "face": "down",
+      "uv": [
+        97,
+        58,
+        98,
+        59
+      ],
+      "packed_uv": [
+        99,
+        225,
+        100,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "d11589a2-4fe1-5279-a10a-338493c5e3c6",
+      "face": "north",
+      "uv": [
+        208,
+        51,
+        212,
+        52
+      ],
+      "packed_uv": [
+        210,
+        218,
+        214,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "d11589a2-4fe1-5279-a10a-338493c5e3c6",
+      "face": "east",
+      "uv": [
+        85,
+        58,
+        86,
+        59
+      ],
+      "packed_uv": [
+        87,
+        225,
+        88,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "d11589a2-4fe1-5279-a10a-338493c5e3c6",
+      "face": "south",
+      "uv": [
+        214,
+        51,
+        218,
+        52
+      ],
+      "packed_uv": [
+        216,
+        218,
+        220,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "d11589a2-4fe1-5279-a10a-338493c5e3c6",
+      "face": "west",
+      "uv": [
+        88,
+        58,
+        89,
+        59
+      ],
+      "packed_uv": [
+        90,
+        225,
+        91,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "d11589a2-4fe1-5279-a10a-338493c5e3c6",
+      "face": "up",
+      "uv": [
+        220,
+        51,
+        224,
+        52
+      ],
+      "packed_uv": [
+        222,
+        218,
+        226,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "brow",
+      "element": "Brow 1",
+      "uuid": "d11589a2-4fe1-5279-a10a-338493c5e3c6",
+      "face": "down",
+      "uv": [
+        202,
+        51,
+        206,
+        52
+      ],
+      "packed_uv": [
+        204,
+        218,
+        208,
+        219
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        -10
+      ],
+      "width": 4,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -3",
+      "uuid": "e8a468f1-e446-5533-acc4-f13709934377",
+      "face": "north",
+      "uv": [
+        151,
+        58,
+        152,
+        59
+      ],
+      "packed_uv": [
+        153,
+        225,
+        154,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -3",
+      "uuid": "e8a468f1-e446-5533-acc4-f13709934377",
+      "face": "east",
+      "uv": [
+        148,
+        58,
+        149,
+        59
+      ],
+      "packed_uv": [
+        150,
+        225,
+        151,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -3",
+      "uuid": "e8a468f1-e446-5533-acc4-f13709934377",
+      "face": "south",
+      "uv": [
+        154,
+        58,
+        155,
+        59
+      ],
+      "packed_uv": [
+        156,
+        225,
+        157,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -3",
+      "uuid": "e8a468f1-e446-5533-acc4-f13709934377",
+      "face": "west",
+      "uv": [
+        160,
+        58,
+        161,
+        59
+      ],
+      "packed_uv": [
+        162,
+        225,
+        163,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -3",
+      "uuid": "e8a468f1-e446-5533-acc4-f13709934377",
+      "face": "up",
+      "uv": [
+        157,
+        58,
+        158,
+        59
+      ],
+      "packed_uv": [
+        159,
+        225,
+        160,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -3",
+      "uuid": "e8a468f1-e446-5533-acc4-f13709934377",
+      "face": "down",
+      "uv": [
+        145,
+        58,
+        146,
+        59
+      ],
+      "packed_uv": [
+        147,
+        225,
+        148,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -2",
+      "uuid": "ef89cf54-5584-5e6c-b0f6-6929a6a61769",
+      "face": "north",
+      "uv": [
+        133,
+        58,
+        134,
+        59
+      ],
+      "packed_uv": [
+        135,
+        225,
+        136,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -2",
+      "uuid": "ef89cf54-5584-5e6c-b0f6-6929a6a61769",
+      "face": "east",
+      "uv": [
+        130,
+        58,
+        131,
+        59
+      ],
+      "packed_uv": [
+        132,
+        225,
+        133,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -2",
+      "uuid": "ef89cf54-5584-5e6c-b0f6-6929a6a61769",
+      "face": "south",
+      "uv": [
+        136,
+        58,
+        137,
+        59
+      ],
+      "packed_uv": [
+        138,
+        225,
+        139,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -2",
+      "uuid": "ef89cf54-5584-5e6c-b0f6-6929a6a61769",
+      "face": "west",
+      "uv": [
+        142,
+        58,
+        143,
+        59
+      ],
+      "packed_uv": [
+        144,
+        225,
+        145,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -2",
+      "uuid": "ef89cf54-5584-5e6c-b0f6-6929a6a61769",
+      "face": "up",
+      "uv": [
+        139,
+        58,
+        140,
+        59
+      ],
+      "packed_uv": [
+        141,
+        225,
+        142,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -2",
+      "uuid": "ef89cf54-5584-5e6c-b0f6-6929a6a61769",
+      "face": "down",
+      "uv": [
+        127,
+        58,
+        128,
+        59
+      ],
+      "packed_uv": [
+        129,
+        225,
+        130,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -1",
+      "uuid": "61be31d3-df15-5f46-9514-24da292264cc",
+      "face": "north",
+      "uv": [
+        115,
+        58,
+        116,
+        59
+      ],
+      "packed_uv": [
+        117,
+        225,
+        118,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -1",
+      "uuid": "61be31d3-df15-5f46-9514-24da292264cc",
+      "face": "east",
+      "uv": [
+        112,
+        58,
+        113,
+        59
+      ],
+      "packed_uv": [
+        114,
+        225,
+        115,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -1",
+      "uuid": "61be31d3-df15-5f46-9514-24da292264cc",
+      "face": "south",
+      "uv": [
+        118,
+        58,
+        119,
+        59
+      ],
+      "packed_uv": [
+        120,
+        225,
+        121,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -1",
+      "uuid": "61be31d3-df15-5f46-9514-24da292264cc",
+      "face": "west",
+      "uv": [
+        124,
+        58,
+        125,
+        59
+      ],
+      "packed_uv": [
+        126,
+        225,
+        127,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -1",
+      "uuid": "61be31d3-df15-5f46-9514-24da292264cc",
+      "face": "up",
+      "uv": [
+        121,
+        58,
+        122,
+        59
+      ],
+      "packed_uv": [
+        123,
+        225,
+        124,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step -1",
+      "uuid": "61be31d3-df15-5f46-9514-24da292264cc",
+      "face": "down",
+      "uv": [
+        109,
+        58,
+        110,
+        59
+      ],
+      "packed_uv": [
+        111,
+        225,
+        112,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 0",
+      "uuid": "ef11a62c-7adf-58e2-8a3c-34322a156ac8",
+      "face": "north",
+      "uv": [
+        165,
+        55,
+        166,
+        56
+      ],
+      "packed_uv": [
+        167,
+        222,
+        168,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 0",
+      "uuid": "ef11a62c-7adf-58e2-8a3c-34322a156ac8",
+      "face": "east",
+      "uv": [
+        166,
+        58,
+        167,
+        59
+      ],
+      "packed_uv": [
+        168,
+        225,
+        169,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 0",
+      "uuid": "ef11a62c-7adf-58e2-8a3c-34322a156ac8",
+      "face": "south",
+      "uv": [
+        168,
+        55,
+        169,
+        56
+      ],
+      "packed_uv": [
+        170,
+        222,
+        171,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 0",
+      "uuid": "ef11a62c-7adf-58e2-8a3c-34322a156ac8",
+      "face": "west",
+      "uv": [
+        174,
+        55,
+        175,
+        56
+      ],
+      "packed_uv": [
+        176,
+        222,
+        177,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 0",
+      "uuid": "ef11a62c-7adf-58e2-8a3c-34322a156ac8",
+      "face": "up",
+      "uv": [
+        171,
+        55,
+        172,
+        56
+      ],
+      "packed_uv": [
+        173,
+        222,
+        174,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 0",
+      "uuid": "ef11a62c-7adf-58e2-8a3c-34322a156ac8",
+      "face": "down",
+      "uv": [
+        163,
+        58,
+        164,
+        59
+      ],
+      "packed_uv": [
+        165,
+        225,
+        166,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 1",
+      "uuid": "bc7cd579-0e7d-5305-bbdc-b9ed20063006",
+      "face": "north",
+      "uv": [
+        183,
+        55,
+        184,
+        56
+      ],
+      "packed_uv": [
+        185,
+        222,
+        186,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 1",
+      "uuid": "bc7cd579-0e7d-5305-bbdc-b9ed20063006",
+      "face": "east",
+      "uv": [
+        180,
+        55,
+        181,
+        56
+      ],
+      "packed_uv": [
+        182,
+        222,
+        183,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 1",
+      "uuid": "bc7cd579-0e7d-5305-bbdc-b9ed20063006",
+      "face": "south",
+      "uv": [
+        186,
+        55,
+        187,
+        56
+      ],
+      "packed_uv": [
+        188,
+        222,
+        189,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 1",
+      "uuid": "bc7cd579-0e7d-5305-bbdc-b9ed20063006",
+      "face": "west",
+      "uv": [
+        192,
+        55,
+        193,
+        56
+      ],
+      "packed_uv": [
+        194,
+        222,
+        195,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 1",
+      "uuid": "bc7cd579-0e7d-5305-bbdc-b9ed20063006",
+      "face": "up",
+      "uv": [
+        189,
+        55,
+        190,
+        56
+      ],
+      "packed_uv": [
+        191,
+        222,
+        192,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 1",
+      "uuid": "bc7cd579-0e7d-5305-bbdc-b9ed20063006",
+      "face": "down",
+      "uv": [
+        177,
+        55,
+        178,
+        56
+      ],
+      "packed_uv": [
+        179,
+        222,
+        180,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 2",
+      "uuid": "34897576-d6a2-5977-9b52-ce23522e2a02",
+      "face": "north",
+      "uv": [
+        201,
+        55,
+        202,
+        56
+      ],
+      "packed_uv": [
+        203,
+        222,
+        204,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 2",
+      "uuid": "34897576-d6a2-5977-9b52-ce23522e2a02",
+      "face": "east",
+      "uv": [
+        198,
+        55,
+        199,
+        56
+      ],
+      "packed_uv": [
+        200,
+        222,
+        201,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 2",
+      "uuid": "34897576-d6a2-5977-9b52-ce23522e2a02",
+      "face": "south",
+      "uv": [
+        204,
+        55,
+        205,
+        56
+      ],
+      "packed_uv": [
+        206,
+        222,
+        207,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 2",
+      "uuid": "34897576-d6a2-5977-9b52-ce23522e2a02",
+      "face": "west",
+      "uv": [
+        210,
+        55,
+        211,
+        56
+      ],
+      "packed_uv": [
+        212,
+        222,
+        213,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 2",
+      "uuid": "34897576-d6a2-5977-9b52-ce23522e2a02",
+      "face": "up",
+      "uv": [
+        207,
+        55,
+        208,
+        56
+      ],
+      "packed_uv": [
+        209,
+        222,
+        210,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 2",
+      "uuid": "34897576-d6a2-5977-9b52-ce23522e2a02",
+      "face": "down",
+      "uv": [
+        195,
+        55,
+        196,
+        56
+      ],
+      "packed_uv": [
+        197,
+        222,
+        198,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 3",
+      "uuid": "79780469-177d-5427-8601-706b1181336e",
+      "face": "north",
+      "uv": [
+        219,
+        55,
+        220,
+        56
+      ],
+      "packed_uv": [
+        221,
+        222,
+        222,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 3",
+      "uuid": "79780469-177d-5427-8601-706b1181336e",
+      "face": "east",
+      "uv": [
+        216,
+        55,
+        217,
+        56
+      ],
+      "packed_uv": [
+        218,
+        222,
+        219,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 3",
+      "uuid": "79780469-177d-5427-8601-706b1181336e",
+      "face": "south",
+      "uv": [
+        222,
+        55,
+        223,
+        56
+      ],
+      "packed_uv": [
+        224,
+        222,
+        225,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 3",
+      "uuid": "79780469-177d-5427-8601-706b1181336e",
+      "face": "west",
+      "uv": [
+        228,
+        55,
+        229,
+        56
+      ],
+      "packed_uv": [
+        230,
+        222,
+        231,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 3",
+      "uuid": "79780469-177d-5427-8601-706b1181336e",
+      "face": "up",
+      "uv": [
+        225,
+        55,
+        226,
+        56
+      ],
+      "packed_uv": [
+        227,
+        222,
+        228,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Smile step 3",
+      "uuid": "79780469-177d-5427-8601-706b1181336e",
+      "face": "down",
+      "uv": [
+        213,
+        55,
+        214,
+        56
+      ],
+      "packed_uv": [
+        215,
+        222,
+        216,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Upper smile light",
+      "uuid": "c16d0b5f-37ad-5f11-aa9f-4d6cb43cfb4f",
+      "face": "north",
+      "uv": [
+        76,
+        55,
+        79,
+        56
+      ],
+      "packed_uv": [
+        78,
+        222,
+        81,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Upper smile light",
+      "uuid": "c16d0b5f-37ad-5f11-aa9f-4d6cb43cfb4f",
+      "face": "east",
+      "uv": [
+        1,
+        58,
+        2,
+        59
+      ],
+      "packed_uv": [
+        3,
+        225,
+        4,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Upper smile light",
+      "uuid": "c16d0b5f-37ad-5f11-aa9f-4d6cb43cfb4f",
+      "face": "south",
+      "uv": [
+        81,
+        55,
+        84,
+        56
+      ],
+      "packed_uv": [
+        83,
+        222,
+        86,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Upper smile light",
+      "uuid": "c16d0b5f-37ad-5f11-aa9f-4d6cb43cfb4f",
+      "face": "west",
+      "uv": [
+        4,
+        58,
+        5,
+        59
+      ],
+      "packed_uv": [
+        6,
+        225,
+        7,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Upper smile light",
+      "uuid": "c16d0b5f-37ad-5f11-aa9f-4d6cb43cfb4f",
+      "face": "up",
+      "uv": [
+        86,
+        55,
+        89,
+        56
+      ],
+      "packed_uv": [
+        88,
+        222,
+        91,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Upper smile light",
+      "uuid": "c16d0b5f-37ad-5f11-aa9f-4d6cb43cfb4f",
+      "face": "down",
+      "uv": [
+        71,
+        55,
+        74,
+        56
+      ],
+      "packed_uv": [
+        73,
+        222,
+        76,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 3,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Lower lip facet",
+      "uuid": "72af9580-8449-5d5a-be68-1cc7dfe4ed34",
+      "face": "north",
+      "uv": [
+        137,
+        55,
+        139,
+        56
+      ],
+      "packed_uv": [
+        139,
+        222,
+        141,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 2,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Lower lip facet",
+      "uuid": "72af9580-8449-5d5a-be68-1cc7dfe4ed34",
+      "face": "east",
+      "uv": [
+        103,
+        58,
+        104,
+        59
+      ],
+      "packed_uv": [
+        105,
+        225,
+        106,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Lower lip facet",
+      "uuid": "72af9580-8449-5d5a-be68-1cc7dfe4ed34",
+      "face": "south",
+      "uv": [
+        141,
+        55,
+        143,
+        56
+      ],
+      "packed_uv": [
+        143,
+        222,
+        145,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 2,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Lower lip facet",
+      "uuid": "72af9580-8449-5d5a-be68-1cc7dfe4ed34",
+      "face": "west",
+      "uv": [
+        106,
+        58,
+        107,
+        59
+      ],
+      "packed_uv": [
+        108,
+        225,
+        109,
+        226
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 1,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Lower lip facet",
+      "uuid": "72af9580-8449-5d5a-be68-1cc7dfe4ed34",
+      "face": "up",
+      "uv": [
+        145,
+        55,
+        147,
+        56
+      ],
+      "packed_uv": [
+        147,
+        222,
+        149,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 2,
+      "height": 1
+    },
+    {
+      "asset": "3D-NPC-007_v01",
+      "group": "mouth",
+      "element": "Lower lip facet",
+      "uuid": "72af9580-8449-5d5a-be68-1cc7dfe4ed34",
+      "face": "down",
+      "uv": [
+        133,
+        55,
+        135,
+        56
+      ],
+      "packed_uv": [
+        135,
+        222,
+        137,
+        223
+      ],
+      "uv_rotation_deg": 0,
+      "element_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "width": 2,
+      "height": 1
+    }
+  ]
+}

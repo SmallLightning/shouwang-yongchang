@@ -100,10 +100,10 @@ assets/
 | 3D-NPC-009 | [成年男性基础 v08](../asset_records/models/3D-NPC-009_v08/REPORT.md) | 头脸、身体、四肢 | P0 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-010 | [成年女性基础 v01](../asset_records/models/3D-NPC-010_v01/REPORT.md) | 头脸、身体、四肢 | P1 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-011 | [老人基础 v02](../asset_records/models/3D-NPC-011_v02/REPORT.md) | 男女体型、头脸 | P1 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-012 | 儿童基础 | 体型、头脸 | P3 | 后续 | 独立比例 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-013 | 通用发型库 | 束发、发髻、头巾等候选 | P1 | 第一章 | 头部挂点 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-014 | 通用服装库 | 布衣、腰带、鞋靴、围裙 | P1 | 第一章 | 身体挂点 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-015 | 宁村来客 | 独立服饰与道具 | P2 | 第四章 | 居民骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-012 | [儿童基础 v01](../asset_records/models/3D-NPC-012_v01/REPORT.md) | 体型、头脸 | P3 | 后续 | 独立比例 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-013 | [通用发型库 v01](../asset_records/models/3D-NPC-013_v01/REPORT.md) | 束发、发髻、头巾等候选 | P1 | 第一章 | 头部挂点 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-014 | [通用服装库 v01](../asset_records/models/3D-NPC-014_v01/REPORT.md) | 布衣、腰带、鞋靴、围裙 | P1 | 第一章 | 身体挂点 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-015 | [宁村来客 v01](../asset_records/models/3D-NPC-015_v01/REPORT.md) | 独立服饰与道具 | P2 | 第四章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
 
 ### 友军
 
@@ -514,14 +514,14 @@ assets/
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
 | 3D-SHR-001 | [独立头型库 · 成人变体与原配样件 v01](../asset_records/models/3D-SHR-001_v01/REPORT.md) | 男女、年龄与脸型候选 | P0 | 第一章 | body_templates；复用NPC-009至012 | 待复核（部分样件） | 柯（TEAM-ASSET-001-A） |
-| 3D-SHR-002 | 眉眼与表情贴图 | 眉眼、嘴型、可替换脸部图集 | P1 | 第一章 | texture_atlases；不承诺实时表情接口 | 规划 | 柯（TEAM-ASSET-001-A） |
+| 3D-SHR-002 | [眉眼与表情贴图 v02](../asset_records/models/3D-SHR-002_v02/REPORT.md) | 眉眼、嘴型、可替换脸部图集 | P1 | 第一章 | texture_atlases；不承诺实时表情接口 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-003 | [基础手型库 · 成人男 v01](../asset_records/models/3D-SHR-003_v01/REPORT.md) | 自然手、握拳、握柄、持物 | P0 | 第一章 | body_templates；左右手与挂点 | 待复核（成人男样件） | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-004 | [人体比例与标准姿态 · 四体型样件 v02](../asset_records/models/3D-SHR-004_v02/REPORT.md) | 成人、老人及儿童比例、A/T姿态选择 | P0 | 第一章 | body_templates；首件验证 | 待复核（四体型样件） | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-005 | 通用骨架与动作映射 | 关节层级、局部轴、绑定姿态、命名 | P0 | 第一章 | skeletons；不强行统一不同体型 | 规划 | 浮风与泠朔 |
-| 3D-SHR-006 | 布衣上装模块 | 交领、袖口、长短袖候选 | P1 | 第一章 | 共享服装库的细分交付 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-SHR-007 | 裤装与裙摆模块 | 裤脚、裙片、内衬 | P1 | 第一章 | 共享服装库的细分交付 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-SHR-008 | 鞋靴模块 | 布鞋、靴子、绑带 | P1 | 第一章 | 脚底基准 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-SHR-009 | 头饰与腰饰模块 | 头巾、发扣、束带、挂饰 | P1 | 第一章 | 历史形制待核 | 规划 | 柯（TEAM-ASSET-001-A） |
+| 3D-SHR-006 | [布衣上装模块 v01](../asset_records/models/3D-SHR-006_v01/REPORT.md) | 交领、袖口、长短袖候选 | P1 | 第一章 | 共享服装库的细分交付 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-SHR-007 | [裤装与裙摆模块 v01](../asset_records/models/3D-SHR-007_v01/REPORT.md) | 裤脚、裙片、内衬 | P1 | 第一章 | 共享服装库的细分交付 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-SHR-008 | [鞋靴模块 v01](../asset_records/models/3D-SHR-008_v01/REPORT.md) | 布鞋、靴子、绑带 | P1 | 第一章 | 脚底基准 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-SHR-009 | [头饰与腰饰模块 v01](../asset_records/models/3D-SHR-009_v01/REPORT.md) | 头巾、发扣、束带、挂饰 | P1 | 第一章 | 历史形制待核 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-SHR-010 | 公共材质库 | 木、石、陶、竹、布、金属、水面候选 | P0 | 第一章 | materials | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-SHR-011 | 公共色板 | 环境、人物、城防分组 | P0 | 第一章 | palettes；以审图结果为准 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-SHR-012 | 公共贴图图集 | 同类材质UV模板与图集 | P0 | 第一章 | texture_atlases；不强制全场共用一图 | 规划 | 浮风与泠朔 |

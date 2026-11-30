@@ -1,0 +1,127 @@
+{
+ "inputs": [
+  "3dshr007_rolled_trousers_hair@1",
+  "3dshr007_rolled_trousers_head@1",
+  "3dshr007_rolled_trousers_outfit@1",
+  "3dshr007_rolled_trousers_belt@1",
+  "3dshr007_rolled_trousers_shoes@1",
+  "3dshr007_rolled_trousers_body@1"
+ ],
+ "atlas": [
+  256,
+  1024
+ ],
+ "fill": 0.4053955078125,
+ "placements": {
+  "3dshr007_rolled_trousers_belt": {
+   "x": 2,
+   "y": 2,
+   "w": 64,
+   "h": 35,
+   "version": "1",
+   "texture": "albedo"
+  },
+  "3dshr007_rolled_trousers_body": {
+   "x": 2,
+   "y": 41,
+   "w": 240,
+   "h": 87,
+   "version": "1",
+   "texture": "albedo"
+  },
+  "3dshr007_rolled_trousers_hair": {
+   "x": 2,
+   "y": 132,
+   "w": 240,
+   "h": 65,
+   "version": "1",
+   "texture": "albedo"
+  },
+  "3dshr007_rolled_trousers_head": {
+   "x": 2,
+   "y": 201,
+   "w": 240,
+   "h": 57,
+   "version": "1",
+   "texture": "albedo"
+  },
+  "3dshr007_rolled_trousers_outfit": {
+   "x": 2,
+   "y": 262,
+   "w": 240,
+   "h": 193,
+   "version": "1",
+   "texture": "albedo"
+  },
+  "3dshr007_rolled_trousers_shoes": {
+   "x": 2,
+   "y": 459,
+   "w": 128,
+   "h": 59,
+   "version": "1",
+   "texture": "albedo"
+  }
+ },
+ "removed": [
+  {
+   "region": "ForearmL.lower sleeve",
+   "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "UpperArmL.upper sleeve",
+   "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "ForearmR.lower sleeve",
+   "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "UpperArmR.upper sleeve",
+   "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "Chest.shoulder yoke",
+   "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "Spine.abdomen",
+   "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "FootL.foot",
+   "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+   "covered_by": "3dshr007_rolled_trousers_shoes",
+   "triangles": 12
+  },
+  {
+   "region": "ThighL.upper leg",
+   "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  },
+  {
+   "region": "FootR.foot",
+   "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+   "covered_by": "3dshr007_rolled_trousers_shoes",
+   "triangles": 12
+  },
+  {
+   "region": "ThighR.upper leg",
+   "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+   "covered_by": "3dshr007_rolled_trousers_outfit",
+   "triangles": 12
+  }
+ ]
+}
