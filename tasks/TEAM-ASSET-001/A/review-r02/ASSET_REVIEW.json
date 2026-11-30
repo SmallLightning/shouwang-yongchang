@@ -1,0 +1,4380 @@
+[
+  {
+    "asset": "3D-NPC-001",
+    "title": "王沛",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-001_v01/3D-NPC-001_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-001_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-001_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-001_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-001_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-001_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-001_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-001_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-001_v01/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-001_v01/3D-NPC-001_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-001_v01/modules/npc001_belt/1/module.json",
+      "asset_records/models/3D-NPC-001_v01/modules/npc001_body/1/module.json",
+      "asset_records/models/3D-NPC-001_v01/modules/npc001_hair/1/module.json",
+      "asset_records/models/3D-NPC-001_v01/modules/npc001_head/1/module.json",
+      "asset_records/models/3D-NPC-001_v01/modules/npc001_outfit/1/module.json",
+      "asset_records/models/3D-NPC-001_v01/modules/npc001_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-001_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-001_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "可复核，缺项已记录",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "pei"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "pei": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "pei 用 1H 角色占位与宗祠前的现有拜访锚，第一天交互通过。",
+      "pending_design_or_interface": "体貌属原创候选。衣摆、挂件、成品宽深和正式站位独立验收。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-001_v02",
+      "report": "asset_records/models/3D-NPC-001_v02/REPORT.md",
+      "dora_motion": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-002",
+    "title": "王德",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-002_v01/3D-NPC-002_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-002_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-002_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-002_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-002_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-002_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-002_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-002_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-002_v01/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-002_v01/3D-NPC-002_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_belt/1/module.json",
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_body/1/module.json",
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_hair/1/module.json",
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_head/1/module.json",
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_outfit/1/module.json",
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_prop/1/module.json",
+      "asset_records/models/3D-NPC-002_v01/modules/npc002_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-002_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-002_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "可复核，缺项已记录",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "de"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "de": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "de 用 1H 角色占位与校场入口锚，关联训练和演练节点。",
+      "pending_design_or_interface": "服饰、历史器物及正式替换体围待审批。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-002_v02",
+      "report": "asset_records/models/3D-NPC-002_v02/REPORT.md",
+      "dora_motion": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-003",
+    "title": "王叔杲",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-003_v01/3D-NPC-003_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-003_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-003_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-003_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-003_v01/REFERENCE_DETAIL_REAR.png",
+      "asset_records/models/3D-NPC-003_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-003_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-003_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-003_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-003_v01/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-003_v01/3D-NPC-003_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_belt/1/module.json",
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_body/1/module.json",
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_hair/1/module.json",
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_head/1/module.json",
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_outfit/1/module.json",
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_prop/1/module.json",
+      "asset_records/models/3D-NPC-003_v01/modules/npc003_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-003_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-003_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "可复核，缺项已记录",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "uncle"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "uncle": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "uncle 用 1H 角色占位与当前道路锚，关联长期防御讨论及后续剧情。",
+      "pending_design_or_interface": "历史外貌、卷册、衣摆挂点及最终站位待审批。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-003_v02",
+      "report": "asset_records/models/3D-NPC-003_v02/REPORT.md",
+      "dora_motion": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-004",
+    "title": "王叔果",
+    "priority": "P2",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "086e0ffa3bdfe21a3749cdd785db2bbb24bf52da3fb610423e45602bf3dc3c94"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "7a8c130045b7ebf8d3be9a4a98638349f1cac0804d4d9c45132d1f0aa201a2be"
+      }
+    ],
+    "references": [
+      "tasks/TEAM-ASSET-001/A/review-r02/comparison/3D-NPC-004/reference/REFERENCE_01.png",
+      "tasks/TEAM-ASSET-001/A/review-r02/comparison/3D-NPC-004/reference/REFERENCE_02.png",
+      "tasks/TEAM-ASSET-001/A/review-r02/comparison/3D-NPC-004/reference/REFERENCE_03.png",
+      "tasks/TEAM-ASSET-001/A/review-r02/comparison/3D-NPC-004/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-004_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "fd2116f4de5a3543d7f4e0ba9e7b8b95d30f5135e8fcc3937a6383bdeac2b280"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3178a6e5a30a6c761b2291fb274ea47c24a8b2b735a5f7b93dee7fb7ce762aef"
+      }
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-004/main/卷图正侧背.png",
+        "intent": "卷图和腰侧接合",
+        "views": [
+          "east",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Hips",
+          "Spine"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "main"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-004/spread_map/持图斜俯及侧面.png",
+        "intent": "展开地图和双掌接点",
+        "views": [
+          "iso_ne",
+          "east"
+        ],
+        "focus": [
+          "Chest",
+          "HandL",
+          "HandR"
+        ],
+        "animation": "MapHeld",
+        "time_s": 0.7,
+        "variant": "spread_map"
+      }
+    ],
+    "glbs": [
+      "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-004_main.glb",
+      "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-004_spread_map.glb"
+    ],
+    "module_triplets": [
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "840cb340a0317d569ecd6a5e2e50f646b41db6506d38f831cb1d324ce8deb726"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f66b1a9462be56f20746ea8497b2643e3ba73eba02ea36822c18845c2a97b7a4"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "472a6ab60e720a5bf766f1e13f8df13863415ae9a4c9c0d8214f4f96587458b4"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_hairband/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "265988322c0a7533f06814d58d8700e3f379a4cc34e88d2ed5038f7a7bbcfe88"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "75a47549380da40c3812d38a5afd7bcecbdc09de375bb8e3fc55e3b6d55bc114"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "407efa70f32de644e1f6ba5f9a0c7e0946e04de278e284d10c26f0c6ef09d4fe"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5e1cf343b9ea3207d1cf7eb13f7b6c41f1046429c04132aa0d1ecd59e3c6d897"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/main/modules/3dnpc004_main_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d8dbe6b6aae835e7bc54560e6e45043192859d8346412ad304658f343b4794e4"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "51cdd1a978efdc729f610daaae350003bda66f8ca85b25634654e8e6b5a075a4"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a6662ac32105ac749602caa39198885300df0cf6036d9cebf8d77a519abedb98"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "8eea95965cc55d6832453c59f79c85ecd54aebcf28c9c838ca2dd1c633b43cf1"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_hairband/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "68c472e5b29ae2fecb78aaf144ad8339c10f015bfb5875735ed87dee7e02d4a0"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3fb46b913fe7d2c2a8761f72d4a125f4d755e64085a0518380075d346d6809bf"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a377bd0c90980b2c797ec68c33d0a6ce302cb02e370a3292d7f690f01587f7dc"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5933a86b09b62540abf3fbbe9906cd5a6078e6fa7f68a747d177551b1c4d699a"
+      },
+      {
+        "local_source": "r01/3D-NPC-004/variants/spread_map/modules/3dnpc004_spread_map_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "538b152b5af5cffb6d3d7a27486d14f3b9043fac99538befffe3bb3bb9254139"
+      }
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-004_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "tasks/TEAM-ASSET-001/A/review-r02/comparison/3D-NPC-004/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "地图卷、展图为两版，连续抽图与折回待游戏线定交互。展图的掌部浅接触记录保留。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-004_v01",
+      "report": "asset_records/models/3D-NPC-004_v01/REPORT.md",
+      "dora_motion": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-005",
+    "title": "老船家",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-005_v01/3D-NPC-005_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-005_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-005_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-005_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-005_v01/REFERENCE_DETAIL_REAR.png",
+      "asset_records/models/3D-NPC-005_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-005_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-005_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-005_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-005_v01/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-005_v01/3D-NPC-005_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_belt/1/module.json",
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_body/1/module.json",
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_hair/1/module.json",
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_head/1/module.json",
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_outfit/1/module.json",
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_prop/1/module.json",
+      "asset_records/models/3D-NPC-005_v01/modules/npc005_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-005_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-005_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "可复核，缺项已记录",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "boat"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "boat": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "boat 用 1H 角色占位与码头对话锚，交互进入实机流程；坐标为当前登记值。",
+      "pending_design_or_interface": "老人比例、斗笠、手桨及独立骨架仍按人物档案审。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-005_v02",
+      "report": "asset_records/models/3D-NPC-005_v02/REPORT.md",
+      "dora_motion": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-006",
+    "title": "农户",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-006_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-006_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-006_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-006_v01/REFERENCE_DETAIL_REAR.png",
+      "asset_records/models/3D-NPC-006_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-006_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-006_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-006_v01/evidence/BLOCKBENCH_QA.json",
+      "asset_records/models/3D-NPC-006_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-006_v01/PREVIEW.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-006/PR_v01/顶肩及正背接缝.png",
+        "intent": "顶肩、领口与背后接缝",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "PR_v01"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-006/PR_v01/动作腕部.png",
+        "intent": "已有职业动作中手腕与袖口",
+        "views": [
+          "iso_ne",
+          "west"
+        ],
+        "focus": [
+          "HandR",
+          "HandL",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "Gesture",
+        "time_s": 0.7488,
+        "variant": "PR_v01"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-006_v01/modules/npc006_belt/1/module.json",
+      "asset_records/models/3D-NPC-006_v01/modules/npc006_body/1/module.json",
+      "asset_records/models/3D-NPC-006_v01/modules/npc006_hair/1/module.json",
+      "asset_records/models/3D-NPC-006_v01/modules/npc006_head/1/module.json",
+      "asset_records/models/3D-NPC-006_v01/modules/npc006_outfit/1/module.json",
+      "asset_records/models/3D-NPC-006_v01/modules/npc006_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-006_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-006_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "farmer"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "farmer": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "farmer 用 1H 角色占位与农田领取锚，交互进入实机流程。",
+      "pending_design_or_interface": "农具握点、动态比例和正式 NPC 站位另审。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-006_v01",
+      "report": "asset_records/models/3D-NPC-006_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-007",
+    "title": "商贩",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-007_v01/3D-NPC-007_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-007_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-007_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-007_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-007_v01/REFERENCE_DETAIL_REAR.png",
+      "asset_records/models/3D-NPC-007_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-007_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-007_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-007_v01/evidence/BLOCKBENCH_QA.json",
+      "asset_records/models/3D-NPC-007_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-007_v01/PREVIEW.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-007/PR_v01/顶肩及正背接缝.png",
+        "intent": "顶肩、领口与背后接缝",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "PR_v01"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-007/PR_v01/动作腕部.png",
+        "intent": "已有职业动作中手腕与袖口",
+        "views": [
+          "iso_ne",
+          "west"
+        ],
+        "focus": [
+          "HandR",
+          "HandL",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "Gesture",
+        "time_s": 0.7488,
+        "variant": "PR_v01"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-NPC-007_v01/3D-NPC-007_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_belt/1/module.json",
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_body/1/module.json",
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_hair/1/module.json",
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_head/1/module.json",
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_outfit/1/module.json",
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_prop/1/module.json",
+      "asset_records/models/3D-NPC-007_v01/modules/npc007_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-007_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-007_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "merchant"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "merchant": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "merchant 用 1H 角色占位与市场对话锚，交互进入实机流程。",
+      "pending_design_or_interface": "商贩成品宽度、递物手点和衣装覆盖待确认。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-007_v01",
+      "report": "asset_records/models/3D-NPC-007_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-008",
+    "title": "铁匠",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-008_v01/3D-NPC-008_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-008_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-008_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-008_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-008_v01/REFERENCE_DETAIL_REAR.png",
+      "asset_records/models/3D-NPC-008_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-008_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-008_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-008_v01/evidence/BLOCKBENCH_QA.json",
+      "asset_records/models/3D-NPC-008_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-008_v01/PREVIEW.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-008/PR_v01/顶肩及正背接缝.png",
+        "intent": "顶肩、领口与背后接缝",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "PR_v01"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-008/PR_v01/动作腕部.png",
+        "intent": "已有职业动作中手腕与袖口",
+        "views": [
+          "iso_ne",
+          "west"
+        ],
+        "focus": [
+          "HandR",
+          "HandL",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "Gesture",
+        "time_s": 0.7488,
+        "variant": "PR_v01"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-NPC-008_v01/3D-NPC-008_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-008_v01/modules/npc008_belt/1/module.json",
+      "asset_records/models/3D-NPC-008_v01/modules/npc008_body/1/module.json",
+      "asset_records/models/3D-NPC-008_v01/modules/npc008_hair/1/module.json",
+      "asset_records/models/3D-NPC-008_v01/modules/npc008_head/1/module.json",
+      "asset_records/models/3D-NPC-008_v01/modules/npc008_outfit/1/module.json",
+      "asset_records/models/3D-NPC-008_v01/modules/npc008_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-008_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-008_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "smith"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "smith": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "smith 用 1H 角色占位与铁匠铺近旁锚，已有修理剧情路径。",
+      "pending_design_or_interface": "围裙、手工具和后续正式绑定距离另审。",
+      "interface_freeze_keys": []
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-008_v01",
+      "report": "asset_records/models/3D-NPC-008_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-009",
+    "title": "成年男性基础",
+    "priority": "P0",
+    "versions": [
+      "v08 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-009_v08/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-009_v08/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-009_v08/REFERENCE_DETAIL_HEAD_FACE.png",
+      "asset_records/models/3D-NPC-009_v08/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-009_v08/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-009_v08/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-009_v08/evidence/STAIR_DOWN_QA.json",
+      "asset_records/models/3D-NPC-009_v08/evidence/STAIRS_QA.json",
+      "asset_records/models/3D-NPC-009_v08/evidence/TRANSITION_QA.json",
+      "asset_records/models/3D-NPC-009_v08/evidence/TURN_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-009_v08/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-009_v08/modules/npc009_belt/2/module.json",
+      "asset_records/models/3D-NPC-009_v08/modules/npc009_body/4/module.json",
+      "asset_records/models/3D-NPC-009_v08/modules/npc009_hair/2/module.json",
+      "asset_records/models/3D-NPC-009_v08/modules/npc009_head/4/module.json",
+      "asset_records/models/3D-NPC-009_v08/modules/npc009_outfit/2/module.json",
+      "asset_records/models/3D-NPC-009_v08/modules/npc009_shoes/2/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-009_v08/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-009_v08/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "keeper、scout 现占位仍各自保留。两者的正式资产 ID、视觉绑定和触发需联合签。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": {
+      "owner": "柯",
+      "team_task_id": "TEAM-ASSET-001-A",
+      "runtime_registration": "current_yc012a_candidate",
+      "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+      "variants": [
+        "keeper",
+        "scout"
+      ],
+      "related_buildings": [],
+      "runtime_evidence_by_variant": {
+        "keeper": [
+          "story_approach_or_logic_route"
+        ],
+        "scout": [
+          "story_approach_or_logic_route"
+        ]
+      },
+      "previous_planning_values": null,
+      "previous_scope": "ASSET-BASE-001-R1 技术候选 / D041–D045",
+      "comparison": "keeper 和 scout 复用同一成人占位，分存两个锚、两种触发范围和各自条目。",
+      "pending_design_or_interface": "两个剧情角色的服饰及正式登记 ID 待核。母体可继续，冻结把母体当两位角色的成品直接绑定。",
+      "interface_freeze_keys": [
+        "NPC009_two_roles"
+      ]
+    },
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-009_v08",
+      "report": "asset_records/models/3D-NPC-009_v08/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-010",
+    "title": "成年女性基础",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-010_v01/3D-NPC-010_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-010_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-010_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-010_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-010_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-010_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-010_v01/assembly_qa.json",
+      "asset_records/models/3D-NPC-010_v01/evidence/BLOCKBENCH_QA.json",
+      "asset_records/models/3D-NPC-010_v01/evidence/GARMENT_QA.json",
+      "asset_records/models/3D-NPC-010_v01/evidence/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-010_v01/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-010_v01/3D-NPC-010_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-010_v01/modules/npc010_belt/1/module.json",
+      "asset_records/models/3D-NPC-010_v01/modules/npc010_body/1/module.json",
+      "asset_records/models/3D-NPC-010_v01/modules/npc010_hair/1/module.json",
+      "asset_records/models/3D-NPC-010_v01/modules/npc010_head/1/module.json",
+      "asset_records/models/3D-NPC-010_v01/modules/npc010_outfit/1/module.json",
+      "asset_records/models/3D-NPC-010_v01/modules/npc010_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-010_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-010_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "正式游戏绑定及尺寸由团队按接口确认。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-010_v01",
+      "report": "asset_records/models/3D-NPC-010_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-011",
+    "title": "老人基础",
+    "priority": "P1",
+    "versions": [
+      "v01 · PR #6"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-011_v01/variants/elder_man/3D-NPC-011M_v01.bbmodel",
+      "asset_records/models/3D-NPC-011_v01/variants/elder_woman/3D-NPC-011F_v01.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-011_v01/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-011_v01/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-011_v01/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-011_v01/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-011_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-NPC-011_v01/SHR004_MEASUREMENTS.json"
+    ],
+    "images": [
+      "asset_records/models/3D-NPC-011_v01/PREVIEW.png"
+    ],
+    "additional": [],
+    "glbs": [
+      "asset_records/models/3D-NPC-011_v01/variants/elder_man/3D-NPC-011M_v01.glb",
+      "asset_records/models/3D-NPC-011_v01/variants/elder_woman/3D-NPC-011F_v01.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-011_v01/modules/npc011f_belt/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011f_body/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011f_hair/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011f_head/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011f_outfit/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011f_shoes/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011m_belt/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011m_body/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011m_hair/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011m_head/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011m_outfit/1/module.json",
+      "asset_records/models/3D-NPC-011_v01/modules/npc011m_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-011_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-011_v01/PROVENANCE.md"
+    ],
+    "missing": [],
+    "requires": "现有交付为男女不持杖，老人慢走已经试景。持杖变体另待需求与审核。",
+    "approval_state": "有柯确认记录，待团队复核",
+    "status": "可复核，缺项已记录",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-011_v02",
+      "report": "asset_records/models/3D-NPC-011_v02/REPORT.md",
+      "dora_motion": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-012",
+    "title": "儿童基础",
+    "priority": "P3",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-012_v01/variants/bare/model.bbmodel",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-012_v01/reference/REFERENCE_DETAIL_ACCESSORIES.png",
+      "asset_records/models/3D-NPC-012_v01/reference/REFERENCE_DETAIL_CLOTH_CAPE.png",
+      "asset_records/models/3D-NPC-012_v01/reference/REFERENCE_DETAIL_HEAD_HAIR.png",
+      "asset_records/models/3D-NPC-012_v01/reference/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-012_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-NPC-012_v01/variants/bare/STAND.png",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-012/bag/右腰包侧后.png",
+        "intent": "屈膝时右腰包和右裤腿",
+        "views": [
+          "east",
+          "south",
+          "iso_nw"
+        ],
+        "focus": [
+          "Hips",
+          "ThighR"
+        ],
+        "animation": "BendKnee",
+        "time_s": 0.8470000000000001,
+        "variant": "bag"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-NPC-012_v01/variants/bare/character.glb",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/character.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-012_v01/variants/bare/modules/3dnpc012_bare_belt/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bare/modules/3dnpc012_bare_body/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bare/modules/3dnpc012_bare_hair/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bare/modules/3dnpc012_bare_head/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bare/modules/3dnpc012_bare_outfit/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bare/modules/3dnpc012_bare_shoes/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_belt/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_body/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_hair/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_head/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_outfit/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_prop/1/module.json",
+      "asset_records/models/3D-NPC-012_v01/variants/bag/modules/3dnpc012_bag_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-012_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-012_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "四张参考和无包骨点灰模已获确认，正式色、小包版和两版后续动作材料仍待新一轮审图。",
+    "approval_state": "参考与无包灰模已审，正式色和双版待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-012_v01",
+      "report": "asset_records/models/3D-NPC-012_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-013",
+    "title": "通用发型库",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/model.bbmodel",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/model.bbmodel",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/model.bbmodel",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/model.bbmodel",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/model.bbmodel",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-013_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-NPC-013_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-NPC-013_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-NPC-013_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-013_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/STAND.png",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/STAND.png",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/STAND.png",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/STAND.png",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/STAND.png",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_low_knot/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "adult_low_knot"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_low_knot/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.68,
+        "variant": "adult_low_knot"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_wrap/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "adult_wrap"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_wrap/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.8500000000000001,
+        "variant": "adult_wrap"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_short_gray/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "elder_short_gray"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_short_gray/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "variant": "elder_short_gray"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_kerchief/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "elder_kerchief"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_kerchief/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "variant": "elder_kerchief"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_twin_buns/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "child_twin_buns"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_twin_buns/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "variant": "child_twin_buns"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_single_tie/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "child_single_tie"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_single_tie/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "variant": "child_single_tie"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/modules/3dnpc013_adult_low_knot_belt/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/modules/3dnpc013_adult_low_knot_body/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/modules/3dnpc013_adult_low_knot_hair/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/modules/3dnpc013_adult_low_knot_head/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/modules/3dnpc013_adult_low_knot_outfit/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/modules/3dnpc013_adult_low_knot_shoes/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_belt/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_body/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_hair/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_hairband/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_head/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_outfit/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/modules/3dnpc013_adult_wrap_shoes/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_belt/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_body/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_hair/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_hairband/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_head/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_outfit/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/modules/3dnpc013_elder_short_gray_shoes/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_belt/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_body/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_hair/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_hairband/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_head/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_outfit/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/modules/3dnpc013_elder_kerchief_shoes/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_belt/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_body/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_hair/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_hairband/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_head/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_outfit/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/modules/3dnpc013_child_twin_buns_shoes/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_belt/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_body/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_hair/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_hairband/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_head/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_outfit/1/module.json",
+      "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/modules/3dnpc013_child_single_tie_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-013_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-013_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "交素材库及对应母体的装配证据，跨母体互换须先确认锚点和遮盖。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-013_v01",
+      "report": "asset_records/models/3D-NPC-013_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-014",
+    "title": "通用服装库",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-014_v01/variants/field/model.bbmodel",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/model.bbmodel",
+      "asset_records/models/3D-NPC-014_v01/variants/council/model.bbmodel",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-014_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-NPC-014_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-NPC-014_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-NPC-014_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-014_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-NPC-014_v01/variants/field/STAND.png",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/STAND.png",
+      "asset_records/models/3D-NPC-014_v01/variants/council/STAND.png",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/field/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "field"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/field/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.7548,
+        "variant": "field"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/merchant/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "merchant"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/merchant/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.7548,
+        "variant": "merchant"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/council/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "council"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/council/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.51,
+        "variant": "council"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/smith/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "smith"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/smith/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.7548,
+        "variant": "smith"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-NPC-014_v01/variants/field/character.glb",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/character.glb",
+      "asset_records/models/3D-NPC-014_v01/variants/council/character.glb",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/character.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-014_v01/variants/field/modules/3dnpc014_field_belt/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/field/modules/3dnpc014_field_body/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/field/modules/3dnpc014_field_hair/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/field/modules/3dnpc014_field_head/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/field/modules/3dnpc014_field_outfit/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/field/modules/3dnpc014_field_shoes/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_belt/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_body/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_hair/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_head/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_outfit/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_prop/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/merchant/modules/3dnpc014_merchant_shoes/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_belt/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_body/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_hair/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_hairband/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_head/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_outfit/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_prop/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/council/modules/3dnpc014_council_shoes/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/modules/3dnpc014_smith_belt/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/modules/3dnpc014_smith_body/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/modules/3dnpc014_smith_hair/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/modules/3dnpc014_smith_head/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/modules/3dnpc014_smith_outfit/1/module.json",
+      "asset_records/models/3D-NPC-014_v01/variants/smith/modules/3dnpc014_smith_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-014_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-014_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "议事长衣已有动作脚底校正，三套继承动作的最小支撑脚底偏差 0.045 BB，正式路径需复验。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-014_v01",
+      "report": "asset_records/models/3D-NPC-014_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-NPC-015",
+    "title": "宁村来客",
+    "priority": "P2",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-NPC-015_v01/variants/main/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-NPC-015_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-NPC-015_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-NPC-015_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-NPC-015_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-NPC-015_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-NPC-015_v01/variants/main/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-015/main/挎带侧背.png",
+        "intent": "回头时右肩挎带及左腰包路线",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Chest",
+          "Hips",
+          "Spine"
+        ],
+        "animation": "LookBack",
+        "time_s": 0.7130000000000001,
+        "variant": "main"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-NPC-015_v01/variants/main/character.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_belt/1/module.json",
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_body/1/module.json",
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_hair/1/module.json",
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_head/1/module.json",
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_outfit/1/module.json",
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_prop/1/module.json",
+      "asset_records/models/3D-NPC-015_v01/variants/main/modules/3dnpc015_main_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-NPC-015_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-NPC-015_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "已单列创作审图，章节首次出场、对话和挎包实机挂点待游戏线确认。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-NPC-015_v01",
+      "report": "asset_records/models/3D-NPC-015_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-001",
+    "title": "独立头型库",
+    "priority": "P0",
+    "versions": [
+      "v01 · PR #6",
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-001_v01/evidence/motion/SHR001_Dynamic_Full.bbmodel",
+      "asset_records/models/3D-SHR-001_v01/evidence/motion/SHR001_Dynamic_Neck.bbmodel",
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "111eb9dab2cf72bccc5521647d0107795e51bed202e2a848074c78d05d08de1f"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bb0cf6062e6e39888cfff55ab5dd9d2df782741877f31c89e3f78112fe5e86f9"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ca432caac5ee96a98a14d055e4ec8f03873c5ee68cf6dc69973e05a1e82f9e25"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9c7e5e061c711130e8f99808fcb44a1d8c391e3670f3b5ad1b4e5666809d1f91"
+      }
+    ],
+    "references": [
+      {
+        "local_source": "r01/3D-SHR-001/reference/REFERENCE_01.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "6d731134aca836069850d9d2ee7b1a3abb29bdf616e273ae440a334f351e0660"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/reference/REFERENCE_02.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "68a2a83127d8a92d2e830212269e3e519424bb3da8edb9a55b987d6fe720c292"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/reference/REFERENCE_03.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4b17f73b6e9758d46d835a05e7bb8c1eb7b537256cb0504206134ab23ecdaab4"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/reference/REFERENCE_04.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "03b3bb79ce83ca23d9f4c63fbcdbd6763f2b7f4dc19afe45bae31da655802dfa"
+      }
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-001_v01/REPORT.md",
+      {
+        "local_source": "r01/3D-SHR-001/REPORT.md",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f4d941d44df8b3c4bed75533032dbc47cdcd0a4fffa03bcf66d66021116a9045"
+      }
+    ],
+    "old_checks": [
+      "asset_records/models/3D-SHR-001_v01/evidence/adult-variants/BLOCKBENCH_CHECKS.json",
+      "asset_records/models/3D-SHR-001_v01/evidence/motion/VIDEO_CHECKS.json",
+      "asset_records/models/3D-SHR-001_v01/evidence/original-fit/BLOCKBENCH_CHECKS.json"
+    ],
+    "images": [
+      "asset_records/models/3D-SHR-001_v01/evidence/motion/PREVIEW_FRONT.png",
+      "asset_records/models/3D-SHR-001_v01/evidence/motion/PREVIEW_REAR.png",
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3fa4736e9ada2ec6dd2f751e2b94c76b6788218e497e50516cbf4524b26feeb7"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "243cc6847dcdc377e8adda40a1e78a5406082c2c21cf09675a5822761b17eacd"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3373d160e4fb8dc4dce8ce824701cbec936095b6bad0f31752f021c5bf591d96"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "84be35e794a9dd8ecacc36e3e0a79a5b1855444d5102f01b01181dfe7857346c"
+      }
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/elder_man_oval/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "elder_man_oval"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/elder_woman_oval/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "elder_woman_oval"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/child_oval/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "child_oval"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/child_round/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "child_round"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      "asset_records/models/3D-SHR-001_v01/modules/npc009_head/4/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc009_head_oval/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc009_head_round/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc009_head_square/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc010_head/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc010_head_oval/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc010_head_round/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc010_head_square/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc011f_head/1/module.json",
+      "asset_records/models/3D-SHR-001_v01/modules/npc011m_head/1/module.json",
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/modules/3dshr001_elder_man_oval_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "715f7c44ae075f8699dffd34c7c7a929c3242ebb39bb53f07d517f912156c825"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/modules/3dshr001_elder_man_oval_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a0e1375fab2db3275bf1aa9e1b674dbcadbc4abeb4209e0d9ab27308c7a271e0"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/modules/3dshr001_elder_man_oval_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "6eb8058e5aa8380cc492af45713ec9a1e34585a3d74c5a1e4d04f53e6d489fe5"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/modules/3dshr001_elder_man_oval_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9c55bfb5cb3a594baffcb45345663cbdddec07df6c53c4a9096c9c1526ec8125"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/modules/3dshr001_elder_man_oval_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d2e4126f376af687aeb9a9d7c98dc458eaf7c967223db2ff86360f4c1cc7d749"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_man_oval/modules/3dshr001_elder_man_oval_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "43fe3fdf756e974119a0107fade4ff0513e10c8639a6d303608f8f2902bcb7b7"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/modules/3dshr001_elder_woman_oval_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5f8412139424276e7693c3985cb4d72536ad04696618ed979cc283f4a4468030"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/modules/3dshr001_elder_woman_oval_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "71af825202beebdb16e5f9d67cc676e8edc73c58f2f043114127962b5d3ae24e"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/modules/3dshr001_elder_woman_oval_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f80415c2a3cf6cbbaa37557c3ca51c755a701c4140dceb03c263cf234e70b001"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/modules/3dshr001_elder_woman_oval_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b345747dd2fe2d56ee9a13118edfa2412220b29604f24ef7ae9f410716dbc80e"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/modules/3dshr001_elder_woman_oval_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "19fde6afa65ff416e67de142c1768bfd5a3f8245d1650661281539a947078d41"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/modules/3dshr001_elder_woman_oval_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "e98a2d07b10688c2d688ce9ce33c3b19a33cd588ee7d75960ed4b0b863ce8a8b"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/modules/3dshr001_child_oval_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "60977b39269d89f49a650ff5f6819d80dee61a293f32463441fb0ae419c61f74"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/modules/3dshr001_child_oval_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ef1a041f48ef6a4927dfe9a76d047e7d0d37c5a5a840e4fc43f28127eecce182"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/modules/3dshr001_child_oval_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "2d8a796265c904a4c08367a06c6a70c907f20704a18e5b3ad80c8470b35e6427"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/modules/3dshr001_child_oval_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a9b2e2766f1b8d4871cb685a5c1c1aabcec8ada15e9da0e78536e9a6848f309f"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/modules/3dshr001_child_oval_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4a7b92a716e7c71d2c2c2014dcf32c98c1056ca948455ee834331c60e2e387b1"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_oval/modules/3dshr001_child_oval_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "85e77a377b7396a4d99fac71fb7b762c0f2fc2c6ab8efa2ed8cea389d74dde3d"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/modules/3dshr001_child_round_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5e1102d52437afe62bbb584f68f3e5e148eff7538add512724b0ad51fb5e0fc0"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/modules/3dshr001_child_round_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ab8923970dc87f74b096daa76c3f396ca9fc752c9e91e26aec030afd30d7bcdc"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/modules/3dshr001_child_round_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "2b8bd39a3cd38c1a9b08d2513d68c18859a97977e5d3539d4ca3188cc6d62f25"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/modules/3dshr001_child_round_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f649e6562012b36c19f9ef8e287c763dd9f466f40c2fd43a97c3aa303dd432cd"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/modules/3dshr001_child_round_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d2176c336347eacb32ef386eb3ed4186551f35a50d2e750275911403afb4e143"
+      },
+      {
+        "local_source": "r01/3D-SHR-001/variants/child_round/modules/3dshr001_child_round_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "454bce5d4345addb29e92eeb5dfdc38afe54efb2403a5bac7aeb8e4d1adb1296"
+      }
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-001_v01/SHA256SUMS.txt",
+      {
+        "local_source": "r01/3D-SHR-001/SHA256SUMS.txt",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "077f72796ebf1a884b08699e832214427b24ed27c5dbf6f479eaf68048ffe98a"
+      }
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-001_v01/PROVENANCE.md",
+      {
+        "local_source": "r01/3D-SHR-001/reference/ROLE_DESIGN_CARD.md",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "0b9f7ad76d586ab4b97e27c0a1b6459e839f2e78851c5f3096a149caf7c3d7cf"
+      }
+    ],
+    "missing": [],
+    "requires": "保留原配、成人六款及新加老人和儿童头型的来源和各自母体，正式头部接口待签。",
+    "approval_state": "原范围已审，新增规格待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-001_v01",
+      "report": "asset_records/models/3D-SHR-001_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-002",
+    "title": "眉眼与表情贴图",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选",
+      "r02 · 农户微笑修订"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/NPC-006/alert/SHR002_NPC006_alert.bbmodel",
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/NPC-006/calm/SHR002_NPC006_calm.bbmodel",
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/NPC-006/smile/SHR002_NPC006_smile.bbmodel",
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/NPC-007/alert/SHR002_NPC007_alert.bbmodel",
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/NPC-007/calm/SHR002_NPC007_calm.bbmodel",
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/NPC-007/smile/SHR002_NPC007_smile.bbmodel",
+      "asset_records/models/3D-SHR-002_v02/NPC-006_smile_r02/SHR002_NPC006_smile_r02_corners.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-SHR-002_v02/参考复用/REFERENCE_DETAIL_FEATURES.png",
+      "asset_records/models/3D-SHR-002_v02/参考复用/REFERENCE_DETAIL_SKIN.png",
+      "asset_records/models/3D-SHR-002_v02/参考复用/REFERENCE_DETAIL_UV.png",
+      "asset_records/models/3D-SHR-002_v02/参考复用/REFERENCE_MAIN.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/REPORT.md",
+      "asset_records/models/3D-SHR-002_v02/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/TEXTURE_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-SHR-002_v02/预览/FARMER_128.png"
+    ],
+    "additional": [
+      {
+        "path": "asset_records/models/3D-SHR-002_v02/预览/FARMER_128_AND_FACE.png",
+        "intent": "128 像素与脸部",
+        "variant": "r02"
+      },
+      {
+        "path": "asset_records/models/3D-SHR-002_v02/预览/FARMER_CLOSEUPS.png",
+        "intent": "近景",
+        "variant": "r02"
+      },
+      {
+        "path": "asset_records/models/3D-SHR-002_v02/预览/FACE_NECK_MOTION.png",
+        "intent": "走步与屈膝",
+        "variant": "r02"
+      },
+      {
+        "path": "asset_records/models/3D-SHR-002_v02/预览/UV_SAMPLES.png",
+        "intent": "眉眼口 UV",
+        "variant": "r02"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-002_v02/r01-baseline/SHA256SUMS.txt",
+      "asset_records/models/3D-SHR-002_v02/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-002_v02/参考复用/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [
+      "128 像素原图的独立辨识仍待用户复核。"
+    ],
+    "requires": "现有头部 UV 承载分离的眉眼口。右斜俯的 128 像素单张仍偏含蓄，和左侧一并列为视觉待审。游戏脸槽待定。",
+    "approval_state": "r01 参考已审，r02 表情待审",
+    "status": "可复核，缺项已记录",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-002_v02",
+      "report": "asset_records/models/3D-SHR-002_v02/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-003",
+    "title": "基础手型库",
+    "priority": "P0",
+    "versions": [
+      "v01 · PR #6",
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003Relaxed/model.bbmodel",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003Rod/model.bbmodel",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003RodBare/model.bbmodel",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003Tray/model.bbmodel",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003TrayBare/model.bbmodel",
+      "asset_records/models/3D-SHR-003_v01/source/HandLibrary.bbmodel",
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "402e1223fa396459843738467f98e35da166f625395794c684226814a779765c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f0187086c7cff6adb02604e79e8e134795728e3a7eb423078e0e7dff23b9000e"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "0db313547df632ec89c46ff6ff8a38a163566c0dfcb5fe8cf822968da6533732"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4eecfe4dc1fc440eaa04e61026ce589cd7f5484d7e1627c932363c62ffe6ba2b"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "16c7d7fb726c1ca848e0bcb5c5b2f6b64ba4f59244e5c9fec59fa4a8f956d34d"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f9c60dfdbac289c0931560faabf95a0b763a206dafa47b0d7b41d1ac43c8a6b5"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "0f3ba1904a9cbe72d554e0f8005a89bc4b128770c4d2e0d6d3df70d555587864"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bf5a58c6f501437b9eb6866df0fe919592d608c320605983ea9a60b369bacd5f"
+      }
+    ],
+    "references": [
+      "asset_records/models/3D-SHR-003_v01/reference/REFERENCE_DETAIL_RELAXED.png",
+      "asset_records/models/3D-SHR-003_v01/reference/REFERENCE_DETAIL_ROD.png",
+      "asset_records/models/3D-SHR-003_v01/reference/REFERENCE_DETAIL_TRAY.png",
+      "asset_records/models/3D-SHR-003_v01/reference/REFERENCE_MAIN.png",
+      {
+        "local_source": "r01/3D-SHR-003/reference/REFERENCE_01.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "818cffa00e04dbc923289cb622cdac04c256cb80e8f3d01b445a6bb84b55f980"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/reference/REFERENCE_02.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bd25ef98dd06a32ff2f12c97b2a0d8b33cbbe78ce80fce7dd2fd97c9a0ee11ad"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/reference/REFERENCE_03.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a17dcff2500069a164d464de63740c419498aa93f02dac998da1a3298f9f35b4"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/reference/REFERENCE_04.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "06547b3abfe3294f4ba92cb0281e322ca937b87fa2f551e8d3723680aee09460"
+      }
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-003_v01/REPORT.md",
+      {
+        "local_source": "r01/3D-SHR-003/REPORT.md",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bc309e60cf3cc52bbe389f46059988bd73e5254ecbe92bf23a139bf5eb26a0e4"
+      }
+    ],
+    "old_checks": [
+      "asset_records/models/3D-SHR-003_v01/ASSEMBLY_QA.json",
+      "asset_records/models/3D-SHR-003_v01/GLB_QA.json"
+    ],
+    "images": [
+      "asset_records/models/3D-SHR-003_v01/PREVIEW.png",
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "29c3b5ee82204054b2282966f50f70cb0e56fd988773492dfb480d3e32467bb8"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ca174c5ed97fbef230cc863018add53b4d83f001aaf256ee7c425d5f0f4986a8"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "09eb64e30a13b0d55fc9efe313ac16bd337c19f343573d953a5a2946314e1403"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "86eb4bbfa2ef467ae2574be0e7ea56bd9c0d1590025d0d482f958627fc69a87d"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "85ee488ba165a22fa857b953a79a042207caf105cadbf633dcc13d51a7d0aad9"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "642eaa5f0629a133546a9e814fd5fd7ab0d27588e0d4f42be54c42520d286a85"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "746b008d44f4f55d35843c069b4a5ec9c31c269144d6a6c603dc7d2f592f95eb"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "976c18369685fc7c099ae677f3838bdb59aace8ed3d1134d99005a0ffa4ed562"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "42324c2d45deff2e9be26905e7abdede41c418851a872680f47e7c66b309d7d5"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "66594dbc534677c5901605f1ffd7d6b61d9aaec924ecd582695345b4adfd1591"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ed10e7a25df7ab740cabd2df5a160eae8b05698a17180c5c8969d4b62cc0f2d4"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "0ed98904a9712b5d7afa5569fff08d6d0b770663b99ed3a9909658fc5d9a9e0b"
+      }
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "adult_woman_relaxed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "adult_woman_rod"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_rod/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107"
+        },
+        "capture_source_sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "adult_woman_rod"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "adult_woman_tray"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_man_relaxed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_man_rod"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_man_tray"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_tray/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/elder_man_tray/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40"
+        },
+        "capture_source_sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_man_tray"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_woman_relaxed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_relaxed/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a"
+        },
+        "capture_source_sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_woman_relaxed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_woman_rod"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "elder_woman_tray"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "child_relaxed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_relaxed/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/child_relaxed/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24"
+        },
+        "capture_source_sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "child_relaxed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "child_rod"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "variant": "child_tray"
+      }
+    ],
+    "glbs": [
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003Relaxed/character.glb",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003Rod/character.glb",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003RodBare/character.glb",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003Tray/character.glb",
+      "asset_records/models/3D-SHR-003_v01/assembled/SHR003TrayBare/character.glb"
+    ],
+    "module_triplets": [
+      "asset_records/models/3D-SHR-003_v01/modules/npc009_body_shr003_socket/1/module.json",
+      "asset_records/models/3D-SHR-003_v01/modules/shr003_relaxed_hand/1/module.json",
+      "asset_records/models/3D-SHR-003_v01/modules/shr003_rod_hand/1/module.json",
+      "asset_records/models/3D-SHR-003_v01/modules/shr003_rod_prop/1/module.json",
+      "asset_records/models/3D-SHR-003_v01/modules/shr003_tray_hand/1/module.json",
+      "asset_records/models/3D-SHR-003_v01/modules/shr003_tray_prop/1/module.json",
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bb198058ae5eb45a64d00822fd7eac5180ceb8c01022a061f953fc01d3bd451a"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f14199d81d36b18c3d4b972887c8944a9c03c842c13949b28c1e9ceeb57acb96"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a49da94c9d5e9b9776424d11d71b54b7a3daa7cf190dda2015426e9f51a06640"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3d3f6a827250c539432debe6ef1655613d22767a33ed0457a87e81887bc487db"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "05cc8e7d0dd0c38c103634fe0c0603afaec1f8bf148566fc5b9f162bbba51576"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "8d50dfedf18c9607deded796237434204bb43ed2e691032c4f8aa8f0e5363d25"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/modules/3dshr003_adult_woman_relaxed_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "8d38f42a9fa4889f0234344613c6cf09624a331ea9235311c73291d7b105dd87"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ac8d8e782a5df285f1590343b42d8d91c978ba0c89735112747a5a36273107fd"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ee01684b1506a1874524533d598368f344ec5b92185ea0fc18c30f1e2ee7b42b"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b0e5ad5e474a017997519017fc3e1ee4a2f29b761cf7c96ae2f1ad50403d2923"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "08a90ea026ff6eeabcba34a055d51f843b1725444d6cea24e10b5c8e913e8bc3"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5b7870d1f7e1ecca3bcd6a7027390264c420dea1ed82f662d041152bfd66320c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f30ed1fe2c59800960cb99e672316db0a6a613945076cab185d199417b4db503"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5414aa96fca6cbba57a29bf05c5389f5d92230da39b19c330063d73efee9df35"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/modules/3dshr003_adult_woman_rod_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "28d0fe2dfc044c45c0530c6938b16b3c44f65f269f0dbb54026c068f4c2dc798"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "cb6173830a69dfc7b429bf7b544b0a6774a5e893881ac075f5105c86b8751603"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d0dbadb1e261e7f66a2a0b59fdaf983c6316853d22d0cc2b79de98acd5a6815a"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "25ba401cc6ea856ad6eb31258dcc877c148a4dd273906a8bab05ce5a43e524ab"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1569c1cb99d9206600c40b4f850ddc5f65e50b07532bce206de3401ec1c77db2"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "76fa670644b7f066e99ae5e682531e4e233137b0b8f8407bfe5cccbbdd352806"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9a1321cf5afe6b3d578013e7353e05c2660a197a0d7d14fa1e8809c8008de385"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ed34f02513ec6a50c346fe41e73a98608c3c41363703acd78a0e3a69b50a2a47"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/modules/3dshr003_adult_woman_tray_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "c3f10b0af056351b5d0722eab623b615d52900e6e2567994cff31553b05bffa2"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "51b4a4684641018fb19c574028e780f1a62abf237a251d99d81101757fcfcd82"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "e158ff58e1529cb7e3cd900f1718c2733c437c45a2a62719d454c93343c1bea0"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "6c7bdf0e264b588e97fe60194128281b7c22d92c974aa8c2bf403790bab02bb9"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "791e3d606473906cd4f2e3d9dfaebc2ee998a0849e4227eb7946deaf6d084226"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d870642036e5d9a9909800741696fb8f54eab6b7a6b70979395c50231375c99c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3e8540655e7446743118b0a6d2b2a1e431f58f45fc3c28442408577eaa6fd119"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/modules/3dshr003_elder_man_relaxed_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f3f152a2164a6c7b6c2289c5e74c0b2d88bdcf611a515361b0ef67b22a244c0e"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b0cf93e91e5c5637842aafc630ba8d9846a886c622dba240b1f1021270d566b1"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b8e2d112bf1bf160c1ae43d51ad301dacf631048cf83101717505bac5a82ec84"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bae877055cf798ab44b908644c8a216bbe2f31ab211b3159ee79e4836bef5f62"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "341f57daac8bd878787c635bb8f245262d34ca35222284a44b5b414560605660"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "c3d99597e98e3c81fa8e8510b624e30843de6c40d1ad4adabd15ab272960e65d"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f9d1c250a13d554cd6c03a8a45f6cdb0e2ff8cce844e69b8c11ce806d740a0a5"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d88a054a704c6009eefbb43b998420427ca085638f973171c540985fa59f9793"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_rod/modules/3dshr003_elder_man_rod_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "83d409ce35bf779b1e6e31b963c307aac5c50bdf7be2cec8e3eafc12a7c778fb"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bae1b6710dee98d3eae3439d81f829cf7afe6c4e38e5997ed240610b3b275b15"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "dfb1afec22dc971a90665ccc8f2017817122e61fb40aaf168d9a982c3087276c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3cee9a7d644be111d7aaa7d8d2ceda4aeb9e9776798cd5be39c8e88f4d6834b0"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ece5b5ee99bc3517c987e258da94212c5b4cd7ea8c1bfdd56af0517c1c88a0a7"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4019fd9c8ee7ac1b471d3974b0557716ee32982b5eb9ac58f65d892fd496b2c1"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "7bedade97236cb268727cb6a76b2fa7580f15ba616720e47fdaf8765d299404c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "e5e82d6ddb406e59a131bf78614eeaa49d8a541e0e4f39c29aee3f4119843689"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_man_tray/modules/3dshr003_elder_man_tray_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "02bb199c8b6d45c1f643e4ec09dc276ad69271ca96b7b435e3f532b39df4da4e"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d73c26b054a6c27cd975161905d6d417004d944857ee876ca2051bf7d4216448"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5fdf06d54b72f9407d3f9e46163dcb1514b060cbad1691c70d589ea7183dfed7"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b33df6165a508e180f7315f5bc957104377edd49767be42f1c73c28267187f2d"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "6c4cb5c38dc63255811d2005feef0b7828fbde3d31af612bbb17326970829927"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "915d051164cac64fc0afe9df05a16d242217d46d0f60bb124fc42f02ea9273e8"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "26bfe1123e0ad4b84b8447d4ba135eb05c643f0867edf6a8ab011cc84f09e35c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/modules/3dshr003_elder_woman_relaxed_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "81e1c9c45cd640d164abe6f6894a5356c5a4fe4d197939f1c51999613840d4a3"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1a9905b632929e8f08e3a4233d49b9d2dc092356752fe74399f30c1cb78ecb39"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "fae63d1fe402636d6c81038b58b390e8a5e64fe9b2ff01afd71f80f07b3964cb"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "8198c2bb1af4478a28866d7c9fae55b30d07f738778ceb7640d7f041505d7f12"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f85111ea3943e36bc4300a7c3ec61c2aa480fea776d625dbdb8f6b1815da71c0"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "59f1cadaf3c8aa0e20526af07dd90d637a4298ca67832be961041c1f2c305384"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "8c74481aa4d9db9fb98748e3827453012d716b9f3e88fb57eb530a4e5a1f514e"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b14122b770986c67377cdaadf001ab9b95a7adee825fbb3a024324803aab7242"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/modules/3dshr003_elder_woman_rod_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "539cb98c89032c545af4a07571802d5354bc25f90fcf7b3d0493cb080fc10ec1"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d65943bd3eec0f21ef7e4f80ab49a41cadc269baef4ca85102b268854490093f"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "7b9682a025983c3f674cedd3079eb79d9d10730ecaba19eec613b2ce181c0b57"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9fab53697646f53bf616a68af57d552ba99fd77dfe79d32c96efac62377d5485"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a93f50b8932288a5b82c6b913da9899322f0e50349bf270808667c0f70f2b1cf"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "972d4caa42ab5efb989a43bf93705985322ee0080172df4f62083b484f7cd376"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9442ab998a268294b9de31fd589f19939046285d65ce158c166b2a7570cbbeb9"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "98404e53cac231060623056a778afea501c0881a238034621c26e290e0d0fa02"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/modules/3dshr003_elder_woman_tray_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4d2c5ffadda709b2e08bf8bcd4bc58ec563e543272ff04b815c42019bcde364a"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f765aa3296b5312d5b27199df501fe302d0693d163fd58bd11f19cb41ab11fec"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d3f14b3df5d771e487063d12f7bf98dbc4bc6ad7db7c513e7ca4be11d8f6ff34"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "031af6ccab7dd4a7f404828dcae50cc874ed9a4e8e0f130ef023c09cf8452587"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "100b23fa9d9c5bf76e0d3107ab74a4020cc560b45ebd6c2e01f142fd430fde68"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3f09be7bd5afa29fce2fdc60597ef85ccb7b06a0204a860d051e5d62ee16fb6e"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "079ff8f9f9a807dd6df9adac245576d94223eda09f0ba4879c8ab7fd93527020"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_relaxed/modules/3dshr003_child_relaxed_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4fc5abcfa2ab1790747ffb01cb285330397be507aed55a2af631f8210ae0d3b6"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d0356edbe9bf4086b7f1c6128bb576e52bb973d0ef32053c2614a104a1cf026c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "b110ebfba3a4bea6f21a8d187b4ac742b2b07c7ffb176ce2a50600b3626b6231"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "0da275fff49c66c11db8747e1f3daf77353fa4f05ad54c887f6c6f4292137a4c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d85df97e5a478fabd1dcadac74df80059c5a88532754164db1fbde74b3cb2d8b"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "7e657ceb3be72b918191580f5465585ecccdb1bcfcc20b8b83049047e568307c"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1b0a8eff67eaaad75746f5d329fdfd4988d40e2e1b85f31c500290898ac67f86"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d1f7e782cd86f6f8a0aa8c233e08907ab1eeea2f2dc5a21bb5f63fbdc7cdc6ac"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_rod/modules/3dshr003_child_rod_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1e9d63215f7358a9109f28959abaed99cf5f6a16ccc58338453ccae5faa4c8ee"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "eda0813b6e7e2749ce2f0eef2a9b4d7e463b918b96b770c06ade7d49bd5490bf"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "dde6f55375fef5c79baf1b4a05608ed46f2ef9669778399bdf99a0d652ad4626"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "906b708ec9762d3512478252518fea1b3d0cc2d48bc26fa89b33f0168a288390"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_hand/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a5bc02370c0e0cb331749f647f37ae0c6923274227b10de563890a1565c4ab99"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bae439c51e5f727f36b11a386730efc0c56a63b1fbad270376dc3bcf10875546"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "49a962764dfd88fbca3ddddf753e3edd1f0b429710226a141245b4b19f58dfc1"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_prop/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "859a68ebf5094dd1536647f2a8d5339ad1738839cf2d26eaae80b761bc5a4856"
+      },
+      {
+        "local_source": "r01/3D-SHR-003/variants/child_tray/modules/3dshr003_child_tray_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "617867dcea1bddb21ef15e27698769ec70ebdbb9fdac98b656bf44751c411147"
+      }
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-003_v01/SHA256SUMS.txt",
+      {
+        "local_source": "r01/3D-SHR-003/SHA256SUMS.txt",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "362fd490f977962d67acf14fca065c96b4d1edaf4a761be9cb4b57e96fd47aed"
+      }
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-003_v01/PROVENANCE.md",
+      {
+        "local_source": "r01/3D-SHR-003/reference/ROLE_DESIGN_CARD.md",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1741a5fafab8a51add79a8441b38cf26a33ec9ea1cb9455b30d98681ce04fa34"
+      }
+    ],
+    "missing": [],
+    "requires": "制作卡按松手、握杆、单手端物三类。新样的手、道具分槽，按四种母体分别验证。正式握点待签。",
+    "approval_state": "原范围已审，新增规格待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-003_v01",
+      "report": "asset_records/models/3D-SHR-003_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-004",
+    "title": "人体比例与标准姿态",
+    "priority": "P0",
+    "versions": [
+      "v01 · PR #6",
+      "v02 · PR #6",
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-004_v01/3D-SHR-004_三体型站姿对照_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v01/3D-SHR-004_成人男_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v01/3D-SHR-004_老人女_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v01/3D-SHR-004_老人男_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v02/models/3D-NPC-012_儿童骨点灰模_无包_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v02/models/3D-SHR-004_成人男_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v02/models/3D-SHR-004_老人女_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v02/models/3D-SHR-004_老人男_r01.bbmodel",
+      "asset_records/models/3D-SHR-004_v02/models/SHR004_成人老人儿童_站姿对照_r01.bbmodel",
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d15c0963d5f20f5b64c09104eb77507bc1f78d9810def97ca31d0aa9fe7b2a3d"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5d1e7a8e3f36b1e5150f62563477aa329aa315aae1b05f31c9857fa5ab8472fd"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "240b1d936bd87bf88d225f88fc104d5613ed539a67ab55933a266774d97f87cd"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "2308ced6c9291ebdeeefe9f0dee41c25636ca24d5c2b9b3e6872eabd3a3e18d5"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/model.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "4c34bf4637ae2eb58357e637458c8f3407c549ae25f8790b4cd753f40576442f"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/姿态对照/SHR004_Neutral.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3d2693d76e148dbc235aca06a1a8bd98aa57432794b2d0aec4925b02b6dfbc09"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/姿态对照/SHR004_PoseA.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5e13def339e5c6223b7829b0aa152427b51e365c3bd6a12ac39d53bae57e9afb"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/姿态对照/SHR004_PoseT.bbmodel",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3014582ab2652c482050f8fbbbf15f5c8e803581ae4324df25b57acc87cc27ae"
+      }
+    ],
+    "references": [
+      {
+        "local_source": "r01/3D-SHR-004/reference/REFERENCE_01.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a08c47b52f9cf652b6d7a8a82d6be5f3a63e9e3ceb3f8f9a6df8d15463cfc56e"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/reference/REFERENCE_02.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "473972a9589de77606df4d3f339073a52ba579af5fa66611df49e02a2f4d43c8"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/reference/REFERENCE_03.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bc6f1c80b5124b401f222ac1197810a2f7c2f471d926c9720f209a0b4c3fdb67"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/reference/REFERENCE_04.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "22515be37b10809038bc234a48748427d4d03fc95bc15485b019a730c98b06f2"
+      }
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-004_v01/REPORT.md",
+      "asset_records/models/3D-SHR-004_v02/REPORT.md",
+      {
+        "local_source": "r01/3D-SHR-004/REPORT.md",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "fce555521ad4cb073db4a25d36e3ba52d42696ee6320b702dbcbd0ed81e12ee2"
+      }
+    ],
+    "old_checks": [
+      "asset_records/models/3D-SHR-004_v01/MEASUREMENTS.json",
+      "asset_records/models/3D-SHR-004_v02/MEASUREMENTS.json"
+    ],
+    "images": [
+      "asset_records/models/3D-SHR-004_v01/STAND_COMPARISON.png",
+      "asset_records/models/3D-SHR-004_v02/STAND_COMPARISON.png",
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f255620d338f24a2643ef8a6866576047b5c2fd8b72ae0b8074ace30ef24036b"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "595a050ac88241969d81b8c7372617a956c8e4c2601d617717b6be24a2aedf05"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "53e7ee55d3a7586bd936cb096ca2febf9d53abdd97b7cd6fa8f2fcb91d8241be"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a15831993c7095944391245274573372f1f1abc2b500c77afc0e1f460c0488d4"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/STAND.png",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5c2acf11166ae35941623951fe28b55626242b04c9cbfbec0aee92b7515020e5"
+      }
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/adult_man/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "variant": "adult_man"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/adult_woman/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "variant": "adult_woman"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/elder_man/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "variant": "elder_man"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/elder_woman/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "variant": "elder_woman"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/child/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "variant": "child"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/modules/3dshr004_adult_man_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bb531a29c25697604e32baa13772153f75c53bc74daca2038189c94d82e6c06b"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/modules/3dshr004_adult_man_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "bee800efd02892fc4a4b76072fbf2615539a58f982e77a7cb2bcb3aa9130857c"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/modules/3dshr004_adult_man_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "560cb664445ed55f7b3313c1deba124f7301c13c8b7c8e7f3ff8eb97cb6c7e35"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/modules/3dshr004_adult_man_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9b922346447aeddcbf80176174ecfcf1cf8ef764d834d3730d4098ec5ff9db00"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/modules/3dshr004_adult_man_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "3ed911be0963ff46741d55861f078f95cc3f024c192274e4189106dea44efaf6"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_man/modules/3dshr004_adult_man_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "d40992157d2809375ab722e6a50443937bc3f889cb8e12879b18dccb8a09e736"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/modules/3dshr004_adult_woman_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "91da841aa31211d7e8e7adabbcb02a552124330989585a32521e9af9c390625e"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/modules/3dshr004_adult_woman_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ae04f2d6f60d1fde156309a61ffcc9887187cd1609bab9add1225e91bb162538"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/modules/3dshr004_adult_woman_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "cb7d7912969dab701e93e92345fcd5348f5eb3dc528163f5d58a1461b8cca2ae"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/modules/3dshr004_adult_woman_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1d398c4e5a735325f1779ff0f8bd2077833c44232e3c8bbb87118fda81c2dabd"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/modules/3dshr004_adult_woman_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5be50a0e9e74bd4ac4b72eb65b1ecd17046bf6a47e8906b6bd3914ebe3eb62cf"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/adult_woman/modules/3dshr004_adult_woman_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "1af9bc380385482bbb06ef27fb90d158d62b75ccae3c34a261135242f5ba28f9"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/modules/3dshr004_elder_man_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "daf574cf413bef84aa7c8ae081350055480fc477f5057cd9a1ee724149ee6ac1"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/modules/3dshr004_elder_man_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "581fd80af60f87bc4fad95f1b262cf5935523f7093fccdd1df1bf4f7dce4902d"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/modules/3dshr004_elder_man_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "458cac3a81138ebd10a6c9b92b7a021704b95fb4781cff5c2e31f28dd8b82899"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/modules/3dshr004_elder_man_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "61a429327eceeda9dea67b7467405e446388f3c9affb9948c245ed7c123c819f"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/modules/3dshr004_elder_man_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "33c80e6fef04522b9d9674c802153de58c1ffcf0f3ea4be3b4efbfaf335c28ad"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_man/modules/3dshr004_elder_man_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "ad781d7be23502e40a322750e4996fbf2ff7e8ab5dae812b5475d4c8ebe5751a"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/modules/3dshr004_elder_woman_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "25a8df3cbe0a42ecf0383db403140b75a52261cc3c08bd6fdc1d3a1aed423e7b"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/modules/3dshr004_elder_woman_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "161088a2e3dc5ba82be320b1556b3db83ae7e834fdb5b612bdd9f72f65129c2f"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/modules/3dshr004_elder_woman_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "e3010ec8e0408de93154e1b91ed91e7e4da16635f7265ccd1441cac239d5e3f8"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/modules/3dshr004_elder_woman_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "2a0f58f8b5b46816fe6f674e8742b68a4fc15f30cf858d6cf5a0e5cadcd6701d"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/modules/3dshr004_elder_woman_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "f95abe049f198b3b11383815dd925743277f48b584915265bb9eae2fa7a60c0c"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/elder_woman/modules/3dshr004_elder_woman_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "599ab9c73a6dea072aefbc5fcc6ced91edf96930b7d9d88a392c11aad79772b7"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/modules/3dshr004_child_belt/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "34a24110ae9591efe2bf8becbb03040ca81551636ce89a02c8ce9ef450d1bd28"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/modules/3dshr004_child_body/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "40f04287c47aa589c86566f56b74ee2e8452092b0274fb87fbe97ce443e7ff86"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/modules/3dshr004_child_hair/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "a582c298bfd580a09d1dd6faec43be58ccd4df4366b4d7d9732a348026426eed"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/modules/3dshr004_child_head/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "5d3e7176ebaea387bf7b6c888bcf2324c7729047e11f5688f7b042a41bfbf984"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/modules/3dshr004_child_outfit/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "022cc85c058933593f48473d668926659fecd364e9893c7c201b69d7bbf7054f"
+      },
+      {
+        "local_source": "r01/3D-SHR-004/variants/child/modules/3dshr004_child_shoes/1/module.json",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "9b8605b78e1f41c57cbf05ed2fd81205acb3faef346821538c58493cf1b09c37"
+      }
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-004_v01/SHA256SUMS.txt",
+      "asset_records/models/3D-SHR-004_v02/SHA256SUMS.txt",
+      {
+        "local_source": "r01/3D-SHR-004/SHA256SUMS.txt",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "77a738ac68aad057de97c4b57e50fa135fcb3aaa4130898f771647abff854603"
+      }
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-004_v01/PROVENANCE.md",
+      "asset_records/models/3D-SHR-004_v02/PROVENANCE.md",
+      {
+        "local_source": "r01/3D-SHR-004/reference/ROLE_DESIGN_CARD.md",
+        "publication": "本次范围外或仅作历史输入",
+        "sha256": "57d604ee1a493771a8ca7ac17a184259336620bf7b35d9f5ca462c37301e34c5"
+      }
+    ],
+    "missing": [],
+    "requires": "原四体型对照已审。本轮把成年女性和五体型 A/T 对照、侧顶视及测量加入候选。逻辑 1H 与技术母版样高分别保留。",
+    "approval_state": "原范围已审，新增规格待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-004_v02",
+      "report": "asset_records/models/3D-SHR-004_v02/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-006",
+    "title": "布衣上装模块",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/model.bbmodel",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/model.bbmodel",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-SHR-006_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-SHR-006_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-SHR-006_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-SHR-006_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-006_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/STAND.png",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/STAND.png",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-006/cross_collar/领部顶肩与弯肘接缝.png",
+        "intent": "弯肘时领口、肩顶与袖口接缝",
+        "views": [
+          "top",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "ElbowFit",
+        "time_s": 0.5,
+        "variant": "cross_collar"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-006/rolled_sleeve/领部顶肩与弯肘接缝.png",
+        "intent": "弯肘时领口、肩顶与袖口接缝",
+        "views": [
+          "top",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "ElbowFit",
+        "time_s": 0.5,
+        "variant": "rolled_sleeve"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-006/short_overjacket/领部顶肩与弯肘接缝.png",
+        "intent": "弯肘时领口、肩顶与袖口接缝",
+        "views": [
+          "top",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "ElbowFit",
+        "time_s": 0.5,
+        "variant": "short_overjacket"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/components/3dshr006_cross_collar_upper/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/modules/3dshr006_cross_collar_belt/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/modules/3dshr006_cross_collar_body/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/modules/3dshr006_cross_collar_hair/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/modules/3dshr006_cross_collar_head/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/modules/3dshr006_cross_collar_outfit/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/cross_collar/modules/3dshr006_cross_collar_shoes/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/components/3dshr006_rolled_sleeve_upper/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/modules/3dshr006_rolled_sleeve_belt/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/modules/3dshr006_rolled_sleeve_body/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/modules/3dshr006_rolled_sleeve_hair/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/modules/3dshr006_rolled_sleeve_head/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/modules/3dshr006_rolled_sleeve_outfit/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/modules/3dshr006_rolled_sleeve_shoes/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/components/3dshr006_short_overjacket_upper/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/modules/3dshr006_short_overjacket_belt/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/modules/3dshr006_short_overjacket_body/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/modules/3dshr006_short_overjacket_hair/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/modules/3dshr006_short_overjacket_head/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/modules/3dshr006_short_overjacket_outfit/1/module.json",
+      "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/modules/3dshr006_short_overjacket_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-006_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-006_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "三组上装独立源可编辑，完整样件沿单 outfit 槽。正式互换母体名单待签。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-006_v01",
+      "report": "asset_records/models/3D-SHR-006_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-007",
+    "title": "裤装与裙摆模块",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/model.bbmodel",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/model.bbmodel",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/model.bbmodel",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-SHR-007_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-SHR-007_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-SHR-007_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-SHR-007_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-007_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/STAND.png",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/STAND.png",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/STAND.png",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/straight_trousers/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.39440000000000003,
+        "variant": "straight_trousers"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/straight_trousers/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/components/3dshr007_straight_trousers_lower/1/model.bbmodel",
+        "capture_source_sha256": "95dc0b9b8d707eff7e57b35700cf95a0ce54b2ff845d076fc9f29d2f54cb40e8",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "straight_trousers"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/rolled_trousers/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.40800000000000003,
+        "variant": "rolled_trousers"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/rolled_trousers/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/components/3dshr007_rolled_trousers_lower/1/model.bbmodel",
+        "capture_source_sha256": "00701d8a1b768e6221667d0da3fc0c451cb2933366c01e6069be9f3475405fc6",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "rolled_trousers"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/short_front/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.39440000000000003,
+        "variant": "short_front"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/short_front/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/short_front/components/3dshr007_short_front_lower/1/model.bbmodel",
+        "capture_source_sha256": "44f88128c4835057b64e4b395b7127f4a3b0b5dd6473a7a88bf08538df5408ab",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "short_front"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/long_split/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.39440000000000003,
+        "variant": "long_split"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/long_split/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/long_split/components/3dshr007_long_split_lower/1/model.bbmodel",
+        "capture_source_sha256": "0b80d2b3c829f9c968f8d7500a32b0d0c2d28408e912d947fd175298264ec543",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "long_split"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/components/3dshr007_straight_trousers_lower/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/modules/3dshr007_straight_trousers_belt/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/modules/3dshr007_straight_trousers_body/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/modules/3dshr007_straight_trousers_hair/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/modules/3dshr007_straight_trousers_head/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/modules/3dshr007_straight_trousers_outfit/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/modules/3dshr007_straight_trousers_shoes/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/components/3dshr007_rolled_trousers_lower/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/modules/3dshr007_rolled_trousers_belt/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/modules/3dshr007_rolled_trousers_body/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/modules/3dshr007_rolled_trousers_hair/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/modules/3dshr007_rolled_trousers_head/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/modules/3dshr007_rolled_trousers_outfit/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/modules/3dshr007_rolled_trousers_shoes/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/components/3dshr007_short_front_lower/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/modules/3dshr007_short_front_belt/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/modules/3dshr007_short_front_body/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/modules/3dshr007_short_front_hair/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/modules/3dshr007_short_front_head/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/modules/3dshr007_short_front_outfit/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/short_front/modules/3dshr007_short_front_shoes/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/components/3dshr007_long_split_lower/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/modules/3dshr007_long_split_belt/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/modules/3dshr007_long_split_body/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/modules/3dshr007_long_split_hair/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/modules/3dshr007_long_split_head/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/modules/3dshr007_long_split_outfit/1/module.json",
+      "asset_records/models/3D-SHR-007_v01/variants/long_split/modules/3dshr007_long_split_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-007_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-007_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "四组下装独立源可编辑，袖裤摆覆盖以当前母体为准。正式通用裙片接口待签。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-007_v01",
+      "report": "asset_records/models/3D-SHR-007_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-008",
+    "title": "鞋靴模块",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/model.bbmodel",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/model.bbmodel",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-SHR-008_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-SHR-008_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-SHR-008_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-SHR-008_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-008_v01/REPORT.md"
+    ],
+    "old_checks": [
+      "asset_records/models/3D-SHR-008_v01/SOLE_MEASUREMENTS.json"
+    ],
+    "images": [
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/STAND.png",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/STAND.png",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/low_cloth/鞋口鞋跟与底面.png",
+        "intent": "鞋口开合、鞋跟及足底边缘",
+        "views": [
+          "top",
+          "south",
+          "bottom"
+        ],
+        "focus": [
+          "FootR",
+          "FootL"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "low_cloth"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/low_cloth/隔离鞋口.png",
+        "intent": "独立鞋件无人体遮挡",
+        "views": [
+          "top",
+          "bottom",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_shoes/1/model.bbmodel",
+        "capture_source_sha256": "ecf339391906b75fbef63340ec12e1fff10a1ff049b6a0e65c288ba8178d0d7e",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "low_cloth"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/short_boot/鞋口鞋跟与底面.png",
+        "intent": "鞋口开合、鞋跟及足底边缘",
+        "views": [
+          "top",
+          "south",
+          "bottom"
+        ],
+        "focus": [
+          "FootR",
+          "FootL"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "short_boot"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/short_boot/隔离鞋口.png",
+        "intent": "独立鞋件无人体遮挡",
+        "views": [
+          "top",
+          "bottom",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_shoes/1/model.bbmodel",
+        "capture_source_sha256": "d2c8017496f811610f0b889a248fb020230a276f8535a1b6c3ab8c3a1524fe38",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "short_boot"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/straw_bound/鞋口鞋跟与底面.png",
+        "intent": "鞋口开合、鞋跟及足底边缘",
+        "views": [
+          "top",
+          "south",
+          "bottom"
+        ],
+        "focus": [
+          "FootR",
+          "FootL"
+        ],
+        "animation": null,
+        "time_s": null,
+        "variant": "straw_bound"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/straw_bound/隔离鞋口.png",
+        "intent": "独立鞋件无人体遮挡",
+        "views": [
+          "top",
+          "bottom",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_shoes/1/model.bbmodel",
+        "capture_source_sha256": "c04643a6b495f361a01363e32a44a3af6a554e6d379e7120395cde53c40b01ce",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "variant": "straw_bound"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_belt/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_body/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_hair/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_head/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_outfit/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_shoes/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_belt/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_body/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_hair/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_head/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_outfit/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_shoes/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_belt/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_body/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_hair/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_head/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_outfit/1/module.json",
+      "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-008_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-008_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "三类鞋底中立 Y=0；动作抽样数据与正式游戏接地复验分开记录。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-008_v01",
+      "report": "asset_records/models/3D-SHR-008_v01/REPORT.md"
+    }
+  },
+  {
+    "asset": "3D-SHR-009",
+    "title": "头饰与腰饰模块",
+    "priority": "P1",
+    "versions": [
+      "r01 · 本地收尾候选"
+    ],
+    "sources": [
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/model.bbmodel",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/model.bbmodel",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/model.bbmodel",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/model.bbmodel"
+    ],
+    "references": [
+      "asset_records/models/3D-SHR-009_v01/reference/REFERENCE_01.png",
+      "asset_records/models/3D-SHR-009_v01/reference/REFERENCE_02.png",
+      "asset_records/models/3D-SHR-009_v01/reference/REFERENCE_03.png",
+      "asset_records/models/3D-SHR-009_v01/reference/REFERENCE_04.png"
+    ],
+    "reports": [
+      "asset_records/models/3D-SHR-009_v01/REPORT.md"
+    ],
+    "old_checks": [],
+    "images": [
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/STAND.png",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/STAND.png",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/STAND.png",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/STAND.png"
+    ],
+    "additional": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/plain_wrap/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "variant": "plain_wrap"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/wood_hairpin/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "variant": "wood_hairpin"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/sash/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Spine",
+          "Hips",
+          "HandL",
+          "HandR"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "variant": "sash"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/fabric_pouch/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Spine",
+          "Hips",
+          "HandL",
+          "HandR"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "variant": "fabric_pouch"
+      }
+    ],
+    "glbs": [],
+    "module_triplets": [
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_belt/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_body/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_hair/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_hairband/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_head/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_outfit/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/modules/3dshr009_plain_wrap_shoes/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_belt/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_body/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_hair/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_hairband/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_head/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_outfit/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/modules/3dshr009_wood_hairpin_shoes/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/modules/3dshr009_sash_belt/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/modules/3dshr009_sash_body/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/modules/3dshr009_sash_hair/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/modules/3dshr009_sash_head/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/modules/3dshr009_sash_outfit/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/sash/modules/3dshr009_sash_shoes/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_belt/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_body/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_hair/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_head/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_outfit/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_prop/1/module.json",
+      "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/modules/3dshr009_fabric_pouch_shoes/1/module.json"
+    ],
+    "sha_lists": [
+      "asset_records/models/3D-SHR-009_v01/SHA256SUMS.txt"
+    ],
+    "approvals": [
+      "asset_records/models/3D-SHR-009_v01/reference/ROLE_DESIGN_CARD.md"
+    ],
+    "missing": [],
+    "requires": "附件按头巾、木簪、腰带、布包各走原槽。配件正式锚点待签。",
+    "approval_state": "新增分板与候选待审",
+    "status": "复核材料齐备，待审",
+    "runtime_registration": null,
+    "coordinate_units": {
+      "logical": "H",
+      "runtime": "TBD",
+      "authoring": "BB"
+    },
+    "logical_dimensions": {
+      "unit": "H",
+      "width": "TBD",
+      "height": "TBD",
+      "depth": "TBD"
+    },
+    "runtime_model_path_contract": "TBD",
+    "handoff_confirmers": [
+      "浮风与泠朔",
+      "游戏线（逻辑尺寸、灰模、碰撞和运行映射）"
+    ],
+    "pr_candidate": {
+      "directory": "asset_records/models/3D-SHR-009_v01",
+      "report": "asset_records/models/3D-SHR-009_v01/REPORT.md"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+# 3D-SHR-007 · 生成记录
+
+使用 OpenAI ImageGen。四份分板按 2 × 2 原图等分，原图一并归档。审批状态为整批待审。
+
+[生成原图](../../../../tasks/TEAM-ASSET-001/A/review-r02/reference-originals/3D-SHR-007_ImageGen.png) · SHA-256 3c7ff268deabb702ae1f9b77713d594d4011556a1f13b739ef4b9f52af5aebf8
+
+## 输入参考
+
+- [PREVIEW.png](../../3D-NPC-006_v01/PREVIEW.png) · SHA-256 2ba0d55038bb58d608d9696ee7f4d3bafcaed6cd4bc1266fccc23a54e30b8b20
+- [PREVIEW.png](../../3D-NPC-007_v01/PREVIEW.png) · SHA-256 b4548ab8ce83810fb2272f910201e37a07dbd23e23dcac8cc795c343f3d74bbd
+
+## 实际提示词
+
+Ming-period modular pants and hem silhouettes for voxel residents: dark straight trousers, cropped olive rolled trousers, a short linen front panel over trousers, a longer slate split skirt hem over trousers. Show modest traditional construction. Panel one same-scale lower body front. Panel two side overlap and waist cross-section. Panel three back seams. Panel four gait bent-knee clearance, foot firmly flat. Generate one landscape 3:2 production reference sheet with exactly four distinct equal quadrants in a 2x2 grid, pale grey background, ample whitespace and straight centered presentation. The quadrants left to right top to bottom are panels one through four. No text, labels, arrows, rulers or watermarks. Each quadrant belongs to the same design, same volume and color identity. Match attached approved original in-game voxel Blockbench asset geometry, visibly fine squared solid steps and restrained hand-painted voxel material. Assets for the user's own project 守望·永昌 set in a fictionalized 1556 Chinese water town. Avoid cinematic poses, elaborate decoration, realistic rendering, oversized head, or mesh-smoothed surfaces.

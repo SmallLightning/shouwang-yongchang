@@ -1,0 +1,1849 @@
+{
+  "3D-NPC-006/PR_v01": {
+    "source": "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel",
+    "source_sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-006/PR_v01/顶肩及正背接缝.png",
+        "intent": "顶肩、领口与背后接缝",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "ea1d5938127b004a1121978574cf8be18db942388a6e5b9a6ca1fe525135c2bd"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-006/PR_v01/动作腕部.png",
+        "intent": "已有职业动作中手腕与袖口",
+        "views": [
+          "iso_ne",
+          "west"
+        ],
+        "focus": [
+          "HandR",
+          "HandL",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "Gesture",
+        "time_s": 0.7488,
+        "sha256": "48742caf02e771939d8e917446ab04efe01f99260279a244964652d921fd2eca"
+      }
+    ]
+  },
+  "3D-NPC-007/PR_v01": {
+    "source": "asset_records/models/3D-NPC-007_v01/3D-NPC-007_v01.bbmodel",
+    "source_sha256": "a77db10edfba49a3b50374269cf6b28b0fa4a2ed8f645c0875ad54e703c032b0",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-007/PR_v01/顶肩及正背接缝.png",
+        "intent": "顶肩、领口与背后接缝",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "518b68f12827933c98f022b41956d80e033b7d33d89f158038ede33f10c45216"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-007/PR_v01/动作腕部.png",
+        "intent": "已有职业动作中手腕与袖口",
+        "views": [
+          "iso_ne",
+          "west"
+        ],
+        "focus": [
+          "HandR",
+          "HandL",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "Gesture",
+        "time_s": 0.7488,
+        "sha256": "8a91d4e1719dd9d4b226212c999afccccef553e075ecd83618420d4a042f49ea"
+      }
+    ]
+  },
+  "3D-NPC-008/PR_v01": {
+    "source": "asset_records/models/3D-NPC-008_v01/3D-NPC-008_v01.bbmodel",
+    "source_sha256": "6e35c130ae2e809f10b33a4eba779a17d95e01068a31c773050a27b180be7ad7",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-008/PR_v01/顶肩及正背接缝.png",
+        "intent": "顶肩、领口与背后接缝",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "68f19494f9e245eed76175efed332fa3df89f73eb043217404799cf1f0a0f83b"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-008/PR_v01/动作腕部.png",
+        "intent": "已有职业动作中手腕与袖口",
+        "views": [
+          "iso_ne",
+          "west"
+        ],
+        "focus": [
+          "HandR",
+          "HandL",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "Gesture",
+        "time_s": 0.7488,
+        "sha256": "8a7227710488a4addc5d32062ad30fd3bbdbb3aa04c0d930a249212b83f5d6cc"
+      }
+    ]
+  },
+  "3D-NPC-012/bag": {
+    "source": "asset_records/models/3D-NPC-012_v01/variants/bag/model.bbmodel",
+    "source_sha256": "41bdd4e554a91439de8ad891d0425a51e03c2d5669daa2fa253b25f9d3344734",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-012/bag/右腰包侧后.png",
+        "intent": "屈膝时右腰包和右裤腿",
+        "views": [
+          "east",
+          "south",
+          "iso_nw"
+        ],
+        "focus": [
+          "Hips",
+          "ThighR"
+        ],
+        "animation": "BendKnee",
+        "time_s": 0.8470000000000001,
+        "sha256": "e8fe1f9e13adaaed5d9cd261672b48a8a72016929b2a7c0d5bc5b6d6254ac5b6"
+      }
+    ]
+  },
+  "3D-NPC-004/main": {
+    "source": {
+      "local_source": "r01/3D-NPC-004/variants/main/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "086e0ffa3bdfe21a3749cdd785db2bbb24bf52da3fb610423e45602bf3dc3c94"
+    },
+    "source_sha256": "086e0ffa3bdfe21a3749cdd785db2bbb24bf52da3fb610423e45602bf3dc3c94",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-004/main/卷图正侧背.png",
+        "intent": "卷图和腰侧接合",
+        "views": [
+          "east",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Hips",
+          "Spine"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "39dfdaa9c9634329fc219b8dc8d3826c543dd15f107efc479e7dd037a1cf2c5c"
+      }
+    ]
+  },
+  "3D-NPC-004/spread_map": {
+    "source": {
+      "local_source": "r01/3D-NPC-004/variants/spread_map/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "7a8c130045b7ebf8d3be9a4a98638349f1cac0804d4d9c45132d1f0aa201a2be"
+    },
+    "source_sha256": "7a8c130045b7ebf8d3be9a4a98638349f1cac0804d4d9c45132d1f0aa201a2be",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-004/spread_map/持图斜俯及侧面.png",
+        "intent": "展开地图和双掌接点",
+        "views": [
+          "iso_ne",
+          "east"
+        ],
+        "focus": [
+          "Chest",
+          "HandL",
+          "HandR"
+        ],
+        "animation": "MapHeld",
+        "time_s": 0.7,
+        "sha256": "b06e3747a5491b9e8ea5f7d04c8e9fa4dbeca9d59f6c94ecc68dd66eb6124bf2"
+      }
+    ]
+  },
+  "3D-NPC-015/main": {
+    "source": "asset_records/models/3D-NPC-015_v01/variants/main/model.bbmodel",
+    "source_sha256": "7507b5478f58bd6738d612f3a357df19d9ce9c1c99827339495d5a181b161443",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-015/main/挎带侧背.png",
+        "intent": "回头时右肩挎带及左腰包路线",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Chest",
+          "Hips",
+          "Spine"
+        ],
+        "animation": "LookBack",
+        "time_s": 0.7130000000000001,
+        "sha256": "f072450ae74130d7e5356a029fc226f7494dbabfb14b1b7f70659408455cd860"
+      }
+    ]
+  },
+  "3D-SHR-001/elder_man_oval": {
+    "source": {
+      "local_source": "r01/3D-SHR-001/variants/elder_man_oval/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "111eb9dab2cf72bccc5521647d0107795e51bed202e2a848074c78d05d08de1f"
+    },
+    "source_sha256": "111eb9dab2cf72bccc5521647d0107795e51bed202e2a848074c78d05d08de1f",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/elder_man_oval/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "6293acde84882944c43e40864c41fcf665635ae20fb3d745cdd48944e4679cde"
+      }
+    ]
+  },
+  "3D-SHR-001/elder_woman_oval": {
+    "source": {
+      "local_source": "r01/3D-SHR-001/variants/elder_woman_oval/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "bb0cf6062e6e39888cfff55ab5dd9d2df782741877f31c89e3f78112fe5e86f9"
+    },
+    "source_sha256": "bb0cf6062e6e39888cfff55ab5dd9d2df782741877f31c89e3f78112fe5e86f9",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/elder_woman_oval/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "772337965bc7a384022c3c5faa3191db7455115163d117b32b8b465080b21aac"
+      }
+    ]
+  },
+  "3D-SHR-001/child_oval": {
+    "source": {
+      "local_source": "r01/3D-SHR-001/variants/child_oval/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "ca432caac5ee96a98a14d055e4ec8f03873c5ee68cf6dc69973e05a1e82f9e25"
+    },
+    "source_sha256": "ca432caac5ee96a98a14d055e4ec8f03873c5ee68cf6dc69973e05a1e82f9e25",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/child_oval/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "3f7cac54f45a6c997330fda92f2f8218adaf83c3f4fc93fff64073a2d449780b"
+      }
+    ]
+  },
+  "3D-SHR-001/child_round": {
+    "source": {
+      "local_source": "r01/3D-SHR-001/variants/child_round/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "9c7e5e061c711130e8f99808fcb44a1d8c391e3670f3b5ad1b4e5666809d1f91"
+    },
+    "source_sha256": "9c7e5e061c711130e8f99808fcb44a1d8c391e3670f3b5ad1b4e5666809d1f91",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-001/child_round/带发头颈接口.png",
+        "intent": "带发状态的头顶、耳后与颈基",
+        "views": [
+          "top",
+          "east",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail",
+          "Neck"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "f39e8eee41cbab9ec1b7c1df7ead5b88bc4d041671cfbeecf1ea21c71234cb47"
+      }
+    ]
+  },
+  "3D-NPC-013/adult_low_knot": {
+    "source": "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/model.bbmodel",
+    "source_sha256": "d2edc450f9a80657532cb19145b12fe11443520b94844c1f75bf35651a21fbc6",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_low_knot/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "0d4e72ff033b5ea195b62447c8e1a1ef114c8cfea19fcc8b9e264096340214d0"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_low_knot/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.68,
+        "sha256": "8a260772e4ed6f0410765e08499d3ae6461ca337c861261ef56a4110b178d603"
+      }
+    ]
+  },
+  "3D-NPC-013/adult_wrap": {
+    "source": "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/model.bbmodel",
+    "source_sha256": "f110b7b2075f169e7c15368e8e3c3be7473fe76d8db840a5c699a1d3d6c5aa23",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_wrap/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "71076887ac2c1c4d5b672f9bf1fb3c3a34f8e74b9c1e85f24a0a95817ad48d6d"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/adult_wrap/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.8500000000000001,
+        "sha256": "f2a566adc949b15cccd871518b8d8d9b17c3ea1614eb90fb3541dc53fd59adde"
+      }
+    ]
+  },
+  "3D-NPC-013/elder_short_gray": {
+    "source": "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/model.bbmodel",
+    "source_sha256": "388b9d455f8aa2280534e2d3496a1e9ec9f89337708e5d93dacea7134ab39a9b",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_short_gray/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "628afc8ebc1a2393ff5806b9ac2b81d37560efc69c986d3be17319efc076e606"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_short_gray/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "sha256": "d4a714cf32962c3ff7ecb4215c79e57210067ef336b7bcb5f81c594877a141d3"
+      }
+    ]
+  },
+  "3D-NPC-013/elder_kerchief": {
+    "source": "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/model.bbmodel",
+    "source_sha256": "cabe620ab2c3e8b85d47454a3a8ab46845e83c2f21dca4495ac1b5eff7fc1e3d",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_kerchief/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "a38faa82d5f23d5a5cac89bdfc35e59289f7b789af2a203e67218813384a08ae"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/elder_kerchief/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "sha256": "8819356492e165a36e9c67be75ef4cb87287d11c11bf4103e886c001d63b5838"
+      }
+    ]
+  },
+  "3D-NPC-013/child_twin_buns": {
+    "source": "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/model.bbmodel",
+    "source_sha256": "d7b1d730044a14302d432d2d98f6f2d96f00a5dbc17be8f4c968d2188dc31e1c",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_twin_buns/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "f75378f269c05ffaa7c8bb8932e23a7e23adf04715dc665ce41f396ddef451cc"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_twin_buns/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "sha256": "b8a08514cf7c52c4881530d6b0086db33990d9fb9a004d4ce6803f77870bd2aa"
+      }
+    ]
+  },
+  "3D-NPC-013/child_single_tie": {
+    "source": "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/model.bbmodel",
+    "source_sha256": "a13b76767b868a3db6401ea4427c4d48b2a5e24f8c33b10e372ed435547d7f50",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_single_tie/顶面与侧鬓.png",
+        "intent": "发顶、侧鬓厚度和头巾缝",
+        "views": [
+          "top",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "319c4fb399b8e6a737ef7194564e6cb847dd4ce341a011df35d243b29455ac5a"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-013/child_single_tie/反向转头接口.png",
+        "intent": "另一转头端点的发际及发梢",
+        "views": [
+          "iso_ne",
+          "south"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "TurnHead",
+        "time_s": 0.952,
+        "sha256": "04577b32c686653aeb6f18dc9e4322f1479c29a1e46c3d6fa14ab6a0c230e104"
+      }
+    ]
+  },
+  "3D-SHR-003/adult_woman_relaxed": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/adult_woman_relaxed/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "402e1223fa396459843738467f98e35da166f625395794c684226814a779765c"
+    },
+    "source_sha256": "402e1223fa396459843738467f98e35da166f625395794c684226814a779765c",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "6a3090b5dd5a5bb1b69bff2b429e8e0fb5d70e8df1d5e6bb34bf8e99e336e44d"
+      }
+    ]
+  },
+  "3D-SHR-003/adult_woman_rod": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107"
+    },
+    "source_sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "e1d625b55c4d86810173764381c123124a0dad1d547240f5bdef10729a7ad50a"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_rod/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/adult_woman_rod/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107"
+        },
+        "capture_source_sha256": "60e9f5ae78655213fb2c49aeefc8a866af54034024e0d8afdf447694dc797107",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "91548ff08baeb116360959a63df25266813256726dce039c274a9c1e7fde43d4"
+      }
+    ]
+  },
+  "3D-SHR-003/adult_woman_tray": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/adult_woman_tray/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "f0187086c7cff6adb02604e79e8e134795728e3a7eb423078e0e7dff23b9000e"
+    },
+    "source_sha256": "f0187086c7cff6adb02604e79e8e134795728e3a7eb423078e0e7dff23b9000e",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/adult_woman_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "3131482050824208728fe8f79ae556de6f4c20d0538482ecf9389e8f88b4c07c"
+      }
+    ]
+  },
+  "3D-SHR-003/elder_man_relaxed": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/elder_man_relaxed/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "0db313547df632ec89c46ff6ff8a38a163566c0dfcb5fe8cf822968da6533732"
+    },
+    "source_sha256": "0db313547df632ec89c46ff6ff8a38a163566c0dfcb5fe8cf822968da6533732",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "436bfa6b127538ae124198943ae6ab7199601925b6763bd29099708cf005869f"
+      }
+    ]
+  },
+  "3D-SHR-003/elder_man_rod": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/elder_man_rod/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "4eecfe4dc1fc440eaa04e61026ce589cd7f5484d7e1627c932363c62ffe6ba2b"
+    },
+    "source_sha256": "4eecfe4dc1fc440eaa04e61026ce589cd7f5484d7e1627c932363c62ffe6ba2b",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "27175d987c244989555d799614f3790eae5fb515ce40b20ed58107aebee65fae"
+      }
+    ]
+  },
+  "3D-SHR-003/elder_man_tray": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/elder_man_tray/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40"
+    },
+    "source_sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "1c3722222e4fb3f26f871f7859cdfbb8d77dc9683239115bf91c1acc5b4fd175"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_man_tray/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/elder_man_tray/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40"
+        },
+        "capture_source_sha256": "20f8f66cde53ce5c799e5fce82d1451fa5fdd6057f1101282e0f30b6b4343e40",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "3a8c55c986302eddc444042870276d9136e928f44b68278d76478094dfe55abb"
+      }
+    ]
+  },
+  "3D-SHR-003/elder_woman_relaxed": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a"
+    },
+    "source_sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "bc1cba9d9335c94b16453101d88025e24c01f3ac8da9a19df0c36a93591e03d1"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_relaxed/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/elder_woman_relaxed/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a"
+        },
+        "capture_source_sha256": "864ddf825570fc912fd9e0da6c74943ce3d99a44b0dcc2472482afc90f76907a",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "086ae4bfe1bbd1c1e14edc0eec98453cef2f6c5074cd1093052ca86cd82db17b"
+      }
+    ]
+  },
+  "3D-SHR-003/elder_woman_rod": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/elder_woman_rod/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "16c7d7fb726c1ca848e0bcb5c5b2f6b64ba4f59244e5c9fec59fa4a8f956d34d"
+    },
+    "source_sha256": "16c7d7fb726c1ca848e0bcb5c5b2f6b64ba4f59244e5c9fec59fa4a8f956d34d",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "0e68d9f0817e7de1b6936ba8886c9519aab754a70b6c3bc9ae5b0c382c114edd"
+      }
+    ]
+  },
+  "3D-SHR-003/elder_woman_tray": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/elder_woman_tray/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "f9c60dfdbac289c0931560faabf95a0b763a206dafa47b0d7b41d1ac43c8a6b5"
+    },
+    "source_sha256": "f9c60dfdbac289c0931560faabf95a0b763a206dafa47b0d7b41d1ac43c8a6b5",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/elder_woman_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "08b43f745b40268910655a673d4f41e380a0a364d13e44a51a227fa31127906e"
+      }
+    ]
+  },
+  "3D-SHR-003/child_relaxed": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/child_relaxed/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24"
+    },
+    "source_sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_relaxed/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "766e652048f8cdba6ff5d9fa2de1be628ad72c81063c78ad769b0740ae48b1eb"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_relaxed/隔离掌面.png",
+        "intent": "隐去人体后的掌面、指群与腕",
+        "views": [
+          "bottom",
+          "iso_ne",
+          "iso_nw"
+        ],
+        "capture_source": {
+          "local_source": "r01/3D-SHR-003/variants/child_relaxed/model.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24"
+        },
+        "capture_source_sha256": "25e30ca8f6d6bcc214437c0638b97b02a367c13f5f62018147953b381b639a24",
+        "visibility_only": true,
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "ac6a74689b1019166e6f7e0c88889b43dc82dc82baa77816df5dfc30928e524d"
+      }
+    ]
+  },
+  "3D-SHR-003/child_rod": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/child_rod/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "0f3ba1904a9cbe72d554e0f8005a89bc4b128770c4d2e0d6d3df70d555587864"
+    },
+    "source_sha256": "0f3ba1904a9cbe72d554e0f8005a89bc4b128770c4d2e0d6d3df70d555587864",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_rod/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "f92491c106fa71ef280cbae2b367aaf890b83d97d9003fdfcddb0cf21942a6aa"
+      }
+    ]
+  },
+  "3D-SHR-003/child_tray": {
+    "source": {
+      "local_source": "r01/3D-SHR-003/variants/child_tray/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "bf5a58c6f501437b9eb6866df0fe919592d608c320605983ea9a60b369bacd5f"
+    },
+    "source_sha256": "bf5a58c6f501437b9eb6866df0fe919592d608c320605983ea9a60b369bacd5f",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-003/child_tray/掌侧与腕轴.png",
+        "intent": "双手的掌面、握物接触及左右腕",
+        "views": [
+          "bottom",
+          "east",
+          "west"
+        ],
+        "focus": [
+          "HandL",
+          "HandR"
+        ],
+        "animation": "WristFit",
+        "time_s": 0.76,
+        "sha256": "4c350fdeb1d6c17cf14af69a7fffd9627edeb53083f37a2c945d79f6c1b4547f"
+      }
+    ]
+  },
+  "3D-SHR-004/adult_man": {
+    "source": {
+      "local_source": "r01/3D-SHR-004/variants/adult_man/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "d15c0963d5f20f5b64c09104eb77507bc1f78d9810def97ca31d0aa9fe7b2a3d"
+    },
+    "source_sha256": "d15c0963d5f20f5b64c09104eb77507bc1f78d9810def97ca31d0aa9fe7b2a3d",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/adult_man/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "sha256": "b60d86e9eaecdd7be6cbcbe86a5276b3277dcc39dec2e3085d33f435d71b40a1"
+      }
+    ]
+  },
+  "3D-SHR-004/adult_woman": {
+    "source": {
+      "local_source": "r01/3D-SHR-004/variants/adult_woman/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "5d1e7a8e3f36b1e5150f62563477aa329aa315aae1b05f31c9857fa5ab8472fd"
+    },
+    "source_sha256": "5d1e7a8e3f36b1e5150f62563477aa329aa315aae1b05f31c9857fa5ab8472fd",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/adult_woman/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "sha256": "9c241fa4d07d1ef17e874edc132fa6f394c40bdaf9f9afa0b15cf093c87527a9"
+      }
+    ]
+  },
+  "3D-SHR-004/elder_man": {
+    "source": {
+      "local_source": "r01/3D-SHR-004/variants/elder_man/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "240b1d936bd87bf88d225f88fc104d5613ed539a67ab55933a266774d97f87cd"
+    },
+    "source_sha256": "240b1d936bd87bf88d225f88fc104d5613ed539a67ab55933a266774d97f87cd",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/elder_man/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "sha256": "59bede2bf5453c01cf9f05bc50be49730834e454e91033205cf9df7f773610c1"
+      }
+    ]
+  },
+  "3D-SHR-004/elder_woman": {
+    "source": {
+      "local_source": "r01/3D-SHR-004/variants/elder_woman/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "2308ced6c9291ebdeeefe9f0dee41c25636ca24d5c2b9b3e6872eabd3a3e18d5"
+    },
+    "source_sha256": "2308ced6c9291ebdeeefe9f0dee41c25636ca24d5c2b9b3e6872eabd3a3e18d5",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/elder_woman/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "sha256": "3512d0a4f9b089962526b4d959cf9e91f29baf8fb23aa03f844a4a3f0f156da5"
+      }
+    ]
+  },
+  "3D-SHR-004/child": {
+    "source": {
+      "local_source": "r01/3D-SHR-004/variants/child/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "4c34bf4637ae2eb58357e637458c8f3407c549ae25f8790b4cd753f40576442f"
+    },
+    "source_sha256": "4c34bf4637ae2eb58357e637458c8f3407c549ae25f8790b4cd753f40576442f",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-004/child/侧面及顶肩髋.png",
+        "intent": "单体侧面与顶视，摄影裁切独立",
+        "views": [
+          "east",
+          "top",
+          "west"
+        ],
+        "focus": [],
+        "animation": null,
+        "time_s": null,
+        "sha256": "bd03b1c3c80e9eb38a6722562e96ee6d7ca7dc17f27061978e66f75980acdfd1"
+      }
+    ]
+  },
+  "3D-SHR-006/cross_collar": {
+    "source": "asset_records/models/3D-SHR-006_v01/variants/cross_collar/model.bbmodel",
+    "source_sha256": "5561ee1555e1fb20532be067f0eb0e8c0233d06f2423e2fc471c82b8a11d08e0",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-006/cross_collar/领部顶肩与弯肘接缝.png",
+        "intent": "弯肘时领口、肩顶与袖口接缝",
+        "views": [
+          "top",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "ElbowFit",
+        "time_s": 0.5,
+        "sha256": "08d9b9f850f82607845483ddb5d5bc5a47b6d073b9bb6d83f72d6a5286297368"
+      }
+    ]
+  },
+  "3D-SHR-006/rolled_sleeve": {
+    "source": "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/model.bbmodel",
+    "source_sha256": "3b61ca57710f37ee1ba1c3c22bfebf3d921f7ac41c1f1cc1334d2560a85cf0c7",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-006/rolled_sleeve/领部顶肩与弯肘接缝.png",
+        "intent": "弯肘时领口、肩顶与袖口接缝",
+        "views": [
+          "top",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "ElbowFit",
+        "time_s": 0.5,
+        "sha256": "f9188aa92eda3ce00865776cf2665a86266d545794baf7e963984b9aa2a1d584"
+      }
+    ]
+  },
+  "3D-SHR-006/short_overjacket": {
+    "source": "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/model.bbmodel",
+    "source_sha256": "77c4c56bf75076c3a3895191a6110e8eb82738df1c9eab8966f406341499ae3e",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-006/short_overjacket/领部顶肩与弯肘接缝.png",
+        "intent": "弯肘时领口、肩顶与袖口接缝",
+        "views": [
+          "top",
+          "west",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "ShoulderL",
+          "ShoulderR",
+          "ForearmL",
+          "ForearmR"
+        ],
+        "animation": "ElbowFit",
+        "time_s": 0.5,
+        "sha256": "a7b65aaacdc4a42b87fb836200b0822dc87d03a4425440b3a8106ffa758a0269"
+      }
+    ]
+  },
+  "3D-SHR-007/straight_trousers": {
+    "source": "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/model.bbmodel",
+    "source_sha256": "3dd547a786d4f574889e0355625b04d844e65cf9e3b0b37b657f8ed86b3480db",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/straight_trousers/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.39440000000000003,
+        "sha256": "5c70ced2fe1ec8fb015352273917566a3d58b8d17d1e7f1d669a3c9f3cf395a3"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/straight_trousers/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/components/3dshr007_straight_trousers_lower/1/model.bbmodel",
+        "capture_source_sha256": "95dc0b9b8d707eff7e57b35700cf95a0ce54b2ff845d076fc9f29d2f54cb40e8",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "ecc50631c51ba2919cbc6a716b4976a01bc1270ba4a801ede9006c53453de417"
+      }
+    ]
+  },
+  "3D-SHR-007/rolled_trousers": {
+    "source": "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/model.bbmodel",
+    "source_sha256": "d77f93b8b97bff87de1284a2cf69b4d685dd0cfd4a5c0062001a6e7fe012cd7b",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/rolled_trousers/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.40800000000000003,
+        "sha256": "144a6f3a17c888cd4a1a0f21ecced8e9536ac9295a864bcf259668971ab7b796"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/rolled_trousers/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/components/3dshr007_rolled_trousers_lower/1/model.bbmodel",
+        "capture_source_sha256": "00701d8a1b768e6221667d0da3fc0c451cb2933366c01e6069be9f3475405fc6",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "2538207e7021239bad351bbf0644e0f898bce3f726ab6e49312fea79cf5a6050"
+      }
+    ]
+  },
+  "3D-SHR-007/short_front": {
+    "source": "asset_records/models/3D-SHR-007_v01/variants/short_front/model.bbmodel",
+    "source_sha256": "a3a7f5d098d451e337dbb6d05cbdff998492544d9a634a9e200c175f4b6e6642",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/short_front/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.39440000000000003,
+        "sha256": "0d315d0fdc2e37b9eacb7383d8acbb8bc8e2746f82432f3cb5afc9e29572bb85"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/short_front/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/short_front/components/3dshr007_short_front_lower/1/model.bbmodel",
+        "capture_source_sha256": "44f88128c4835057b64e4b395b7127f4a3b0b5dd6473a7a88bf08538df5408ab",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "54c26e63f6e40e502eb873bbe9f8fc2629df0ca7847e9461b3af1f0256854d6f"
+      }
+    ]
+  },
+  "3D-SHR-007/long_split": {
+    "source": "asset_records/models/3D-SHR-007_v01/variants/long_split/model.bbmodel",
+    "source_sha256": "33b9ac0d1cb985d6edf427b5c5bf4686af32e51f4bbcdae62fc22d16d31bf6cc",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/long_split/跨步侧背及腰圈.png",
+        "intent": "跨步时腰圈、后缝与下装外形",
+        "views": [
+          "east",
+          "south",
+          "top"
+        ],
+        "focus": [
+          "Hips",
+          "ThighL",
+          "ThighR",
+          "ShinL",
+          "ShinR"
+        ],
+        "animation": "Walk",
+        "time_s": 0.39440000000000003,
+        "sha256": "477344e544f801aa86d1a9ea736daa9801640345e81fdbfcf397a7d4802e2cf4"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-007/long_split/隔离腰圈.png",
+        "intent": "独立下装腰口和裁片",
+        "views": [
+          "top",
+          "south",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-007_v01/variants/long_split/components/3dshr007_long_split_lower/1/model.bbmodel",
+        "capture_source_sha256": "0b80d2b3c829f9c968f8d7500a32b0d0c2d28408e912d947fd175298264ec543",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "57d525d14da4bab3d4541db35dec17947f46c971d5bd0e44bc316fe609d8a7f0"
+      }
+    ]
+  },
+  "3D-SHR-008/low_cloth": {
+    "source": "asset_records/models/3D-SHR-008_v01/variants/low_cloth/model.bbmodel",
+    "source_sha256": "6d319185d54f0f3afb02a0fde349005d6b43685e90a4c8bf8b2238bff473004a",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/low_cloth/鞋口鞋跟与底面.png",
+        "intent": "鞋口开合、鞋跟及足底边缘",
+        "views": [
+          "top",
+          "south",
+          "bottom"
+        ],
+        "focus": [
+          "FootR",
+          "FootL"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "4ab1da79b3789283015290c80b2969e20d8f12f6525b0702e6477accd7712964"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/low_cloth/隔离鞋口.png",
+        "intent": "独立鞋件无人体遮挡",
+        "views": [
+          "top",
+          "bottom",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-008_v01/variants/low_cloth/modules/3dshr008_low_cloth_shoes/1/model.bbmodel",
+        "capture_source_sha256": "ecf339391906b75fbef63340ec12e1fff10a1ff049b6a0e65c288ba8178d0d7e",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "32386b645f593ecaec0b2d98e1c1863473f54e19d667c4ffa449eb35ae5e7e5d"
+      }
+    ]
+  },
+  "3D-SHR-008/short_boot": {
+    "source": "asset_records/models/3D-SHR-008_v01/variants/short_boot/model.bbmodel",
+    "source_sha256": "19c968cabc0626b864ed8d7116ec2879d8fac7d3392e67b9c5c381f3dc0eb9e7",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/short_boot/鞋口鞋跟与底面.png",
+        "intent": "鞋口开合、鞋跟及足底边缘",
+        "views": [
+          "top",
+          "south",
+          "bottom"
+        ],
+        "focus": [
+          "FootR",
+          "FootL"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "8cdcecc934146ddbed94d21ffec68b7c8801e09ce505227bb7a1e2744ad84ae0"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/short_boot/隔离鞋口.png",
+        "intent": "独立鞋件无人体遮挡",
+        "views": [
+          "top",
+          "bottom",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-008_v01/variants/short_boot/modules/3dshr008_short_boot_shoes/1/model.bbmodel",
+        "capture_source_sha256": "d2c8017496f811610f0b889a248fb020230a276f8535a1b6c3ab8c3a1524fe38",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "d23f2d185777f9895b343658c5f4a5eaf781e381ff286b59c7f6f631ae654e91"
+      }
+    ]
+  },
+  "3D-SHR-008/straw_bound": {
+    "source": "asset_records/models/3D-SHR-008_v01/variants/straw_bound/model.bbmodel",
+    "source_sha256": "1bfddeeae58d4c14133b80fb1e25ff5433de394f7c1131da764cfa75f7e9a05b",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/straw_bound/鞋口鞋跟与底面.png",
+        "intent": "鞋口开合、鞋跟及足底边缘",
+        "views": [
+          "top",
+          "south",
+          "bottom"
+        ],
+        "focus": [
+          "FootR",
+          "FootL"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "ee218dfea09956c9e96d627a53bf468b12d3ad09f3dd57b161fd6250953a301b"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-008/straw_bound/隔离鞋口.png",
+        "intent": "独立鞋件无人体遮挡",
+        "views": [
+          "top",
+          "bottom",
+          "iso_ne"
+        ],
+        "capture_source": "asset_records/models/3D-SHR-008_v01/variants/straw_bound/modules/3dshr008_straw_bound_shoes/1/model.bbmodel",
+        "capture_source_sha256": "c04643a6b495f361a01363e32a44a3af6a554e6d379e7120395cde53c40b01ce",
+        "visibility_only": false,
+        "animation": null,
+        "time_s": null,
+        "sha256": "2650ae1e8d9f551362017a7977082237999d9fbb7d49bb73551b62cd0a6e9f18"
+      }
+    ]
+  },
+  "3D-SHR-009/plain_wrap": {
+    "source": "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/model.bbmodel",
+    "source_sha256": "82dafd9e41ef9da8c089fa01caff0800352ecd71c20c791bcbb6d6de64b1c246",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/plain_wrap/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "sha256": "34f993c61baff6ef7a7642050281b201dd47494d69999d41c1767b5c54b9e682"
+      }
+    ]
+  },
+  "3D-SHR-009/wood_hairpin": {
+    "source": "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/model.bbmodel",
+    "source_sha256": "ccef95d2080f311a0da5ad6c29fe2764e316995ca67c5a186b2abed7d875ba6d",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/wood_hairpin/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Head",
+          "HairRoot",
+          "Ponytail"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "sha256": "dc1da192d2cfa2acca22037178c2643eed9822406e57b2c93883b8419bdcb660"
+      }
+    ]
+  },
+  "3D-SHR-009/sash": {
+    "source": "asset_records/models/3D-SHR-009_v01/variants/sash/model.bbmodel",
+    "source_sha256": "ede2ef2731823b9132f2e5f573a9d8306d1cc119126f6b910dd1c39b6d381a9a",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/sash/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Spine",
+          "Hips",
+          "HandL",
+          "HandR"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "sha256": "2e61568018d16b39fc46c04b164df40e34963001d5d2df0c3ac70417c1587dc2"
+      }
+    ]
+  },
+  "3D-SHR-009/fabric_pouch": {
+    "source": "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/model.bbmodel",
+    "source_sha256": "92918c7ad54765e7b7bf5993212644fa9660a97530b2e2a388e766405fb4e47a",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-SHR-009/fabric_pouch/附件接合侧背与顶部.png",
+        "intent": "附件挂接和袖口的侧后交界",
+        "views": [
+          "top",
+          "south",
+          "west"
+        ],
+        "focus": [
+          "Spine",
+          "Hips",
+          "HandL",
+          "HandR"
+        ],
+        "animation": "AttachmentReview",
+        "time_s": 0.5355000000000001,
+        "sha256": "a59131dac6f202723ccd4726fd9f40b256b85db8570e49e3477b44892da5492a"
+      }
+    ]
+  },
+  "3D-NPC-014/field": {
+    "source": "asset_records/models/3D-NPC-014_v01/variants/field/model.bbmodel",
+    "source_sha256": "49defa2ac4ac3c65bc231ef4bbd681b9edd069f0f1a52e127d282e93f34db0bd",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/field/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "fe9332ce3111943e11824cc9bbcfe991e280d741b2f27da8997ae2cb7bec13ed"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/field/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.7548,
+        "sha256": "9cc06340d6d8b071083cca6b44540dd26f6190cb210ac9694ec29e53242a7ef2"
+      }
+    ]
+  },
+  "3D-NPC-014/merchant": {
+    "source": "asset_records/models/3D-NPC-014_v01/variants/merchant/model.bbmodel",
+    "source_sha256": "e3efaab9532b232677f400e00eac7569b70d06206a408fa2f0cc800ba3e23851",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/merchant/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "61b384b01a51af38c27286e386fe585b71b0966623c8dd4f0a6d2006bdd6aa18"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/merchant/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.7548,
+        "sha256": "ff1a35d1957841ba267e1001d0cb00b3628725486165f536a59e26b2ee139cbb"
+      }
+    ]
+  },
+  "3D-NPC-014/council": {
+    "source": "asset_records/models/3D-NPC-014_v01/variants/council/model.bbmodel",
+    "source_sha256": "b32024f00421f918befbb294588108296b610ae2fdfc5c0fea32fc6113970095",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/council/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "5ee8413e39479546f7e7b8b973dec238e9d88d1e7a5a56e28603084c34c10876"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/council/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.51,
+        "sha256": "5690c97397422620d4318a2d8554eafa6da1c90b9ea689335abe396763fe9586"
+      }
+    ]
+  },
+  "3D-NPC-014/smith": {
+    "source": "asset_records/models/3D-NPC-014_v01/variants/smith/model.bbmodel",
+    "source_sha256": "c4d000324f69fcab3cc87ec797cc31d2e508381a2115ff17897940eadb01e270",
+    "live_validation": {
+      "errors": [],
+      "warnings": []
+    },
+    "images": [
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/smith/顶肩和背结.png",
+        "intent": "顶肩、衣领和背结",
+        "views": [
+          "top",
+          "south"
+        ],
+        "focus": [
+          "Chest",
+          "Spine",
+          "Hips"
+        ],
+        "animation": null,
+        "time_s": null,
+        "sha256": "29ae0efaa7c350949f22fb63ffac24ff4d4608149ab0f38b37531bec5e2f48e2"
+      },
+      {
+        "path": "tasks/TEAM-ASSET-001/A/review-r02/supplemental/3D-NPC-014/smith/屈膝侧背.png",
+        "intent": "屈膝时袖口、裙摆和裤脚的侧背",
+        "views": [
+          "east",
+          "south"
+        ],
+        "focus": [],
+        "animation": "BendKnee",
+        "time_s": 0.7548,
+        "sha256": "fde59ca957d3731d80ac127ea558df3d0d4c53fd64aae8184def5a6acbd8f943"
+      }
+    ]
+  }
+}

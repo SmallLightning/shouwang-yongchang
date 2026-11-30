@@ -1,0 +1,236 @@
+{
+  "engine": "1.10.2.7",
+  "duration": 14.83369468,
+  "raw_capture_frames": 355,
+  "video_frames": 355,
+  "video_fps": 24,
+  "ffmpeg_decode_check": true,
+  "video_sha256": "71336f48eedc7a6ee68e9bbdf38fc4c80582eca1307a04bb388f159cdf87a5d4",
+  "runtime_samples": [
+    {
+      "label": "004",
+      "glb": "npc-004_main.glb",
+      "height": 0.96420047,
+      "sole_y": 0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "1d7828753b1761533e48a517a53e0044bba27c8c3310c8d36e5fa3d791d32b2b"
+    },
+    {
+      "label": "012",
+      "glb": "npc-012_bare.glb",
+      "height": 0.69988066,
+      "sole_y": -1e-08,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "19ee21024883268b86b74c47cb9c01e3d4e3fe4370ebac15a9698821344e9956"
+    },
+    {
+      "label": "015",
+      "glb": "npc-015_main.glb",
+      "height": 1.00193911,
+      "sole_y": 0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "629c1ea81d2ab259ec23786d0941be6cc5a578492b23fe1ea458e46ab8ad1928"
+    },
+    {
+      "label": "map",
+      "glb": "npc-004_spread_map.glb",
+      "height": 0.96420047,
+      "sole_y": 0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "8cbe4dd7b51b5140c80d50a025af88b312b9bf6f5364dbb8e7d51b023f53d1af"
+    },
+    {
+      "label": "bag",
+      "glb": "npc-012_bag.glb",
+      "height": 0.69988066,
+      "sole_y": -1e-08,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "1e0e5df4e29fb6618c947b56e9636585a9c8688c8337df72776d39e4377c0544"
+    },
+    {
+      "label": "field",
+      "glb": "npc-014_field.glb",
+      "height": 1.00193912,
+      "sole_y": -0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "aedfa0f47214a0426175125b28a5631c7663b08f31c022db760732a19a3da90e"
+    },
+    {
+      "label": "merchant",
+      "glb": "npc-014_merchant.glb",
+      "height": 1.00193911,
+      "sole_y": 0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "8e4c88d633eaed34126ff3d7ff7cbe9b79636ff540584ffcf2d282edfe15afb7"
+    },
+    {
+      "label": "council",
+      "glb": "npc-014_council.glb",
+      "height": 0.96420047,
+      "sole_y": 0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "5039aed7e2e0fb3bfc2955d011dc59deb45511c9853a09e320395160f570d453"
+    },
+    {
+      "label": "smith",
+      "glb": "npc-014_smith.glb",
+      "height": 1.00193911,
+      "sole_y": 0.0,
+      "yaw": 180,
+      "materials": 1,
+      "sha256": "21616f5e250d959c75f584035c82182de3e305a2dc8c4811946e51576a896f97"
+    }
+  ],
+  "shots": [
+    {
+      "name": "Stand",
+      "scene_time": 0.00629388,
+      "source_frame": 0
+    },
+    {
+      "name": "Walk",
+      "scene_time": 2.3360875,
+      "source_frame": 55
+    },
+    {
+      "name": "Action",
+      "scene_time": 5.50594695,
+      "source_frame": 131
+    },
+    {
+      "name": "Wardrobe",
+      "scene_time": 8.62808273,
+      "source_frame": 206
+    },
+    {
+      "name": "WardrobeMove",
+      "scene_time": 10.70584581,
+      "source_frame": 256
+    }
+  ],
+  "playback": [
+    {
+      "sample": "004",
+      "clip": "Idle",
+      "seconds": 2.72
+    },
+    {
+      "sample": "012",
+      "clip": "Idle",
+      "seconds": 1.4
+    },
+    {
+      "sample": "015",
+      "clip": "Idle",
+      "seconds": 2.72
+    },
+    {
+      "sample": "004",
+      "clip": "Walk",
+      "seconds": 1.22
+    },
+    {
+      "sample": "012",
+      "clip": "ShortStep",
+      "seconds": 1.64
+    },
+    {
+      "sample": "015",
+      "clip": "Walk",
+      "seconds": 1.09
+    },
+    {
+      "sample": "map",
+      "clip": "MapHeld",
+      "seconds": 1.4
+    },
+    {
+      "sample": "bag",
+      "clip": "BendKnee",
+      "seconds": 1.54
+    },
+    {
+      "sample": "015",
+      "clip": "LookBack",
+      "seconds": 1.55
+    },
+    {
+      "sample": "bag",
+      "clip": "Wave",
+      "seconds": 1.55
+    },
+    {
+      "sample": "015",
+      "clip": "Talk",
+      "seconds": 1.2
+    },
+    {
+      "sample": "field",
+      "clip": "Idle",
+      "seconds": 2.72
+    },
+    {
+      "sample": "merchant",
+      "clip": "Idle",
+      "seconds": 2.72
+    },
+    {
+      "sample": "council",
+      "clip": "Idle",
+      "seconds": 2.72
+    },
+    {
+      "sample": "smith",
+      "clip": "Idle",
+      "seconds": 2.72
+    },
+    {
+      "sample": "field",
+      "clip": "Walk",
+      "seconds": 1.2
+    },
+    {
+      "sample": "merchant",
+      "clip": "Walk",
+      "seconds": 1.09
+    },
+    {
+      "sample": "council",
+      "clip": "Walk",
+      "seconds": 1.22
+    },
+    {
+      "sample": "smith",
+      "clip": "Walk",
+      "seconds": 1.25
+    },
+    {
+      "sample": "field",
+      "clip": "BendKnee",
+      "seconds": 1.48
+    },
+    {
+      "sample": "merchant",
+      "clip": "BendKnee",
+      "seconds": 1.48
+    },
+    {
+      "sample": "council",
+      "clip": "BendKnee",
+      "seconds": 1.0
+    },
+    {
+      "sample": "smith",
+      "clip": "BendKnee",
+      "seconds": 1.48
+    }
+  ]
+}

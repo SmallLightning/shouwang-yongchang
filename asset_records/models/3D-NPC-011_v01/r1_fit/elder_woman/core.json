@@ -1,0 +1,353 @@
+{
+ "Root": {
+  "parent": null,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Hips": {
+  "parent": "Root",
+  "origin": [
+   0,
+   12.12,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Spine": {
+  "parent": "Hips",
+  "origin": [
+   0,
+   14.91,
+   0.08
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Chest": {
+  "parent": "Spine",
+  "origin": [
+   0,
+   17.31,
+   -0.4
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Neck": {
+  "parent": "Chest",
+  "origin": [
+   0,
+   19.98,
+   -1
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Head": {
+  "parent": "Neck",
+  "origin": [
+   0,
+   21.11,
+   -1.48
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "HairRoot": {
+  "parent": "Head",
+  "origin": [
+   0,
+   25.53,
+   -1.24
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Ponytail": {
+  "parent": "Head",
+  "origin": [
+   0,
+   22.97,
+   1.18
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "CapeRoot": {
+  "parent": "Chest",
+  "origin": [
+   -2.2,
+   19.23,
+   -0.4
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Jade": {
+  "parent": "Chest",
+  "origin": [
+   0,
+   17.85,
+   -2.41
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ShoulderL": {
+  "parent": "Chest",
+  "origin": [
+   -2.54,
+   19.35,
+   -0.66
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "UpperArmL": {
+  "parent": "ShoulderL",
+  "origin": [
+   -2.98,
+   18.71,
+   -0.59
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ForearmL": {
+  "parent": "UpperArmL",
+  "origin": [
+   -3.79,
+   15.83,
+   -0.45
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "HandL": {
+  "parent": "ForearmL",
+  "origin": [
+   -4.52,
+   11.7,
+   -0.47
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ShoulderR": {
+  "parent": "Chest",
+  "origin": [
+   2.54,
+   19.35,
+   -0.66
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "UpperArmR": {
+  "parent": "ShoulderR",
+  "origin": [
+   2.98,
+   18.71,
+   -0.59
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ForearmR": {
+  "parent": "UpperArmR",
+  "origin": [
+   3.79,
+   15.83,
+   -0.45
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "HandR": {
+  "parent": "ForearmR",
+  "origin": [
+   4.52,
+   11.7,
+   -0.47
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "Tassel": {
+  "parent": "Hips",
+  "origin": [
+   0,
+   14.59,
+   1.85
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ThighL": {
+  "parent": "Hips",
+  "origin": [
+   -1.96,
+   11.88,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ShinL": {
+  "parent": "ThighL",
+  "origin": [
+   -1.96,
+   6.49,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "FootL": {
+  "parent": "ShinL",
+  "origin": [
+   -1.96,
+   1.62,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "SkirtL": {
+  "parent": "Hips",
+  "origin": [
+   -0.82,
+   14.36,
+   -0.68
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ThighR": {
+  "parent": "Hips",
+  "origin": [
+   1.96,
+   11.88,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ShinR": {
+  "parent": "ThighR",
+  "origin": [
+   1.96,
+   6.49,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "FootR": {
+  "parent": "ShinR",
+  "origin": [
+   1.96,
+   1.62,
+   0
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ },
+ "SkirtR": {
+  "parent": "Hips",
+  "origin": [
+   0.82,
+   14.36,
+   -0.68
+  ],
+  "rotation": [
+   0,
+   0,
+   0
+  ]
+ }
+}

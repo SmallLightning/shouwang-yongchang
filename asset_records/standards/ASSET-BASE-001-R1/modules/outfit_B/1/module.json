@@ -1,0 +1,41 @@
+{
+ "id": "outfit_B",
+ "version": "1",
+ "author": "作者乙",
+ "slot": "outfit",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "covers": [
+  "Chest.ribs",
+  "Spine.abdomen",
+  "UpperArmL.upper sleeve",
+  "UpperArmR.upper sleeve",
+  "ThighL.upper leg",
+  "ThighR.upper leg"
+ ],
+ "retain": [
+  "Neck.neck",
+  "HandL.palm",
+  "HandR.palm"
+ ],
+ "requires": [
+  "body"
+ ],
+ "compatible_body": "yc-boy-1",
+ "replacements": {
+  "Chest.ribs": "Upper/shirt",
+  "Spine.abdomen": "Upper/waist",
+  "UpperArmL.upper sleeve": "Sleeves/cloth",
+  "UpperArmR.upper sleeve": "Sleeves/cloth",
+  "ThighL.upper leg": "Trousers/leg",
+  "ThighR.upper leg": "Trousers/leg"
+ }
+}

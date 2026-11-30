@@ -1,0 +1,29 @@
+{
+  "method": "Dora +Z, same external speed for both rigs, 501 samples per step for 6 steps",
+  "data": {
+    "v07": {
+      "durationSeconds": 1.0,
+      "maxExpectedStanceGapH": 0.020903219249514365,
+      "meanExpectedStanceGapH": 0.008050532074126234,
+      "lowestSoleH": -0.013720953092137948,
+      "highestSwingSoleH": 0.0202357641193657,
+      "maxContactDriftH": {
+        "heel": 0.07243780946697698,
+        "flat": 0.46730074104148683,
+        "toe": 0.07920101623948761
+      }
+    },
+    "walkR01": {
+      "durationSeconds": 1.159999966621399,
+      "maxExpectedStanceGapH": 7.323813641097824e-05,
+      "meanExpectedStanceGapH": 1.796510127156246e-05,
+      "lowestSoleH": -7.323813641097824e-05,
+      "highestSwingSoleH": 0.0395632100979264,
+      "maxContactDriftH": {
+        "heel": 1.876724135960184e-05,
+        "flat": 1.2148367008801841e-05,
+        "toe": 0.00039899690343525585
+      }
+    }
+  }
+}

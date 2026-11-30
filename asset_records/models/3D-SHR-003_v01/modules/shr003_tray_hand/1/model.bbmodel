@@ -1,0 +1,4353 @@
+{
+ "meta": {
+  "format_version": "5.0",
+  "model_format": "free",
+  "box_uv": false
+ },
+ "name": "shr003_tray_hand",
+ "resolution": {
+  "width": 128,
+  "height": 128
+ },
+ "elements": [
+  {
+   "type": "cube",
+   "name": "Wrist seat R / Palm root",
+   "uuid": "657e264d-b93b-5d53-8862-1d0bcb6c6451",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.99,
+    13.945,
+    -0.31
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      60,
+      13,
+      69,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      71,
+      13,
+      80,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      93,
+      1,
+      102,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      104,
+      1,
+      113,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      82,
+      13,
+      91,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      93,
+      13,
+      102,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.25,
+    13.72,
+    -1.09
+   ],
+   "to": [
+    5.73,
+    14.17,
+    0.47
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Palm heel R / Palm root",
+   "uuid": "530520a2-d18a-5fb9-b775-040701a49918",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.99,
+    13.54,
+    -0.31
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      37,
+      34,
+      46,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      48,
+      34,
+      57,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      10,
+      11
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      21,
+      11
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      109,
+      29,
+      119,
+      31
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      1,
+      34,
+      11,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.21,
+    13.36,
+    -1.17
+   ],
+   "to": [
+    5.77,
+    13.72,
+    0.55
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Palm block R / Palm root",
+   "uuid": "da65a00c-a1c5-5adb-bb6f-141c8225d903",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.995,
+    13.14,
+    -0.325
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12,
+      13,
+      22,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      24,
+      13,
+      34,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      45,
+      1,
+      55,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      57,
+      1,
+      67,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      104,
+      13,
+      113,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      115,
+      13,
+      124,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.18,
+    12.92,
+    -1.07
+   ],
+   "to": [
+    5.81,
+    13.36,
+    0.42
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Radial chamfer R / Palm root",
+   "uuid": "f5a2e7a4-91cf-50fc-834b-e7f65a31d6e1",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.995,
+    13.16,
+    -1.13
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      81,
+      34,
+      89,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      91,
+      34,
+      99,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      101,
+      34,
+      109,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      111,
+      34,
+      119,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      106,
+      54,
+      108,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      110,
+      54,
+      112,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.29,
+    12.96,
+    -1.19
+   ],
+   "to": [
+    5.7,
+    13.36,
+    -1.07
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Ulnar chamfer R / Palm root",
+   "uuid": "f92a5673-d938-545b-8abb-3515b1c98c6f",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.97,
+    13.175,
+    0.49
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      38,
+      9,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      11,
+      38,
+      19,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      21,
+      38,
+      29,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      31,
+      38,
+      39,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      114,
+      54,
+      116,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      118,
+      54,
+      120,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.28,
+    12.99,
+    0.42
+   ],
+   "to": [
+    5.66,
+    13.36,
+    0.56
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle R / Finger group/Index",
+   "uuid": "ab24c77e-009d-5d8c-b3c2-3de85fbb7f0e",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.62,
+    12.75,
+    -0.97
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      67,
+      24,
+      72,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      74,
+      24,
+      79,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      121,
+      38,
+      126,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      1,
+      42,
+      6,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      29,
+      29,
+      31,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      33,
+      29,
+      35,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.23,
+    12.53,
+    -1.145
+   ],
+   "to": [
+    5.01,
+    12.97,
+    -0.795
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx R / Finger group/Index",
+   "uuid": "31066ac8-07da-571c-b9f1-7e236b800ba8",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.541,
+    12.3725,
+    -0.97
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8,
+      46,
+      12,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      14,
+      46,
+      18,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      20,
+      46,
+      24,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      26,
+      46,
+      30,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      122,
+      54,
+      124,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      1,
+      58,
+      3,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.198,
+    12.215,
+    -1.13625
+   ],
+   "to": [
+    4.884,
+    12.53,
+    -0.80375
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad R / Finger group/Index",
+   "uuid": "fa779110-f0e3-5cc8-b429-be0aa570af56",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.465,
+    12.073,
+    -0.97
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      73,
+      50,
+      76,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      78,
+      50,
+      81,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      83,
+      50,
+      86,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      88,
+      50,
+      91,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      5,
+      58,
+      7,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      9,
+      58,
+      11,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.18,
+    11.931,
+    -1.124
+   ],
+   "to": [
+    4.75,
+    12.215,
+    -0.816
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle R / Finger group/Middle",
+   "uuid": "8d28b502-aacf-5671-9d3b-10612a2db23f",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.62,
+    12.6905,
+    -0.554
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      81,
+      24,
+      86,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      88,
+      24,
+      93,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      8,
+      42,
+      13,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      15,
+      42,
+      20,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      37,
+      29,
+      39,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      41,
+      29,
+      43,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.23,
+    12.411,
+    -0.75
+   ],
+   "to": [
+    5.01,
+    12.97,
+    -0.358
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx R / Finger group/Middle",
+   "uuid": "e482b0ba-234b-5c0d-ac08-e9a8f85aab6f",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.541,
+    12.2535,
+    -0.554
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      32,
+      46,
+      36,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      38,
+      46,
+      42,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      44,
+      46,
+      48,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      50,
+      46,
+      54,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      13,
+      58,
+      15,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      17,
+      58,
+      19,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.198,
+    12.096,
+    -0.7402
+   ],
+   "to": [
+    4.884,
+    12.411,
+    -0.3678
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad R / Finger group/Middle",
+   "uuid": "d7e19697-ecbf-59ac-b7cf-97d35c21a6a4",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.465,
+    11.954,
+    -0.554
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      93,
+      50,
+      96,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      98,
+      50,
+      101,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      103,
+      50,
+      106,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      108,
+      50,
+      111,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      21,
+      58,
+      23,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      25,
+      58,
+      27,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.18,
+    11.812,
+    -0.72648
+   ],
+   "to": [
+    4.75,
+    12.096,
+    -0.38152
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle R / Finger group/Ring",
+   "uuid": "83955268-8e59-5776-89f7-aa530f28af03",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.62,
+    12.72237,
+    -0.121
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      95,
+      24,
+      100,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      102,
+      24,
+      107,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      22,
+      42,
+      27,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      29,
+      42,
+      34,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      45,
+      29,
+      47,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      49,
+      29,
+      51,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.23,
+    12.47475,
+    -0.312
+   ],
+   "to": [
+    5.01,
+    12.97,
+    0.07
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx R / Finger group/Ring",
+   "uuid": "06a264dd-e4fb-56e3-b8a1-eeae26e18c5a",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.541,
+    12.31725,
+    -0.121
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      56,
+      46,
+      60,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      62,
+      46,
+      66,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      68,
+      46,
+      72,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      74,
+      46,
+      78,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      29,
+      58,
+      31,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      33,
+      58,
+      35,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.198,
+    12.15975,
+    -0.30245
+   ],
+   "to": [
+    4.884,
+    12.47475,
+    0.06045
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad R / Finger group/Ring",
+   "uuid": "357558f0-2abf-5ee3-8d11-d1fabb7dc0b4",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.465,
+    12.01775,
+    -0.121
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      113,
+      50,
+      116,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      118,
+      50,
+      121,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      123,
+      50,
+      126,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      1,
+      54,
+      4,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      37,
+      58,
+      39,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      41,
+      58,
+      43,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.18,
+    11.87575,
+    -0.28908
+   ],
+   "to": [
+    4.75,
+    12.15975,
+    0.04708
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle R / Finger group/Little",
+   "uuid": "6d530a7b-1c6b-5a52-a18b-bed2d018d998",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.62,
+    12.82875,
+    0.294
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      36,
+      42,
+      41,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      43,
+      42,
+      48,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      50,
+      42,
+      55,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      57,
+      42,
+      62,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      45,
+      58,
+      47,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      49,
+      58,
+      51,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.23,
+    12.6575,
+    0.131
+   ],
+   "to": [
+    5.01,
+    13.0,
+    0.457
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx R / Finger group/Little",
+   "uuid": "9c402940-91d4-5dd0-905c-068368983a33",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.541,
+    12.5,
+    0.294
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      80,
+      46,
+      84,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      86,
+      46,
+      90,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      92,
+      46,
+      96,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      98,
+      46,
+      102,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      53,
+      58,
+      55,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      57,
+      58,
+      59,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.198,
+    12.3425,
+    0.13915
+   ],
+   "to": [
+    4.884,
+    12.6575,
+    0.44885
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad R / Finger group/Little",
+   "uuid": "f8626c85-e126-5164-b6b6-647f216d3b72",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.465,
+    12.2005,
+    0.294
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6,
+      54,
+      9,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      11,
+      54,
+      14,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      16,
+      54,
+      19,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      21,
+      54,
+      24,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      61,
+      58,
+      63,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      65,
+      58,
+      67,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.18,
+    12.0585,
+    0.15056
+   ],
+   "to": [
+    4.75,
+    12.3425,
+    0.43744
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Thenar base R / Thumb",
+   "uuid": "3bf2d0f4-b1d6-54ec-ac4b-3089353e3b67",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.46,
+    13.475,
+    -1.21
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      69,
+      58,
+      71,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      73,
+      58,
+      75,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      77,
+      58,
+      79,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      81,
+      58,
+      83,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      85,
+      58,
+      87,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      89,
+      58,
+      91,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.26,
+    13.29,
+    -1.38
+   ],
+   "to": [
+    4.66,
+    13.66,
+    -1.04
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Lateral thumb joint R / Thumb",
+   "uuid": "b1257789-b03a-5801-9fcd-2c6f92bbd8e5",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.354,
+    13.381,
+    -1.584
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      53,
+      29,
+      55,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      57,
+      29,
+      59,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      93,
+      58,
+      95,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      97,
+      58,
+      99,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      61,
+      29,
+      63,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      65,
+      29,
+      67,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    4.188,
+    13.166,
+    -1.788
+   ],
+   "to": [
+    4.52,
+    13.596,
+    -1.38
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Thumb pad at rim R / Thumb",
+   "uuid": "a61a85e0-cea1-53dc-9071-d6e554719dfa",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    4.029,
+    13.385,
+    -1.8025
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      101,
+      58,
+      103,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      105,
+      58,
+      107,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      109,
+      58,
+      111,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      113,
+      58,
+      115,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      117,
+      58,
+      119,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      121,
+      58,
+      123,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    3.87,
+    13.19,
+    -1.915
+   ],
+   "to": [
+    4.188,
+    13.58,
+    -1.69
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Wrist seat L / Palm root",
+   "uuid": "f8af039b-3350-57c5-9501-b472670e256a",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.99,
+    13.945,
+    -0.31
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      24,
+      10,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      12,
+      24,
+      21,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      115,
+      1,
+      124,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      1,
+      13,
+      10,
+      22
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      23,
+      24,
+      32,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      34,
+      24,
+      43,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.73,
+    13.72,
+    -1.09
+   ],
+   "to": [
+    -4.25,
+    14.17,
+    0.47
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Palm heel L / Palm root",
+   "uuid": "2861958d-6264-5b4a-aa03-1a24856b67e6",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.99,
+    13.54,
+    -0.31
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      59,
+      34,
+      68,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      70,
+      34,
+      79,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      23,
+      1,
+      32,
+      11
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      34,
+      1,
+      43,
+      11
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      13,
+      34,
+      23,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      25,
+      34,
+      35,
+      36
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.77,
+    13.36,
+    -1.17
+   ],
+   "to": [
+    -4.21,
+    13.72,
+    0.55
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Palm block L / Palm root",
+   "uuid": "edcd8989-6f66-54ab-8468-e17502052adb",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.995,
+    13.14,
+    -0.325
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      36,
+      13,
+      46,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      48,
+      13,
+      58,
+      16
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      69,
+      1,
+      79,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      81,
+      1,
+      91,
+      10
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      45,
+      24,
+      54,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      56,
+      24,
+      65,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.81,
+    12.92,
+    -1.07
+   ],
+   "to": [
+    -4.18,
+    13.36,
+    0.42
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Radial chamfer L / Palm root",
+   "uuid": "fad5425d-2c56-5083-9d7e-374295adfe47",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.995,
+    13.16,
+    -1.13
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      41,
+      38,
+      49,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      51,
+      38,
+      59,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      61,
+      38,
+      69,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      71,
+      38,
+      79,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      125,
+      58,
+      127,
+      60
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      1,
+      62,
+      3,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.7,
+    12.96,
+    -1.19
+   ],
+   "to": [
+    -4.29,
+    13.36,
+    -1.07
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Ulnar chamfer L / Palm root",
+   "uuid": "5c863a44-5baf-50bd-b482-4c6ac72b7595",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.97,
+    13.175,
+    0.49
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      81,
+      38,
+      89,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      91,
+      38,
+      99,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      101,
+      38,
+      109,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      111,
+      38,
+      119,
+      40
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      5,
+      62,
+      7,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      9,
+      62,
+      11,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.66,
+    12.99,
+    0.42
+   ],
+   "to": [
+    -4.28,
+    13.36,
+    0.56
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle L / Finger group/Index",
+   "uuid": "8610430b-c7ad-5c78-b070-c419afaab645",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.62,
+    12.75,
+    -0.97
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      109,
+      24,
+      114,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      116,
+      24,
+      121,
+      27
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      64,
+      42,
+      69,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      71,
+      42,
+      76,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      69,
+      29,
+      71,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      29,
+      75,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.01,
+    12.53,
+    -1.145
+   ],
+   "to": [
+    -4.23,
+    12.97,
+    -0.795
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx L / Finger group/Index",
+   "uuid": "cc20b7b7-262a-5097-a861-37b6a6a64c25",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.541,
+    12.3725,
+    -0.97
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      104,
+      46,
+      108,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      110,
+      46,
+      114,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      116,
+      46,
+      120,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      122,
+      46,
+      126,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      13,
+      62,
+      15,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      17,
+      62,
+      19,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.884,
+    12.215,
+    -1.13625
+   ],
+   "to": [
+    -4.198,
+    12.53,
+    -0.80375
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad L / Finger group/Index",
+   "uuid": "2b80916f-4d9d-5411-9226-aa10d2f15e6e",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.465,
+    12.073,
+    -0.97
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      26,
+      54,
+      29,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      31,
+      54,
+      34,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      36,
+      54,
+      39,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      41,
+      54,
+      44,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      21,
+      62,
+      23,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      25,
+      62,
+      27,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.75,
+    11.931,
+    -1.124
+   ],
+   "to": [
+    -4.18,
+    12.215,
+    -0.816
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle L / Finger group/Middle",
+   "uuid": "a7747d9e-08ed-58ae-8e84-bd09c0323ba0",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.62,
+    12.6905,
+    -0.554
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      29,
+      6,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      8,
+      29,
+      13,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      78,
+      42,
+      83,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      85,
+      42,
+      90,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      77,
+      29,
+      79,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      81,
+      29,
+      83,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.01,
+    12.411,
+    -0.75
+   ],
+   "to": [
+    -4.23,
+    12.97,
+    -0.358
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx L / Finger group/Middle",
+   "uuid": "e97aa352-f8e0-5e10-8f15-9e352788b8c7",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.541,
+    12.2535,
+    -0.554
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      50,
+      5,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      7,
+      50,
+      11,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      13,
+      50,
+      17,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      19,
+      50,
+      23,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      29,
+      62,
+      31,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      33,
+      62,
+      35,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.884,
+    12.096,
+    -0.7402
+   ],
+   "to": [
+    -4.198,
+    12.411,
+    -0.3678
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad L / Finger group/Middle",
+   "uuid": "3c7bc06e-f0ba-5a3e-a60a-0f2d64c95a42",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.465,
+    11.954,
+    -0.554
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      46,
+      54,
+      49,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      51,
+      54,
+      54,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      56,
+      54,
+      59,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      61,
+      54,
+      64,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      37,
+      62,
+      39,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      41,
+      62,
+      43,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.75,
+    11.812,
+    -0.72648
+   ],
+   "to": [
+    -4.18,
+    12.096,
+    -0.38152
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle L / Finger group/Ring",
+   "uuid": "316d5447-880b-5126-8910-0034d5f74054",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.62,
+    12.72237,
+    -0.121
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15,
+      29,
+      20,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      22,
+      29,
+      27,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      92,
+      42,
+      97,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      99,
+      42,
+      104,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      85,
+      29,
+      87,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      89,
+      29,
+      91,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.01,
+    12.47475,
+    -0.312
+   ],
+   "to": [
+    -4.23,
+    12.97,
+    0.07
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx L / Finger group/Ring",
+   "uuid": "a2a77694-e643-5a47-92fd-2ac56c19729f",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.541,
+    12.31725,
+    -0.121
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      25,
+      50,
+      29,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      31,
+      50,
+      35,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      37,
+      50,
+      41,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      43,
+      50,
+      47,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      45,
+      62,
+      47,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      49,
+      62,
+      51,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.884,
+    12.15975,
+    -0.30245
+   ],
+   "to": [
+    -4.198,
+    12.47475,
+    0.06045
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad L / Finger group/Ring",
+   "uuid": "15ceda52-c2f0-54b3-ab12-0de69df9bf71",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.465,
+    12.01775,
+    -0.121
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      66,
+      54,
+      69,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      71,
+      54,
+      74,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      76,
+      54,
+      79,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      81,
+      54,
+      84,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      53,
+      62,
+      55,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      57,
+      62,
+      59,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.75,
+    11.87575,
+    -0.28908
+   ],
+   "to": [
+    -4.18,
+    12.15975,
+    0.04708
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Knuckle L / Finger group/Little",
+   "uuid": "f330b465-8f95-59ea-927c-9813782a9382",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.62,
+    12.82875,
+    0.294
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      106,
+      42,
+      111,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      113,
+      42,
+      118,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      120,
+      42,
+      125,
+      44
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      1,
+      46,
+      6,
+      48
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      61,
+      62,
+      63,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      65,
+      62,
+      67,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -5.01,
+    12.6575,
+    0.131
+   ],
+   "to": [
+    -4.23,
+    13.0,
+    0.457
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Middle phalanx L / Finger group/Little",
+   "uuid": "8831488c-69b8-55ce-a7c8-4d3d5e5e9c4f",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.541,
+    12.5,
+    0.294
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      49,
+      50,
+      53,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      55,
+      50,
+      59,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      61,
+      50,
+      65,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      67,
+      50,
+      71,
+      52
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      69,
+      62,
+      71,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      62,
+      75,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.884,
+    12.3425,
+    0.13915
+   ],
+   "to": [
+    -4.198,
+    12.6575,
+    0.44885
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Tray bearing pad L / Finger group/Little",
+   "uuid": "23f3cff6-b5c0-545d-939c-5ab74535fb64",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.465,
+    12.2005,
+    0.294
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      86,
+      54,
+      89,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      91,
+      54,
+      94,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      96,
+      54,
+      99,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      101,
+      54,
+      104,
+      56
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      77,
+      62,
+      79,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      81,
+      62,
+      83,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.75,
+    12.0585,
+    0.15056
+   ],
+   "to": [
+    -4.18,
+    12.3425,
+    0.43744
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Thenar base L / Thumb",
+   "uuid": "5756c223-84fe-5631-930c-012f666ec7ae",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.46,
+    13.475,
+    -1.21
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      85,
+      62,
+      87,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      89,
+      62,
+      91,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      93,
+      62,
+      95,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      97,
+      62,
+      99,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      101,
+      62,
+      103,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      105,
+      62,
+      107,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.66,
+    13.29,
+    -1.38
+   ],
+   "to": [
+    -4.26,
+    13.66,
+    -1.04
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Lateral thumb joint L / Thumb",
+   "uuid": "90b920fe-0518-5662-b48b-2961e7424148",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.354,
+    13.381,
+    -1.584
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      93,
+      29,
+      95,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      97,
+      29,
+      99,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      109,
+      62,
+      111,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      113,
+      62,
+      115,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      101,
+      29,
+      103,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      105,
+      29,
+      107,
+      32
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.52,
+    13.166,
+    -1.788
+   ],
+   "to": [
+    -4.188,
+    13.596,
+    -1.38
+   ]
+  },
+  {
+   "type": "cube",
+   "name": "Thumb pad at rim L / Thumb",
+   "uuid": "4af86bc0-4be9-5a60-a50e-9e8108e7c87f",
+   "box_uv": false,
+   "autouv": 0,
+   "inflate": 0,
+   "origin": [
+    -4.029,
+    13.385,
+    -1.8025
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      117,
+      62,
+      119,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "south": {
+     "uv": [
+      121,
+      62,
+      123,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "up": {
+     "uv": [
+      125,
+      62,
+      127,
+      64
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "down": {
+     "uv": [
+      1,
+      66,
+      3,
+      68
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "east": {
+     "uv": [
+      5,
+      66,
+      7,
+      68
+     ],
+     "texture": 0,
+     "rotation": 0
+    },
+    "west": {
+     "uv": [
+      9,
+      66,
+      11,
+      68
+     ],
+     "texture": 0,
+     "rotation": 0
+    }
+   },
+   "from": [
+    -4.188,
+    13.19,
+    -1.915
+   ],
+   "to": [
+    -3.87,
+    13.58,
+    -1.69
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Root",
+   "uuid": "8a173059-b4c7-5c26-b21a-b327d789c49c",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Hips",
+   "uuid": "cb044023-80f1-5dab-94ae-dbbfd1098594",
+   "origin": [
+    0,
+    14.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Spine",
+   "uuid": "f43d4395-50cf-5aa7-8804-48173c88a99e",
+   "origin": [
+    0,
+    16.1,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Chest",
+   "uuid": "8ee5e262-7cb2-5dfb-9fe5-383a79521a02",
+   "origin": [
+    0,
+    18.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Neck",
+   "uuid": "1a311a0f-d322-570c-ac06-a81b9cbff17e",
+   "origin": [
+    0,
+    24,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Head",
+   "uuid": "6cba9f5c-089b-5261-af43-1bb956031481",
+   "origin": [
+    0,
+    24.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HairRoot",
+   "uuid": "d8a272b5-8a1a-55a4-b6b2-b3fca43a0e2f",
+   "origin": [
+    0,
+    32.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Ponytail",
+   "uuid": "ecc86053-6a52-5cb3-b498-4b236dce7d37",
+   "origin": [
+    0,
+    33.55,
+    2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "CapeRoot",
+   "uuid": "50686132-d283-5e88-8c5a-6761545500b8",
+   "origin": [
+    -3.7,
+    22.8,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Jade",
+   "uuid": "7d6db7b9-f27d-56f3-8106-f64c3aecba17",
+   "origin": [
+    -1.55,
+    21,
+    -2.34
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShoulderL",
+   "uuid": "c4c30182-bad6-5655-8690-161989686b87",
+   "origin": [
+    -2.8,
+    22.7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "UpperArmL",
+   "uuid": "83b1ad5f-661d-5878-8e94-c88d5abbd1e0",
+   "origin": [
+    -4.1,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ForearmL",
+   "uuid": "ae96aaa9-ca4a-5934-9512-7a4bf7306562",
+   "origin": [
+    -4.75,
+    17.9,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HandL",
+   "uuid": "abe97c6e-3dac-506a-830f-fd5976ade0d1",
+   "origin": [
+    -4.98,
+    14,
+    -0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShoulderR",
+   "uuid": "40e9c561-13f0-5853-a2d1-fece88c9ac29",
+   "origin": [
+    2.8,
+    22.7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "UpperArmR",
+   "uuid": "2c4c683c-e92d-5a0f-ad39-e68ddc656d4b",
+   "origin": [
+    4.1,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ForearmR",
+   "uuid": "e858c9b0-21ae-52f1-8f03-d4cfd454bab0",
+   "origin": [
+    4.75,
+    17.9,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "HandR",
+   "uuid": "90d58eb7-ae24-5f94-a867-5489c7559b3e",
+   "origin": [
+    4.98,
+    14,
+    -0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "Tassel",
+   "uuid": "25bf8129-c262-5955-ab82-6fdd23606684",
+   "origin": [
+    2.5,
+    15.3,
+    -2.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ThighL",
+   "uuid": "66c041b4-087e-5bf5-a372-382889c4614b",
+   "origin": [
+    -2.0,
+    14.25,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShinL",
+   "uuid": "8a4a93e4-f1ef-5a08-ae1c-94cefb7628ad",
+   "origin": [
+    -2.0,
+    6.6,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "FootL",
+   "uuid": "d000cde6-a873-566d-941b-43b3775c3b04",
+   "origin": [
+    -2.0,
+    2.33,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "SkirtL",
+   "uuid": "21cf09e5-9b0a-5db0-b546-53c1ccf93ba0",
+   "origin": [
+    -2.25,
+    14.75,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ThighR",
+   "uuid": "7c9ff647-8e75-5f26-853e-8372a0178067",
+   "origin": [
+    2.0,
+    14.25,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "ShinR",
+   "uuid": "20cf4d21-e313-5fc4-869c-40208784fe46",
+   "origin": [
+    2.0,
+    6.6,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "FootR",
+   "uuid": "46ec844f-81ee-555c-bb3b-5691d85b50cc",
+   "origin": [
+    2.0,
+    2.33,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "SkirtR",
+   "uuid": "70a1c183-f6b6-55d0-a108-fd44a1b2227d",
+   "origin": [
+    2.25,
+    14.75,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "children": []
+  },
+  {
+   "name": "shr003_tray_hand~hand~HandR",
+   "uuid": "f9cc3a52-4021-5015-b270-7e6aa4f6b02c",
+   "origin": [
+    4.98,
+    14,
+    -0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "isOpen": false,
+   "children": []
+  },
+  {
+   "name": "shr003_tray_hand~hand~HandL",
+   "uuid": "975b59f3-5766-5e4a-8a1c-a48d4507517a",
+   "origin": [
+    -4.98,
+    14,
+    -0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "isOpen": false,
+   "children": []
+  }
+ ],
+ "outliner": [
+  {
+   "uuid": "8a173059-b4c7-5c26-b21a-b327d789c49c",
+   "children": [
+    {
+     "uuid": "cb044023-80f1-5dab-94ae-dbbfd1098594",
+     "children": [
+      {
+       "uuid": "f43d4395-50cf-5aa7-8804-48173c88a99e",
+       "children": [
+        {
+         "uuid": "8ee5e262-7cb2-5dfb-9fe5-383a79521a02",
+         "children": [
+          {
+           "uuid": "1a311a0f-d322-570c-ac06-a81b9cbff17e",
+           "children": [
+            {
+             "uuid": "6cba9f5c-089b-5261-af43-1bb956031481",
+             "children": [
+              {
+               "uuid": "d8a272b5-8a1a-55a4-b6b2-b3fca43a0e2f",
+               "children": []
+              },
+              {
+               "uuid": "ecc86053-6a52-5cb3-b498-4b236dce7d37",
+               "children": []
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "50686132-d283-5e88-8c5a-6761545500b8",
+           "children": []
+          },
+          {
+           "uuid": "7d6db7b9-f27d-56f3-8106-f64c3aecba17",
+           "children": []
+          },
+          {
+           "uuid": "c4c30182-bad6-5655-8690-161989686b87",
+           "children": [
+            {
+             "uuid": "83b1ad5f-661d-5878-8e94-c88d5abbd1e0",
+             "children": [
+              {
+               "uuid": "ae96aaa9-ca4a-5934-9512-7a4bf7306562",
+               "children": [
+                {
+                 "uuid": "abe97c6e-3dac-506a-830f-fd5976ade0d1",
+                 "children": [
+                  {
+                   "uuid": "975b59f3-5766-5e4a-8a1c-a48d4507517a",
+                   "children": [
+                    "f8af039b-3350-57c5-9501-b472670e256a",
+                    "2861958d-6264-5b4a-aa03-1a24856b67e6",
+                    "edcd8989-6f66-54ab-8468-e17502052adb",
+                    "fad5425d-2c56-5083-9d7e-374295adfe47",
+                    "5c863a44-5baf-50bd-b482-4c6ac72b7595",
+                    "8610430b-c7ad-5c78-b070-c419afaab645",
+                    "cc20b7b7-262a-5097-a861-37b6a6a64c25",
+                    "2b80916f-4d9d-5411-9226-aa10d2f15e6e",
+                    "a7747d9e-08ed-58ae-8e84-bd09c0323ba0",
+                    "e97aa352-f8e0-5e10-8f15-9e352788b8c7",
+                    "3c7bc06e-f0ba-5a3e-a60a-0f2d64c95a42",
+                    "316d5447-880b-5126-8910-0034d5f74054",
+                    "a2a77694-e643-5a47-92fd-2ac56c19729f",
+                    "15ceda52-c2f0-54b3-ab12-0de69df9bf71",
+                    "f330b465-8f95-59ea-927c-9813782a9382",
+                    "8831488c-69b8-55ce-a7c8-4d3d5e5e9c4f",
+                    "23f3cff6-b5c0-545d-939c-5ab74535fb64",
+                    "5756c223-84fe-5631-930c-012f666ec7ae",
+                    "90b920fe-0518-5662-b48b-2961e7424148",
+                    "4af86bc0-4be9-5a60-a50e-9e8108e7c87f"
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "uuid": "40e9c561-13f0-5853-a2d1-fece88c9ac29",
+           "children": [
+            {
+             "uuid": "2c4c683c-e92d-5a0f-ad39-e68ddc656d4b",
+             "children": [
+              {
+               "uuid": "e858c9b0-21ae-52f1-8f03-d4cfd454bab0",
+               "children": [
+                {
+                 "uuid": "90d58eb7-ae24-5f94-a867-5489c7559b3e",
+                 "children": [
+                  {
+                   "uuid": "f9cc3a52-4021-5015-b270-7e6aa4f6b02c",
+                   "children": [
+                    "657e264d-b93b-5d53-8862-1d0bcb6c6451",
+                    "530520a2-d18a-5fb9-b775-040701a49918",
+                    "da65a00c-a1c5-5adb-bb6f-141c8225d903",
+                    "f5a2e7a4-91cf-50fc-834b-e7f65a31d6e1",
+                    "f92a5673-d938-545b-8abb-3515b1c98c6f",
+                    "ab24c77e-009d-5d8c-b3c2-3de85fbb7f0e",
+                    "31066ac8-07da-571c-b9f1-7e236b800ba8",
+                    "fa779110-f0e3-5cc8-b429-be0aa570af56",
+                    "8d28b502-aacf-5671-9d3b-10612a2db23f",
+                    "e482b0ba-234b-5c0d-ac08-e9a8f85aab6f",
+                    "d7e19697-ecbf-59ac-b7cf-97d35c21a6a4",
+                    "83955268-8e59-5776-89f7-aa530f28af03",
+                    "06a264dd-e4fb-56e3-b8a1-eeae26e18c5a",
+                    "357558f0-2abf-5ee3-8d11-d1fabb7dc0b4",
+                    "6d530a7b-1c6b-5a52-a18b-bed2d018d998",
+                    "9c402940-91d4-5dd0-905c-068368983a33",
+                    "f8626c85-e126-5164-b6b6-647f216d3b72",
+                    "3bf2d0f4-b1d6-54ec-ac4b-3089353e3b67",
+                    "b1257789-b03a-5801-9fcd-2c6f92bbd8e5",
+                    "a61a85e0-cea1-53dc-9071-d6e554719dfa"
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "25bf8129-c262-5955-ab82-6fdd23606684",
+       "children": []
+      },
+      {
+       "uuid": "66c041b4-087e-5bf5-a372-382889c4614b",
+       "children": [
+        {
+         "uuid": "8a4a93e4-f1ef-5a08-ae1c-94cefb7628ad",
+         "children": [
+          {
+           "uuid": "d000cde6-a873-566d-941b-43b3775c3b04",
+           "children": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "21cf09e5-9b0a-5db0-b546-53c1ccf93ba0",
+       "children": []
+      },
+      {
+       "uuid": "7c9ff647-8e75-5f26-853e-8372a0178067",
+       "children": [
+        {
+         "uuid": "20cf4d21-e313-5fc4-869c-40208784fe46",
+         "children": [
+          {
+           "uuid": "46ec844f-81ee-555c-bb3b-5691d85b50cc",
+           "children": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "uuid": "70a1c183-f6b6-55d0-a108-fd44a1b2227d",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "name": "albedo.png",
+   "path": "",
+   "folder": "",
+   "namespace": "",
+   "id": "0",
+   "group": "",
+   "scope": 0,
+   "width": 128,
+   "height": 128,
+   "uv_width": 128,
+   "uv_height": 128,
+   "particle": false,
+   "use_as_default": false,
+   "layers_enabled": false,
+   "sync_to_project": "",
+   "file_format": "png",
+   "render_mode": "default",
+   "render_sides": "auto",
+   "wrap_mode": "limited",
+   "pbr_channel": "color",
+   "fps": 7,
+   "force_translucent": false,
+   "frame_time": 1,
+   "frame_order_type": "loop",
+   "frame_order": "",
+   "frame_interpolate": false,
+   "visible": true,
+   "internal": true,
+   "saved": true,
+   "uuid": "885f6b52-0c5e-5fcc-a6a5-68be0c69775a",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAFzUlEQVR4nO2dXW/bVBjH7dSbnaSk6TLUpevWDdhGhxBo4nbilpcPwCV3CME2EOKOSyQY40UI8S2Aay5BID4CFwwJNiHEiyiDNq/MqZHbPJGPYzvHrZ3E+f9/UuU2x+fxyfHfz/OcYx/X/P3LTz1Dkx++v627q3HpsYvGrO2mtT0N+xcvX8jFdpp2N5+7Pvq9pF2LLCSW4zjKB71eLxPDRbM7LfvzRmkaX7ZodlFOvg9DADgUADiWsaC4rqtsLcsqlP1pYc3yyy5KJxYZhgBwCnfJMfPPFquoQzQC6gFOPXtt1k1YKMyv37+ufS/g/EMbqYz3Op1U+zuVSq727XI5F9vtdl9/35a+3eUHqoe2226397fV6riNq29+MvqdSSA4Vp7z6MbeXqZ5Qd72i0S4LwbuQV9sb2/HXvlHFsCk8Xr4BOieEN35gKPatxP26YVsiQsVdDs0TNhOu93RtpvUH3F9oWMvCEMAOKk8wMMvvJVfS8hMoAcAhwIAhwIAhwIAhwIAx7zz+U2v6NOjcdOeaexubDbHxsoy2SLfOzimt21bmb6e93pbL74d+b3pAcAp3N3AKOTKF+U3Gg1lejTNzKETmGKVq8cbDCbOqhWlXioBFG16VOpJu3VOuDuhgxYdhgBwLM/zYpOKJdNUrtilpSXtZKRWq0QmI35yWKlURlewn6jVarWRnerygd1gefA4pVJJ2YbL18+sjeqvNlZGiZGUS3Iatv/Tj3f3tyv1WuLxw+37e/uPxPK49gmtnR2t9kn56om6kYYrL99MLKcHAMeaVTIi+7r3B7mWS1tmdXw3p/bF4Z+PNM9F0AOAsxDDQCSuTIjpaTG//eCG9kxgMMnRJc1snM/Z86eNPGYm0zxw2svBrq7NlZMPZvryiKcDD4BGwRAATinxoctDkGTjqPbzsu3kYDcLm1mcj0nQA4Bj3v3iPW+eY9g5zZyA7Ytm6/FH97fBoaFMMq0/f4MeAJ1SUWMY26eHP6Hk//j9JT9BmAOAY35169p+DtDv98duq8rLB6Pih8TwLOttDG+UpH3apXGqOdV2XlqAfvHjvw89ADhW1EMYoiDZBgnflMiy3mFvME27nfYC9Qs9ADiJOUA49sTFnbiYExffaL83F/1z9Y2P6QHQScwBBFFeXNyJizlx8Y3256d/mAOAY/782bv7OQDj/O3IOLl5bn3sMfTgfQfpN4m/wc8k9gbrSlyfB3trz7xKD4DO2EOhjPNVpR+ChPsmOHKSsuBnUXXnzR5zAHDMbz58zZvnOEV7huHYxxKfsww/pxkuL1ccpf+ffOmdURk9ADhWEeIU7e0ZWRB1PugBwDG/++h1ZR7g9Jmzyg5//akufnTKduLixVnXn7Q4c5L9tfWTSv3w4lLJU+JylLJzPPH4W09cTqz/yIXNTI9vltT8od9Tl+bTA4BjjRYhDhW1u3Mvct5Yd/HirOtnbd8LLd6ctL9heInHn1w/2+OLB5I7hzIiEOgBwLG63a7ywgV5YUSr1Upc2yeZelzGLp8fsw/+SUN9uO11d3Ot77/EQskZKsvKVup3hrG1M9wOhlfav/cOytu73cgY7rp3lBjbbKrrFuzhBSblMvVRXT6u9X1//eW35Bynvqr8Lff+5e9wDhE+fjiHoAcA59DLw3VjcDgGSRZflPpuSvsyiihKDkEPAI5lDGO/xIyV+gllh/v/qf/N46lXbk29kSQ/6AHAGeUAEht2d/7RGieTxYAeABz/TZCp3hFEFgt6AHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHAoAHD+By8vbTKCsrQRAAAAAElFTkSuQmCC"
+  }
+ ],
+ "model_identifier": "npc009_body",
+ "animations": []
+}

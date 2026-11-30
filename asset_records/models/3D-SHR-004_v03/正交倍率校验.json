@@ -1,0 +1,181 @@
+{
+  "camera": "Blockbench 5.2.2, orthographic north",
+  "scale_px_per_BB": 12.5,
+  "floor_pixel_Y_before_layout": 481.25,
+  "viewport_raw_height_px": 550,
+  "layout_without_image_rescaling": true,
+  "same_ground_band_pixels_for_A_and_T": true,
+  "rubric": "Actual pixel bounds compared with independently transformed cube bounds",
+  "measurements": [
+    {
+      "pose": "A",
+      "body": "成年男",
+      "image_bounds_xyxy_px": [
+        80,
+        62,
+        377,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        80.215,
+        62.25,
+        377.285,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "A",
+      "body": "成年女",
+      "image_bounds_xyxy_px": [
+        523,
+        76,
+        797,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        522.503,
+        76.25,
+        797.497,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "A",
+      "body": "老人男",
+      "image_bounds_xyxy_px": [
+        957,
+        88,
+        1226,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        956.509,
+        88.125,
+        1225.991,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "A",
+      "body": "老人女",
+      "image_bounds_xyxy_px": [
+        1397,
+        127,
+        1647,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        1397.278,
+        126.875,
+        1647.722,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "A",
+      "body": "儿童",
+      "image_bounds_xyxy_px": [
+        1855,
+        188,
+        2052,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        1855.198,
+        188.0,
+        2052.302,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "T",
+      "body": "成年男",
+      "image_bounds_xyxy_px": [
+        47,
+        62,
+        410,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        47.233,
+        62.25,
+        410.267,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "T",
+      "body": "成年女",
+      "image_bounds_xyxy_px": [
+        481,
+        76,
+        839,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        481.314,
+        76.25,
+        838.686,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "T",
+      "body": "老人男",
+      "image_bounds_xyxy_px": [
+        918,
+        88,
+        1265,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        917.941,
+        88.125,
+        1264.559,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "T",
+      "body": "老人女",
+      "image_bounds_xyxy_px": [
+        1361,
+        127,
+        1683,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        1361.431,
+        126.875,
+        1683.569,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    },
+    {
+      "pose": "T",
+      "body": "儿童",
+      "image_bounds_xyxy_px": [
+        1833,
+        188,
+        2075,
+        482
+      ],
+      "expected_bounds_xyxy_px_at_12_5_px_BB": [
+        1832.83,
+        188.0,
+        2074.67,
+        481.25
+      ],
+      "maximum_pixel_edge_difference": 0.75
+    }
+  ]
+}

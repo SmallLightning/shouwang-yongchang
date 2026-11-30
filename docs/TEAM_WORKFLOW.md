@@ -3,11 +3,11 @@
 ## 1. 团队成员
 - 项目负责人：浮风（fufeng）
 - 设计与协调：泠朔
-- 成员A：Koi7
-- 成员B：zzzbhhh
-- 成员C：柯
-- 成员D：Jasmine
-- 成员E：zzzkf
+- 成员A：柯（GitHub `Octidote`）
+- 成员B：zzzbhhh（GitHub `Hbzzz`）
+- 成员C：Koi7（GitHub `duyuxuan922`）
+- 成员D：Jasmine（GitHub `Seg1206`）
+- 成员E：zzzkf（GitHub `ZhouKefan`）
 
 ## 2. 协作模式
 中央设计＋任务分发＋Git任务分支＋接力开发。
@@ -22,8 +22,8 @@
 
 ## 4. GitHub规则
 - main始终保持可运行。
-- 每个任务使用独立分支：task/YC-XXX-short-name。
-- 任务分支从最新main创建。
+- 一般任务使用独立分支 task/YC-XXX-short-name。TEAM-ASSET-001 每包从 modeling-list 建立指定个人分支，分包 PR 目标为 modeling-list。
+- 一般任务分支从最新 main 创建；专项任务按 Issue 指定基线。
 - 完成后提交PR，不得自行合并。
 - PR必须包含任务编号、修改文件、测试结果和REPORT.md。
 - 先最多允许2个同时修改代码的任务；其他成员可做资料、设计、素材和测试。
@@ -34,7 +34,7 @@
 2. 建立GitHub Issue。
 3. 提交tasks/YC-XXX/PROMPT.md与ACCEPTANCE.md。
 4. 指定负责人和复核人。
-5. 从main创建任务分支。
+5. 从 Issue 指定的基线创建任务分支。
 6. Codex先读AGENTS.md、CURRENT_STATUS.md和任务文档。
 7. 实现并测试。
 8. 提交REPORT.md和PR。
