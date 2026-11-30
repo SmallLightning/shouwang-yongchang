@@ -89,17 +89,17 @@ assets/
 
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
-| 3D-NPC-001 | [王沛 v01](../asset_records/models/3D-NPC-001_v01/REPORT.md) | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-002 | [王德 v01](../asset_records/models/3D-NPC-002_v01/REPORT.md) | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-003 | [王叔杲 v01](../asset_records/models/3D-NPC-003_v01/REPORT.md) | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-004 | 王叔果 | 独立头脸、发型、服饰 | P2 | 筑堡 | 基础骨骼 | 规划 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-005 | [老船家 v01](../asset_records/models/3D-NPC-005_v01/REPORT.md) | 老年体型、服饰、船具 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-001 | [王沛 v02](../asset_records/models/3D-NPC-001_v02/REPORT.md) | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-002 | [王德 v02](../asset_records/models/3D-NPC-002_v02/REPORT.md) | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-003 | [王叔杲 v02](../asset_records/models/3D-NPC-003_v02/REPORT.md) | 独立头脸、发型、服饰 | P1 | 第一章 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-004 | [王叔果 v01](../asset_records/models/3D-NPC-004_v01/REPORT.md) | 独立头脸、发型、服饰 | P2 | 筑堡 | 基础骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-005 | [老船家 v02](../asset_records/models/3D-NPC-005_v02/REPORT.md) | 老年体型、服饰、船具 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-006 | [农户 v01](../asset_records/models/3D-NPC-006_v01/REPORT.md) | 布衣、农具 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-007 | [商贩 v01](../asset_records/models/3D-NPC-007_v01/REPORT.md) | 布衣、货物 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-008 | [铁匠 v01](../asset_records/models/3D-NPC-008_v01/REPORT.md) | 围裙、工具 | P1 | 第一章 | 居民骨骼 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-009 | [成年男性基础 v08](../asset_records/models/3D-NPC-009_v08/REPORT.md) | 头脸、身体、四肢 | P0 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-010 | [成年女性基础 v01](../asset_records/models/3D-NPC-010_v01/REPORT.md) | 头脸、身体、四肢 | P1 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
-| 3D-NPC-011 | [老人基础 v01](../asset_records/models/3D-NPC-011_v01/REPORT.md) | 男女体型、头脸 | P1 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
+| 3D-NPC-011 | [老人基础 v02](../asset_records/models/3D-NPC-011_v02/REPORT.md) | 男女体型、头脸 | P1 | 第一章 | 换装母体 | 待复核 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-012 | 儿童基础 | 体型、头脸 | P3 | 后续 | 独立比例 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-013 | 通用发型库 | 束发、发髻、头巾等候选 | P1 | 第一章 | 头部挂点 | 规划 | 柯（TEAM-ASSET-001-A） |
 | 3D-NPC-014 | 通用服装库 | 布衣、腰带、鞋靴、围裙 | P1 | 第一章 | 身体挂点 | 规划 | 柯（TEAM-ASSET-001-A） |
