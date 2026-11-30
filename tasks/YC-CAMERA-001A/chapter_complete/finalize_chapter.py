@@ -75,7 +75,7 @@ report=f"""# YC-CHAPTER-001 · 第一章试玩交付
 
 三档缓冲均连续行走约 {float(audit[-1]['walk_h']):.2f}H，覆盖十区及两桥，逐个检查终点区域或桥面高度。六处建筑独立验证关门阻挡、开门进屋、恢复室内检查点、淡出、原路离开和关门；{sum(x['result']=='pass' for x in interiors)}/6 通过。包含宗祠、铁匠铺、粮仓、上下岸民居和街铺，尚未对其余建筑逐栋完整走查。见 {ev('auditFHD','walk.csv')}、{ev('interiors','interiors.csv')}。
 
-顾溯川采用模型组交付 ACT-R1。Dora 枚举 28 段动作，移动、接触、对话、倒地、回溯、苏醒均有运行绑定。初拍时两个玉佩特写落在空地，定位到空节点转换给出的目标未跟随实际角色。现以源骨架逐帧采样的关节位置和原生 clip.elapsed 定位；复拍近景可见断环，Rewind F41 与 Wake F39 实际触发。船镜头后撤以容纳近岸和船体。宗祠、街市、码头、训练及章末机位均在真实地图运行。见 [修正后特写](chapter_complete/delivery/intro-06.png)、[实时序章](chapter_complete/delivery/prologue-realtime-silent.mp4)。
+顾溯川采用模型组交付 ACT-R1。Dora 枚举 28 段动作，移动、接触、对话、倒地、回溯、苏醒均有运行绑定。初拍时两个玉佩特写落在空地，定位到空节点转换给出的目标未跟随实际角色。现以源骨架逐帧采样的关节位置和原生 clip.elapsed 定位；复拍近景可见断环，Rewind F41 与 Wake F39 实际触发。船镜头后撤以容纳近岸和船体。宗祠、街市、码头、训练及章末机位均在真实地图运行。见 [修正后特写](chapter_complete/delivery/intro-06.png)。
 
 ## UI 与交接
 

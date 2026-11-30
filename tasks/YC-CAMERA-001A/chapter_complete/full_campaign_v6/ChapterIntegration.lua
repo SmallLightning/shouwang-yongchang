@@ -1,4 +1,5 @@
 local D=require("Dora")
+local siegeDressing=require("SiegeDressing")
 local wallRun=require("WallRun")
 local C=require("registry_data")
 local router=require("ChapterAudioRouter")
@@ -182,6 +183,9 @@ local function install(c)
   if self.avatar then
    self.avatar:update(dt)
    if self.tactics.b and (self.tactics.b.hitStop or 0)>0 then self.avatar.node.speed=0 end
+  end
+  if h.dir.active and h.dir.i<=6 and h.s.root.visible then
+   siegeDressing.sample(h.s,self.avatar)
   end
   self.dressing:tick(dt)
   self.road:update(dt,false)

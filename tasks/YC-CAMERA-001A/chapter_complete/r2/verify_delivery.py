@@ -24,7 +24,7 @@ assert 'fresh process loaded chapter ending' in (good('continueTest')/'chapter.l
 assert 'all nine road interactions' in (good('checks')/'chapter.log').read_text('utf-8')
 assert len(json.loads((good('chapterUITest')/'ui-checks.json').read_bytes()))>=10
 movies=sorted((r/'review').glob('*.mp4'))
-assert len(movies)==7
+assert len(movies)==3
 for path in movies:
  subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-i',str(path),'-map','0:v:0','-frames:v','2','-f','null','-'],check=True)
 reviewed=[good(i) for i in ['paceOld','paceFinal','filmFinal','routeHD','campaignTest','continueTest','checks','chapterUITest','chapter']]

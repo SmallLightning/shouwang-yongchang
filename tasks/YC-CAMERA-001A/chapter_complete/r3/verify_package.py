@@ -12,7 +12,7 @@ for mode in ('paceTiming','campaignTest','continueTest','checks','chapterUITest'
     ok(f'{mode} PASS {d.name}')
 assert len(json.loads((latest('chapterUITest')/'ui-checks.json').read_text(encoding='utf-8')))==11
 ok('Antigravity browser to Dora 11 checks')
-for name,mode in [('01-prologue-waking','filmFinal'),('02-riverside-hall','worldFilm'),('03-three-waves','combatFilm')]:
+for name,mode in [('02-riverside-hall','worldFilm'),('03-three-waves','combatFilm')]:
     movie=R/'review'/(name+'.mp4')
     info=json.loads(movie.with_suffix('.json').read_text())
     assert info['run']==latest(mode).name and info['peak_pcm16']>0

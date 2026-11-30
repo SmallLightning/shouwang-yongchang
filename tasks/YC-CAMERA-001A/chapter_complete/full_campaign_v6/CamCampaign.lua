@@ -6,6 +6,9 @@ local Campaign={};Campaign.__index=Campaign
 local function pt(x,z,y)return {x,y or 0,z} end
 function Campaign.new(log,savePath)
  local h=require("CamHost").new(log)
+ require("FutureGate").install(h.s)
+ require("FutureCourtyard").install(h.s)
+ require("SiegeDressing").install(h.s)
  h.chapter=true
  local self=setmetatable({h=h,log=log,played={},menu=false},Campaign)
  local g=require("game").new(log,savePath);self.g=g;g.chapterHost=self
@@ -51,15 +54,19 @@ function Campaign.new(log,savePath)
  local function angles(index,eye,finish,at)
   local q={table.unpack(require("CamShots").shots[index])};q[6],q[7],q[8]=eye,finish,at;h.dir.variants[index]=q
  end
- angles(3,{1.15,.81,1.85},{1.10,.77,1.80},{0,.47,.06})
- angles(4,{.49,.35,.55},{.46,.33,.53},{0,.045,0})
- angles(6,{.25,.20,.34},{.23,.18,.31},{0,.008,0})
+ angles(1,{7.1,7.1,-16.2},{5.3,6.3,-12.2},{.8,2.0,-2.4})
+ h.dir.variants[1][4]="城外远景，敌军围攻闭合的城门"
+ angles(2,{-7.6,4.30,9.20},{4.0,3.70,8.70},{.10,2.45,-.40})
+ h.dir.variants[2][4]="城内横移，主角和守军守住大门"
+ angles(3,{1.62,.92,-1.30},{1.50,.86,-1.18},{.13,.50,.29})
+ angles(4,{-.49,.35,-.55},{-.46,.33,-.53},{0,.045,0})
+ angles(6,{-.42,.26,-.49},{-.38,.23,-.44},{0,.018,0})
  angles(8,{-1.2,1.03,1.70},{.75,1.04,1.72},{0,.58,0})
  angles(7,{-2.9,1.26,3.65},{-2.35,1.22,3.62},{0,.21,0})
  angles(8,{-1.31,.95,2.12},{-1.29,.95,2.12},{-.12,.64,-.05})
  angles(9,{-1.46,.75,1.85},{-1.55,1.00,2.24},{.12,.43,.18})
  angles(19,{2.5,1.40,2.7},{2.1,1.45,2.64},{0,.6,0})
- for i,seconds in pairs({[3]=3.54,[7]=2.4,[8]=2.45,[9]=7.55,[15]=1.85,[19]=2.8}) do
+ for i,seconds in pairs({[3]=3.84,[7]=2.4,[8]=2.45,[9]=7.55,[15]=1.85,[19]=2.8}) do
   if not h.dir.variants[i] then h.dir.variants[i]={table.unpack(require("CamShots").shots[i])} end
   h.dir.variants[i][5]=seconds
  end
@@ -68,8 +75,16 @@ function Campaign.new(log,savePath)
  angles(16,{.72,1.15,2.28},{.64,1.08,2.13},{-.25,.63,-.30})
  angles(17,{-.43,1.01,1.78},{-.40,.97,1.68},{.03,.72,0})
  angles(18,{1.10,1.05,1.65},{1,.97,1.52},{0,.7,0})
- h.dir.placement=function(_,q)
-  local future=q[2]<=2;D.Director.clearColor=D.Color(future and 0xff716460 or 0xffd9d5bf);h.s.root.visible=future;g.root.visible=not future
+ local advanceShot=h.dir.advance
+ function h.dir:advance()
+  local strike=self.memory and self.memory.strike
+  if self.i==3 and strike and not strike.hit then self.log("prologue spear missed its coat anchor") end
+  -- The breathing seam and native playback can outlast the nominal cut.
+  if self.shot[1]=="09" and self.visualHero and not self.visualHero:wakeSettled() then return end
+  advanceShot(self)
+ end
+ h.dir.placement=function(dir,q)
+  local future=q[2]<=2;D.Director.clearColor=D.Color(future and 0xff8e9ca9 or 0xffd9d5bf);h.s.root.visible=future;g.root.visible=not future
   if not future then
    local a=h.s.hero;a.x,a.z,a.heading=g.map.x,g.map.y,g.angle;a.floorY=g.map.z
    if q[1]=="10" or q[1]=="11" or q[1]=="12" then
@@ -94,7 +109,11 @@ function Campaign.new(log,savePath)
     local de=h.s.actors.de;de.x,de.z,de.floorY=marks.inside[1]+1.12,marks.inside[3]-.91,.28;h.s:tickActor(de,"listen",0)
 
    end
-  else h.s.hero.floorY=0 end
+  else
+   h.s.hero.floorY=0
+   h.s.hero.heading=math.pi
+   if dir.memory then require("SiegeMemory").place(dir.memory,dir.i,q[5],dir.visualHero) end
+  end
  end
  self.actorSchedule=names
  self.panel=require("CamChapterPanel")(g)
