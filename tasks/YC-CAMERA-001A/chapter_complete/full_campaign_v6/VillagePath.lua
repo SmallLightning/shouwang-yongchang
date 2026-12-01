@@ -1,12 +1,22 @@
 -- Continuous segment checks use the same collision predicates as exploration.
 local P={}
-local function segment(map,x,z,tx,tz,pause)
+local function segment(map,x,z,tx,tz,pause,maxStep)
  local n=math.max(1,math.ceil(math.sqrt((x-tx)^2+(z-tz)^2)/.19))
- for i=1,n do if pause and i%16==0 then pause() end;if not map:clear(x+(tx-x)*i/n,z+(tz-z)*i/n) then return false end end
+ local height=maxStep and map:elevation(x,z)
+ for i=1,n do
+  if pause and i%16==0 then pause() end
+  local px,pz=x+(tx-x)*i/n,z+(tz-z)*i/n
+  if not map:clear(px,pz) then return false end
+  if maxStep then
+   local nextHeight=map:elevation(px,pz)
+   if math.abs(nextHeight-height)>maxStep then return false end
+   height=nextHeight
+  end
+ end
  return true
 end
-function P.find(map,x,z,tx,tz,pause)
- if segment(map,x,z,tx,tz,pause) then return {{tx,tz}} end
+function P.find(map,x,z,tx,tz,pause,maxStep)
+ if segment(map,x,z,tx,tz,pause,maxStep) then return {{tx,tz}} end
  local size=.85
  local function key(a,b)return a..":"..b end
  local function make(a,b,parent)
@@ -32,10 +42,10 @@ function P.find(map,x,z,tx,tz,pause)
   if #open==0 then break end
   local p=pop()
   if p.g<=best[key(p.a,p.b)] then
-   if (p.x-tx)^2+(p.z-tz)^2<2 and segment(map,p.x,p.z,tx,tz,pause) then
+   if (p.x-tx)^2+(p.z-tz)^2<2 and segment(map,p.x,p.z,tx,tz,pause,maxStep) then
     local path={{tx,tz}};while p.parent do table.insert(path,1,{p.x,p.z});p=p.parent end
     local smooth={};local sx,sz=x,z;local i=1
-    while i<=#path do local j=i;while j<#path and segment(map,sx,sz,path[j+1][1],path[j+1][2],pause) do j=j+1 end
+    while i<=#path do local j=i;while j<#path and segment(map,sx,sz,path[j+1][1],path[j+1][2],pause,maxStep) do j=j+1 end
      smooth[#smooth+1]=path[j];sx,sz=table.unpack(path[j]);i=j+1 end;return smooth
    end
    for _,d in ipairs(dirs) do local v=make(p.a+d[1],p.b+d[2],p);local k=key(v.a,v.b)
@@ -44,6 +54,54 @@ function P.find(map,x,z,tx,tz,pause)
   end
  end
 end
+function P.walkingSegment(map,x,z,tx,tz)
+ return segment(map,x,z,tx,tz,nil,map.data.actor.stepHeight+.000001)
+end
+
+function P.walkingRoute(map,points,first)
+ local route={}
+ local x,z=map.x,map.y
+ local maxStep=map.data.actor.stepHeight+.000001
+ for i=first or 1,#points do
+  local tx,tz=points[i][1],points[i][2]
+  local leg=P.find(map,x,z,tx,tz,nil,maxStep)
+  if not leg then return end
+  for _,point in ipairs(leg) do route[#route+1]=point end
+  x,z=tx,tz
+ end
+ return {points=route,i=1}
+end
+
+function P.bridgeContact(map,target)
+ local arch=require("StoneArch")
+ local x,z=map.x,map.y
+ local tx,tz=target[1],target[2]
+ local maxStep=map.data.actor.stepHeight+.000001
+ local _,bridge=map:bridgeHeight(x,z)
+ if bridge=="main_bridge" and segment(map,x,z,tx,tz,nil,maxStep) then return {target} end
+
+ -- The bank and the crown are joined at the ends, with a tall drop along the sides.
+ local along,lateral=arch.localPoint(x,z)
+ local side=along>=0 and 1 or -1
+ local approach=side*(arch.half+.85)
+ local ax,az=arch.world(approach,0)
+ local ex,ez=arch.world(side*(arch.half-.70),0)
+ if not segment(map,ax,az,ex,ez,nil,maxStep) or not segment(map,ex,ez,tx,tz,nil,maxStep) then return end
+ local route
+ local edge=arch.width*.5
+ if math.abs(along)<arch.half and math.abs(lateral)>=edge and math.abs(lateral)<edge+.66 then
+  -- A save at the foot of the parapet needs clearance before it can turn onto the ramp.
+  local outside=(lateral>=0 and 1 or -1)*(edge+.66)
+  local fx,fz=arch.world(along,outside)
+  local bx,bz=arch.world(approach,outside)
+  if segment(map,x,z,fx,fz,nil,maxStep) and segment(map,fx,fz,bx,bz,nil,maxStep)
+    and segment(map,bx,bz,ax,az,nil,maxStep) then route={{fx,fz},{bx,bz},{ax,az}} end
+ end
+ route=route or P.find(map,x,z,ax,az,nil,maxStep)
+ if route then route[#route+1]={ex,ez};route[#route+1]=target end
+ return route
+end
+
 -- Reuse the verified squad corridor when the hero can join it without clipping.
 function P.dispatch(map,march,x,z,zone,pause)
  local dest=march[zone][zone].points[1]

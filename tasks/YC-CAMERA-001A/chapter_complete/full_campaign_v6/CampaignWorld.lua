@@ -1,5 +1,8 @@
 local D=require("Dora")
 local Book=require("CampaignBook")
+local A=require("APackActors")
+local Dialogue=require("DialogueActors")
+local DialogueUI=require("voxel_ui_layer")
 local Story=require("story")
 local audio=require("ChapterAudioRouter")
 local arch=require("StoneArch")
@@ -17,8 +20,9 @@ end
 local captions={
  sacrifice={{0,"嘉靖三十七年（1558）\n王沛留守渡口，掩护乡亲撤离。"},
   {3.8,"王德回身接应。两人先后力战殉国。"},
-  {7.1,"顾溯川：残时玉救下了眼前的人，却带不回他们。"},
-  {11.3,"王叔杲：铭记二人，把活着的人护住。\n王叔果：集族人之力，石筑永昌，长护乡邻。"}},
+  {7.1,"残时玉救下了眼前的人，却带不回他们。","hero"},
+  {11.3,"铭记二人，把活着的人护住。","王叔杲"},
+  {13.65,"集族人之力，石筑永昌，长护乡邻。","王叔果"}},
  survey={{0,"王叔果沿地基展线；王叔杲逐一核对道路与水口。"},{4,"石料从水边进场，人还要沿旧路回家。"}},
  closure={{0,"架上最后一块条石落定。"},{4,"水门合拢，熟悉的河道仍流过堡内。"}},
  patrol={{0,"嘉靖三十八年　·　百年守望"},{4,"从城门望向内河，街市和祠堂依旧在原处。"}},
@@ -41,9 +45,10 @@ function W.install(c)
   workers[#workers+1]={a=a,x=x,z=z,stage=id,cart=mesh(stageRoots[id],"stonecart",x,0,z+.7)}
  end end
  for _,p in ipairs({{49,64},{78,70},{111,38},{148,27}}) do mesh(stageRoots.modern,"stele",p[1],0,p[2]);mesh(stageRoots.modern,"exhibit",p[1]+1.4,0,p[2]+.2) end
- local kin=person(root,"uncle",0,0);local guest=person(root,"vendor",0,0)
- kin.body:getMaterial(0).baseColor=D.Color(0xffb4c5ad)
- c.worldPeople={kin,guest};c.templeKin=kin
+ local kin=A.new(root,"shuguo")
+ local guest=A.new(root,"visitor")
+ local guard=person(root,"instructor",0,0);guard.root.visible=false;c.worksiteGuard=guard
+ c.worldPeople={kin,guest};c.templeKin=kin;c.dialogueGuest=guest
  for _,a in ipairs(patrols) do c.worldPeople[#c.worldPeople+1]=a end
  for _,w in ipairs(workers) do c.worldPeople[#c.worldPeople+1]=w.a end
  local memory=group(root);memory.visible=false
@@ -59,13 +64,33 @@ function W.install(c)
   local tableModel=mesh(memory,"table",feastX+offset,0,feastZ);tableModel.angleY=90
  end
  local mourn=group(root);mourn.visible=false
- local lost={person(mourn,"pei",51,67),person(mourn,"de",52,68)}
+ local lost={A.new(mourn,"pei"),A.new(mourn,"de")}
  c.wangMemorial=mourn
  local halo=mesh(mourn,"resonance",84,1,61)
  local refugees={};for j=1,6 do refugees[j]=person(mourn,j%2==0 and "resident" or "farmer",84,61) end
  local captionsRoot=D.Node();D.Director.ui:addChild(captionsRoot);captionsRoot.order=160;captionsRoot.visible=false
  local label=D.Label("sarasa-mono-sc-regular",29);captionsRoot:addChild(label);label.color=D.Color(0xfff1eee4)
  local plate=D.DrawNode();captionsRoot:addChild(plate);plate.order=-1
+ local dialogueRoot=D.Node();D.Director.ui:addChild(dialogueRoot);dialogueRoot.order=160;dialogueRoot.visible=false
+ local lastCaption
+ local function drawCaption(line,story)
+  if line[3] then
+   captionsRoot.visible=false;dialogueRoot.visible=true
+   local size=D.View.size;local scale=math.min(size.width/1920,size.height/1080)
+   dialogueRoot.scaleX,dialogueRoot.scaleY=scale,scale
+   dialogueRoot.position=D.Vec2(-960*scale,-540*scale)
+   if lastCaption~=line then
+    lastCaption=line;dialogueRoot:removeAllChildren()
+    local ink=D.DrawNode();dialogueRoot:addChild(ink)
+    DialogueUI.drawDialogue(dialogueRoot,ink,Dialogue.named(story,line[3]),line[2],Book.years[story.day])
+   end
+  else
+   dialogueRoot.visible=false;captionsRoot.visible=true
+   label.text=line[2]
+   local scale=math.min(D.View.size.width/1440,D.View.size.height/810)
+   captionsRoot.scaleX,captionsRoot.scaleY=scale,scale;captionsRoot.y=-D.View.size.height*.37
+  end
+ end
  plate:drawPolygon({D.Vec2(-540,-45),D.Vec2(540,-45),D.Vec2(540,45),D.Vec2(-540,45)},D.Color(0xdd2e2924))
  local oldClear=g.map.clear
  local wall=require("FortWallPhysics")
@@ -132,11 +157,26 @@ function W.install(c)
    a.root.position=V(x,g.map:elevation(x,z),z);a.root.angleY=math.cos(c.h.t*.45-j*.19)>0 and 128 or -52
    a.right.angleX=17*math.sin(c.h.t*4-j)
   end end
-  for _,w in ipairs(workers) do if w.stage==id then
-   local phase=c.h.t*.72+w.x;local x=w.x+math.sin(phase)*1.4;w.a.root.position=V(x,0,w.z)
-   w.a.root.angleY=90;w.a.right.angleX=20+28*math.sin(phase*3)
-   w.cart.position=V(x+1.58,0,w.z);w.cart.angleY=90
-  end end
+  for _,w in ipairs(workers) do
+   if w.stage==id then
+    local t=c.h.t
+    if t~=w.lastTime then
+     local elapsed=w.lastTime and t-w.lastTime or 0
+     local phase=t*.72+w.x
+     local x=w.x+math.sin(phase)*1.4
+     w.a.root.position=V(x,g.map:elevation(x,w.z),w.z)
+     local yaw=math.cos(phase)>=0 and math.pi/2 or -math.pi/2
+     local previous=w.yaw or yaw
+     w.yaw=previous+math.atan(math.sin(yaw-previous),math.cos(yaw-previous))*(1-math.exp(-elapsed*8))
+     w.a.root.angleY=math.deg(w.yaw)
+     A.locomotion(w.a,elapsed)
+     w.cart.position=V(x+1.58,0,w.z);w.cart.angleY=90
+     w.lastTime=t
+    end
+   else
+    w.lastTime,w.a.walkX,w.a.walkZ=nil,nil,nil
+   end
+  end
   local remembering=s.page=="纪事" and s.film=="sacrifice"
   if not remembering then mourn.visible=false end
   local fallen=Book.wangFallen(s)
@@ -151,14 +191,34 @@ function W.install(c)
   local x,z=u[1]+1.65,u[2]+.48
   kin.root.visible=(s.step>=20 and s.day<=9) or (remembering and (c.filmTime or 0)>=11.3)
   kin.root.position=V(x,g.map:elevation(x,z),z);kin.root.angleY=-30
-  local m=g:target("merchant").point;guest.root.visible=s.step==31;guest.root.position=V(m[1]+1.55,0,m[2])
+  local role=Dialogue.resolve(g);local speaking=role and role.key
+  guard.root.visible=s.page=="交谈" and s.step==25
+  if guard.root.visible then
+   local gx,gz=u[1]+.55,u[2]-.89
+   guard.root.position=V(gx,g.map:elevation(gx,gz),gz)
+   guard.root.angleY=math.deg(math.atan(g.map.x-gx,g.map.y-gz))
+   local t=c.h.t;guard.head.angleX=3*math.sin(t*4);guard.right.angleX=-10+5*math.sin(t*3)
+  end
+  local surveying=s.page=="纪事" and s.film=="survey"
+  A.use(kin,surveying and "shuguo_map" or "shuguo")
+  if surveying then
+   local held=kin.clip=="MapHeld" or (kin.clip=="MapReview" and not kin.model.playing)
+   A.play(kin,held and "MapHeld" or "MapReview")
+  else
+   if speaking=="shuguo" then kin.root.angleY=math.deg(math.atan(g.map.x-x,g.map.y-z)) end
+   A.play(kin,speaking=="shuguo" and "Talk" or "Idle")
+  end
+  local m=g:target("merchant").point
+  guest.root.visible=s.step==31;guest.root.position=V(m[1]+1.55,0,m[2])
+  if speaking=="visitor" then guest.root.angleY=math.deg(math.atan(g.map.x-guest.root.x,g.map.y-guest.root.z)) end
+  A.play(guest,speaking=="visitor" and "Talk" or "Idle")
  end
  local function finish()
   local s=g.story;local kind=s.film
   if kind=="folk" then s.optional.folk=true;c:emit("UI_QUEST_COMPLETE") end
   if kind=="closure" then s.optional.completedFort=true end
   if kind=="sacrifice" then s.optional.remembrance=true end
-  s.film=nil;c.filmTime=nil;memory.visible=false;mourn.visible=false;captionsRoot.visible=false;if g.campaignInk then g.campaignInk.visible=true end
+  s.film=nil;c.filmTime=nil;memory.visible=false;mourn.visible=false;captionsRoot.visible=false;dialogueRoot.visible=false;lastCaption=nil;if g.campaignInk then g.campaignInk.visible=true end
   c.h.r:restore(c.filmPose);c.h.ui:flush();s:advance();g:save();position();c.log("film finish "..kind.." -> "..s.step);if c.returnAfterFilm then c:resumeEstate() end
  end
  function c:selectChapter(key)
@@ -192,14 +252,16 @@ function W.install(c)
    if g.campaignInk then g.campaignInk.visible=false end
    self.filmTime=0;self.filmPose=self.h.r:snapshot();self.filmCue=0;self.h.caption.node.visible=false
    memory.visible=k=="folk";mourn.visible=k=="sacrifice";captionsRoot.visible=true
+   for _,group in ipairs({cast,refugees}) do
+    for _,a in ipairs(group) do a.walkX,a.walkZ=nil,nil end
+   end
    audio.dispatch(self,k=="sacrifice" and "MUS_THEME_WATCH" or k=="folk" and "MUS_THEME_WATER_TOWN" or "MUS_THEME_WATCH_SIMPLE")
    self.log("film start "..k)
   end
   self.filmTime=self.filmTime+dt;local t=self.filmTime
   if i.skip or t>=durations[k] then finish();return end
   local current=1;for j,v in ipairs(captions[k]) do if t>=v[1] then current=j end end
-  label.text=captions[k][current][2];local scale=math.min(D.View.size.width/1440,D.View.size.height/810)
-  captionsRoot.scaleX=scale;captionsRoot.scaleY=scale;captionsRoot.y=-D.View.size.height*.37
+  drawCaption(captions[k][current],s)
   local shot
   if k=="folk" then
    for j,a in ipairs(cast) do
@@ -212,6 +274,8 @@ function W.install(c)
     end
     if current==3 then x=feastX+((j-1)%6-2.5)*1.04;z=feastZ+(j>6 and 1.20 or -1.20) end
     a.root.position=V(x,0,z);a.root.angleY=current==3 and (j>6 and 180 or 0) or math.deg(math.atan(math.cos(p)*2.8,-math.sin(p)*1.45))
+    local dx,dz=A.locomotion(a,dt,current==3 and "Idle" or nil)
+    if dx then a.root.angleY=math.deg(math.atan(dx,dz)) end
     lights[j].position=V(x,.16*math.sin(p*2),z);lights[j].angleY=current==2 and -90 or a.root.angleY;lights[j].visible=current<3
    end
    local focusX=current==3 and feastX or px;local z=current==3 and feastZ or pz;shot=current==2 and t>10 and {px+1,7.4,z+4,px,.9,z} or (current==3 and {focusX+.8,7.4,z+3.15,focusX,.65,z} or {focusX+6-.1*t,3.3,z+6.4,focusX,.9,z})
@@ -221,12 +285,12 @@ function W.install(c)
     local u=math.max(0,math.min(1,(t-(j-1)*3.55-1.75)/1.65));u=u*u*(3-2*u)
     local x,z=arch.world(6.5+(j-1)*.61,j==1 and -.82 or .84)
     a.root.angleZ=(j==1 and -85 or 83)*u;a.root.position=V(x,g.map:elevation(x,z)+.11*u,z)
-    a.right.angleX=-42*math.sin(math.min(t,3*j)*4)*(1-u);a.root.angleY=math.deg(math.atan(-arch.ux,-arch.uz))
+    A.play(a,u>0 and "BendKnee" or "Gesture");a.root.angleY=math.deg(math.atan(-arch.ux,-arch.uz))
    end
    for j,a in ipairs(refugees) do
     local p=math.min(1,(t+j*.62)/12)
     local x,z=arch.world(2.2+9.9*p,(j%2==0 and .48 or -.36))
-    a.root.position=V(x,g.map:elevation(x,z),z);a.root.angleY=math.deg(math.atan(arch.ux,arch.uz));a.left.angleX=18*math.sin(t*5+j)
+    a.root.position=V(x,g.map:elevation(x,z),z);a.root.angleY=math.deg(math.atan(arch.ux,arch.uz));A.locomotion(a,dt,p>=1 and "Idle" or nil)
     a.root.visible=p<1
    end
    local hx,hz=arch.world(6.5,.1)
@@ -242,13 +306,23 @@ function W.install(c)
     local live=c.dressing.actors.uncle
     live.root.position=V(u[1],g.map:elevation(u[1],u[2]),u[2]);live.root.angleY=35
     kin.root.visible=true
+    local speaker=current==4 and live or kin
+    A.play(live,speaker==live and "Talk" or "Idle")
+    A.play(kin,speaker==kin and "Talk" or "Idle")
     shot={u[1]-2.25,1.72,u[2]+4.5,u[1]+.78,.76,u[2]+.19}
    end
   elseif k=="modern" then
    local p=({{50,65},{84,61},{111,38},{148,25}})[current];shot={p[1]+7-t*.085,4.1,p[2]+8,p[1],.85,p[2]}
   else
    local p=k=="closure" and {162,53} or k=="survey" and {26.8,88} or {148,25}
-   if k=="patrol" and t<3.5 then
+   if k=="survey" then
+    local x,z=p[1],p[2];local y=g.map:elevation(x,z)
+    kin.root.position=V(x,y,z);kin.root.angleY=39
+    local uncle=c.dressing.actors.uncle
+    uncle.root.position=V(x+1.18,g.map:elevation(x+1.18,z+.22),z+.22);uncle.root.angleY=-62
+    A.play(uncle,"Idle")
+    shot={x+2.1+t*.12,y+2.0,z+3.3,x+.39,y+.73,z}
+   elseif k=="patrol" and t<3.5 then
     shot={94+t,81,118,86,.8,60}
    else shot={p[1]+9+t*.8,5+t*.47,p[2]+12,p[1],1,p[2]} end
   end
@@ -256,7 +330,7 @@ function W.install(c)
   self.filmCue=current;self.h.r:look(shot);audio.update(self,dt,"MARKET")
  end
  local close=c.close
- function c:close() require("CombatPeople").bearing={{.88,-.47},{-.64,.77},{-.30,-.954}};for j=1,4 do march[j]=oldMarch[j] end;captionsRoot:removeFromParent();root:removeFromParent();close(self) end
+ function c:close() require("CombatPeople").bearing={{.88,-.47},{-.64,.77},{-.30,-.954}};for j=1,4 do march[j]=oldMarch[j] end;captionsRoot:removeFromParent();dialogueRoot:removeFromParent();root:removeFromParent();close(self) end
  position()
 end
 return W

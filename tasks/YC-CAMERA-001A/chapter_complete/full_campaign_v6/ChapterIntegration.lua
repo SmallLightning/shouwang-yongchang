@@ -3,14 +3,15 @@ local siegeDressing=require("SiegeDressing")
 local wallRun=require("WallRun")
 local C=require("registry_data")
 local router=require("ChapterAudioRouter")
+local explorationAudio=require("ExplorationAudio")
 local zones={dock="DOCK",market="MARKET",farm="FARMLAND",granary="FARMLAND",smith="SMITHY",ancestral="ANCESTRAL_HALL_OUT",yard="TRAINING_GROUND",survey="FUTURE_FORT"}
 local themes={["声明"]="WATCH",["命名"]="WATER_TOWN",["结尾"]="WATCH"}
 local musicShot={["01"]="BATTLE",["02"]="BATTLE",["03"]="SILENCE",["04"]="JADE",["05"]="JADE_CHARGE",["06"]="JADE_RELEASE",["07"]="SILENCE",["08"]="WATER_TOWN",["09"]="WATER_TOWN",["14"]="WANG",["15"]="WANG",["16"]="WANG",["17"]="WANG",["18"]="WATCH",["19"]="SILENCE",["20"]="WATCH",["21"]="WATCH_CODA"}
 local ambient={DOCK="WATER",MARKET="DISTANT_MARKET",FARMLAND="REED_WIND",SMITHY="BELLOWS",ANCESTRAL_HALL_OUT="VILLAGERS",TRAINING_GROUND="TRAINING_WOOD",BATTLE_FRONT="BATTLE_DISTANT",BATTLE_REAR="BATTLE_DISTANT"}
-local function emit(c,id,detail,location)
+local function emit(c,id,detail,location,walking)
  local key=id:match("^MUS_") and id or "SFX_"..id
  c.cueCounts[key]=(c.cueCounts[key] or 0)+1
- local status=router.dispatch(c,key)
+ local status=router.dispatch(c,key,walking)
  if c.cueCounts[key]<=2 or key:match("^MUS_") then c.log(("cue %s %s at %.2f %.2f %s"):format(key,status,location and location[1] or c.g.map.x,location and location[2] or c.g.map.y,detail or "")) end
 
 end
@@ -64,13 +65,20 @@ local function install(c)
   if event=="FOOT_L_CONTACT" or event=="FOOT_R_CONTACT" then
    local zone=feature(self);tag="HERO_FOOTSTEP_"..(self.g.inside or zone=="DOCK" and "WOOD" or (zone=="FARMLAND" or zone=="FUTURE_FORT" or zone=="TRAINING_GROUND") and "SOIL" or "STONE")
    if self.g.inside then tag="HERO_FOOTSTEP_WOOD" end
+   if explorationAudio.enabled(self) then
+    if self.airAge or self.exploreLandSound then return end
+    local surface=explorationAudio.surface(self,zone)
+    if surface=="WATER" and self.avatar and self.avatar.swordRig then return end
+    tag="EXPLORE_STEP_"..surface
+   end
   end
   local a=self.avatar;local source
   if a then
    local part=event=="FOOT_L_CONTACT" and "FootL" or event=="FOOT_R_CONTACT" and "FootR" or event:find("JADE") and "Jade" or "HandR"
    local p=a:worldAnchor(part);source={p[1],p[3]}
   end
-  self:emit(tag,clip.." F"..frame,source)
+  local walking=clip=="Walk" and (event=="FOOT_L_CONTACT" or event=="FOOT_R_CONTACT")
+  self:emit(tag,clip.." F"..frame,source,walking)
  end
  require("ChapterProps")(c)
  c.dressing=require("QualityVillage").new(c)
@@ -88,6 +96,9 @@ local function install(c)
  c.calendar=require("R6Presentation").calendar(c)
  local advance=c.tick
  function c:tick(dt,i,draw)
+  self.exploreLandSound=nil
+  local motion=self.g.motion
+  motion.speed,motion.intent,motion.pivot=0,false,false
   require("BagItems").update(self.g)
   local current=self.g.story
   if self.calendarStory~=current then
@@ -121,38 +132,49 @@ local function install(c)
   g.sprinting=i.run and h.ui:ownsWorld() and g.story.page=="探索" and not self.menu and not h.dir.active
   local oldUI=self.previousUI or h.ui.page
   local fighting=self.tactics.b
+  local swingBefore,dodgeStarted,landed,takeoff
   if not fighting and g.story.page=="探索" and h.ui:ownsWorld() and not h.dir.active and not g.panelHover then
    g.dashCD=math.max(0,(g.dashCD or 0)-dt);g.dashTime=math.max(0,(g.dashTime or 0)-dt)
-   g.exploreSwingTime=math.max(0,(g.exploreSwingTime or 0)-dt)
+   swingBefore=g.exploreSwingTime or 0
+   g.exploreSwingTime=math.max(0,swingBefore-dt)
    if i.exploreSwing and g.exploreSwingTime<=0.06 then
     g.exploreSwingChain=((g.exploreSwingChain or 0)%3)+1
     g.exploreSwingSerial=(g.exploreSwingSerial or 0)+1
-    g.exploreSwingTime=.38
+    g.exploreSwingTime=explorationAudio.swingDuration
+    swingBefore=g.exploreSwingTime
     self:emit("SWING")
    end
-   if i.roll and g.dashCD==0 then g.dashTime=.16;g.dashCD=.62
+   if i.roll and g.dashCD==0 then dodgeStarted=true;g.dashTime=.16;g.dashCD=.62
     g.dashX,g.dashZ=h.r:axis(i.right,i.forward);local l=(g.dashX^2+g.dashZ^2)^.5
     if l<.01 then g.dashX,g.dashZ=math.sin(g.angle),math.cos(g.angle) else g.dashX,g.dashZ=g.dashX/l,g.dashZ/l end
    end
   end
   local canJump=h.ui:ownsWorld() and not h.dir.active and not self.homeMenu and not g.uiState.modal and
    ((not fighting and g.story.page=="探索") or (fighting and fighting.phase=="交战" and fighting.heroMode and fighting.hero.hp>0))
-  if not canJump and (h.dir.active or fighting and fighting.phase~="交战") then self.airAge=nil;self.air=0 end
+  if not canJump and (h.dir.active or fighting and fighting.phase~="交战") then self.airAge=nil;self.air=0;self.exploreJumpSound=nil end
   local ax,az=fighting and fighting.hero.x or g.map.x,fighting and fighting.hero.z or g.map.y
   local beforeFloor=g.map:elevation(ax,az)
   if i.jump and canJump and not self.airAge then
-   if not wallRun.start(self,fighting,ax,az,beforeFloor) then self.airAge=0;self.launchFloor=beforeFloor end
+   if not wallRun.start(self,fighting,ax,az,beforeFloor) then
+    self.airAge=0;self.launchFloor=beforeFloor
+    self.exploreJumpSound=explorationAudio.enabled(self)
+   end
   end
   if self.wallAscent then
    wallRun.step(self,fighting,dt)
   elseif self.airAge then
    if fighting then i.strike=false;i.roll=false end
    local before=self.airAge;self.airAge=self.airAge+dt
+   if self.exploreJumpSound and before<.10 and self.airAge>=.10 then
+    takeoff=true
+    self.exploreJumpSound=nil
+   end
    local flight=math.max(0,self.airAge-.10)
    local floor=g.map:elevation(ax,az)
    self.air=math.max(0,(self.launchFloor or floor)-floor+11.25*flight*(.62-flight))
    if flight>=.62 and (self.air<=.05 or flight>=1.15) then
-    self:emit(g.inside and "HERO_FOOTSTEP_WOOD" or "HERO_FOOTSTEP_STONE")
+    if explorationAudio.enabled(self) then landed=true
+    else self:emit(g.inside and "HERO_FOOTSTEP_WOOD" or "HERO_FOOTSTEP_STONE") end
     self.airAge=nil;self.launchFloor=nil;self.air=0
    end
   end
@@ -172,6 +194,20 @@ local function install(c)
    local x,z=fighting and fighting.hero.x or g.map.x,fighting and fighting.hero.z or g.map.y
    local time=math.max(0,self.airAge-.10)
    self.air=math.max(0,self.launchFloor+11.25*time*(.62-time)-g.map:elevation(x,z));g.footOffset=self.air
+  end
+  local actionAudio=explorationAudio.enabled(self)
+  self.exploreLandSound=landed and not self.airAge and actionAudio
+  if actionAudio then
+   if self.exploreLandSound then self:emit("EXPLORE_LAND_"..explorationAudio.surface(self,feature(self))) end
+   if takeoff then self:emit("EXPLORE_TAKEOFF") end
+   if dodgeStarted and not self.airAge then self:emit("EXPLORE_DODGE") end
+   local mark=explorationAudio.swingMark[g.exploreSwingChain]
+   if mark and swingBefore and g.exploreSwingTime>0 and not self.airAge and (g.dashTime or 0)<=0 then
+    local boundary=explorationAudio.swingDuration-mark
+    if swingBefore>boundary and g.exploreSwingTime<=boundary then
+     self:emit("EXPLORE_SWING_"..g.exploreSwingChain,"swing "..g.exploreSwingSerial)
+    end
+   end
   end
   if self.tactics.b then local hero=self.tactics.b.hero;hero.footY=g.map:elevation(hero.x,hero.z)+(self.air or 0) end
   if old.page=="序章" and self.g.story.page=="命名" and not self.firstDawn then

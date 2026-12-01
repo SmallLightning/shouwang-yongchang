@@ -1,5 +1,6 @@
 local D=require("Dora")
 local files=require("AudioBindings")
+local exploration=require("ExplorationAudio")
 local R={}
 local alias={
  MUS_THEME_WATCH_CODA="MUS_THEME_WATCH_MOTIF",
@@ -17,7 +18,7 @@ local function trace(c,op,id,arg)
 end
 local function state(c)
  if not c.audio then
-  c.audio={musicBus=D.AudioBus(),bedBus=D.AudioBus(),fxBus=D.AudioBus(),lanes={},hot={},voices={},last={},occasion=8,occasionIndex=0}
+  c.audio={musicBus=D.AudioBus(),bedBus=D.AudioBus(),fxBus=D.AudioBus(),lanes={},hot={},voices={},last={},variants={},occasion=8,occasionIndex=0}
   local save=c.g and c.g.savePath
   local root=save and save:gsub("\\","/"):match("^(.*)/[^/]*$") or D.Content.searchPaths[1]
   c.audio.hotFolder=D.Path(root,"hot_audio")
@@ -25,9 +26,9 @@ local function state(c)
  end
  return c.audio
 end
-local function voice(c,id,bus,loop,volume)
+local function voice(c,id,bus,loop,volume,path)
  if id=="AMB_BIRDS_NATURAL" then return nil,"disabled_by_policy" end
- local path=state(c).hot[id] or files[id]
+ path=path or state(c).hot[id] or files[id]
  if not path then return nil,"reserved" end
  if not D.Content:exist(path) then return nil,"missing_file" end
  local n=D.AudioSource(path,false,bus)
@@ -47,11 +48,26 @@ end
 local function lane(c,key,id)
  local a=state(c);local old=a.lanes[key]
  local path=id and (a.hot[id] or files[id])
+ if id=="MUS_THEME_WATER_TOWN_LOOP" and c.audioReview=="step" then
+  if not a.stepChecked then
+   a.stepChecked=true
+   a.stepPath=D.Content:exist(exploration.stepMusic) and exploration.stepMusic or nil
+   if not a.stepPath then record(c,id,"step_preview_missing_using_original") end
+  end
+  path=a.stepPath or path
+ end
  if old and old.id==id and old.path==path and (not id or (old.n and old.n.playing)) then return "same_theme" end
  local n,status
  if id then
   local looping=key=="rewind" or key=="bed" or (key=="music" and not isOneShotMusic(id))
-  n,status=voice(c,id,key=="rewind" and a.fxBus or key=="bed" and a.bedBus or a.musicBus,looping,.001)
+  local bus=key=="rewind" and a.fxBus or key=="bed" and a.bedBus or a.musicBus
+  n,status=voice(c,id,bus,looping,.001,path)
+  if not n and a.stepPath and path==a.stepPath then
+   record(c,id,"step_preview_"..status.."_using_original")
+   a.stepPath=nil
+   path=a.hot[id] or files[id]
+   n,status=voice(c,id,bus,looping,.001,path)
+  end
   record(c,id,status)
   if not n then return status end
  end
@@ -60,8 +76,41 @@ local function lane(c,key,id)
  a.lanes[key]={id=id,n=n,age=0,path=path}
  return status or "silence"
 end
-function R.dispatch(c,key)
+function R.dispatch(c,key,walking)
  local id=alias[key] or key
+ local enabled=exploration.enabled(c)
+ local motion=c.g.motion
+ local speed=motion and motion.speed or 0
+ if enabled and id=="SFX_WATER_STEP" then
+  local surface=exploration.surface(c,"VILLAGE")
+  walking=surface=="WATER" and not c.airAge
+  id="SFX_EXPLORE_STEP_"..surface
+ end
+ local effect=enabled and exploration.effects[id]
+ if effect then
+  if walking and speed<.10 then return "no_walk_motion" end
+  local a=state(c)
+  local time=D.App.totalTime
+  if time-(a.last[id] or -1)<effect.cooldown then return "rate_limited" end
+  a.last[id]=time
+  local variant=(a.variants[id] or 0)%#effect.paths+1
+  local path=effect.paths[variant]
+  a.variants[id]=variant
+  local n,status=voice(c,id,a.fxBus,false,effect.gain,path)
+  if not n then
+   record(c,id,"candidate_"..status.."_using_"..effect.fallback)
+   path=a.hot[effect.fallback] or files[effect.fallback]
+   n,status=voice(c,effect.fallback,a.fxBus,false,effect.gain,path)
+  else
+   record(c,id,status)
+  end
+  if n then
+   trace(c,"sample",path,effect.gain)
+   a.voices[#a.voices+1]=n
+   trace(c,"sfx",id,effect.gain*.66)
+  end
+  return status
+ end
  if key:find("^SFX_UI_BATTLE_") then id="UI_PRESS" end
  if key=="MUS_THEME_SILENCE" then return lane(c,"music",nil) end
  if key=="MUS_THEME_WATER_TOWN" and not c.h.dir.active then id="MUS_THEME_WATER_TOWN_LOOP" end

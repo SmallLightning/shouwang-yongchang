@@ -179,20 +179,19 @@ return function(g)
             elseif s.page=="交谈" or uiState.roadText or host.h.dir.waiting then
                 UI.PushStyleVar("WindowPadding",D.Vec2(0,0),function()
                     pane("talk_opt",1508,802,340,146,function()
-                        local function advance()
+                        local function advance(reply)
                             uiState.stampTimer=.28
-                            if uiState.roadText then uiState.roadText=nil
-                            elseif host.h.dir.waiting then host.h.dir:advance()
+                            if uiState.roadText then uiState.roadText=nil;uiState.roadDialogue=nil
+                            elseif host.h.dir.waiting then host:advanceDialogueChoice(reply)
                             elseif not host.h.dir.active then g:interact() end
                         end
                         if host.h.dir.active and not host.h.dir.waiting then return end
                         styledBtn(host.h.dir.waiting and "  壹   问去街市的路" or "  壹   继续对话  [E]",true,function()
-                            if host.h.dir.waiting then host.boatReply="沿岸走，到石桥就是街市。" end
-                            advance()
+                            advance(host.h.dir.waiting and "沿岸走，到石桥就是街市。" or nil)
                         end,320*sc,58*sc,true)
                         -- Particle bounds are read from the actual ImGui item.
                         if host.h.dir.waiting then
-                            styledBtn("  贰   谢过船家",false,function() host.boatReply="船家点了点头，把船缆系紧。";advance() end,320*sc,58*sc,true)
+                            styledBtn("  贰   谢过船家",false,function() advance("船家点了点头，把船缆系紧。") end,320*sc,58*sc,true)
                         end
                         if uiState.roadText then
                             if input.interact or input.back then advance() end

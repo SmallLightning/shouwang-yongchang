@@ -1,5 +1,6 @@
 local D=require("Dora")
 local E=require("Estate")
+local A=require("APackActors")
 local V=D.Vec3
 local H={}
 local function mesh(parent,name,x,z,y,shared)
@@ -79,7 +80,7 @@ function H.install(c)
   if trail.visible then trail.angleY=math.deg(math.atan(g.dashX,g.dashZ));trail.position=V(m.x-.28*g.dashX,m:elevation(m.x,m.y),m.y-.28*g.dashZ) end
   root.visible=s.day==9 and s.page~="纪事" and not self.tactics.b
   if not root.visible then return end
-  local e=E.state(s);for i,guest in ipairs(h.guests) do guest.root.visible=i==e.guest;if i==e.guest then guest.right.angleX=8+4*math.sin(e.clock) end end;local inside=math.abs(m.x-x)<4.8 and math.abs(m.y-z+2.45)<2.6
+  local e=E.state(s);for i,guest in ipairs(h.guests) do guest.root.visible=i==e.guest;if i==e.guest then A.play(guest,"Idle") end end;local inside=math.abs(m.x-x)<4.8 and math.abs(m.y-z+2.45)<2.6
   local alpha=(h.alpha or 1)+((inside and .09 or 1)-(h.alpha or 1))*(1-math.exp(-10*dt));if math.abs(alpha-(h.alpha or 2))>.0001 then h.alpha=alpha;local mat=h.roof:getMaterial(0);mat.alphaMode=alpha<.999 and 2 or 0;mat.baseColor=D.Color((math.floor(alpha*255)<<24)|0xffffff) end
   local pose=self.h.r.pose
   if pose then for j,n in ipairs(h.walls) do

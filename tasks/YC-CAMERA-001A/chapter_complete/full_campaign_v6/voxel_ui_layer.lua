@@ -2,6 +2,7 @@
 -- 支持：探索 HUD + 升级 1 精修对话（逐帧汇聚/解构、立绘共生漂散、继续块呼吸、选项悬停轮转、点击朱砂压印、残时玉折痕）+ 暂停竖排柱 + 1556 手绘舆图
 local D = require("Dora")
 local Story = require("story")
+local Dialogue = require("DialogueActors")
 local C = require("registry_data")
 
 local M = {}
@@ -30,13 +31,6 @@ local function splitChars(str)
         out[#out + 1] = utf8.char(code)
     end
     return out
-end
-
-local function parseSpeaker(line, heroName)
-    if not line or line == "" then return heroName or "顾溯川", "" end
-    local s, body = line:match("^(.-)：(.*)$")
-    if s and s ~= "" then return s, body end
-    return "旁白", line
 end
 
 local function makeRect(dn, x, y, w, h, argb)
@@ -95,6 +89,49 @@ local MAP_NODES = {
     { id = "drill",   name = "乡兵校场", x = 760, y = 210, kind = "house" },
     { id = "houses",  name = "临河民居", x = 550, y = 300, kind = "house" },
 }
+
+local function drawVerticalPillar(parent, dn, text, isHero, colX, baseY, maxHeight)
+    local chars = splitChars(text)
+    local seal = isHero and 36 or 0
+    local step = maxHeight and math.min(60,(maxHeight-seal)/math.max(1,#chars)) or 60
+    local size = step-6
+    local totalH = #chars * step + seal
+    makeRect(dn, colX - 10, baseY - 2, 4, totalH, COL.honey)
+    for i, ch in ipairs(chars) do
+        local by = baseY + (#chars - i) * step + seal
+        local topC = isHero and COL.cinnabar or COL.honey
+        local frtC = isHero and COL.cinDark or COL.sandal
+        local txtC = isHero and COL.moon or COL.ink
+        draw3DCube(dn, colX, by, size, size, 7, topC, frtC)
+        addLabel(parent, ch, math.floor(step*.54), colX + size/2, by + size/2, txtC, 0.5, 0.5)
+    end
+    if isHero then
+        draw3DCube(dn, colX + 12, baseY, 30, 30, 4, COL.cinnabar, COL.cinDark)
+        addLabel(parent, "守", 16, colX + 27, baseY + 15, COL.moon, 0.5, 0.5)
+    end
+end
+
+function M.drawDialogue(parent, dn, speaker, body, context)
+    makeRect(dn,0,0,1920,340,0x581A140E)
+    makeRect(dn,0,0,1920,230,0x621A140E)
+    makeRect(dn,0,0,1920,130,0x501A140E)
+    local pillar, portrait
+    if speaker then
+        drawSteppedBox(dn,68,47,206,206,0xff312820,COL.sandal)
+        portrait=Dialogue.addPortrait(parent,speaker)
+        if not portrait then
+            addLabel(parent,speaker.name,24,171,150,COL.honeyHi,.5,.5,160)
+        end
+        pillar=D.Node();parent:addChild(pillar)
+        local ink=D.DrawNode();pillar:addChild(ink)
+        local highlight=speaker.hero or speaker.key=="pei" or speaker.key=="uncle"
+        drawVerticalPillar(pillar,ink,speaker.name,highlight,392,92,238)
+    end
+    local left=speaker and 480 or 390
+    addLabel(parent,context,18,left,266,0xD0DFBC8B,0,.5)
+    addLabel(parent,body,34,left,212,COL.moon,0,1,930)
+    return pillar,portrait
+end
 
 function M.new(g)
     local root = D.Node()
@@ -205,24 +242,6 @@ function M.new(g)
     local talkIsHero = false
     local portraitSp = nil
     local vPillarNode = nil
-
-    local function drawVerticalPillar(parent, dn, text, isHero, colX, baseY)
-        local chars = splitChars(text)
-        local totalH = #chars * 60 + (isHero and 36 or 0)
-        makeRect(dn, colX - 10, baseY - 2, 4, totalH, COL.honey)
-        for i, ch in ipairs(chars) do
-            local by = baseY + (#chars - i) * 60 + (isHero and 36 or 0)
-            local topC = isHero and COL.cinnabar or COL.honey
-            local frtC = isHero and COL.cinDark or COL.sandal
-            local txtC = isHero and COL.moon or COL.ink
-            draw3DCube(dn, colX, by, 54, 54, 7, topC, frtC)
-            addLabel(parent, ch, 32, colX + 27, by + 27, txtC, 0.5, 0.5)
-        end
-        if isHero then
-            draw3DCube(dn, colX + 12, baseY, 30, 30, 4, COL.cinnabar, COL.cinDark)
-            addLabel(parent, "守", 16, colX + 27, baseY + 15, COL.moon, 0.5, 0.5)
-        end
-    end
 
     local function rebuild(s, area, target, uiState, w, h)
         staticNode:removeAllChildren()
@@ -459,33 +478,10 @@ function M.new(g)
 
             require("VillageHUD").mapBase(dn,makeRect,staticNode)
         elseif (s.page == "交谈" or uiState and uiState.roadText) then
-            -- 升级 1 精修对话：彻底无矩形框 · 单人焦点立绘 · 竖排活字柱（动画入场） · 通透正文
-            local speaker, body = parseSpeaker(s.last, s.name)
-            if uiState.roadText then speaker,body=uiState.roadName,uiState.roadText elseif target and speaker~=s.name then speaker=g:target(target[2]).name end
-            local spoken=require("VillageHUD").lines[g.chapterHost.h.dir.active and g.chapterHost.h.dir.i]
-            if spoken then speaker=spoken[1]=="hero" and s.name or spoken[1];body=spoken[2] end
-            if g.chapterHost.h.dir.waiting then speaker=s.name;body="多谢。还要请教，去街市该走哪条路？" end
-            talkIsHero = (speaker == s.name or speaker == "顾溯川")
-
-            makeRect(dn, 0, 0, 1920, 340, 0x581A140E)
-            makeRect(dn, 0, 0, 1920, 230, 0x621A140E)
-            makeRect(dn, 0, 0, 1920, 130, 0x501A140E)
-
-            local listenerName=talkIsHero and (target and g:target(target[2]).name or uiState.roadName) or s.name
-            if listenerName and listenerName~=speaker then
-                local listener=require("Portraits").add(staticNode,listenerName,not talkIsHero,95,-10,430)
-                listener.opacity=.49;listener.color3=D.Color3(0xb7aca2)
-            end
-            portraitSp=require("Portraits").add(staticNode,speaker,talkIsHero,190,-14,640)
-
-            vPillarNode = D.Node()
-            staticNode:addChild(vPillarNode)
-            local pdn = D.DrawNode()
-            vPillarNode:addChild(pdn)
-            drawVerticalPillar(vPillarNode, pdn, speaker, talkIsHero or speaker=="王沛" or speaker=="王叔杲", 392, 92)
-
-            addLabel(staticNode, (require("CampaignBook").years[s.day].." · "..area.label), 18, 480, 266, 0xD0DFBC8B, 0, 0.5)
-            addLabel(staticNode, body, 34, 480, 212, COL.moon, 0, 1, 780)
+            local speaker,body=Dialogue.resolve(g)
+            talkIsHero=speaker and speaker.hero or false
+            local context=require("CampaignBook").years[s.day].." · "..area.label
+            vPillarNode,portraitSp=M.drawDialogue(staticNode,dn,speaker,body or "",context)
         end
     end
 
@@ -593,10 +589,7 @@ function M.new(g)
                 vPillarNode.position = D.Vec2(-fly * 36, fly * 26)
                 vPillarNode.opacity = math.max(0.1, p)
             end
-            if portraitSp then
-                local fly = 1 - p
-                portraitSp.position = D.Vec2(190 - fly * 42, -14+2*math.sin(D.App.totalTime*1.8));portraitSp.opacity=.95+.05*p
-            end
+            if portraitSp then portraitSp.opacity=.95+.05*p end
 
             -- 1. 开放式断碎木界栏（16 段逐格从空中汇聚成型！）
             local rx, ry, rw = 480, 88, 720
@@ -702,7 +695,7 @@ function M.new(g)
                 g.chapterHost.tactics.folded and 1 or 0,g.chapterHost.tactics.tutorial or 0,s.page, ov, tostring(uiState.modal), tostring(uiState.credits), uiState.titleConfirm or "", uiState.screen and uiState.screen.codexIdx or 1, uiState.screen and uiState.screen.person or 1, uiState.screen and uiState.screen.codexTab or "", g.chapterHost.tactics and g.chapterHost.tactics.b and table.concat({g.chapterHost.tactics.zone,g.chapterHost.tactics.b.selected,g.chapterHost.tactics.b.orders,g.chapterHost.tactics.b.wave,math.floor(g.chapterHost.tactics.b.hero.hp),g.chapterHost.tactics.b.kills,g.chapterHost.tactics.b:threat(),g.chapterHost.tactics.b.heroMode and 1 or 0},"/") or "", uiState and uiState.mapDest or "",
                 g.chapterHost.homeMenu or "",tostring(s.step), tostring(s.day), tostring(s.ap), tostring(s.grain),
                 uiState.nav or "", tostring(s.carrying), s.name, s.last, area and area.label or "", #(uiState.bingshuRows or {}), #(uiState.mapBtnIcons or {}),
-                g.chapterHost.h.dir.active and g.chapterHost.h.dir.i or "",tostring(g.chapterHost.h.dir.waiting),uiState.roadText or "", tostring(g.chapterHost.mix.showQuest), math.floor(g.map.x), math.floor(g.map.y), math.floor(vs.width), math.floor(vs.height)
+                g.chapterHost.h.dir.active and g.chapterHost.h.dir.i or "",tostring(g.chapterHost.h.dir.waiting),uiState.roadText or "", uiState.roadDialogue and uiState.roadDialogue.id or "", tostring(g.chapterHost.mix.showQuest), math.floor(g.map.x), math.floor(g.map.y), math.floor(vs.width), math.floor(vs.height)
             }, "|")
             if key ~= lastKey then
                 lastKey = key

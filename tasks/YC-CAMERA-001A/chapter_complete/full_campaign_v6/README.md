@@ -49,4 +49,6 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 -Mode campaign
 
 ### V6 B2 · 石拱桥与宗祠
 
-新独立包为 `YongChang-V6-B2.zip`，解压到空目录。用本机 Dora SSR 1.10.2.10，`-Mode campaign` 从头游玩，`-Mode chapter2` 从第二章急报进入，`-Mode chapter3` 查看第三章宗祠。主角可在主石桥上用 Shift 疾跑、Space 起跳。从码头到老船家的引路已跟随他的新站位。开发验证可用 `-Mode v6B2`，证据保存到启动目录下的 `evidence`。
+当前独立包为 `distribution/YongChang-V6.zip`，解压到空目录。用本机 Dora SSR 1.10.2.10，`-Mode campaign` 从头游玩，`-Mode chapter2` 从第二章急报进入，`-Mode chapter3` 查看第三章宗祠。主角可在主石桥上用 Shift 疾跑、Space 起跳。从码头到老船家的引路已跟随他的新站位。开发验证可用 `-Mode v6B2`，证据保存到启动目录下的 `evidence`。
+
+V2–V5 的专项验收入口在对应历史版本的启动器中提供。V6 的本地回归入口为 `entrySmoke`、`journey` 和 `reload`。先运行 `journey`，再另起进程运行 `reload` 读取回归存档。

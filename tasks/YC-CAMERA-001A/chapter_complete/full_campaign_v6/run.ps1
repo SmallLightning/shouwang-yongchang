@@ -1,4 +1,4 @@
-﻿param([ValidateSet('campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','v3Before','v3FHD','v3QHD','v3Film','v6B2','v6B1','v6Static','v6Polish','v6Rules','v6Crowd','v6Wide','v6Probe','v6Water','v6WaterFilm','v6QHD','v6Film','v5BeforeModal','v5Dense','v5Second','v5Checks','v5Geometry','v5ArchiveCheck','v5Dispatch','v5Details','v5Film','v5QHD','v5Perf','v5Load','v4SiegeFHD','v4SiegeQHD','v4UiProbe','v4WarmProbe','v4Probe','v4FHD','v4QHD','v4Film','v4Perf','v3Rules','v2Pointer','v2Motion','v2SiegeHD','v2SiegeFHD','v2SiegeQHD','v2Extra','v2HomeLoad','v2Test','v2HD','v2FHD','v2QHD','v2Film','endingReview','siegeBench','entrySmoke','worldChecks','journey','reload','paceTiming','paceFinal','routeHD','filmFinal','inputLive','checks','combatAudit','combatFilm','worldFilm','rulesAudit','entryAudit','cueAudit','reviewContactFHD','reviewContactQHD','reviewHD','reviewFHD','reviewQHD','reviewFilm','settingsAudit','pointerAudit','angleAudit','dayHD','dayFHD','dayQHD','typeHD','typeFHD','typeQHD','soundAudit','campaignTest','continueTest','chapterUITest')][string]$Mode='campaign',[switch]$InputCheck,[ValidateSet(1280,1600,1920,2560)][int]$Width=1600)
+﻿param([ValidateSet('campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','v6B2','v6B1','v6Static','v6Polish','v6Rules','v6Crowd','v6Wide','v6Probe','v6Water','v6WaterFilm','v6QHD','v6Film','endingReview','siegeBench','entrySmoke','worldChecks','journey','reload','paceTiming','paceFinal','routeHD','filmFinal','inputLive','checks','combatAudit','combatFilm','worldFilm','rulesAudit','entryAudit','cueAudit','reviewContactFHD','reviewContactQHD','reviewHD','reviewFHD','reviewQHD','reviewFilm','settingsAudit','pointerAudit','angleAudit','dayHD','dayFHD','dayQHD','typeHD','typeFHD','typeQHD','soundAudit','campaignTest','continueTest','chapterUITest')][string]$Mode='campaign',[switch]$InputCheck,[ValidateSet('walk','step')][string]$AudioReview='walk',[ValidateSet(1280,1600,1920,2560)][int]$Width=1600)
 $ErrorActionPreference='Stop'
 $active=@(Get-Process -Name Dora -ErrorAction SilentlyContinue)
 if($active | Where-Object { $_.Path -like ("$PSScriptRoot\_runtime\*") }){throw 'This chapter candidate is already running.'}
@@ -18,10 +18,6 @@ $runId=$Mode+'-'+[guid]::NewGuid().ToString('N').Substring(0,8)
 $cache=Join-Path $base ('_runtime/'+$Mode)
 $out=Join-Path $base ('evidence/'+$runId)
 foreach($dir in $out,$cache,"$cache/Font","$cache/Script"){[IO.Directory]::CreateDirectory($dir)|Out-Null}
-if($Mode -in 'v5Film','v5ArchiveCheck'){
- # Check free space before starting the lossless capture spool.
- if ((Get-PSDrive -Name C).Free -lt 2147483648){throw 'Native capture needs 2 GiB of working space.'}
-}
 foreach($file in 'Dora.exe','Font/sarasa-mono-sc-regular.ttf','gamecontrollerdb.txt'){
  if(!(Test-Path "$cache/$file")){
   try { New-Item -ItemType HardLink -Path "$cache/$file" -Target "$engine/$file" -ErrorAction Stop | Out-Null }
@@ -34,13 +30,11 @@ subst $drive $base
 if($LASTEXITCODE){throw 'subst failed'}
 try{
  if($portable){$lookup="'$drive/','$drive/playdata/'"}else{
- $lookup=if($Mode -eq 'paceOld'){"[[$r1]],[[$parent]],[[$prior]],'$drive/'"}else{"'$drive/',[[$r1/full_campaign_v4]],[[$r1/full_campaign_v3]],[[$r1/full_campaign_v2]],[[$r1/full_campaign]],[[$r1/r8]],[[$r1/r7]],[[$r1/r6]],[[$r1/r5]],[[$r1/r4]],[[$r1/r3]],[[$r2]],[[$audio]],[[$r1]],[[$parent]],[[$prior]],[[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/portraits')]], [[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/icons')]], [[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/illustrations')]]"}
+ $lookup="'$drive/',[[$r1/full_campaign_v4]],[[$r1/full_campaign_v3]],[[$r1/full_campaign_v2]],[[$r1/full_campaign]],[[$r1/r8]],[[$r1/r7]],[[$r1/r6]],[[$r1/r5]],[[$r1/r4]],[[$r1/r3]],[[$r2]],[[$audio]],[[$r1]],[[$parent]],[[$prior]],[[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/portraits')]], [[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/icons')]], [[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/illustrations')]]"
  $assetAudio=Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/audio'
  if(Test-Path -LiteralPath $assetAudio){$lookup+=", [[$assetAudio]]"}
- if($Mode -eq 'v3Before'){
-  # Resolve every game module against the original stack; V3 supplies only the review driver.
-  $lookup=$lookup.Substring(("'$drive/',").Length)+",'$drive/'"
- }
+ $projectRoot=Split-Path (Split-Path $parent -Parent) -Parent
+ $lookup+=", [[$projectRoot]]"
  function Get-CandidateDigest([string]$path){
   $stream=[IO.File]::OpenRead($path)
   $algorithm=[Security.Cryptography.SHA256]::Create()
@@ -61,7 +55,7 @@ try{
  $screen=[Windows.Forms.Screen]::FromPoint([Windows.Forms.Cursor]::Position)
  $dm="return {width=$($screen.Bounds.Width),height=$($screen.Bounds.Height),workWidth=$($screen.WorkingArea.Width),workHeight=$($screen.WorkingArea.Height)}"
  [IO.File]::WriteAllText("$cache/Script/DesktopMetrics.lua",$dm)
- [IO.File]::WriteAllText("$cache/Script/LaunchOptions.lua",("return {width=$Width,input="+($InputCheck.IsPresent.ToString().ToLower())+"}"))
+ [IO.File]::WriteAllText("$cache/Script/LaunchOptions.lua",("return {width=$Width,input="+($InputCheck.IsPresent.ToString().ToLower())+",audioReview='"+$AudioReview+"'}"))
  $boot=@"
 local D=require('Dora')
 D.Content.searchPaths={[[$cache/Script]],$lookup,[[$engineLua/Script/Lib]],[[$engineLua]]}
@@ -85,18 +79,6 @@ D.thread(function()
  elseif mode=='v6Crowd' then require('DenseReview')(path,true,true)
  elseif mode=='v6Wide' then require('DenseReview')(path,true)
  elseif mode:match('^v6') then require('V6Review')(mode,path)
- elseif mode:match('^v5') then require('V5Review')(mode,path,'$drive/')
- elseif mode:match('^v4') then require('V4Review')(mode,path)
- elseif mode:match('^v3') then require('V3Review')(mode,path,'$drive/')
- elseif mode:match('^v2Siege') then require('SiegeReview')(mode,path)
- elseif mode=='v2Motion' then require('V2Motion')(path)
- elseif mode=='v2Extra' then require('V2Extra')(path)
- elseif mode=='v2HomeLoad' then
-  local c=require('CamCampaign').new(function()end,'$drive/home-acceptance.sav')
-  assert(c.g:restore());local s=c.g.story;assert(s.optional.atHome and s.estate.cell1==1 and s.estate.rot1==1)
-  D.Content:save(path..'/readback.log',('home furniture=%d rotation=%d coins=%d garden=%d'):format(s.estate.cell1,s.estate.rot1,s.estate.coins,s.estate.plot2))
-  c:close()
- elseif mode:match('^v2') then require('V2Test')(mode,path,'$drive/')
  elseif mode=='endingReview' then require('EndingReview')(path,'$drive/')
  elseif mode=='siegeBench' then require('SiegeBenchmark')(path)
  elseif mode=='entrySmoke' then
@@ -125,11 +107,7 @@ end)
 "@
  [IO.File]::WriteAllText("$cache/Script/init.lua",$boot,[Text.UTF8Encoding]::new($false))
  [IO.File]::WriteAllText("$cache/dora-game-id","010011aa010011aa010011aa0100cc16")
- $style=if($Mode -in 'play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','inputLive','pointerAudit','v2Pointer'){'Normal'}else{'Hidden'}
- $packer=$null
- if($Mode -in 'v5Film','v5ArchiveCheck'){
-  $packer=Start-Process python -ArgumentList @('-B',('"'+$base+'/pack_capture.py"'),('"'+$out+'"'),'--watch') -WindowStyle Hidden -PassThru -RedirectStandardOutput "$out/archive.log" -RedirectStandardError "$out/archive-error.log"
- }
+ $style=if($Mode -in 'play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','inputLive','pointerAudit'){'Normal'}else{'Hidden'}
  $proc=Start-Process "$cache/Dora.exe" -WorkingDirectory $cache -WindowStyle $style -PassThru -RedirectStandardOutput "$out/engine.log" -RedirectStandardError "$out/stderr.log"
  if($Mode -in 'campaign','chapter','chapter1','chapter2','chapter3','chapter4','epilogue','homestead','battle'){
   Add-Type -TypeDefinition @"
@@ -175,11 +153,11 @@ public static class WindowFrameV5 {
    Start-Sleep -Milliseconds 75
   }
  }
- if($Mode -in 'pointerAudit','v2Pointer'){
+ if($Mode -eq 'pointerAudit'){
   $driver=Start-Process python -ArgumentList @(('"' + $r1 + '/r7/pointer_driver.py"'),$proc.Id,('"'+$out+'"')) -WindowStyle Hidden -PassThru -RedirectStandardOutput "$out/pointer-driver.log" -RedirectStandardError "$out/pointer-stderr.log"
  }
  $recorder=$null
- if($Mode -in 'combatFilm','filmFinal','worldFilm','reviewFilm','v2Film','v3Film','v4Film' -and (Test-Path "$r1/r3/ProcessAudio.exe")){
+ if($Mode -in 'combatFilm','filmFinal','worldFilm','reviewFilm' -and (Test-Path "$r1/r3/ProcessAudio.exe")){
   $recorder=Start-Process "$r1/r3/ProcessAudio.exe" -ArgumentList @($proc.Id,('"'+$out+'/loopback.pcm"'),('"'+$out+'/loopback-clock.csv"')) -WindowStyle Hidden -PassThru -RedirectStandardError "$out/loopback-error.log"
  }
  if($Mode -in 'play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle'){
@@ -193,20 +171,11 @@ public static class WindowFrameV5 {
   $memory=[Collections.Generic.List[string]]::new()
   $memory.Add('seconds,working_bytes,private_bytes')
   while(!$proc.WaitForExit(500)){
-   if($packer -and (($packer.HasExited -and $packer.ExitCode -ne 0) -or (Get-PSDrive -Name C).Free -lt 1073741824)){
-    if(!$proc.HasExited){$proc.Kill()}
-    [IO.File]::WriteAllText("$out/recording-stopped.flag","capture guard")
-    throw 'Native capture stopped: archive worker or disk headroom.'
-   }
    $proc.Refresh()
    if(!$proc.HasExited){$memory.Add(('{0},{1},{2}' -f $sw.Elapsed.TotalSeconds.ToString('F2',[cultureinfo]::InvariantCulture),$proc.WorkingSet64,$proc.PrivateMemorySize64))}
    if($sw.Elapsed.TotalSeconds -gt 1250){$proc.Kill();throw 'candidate test timed out'}
   }
   [IO.File]::WriteAllLines("$out/memory.csv",$memory)
- }
- if($packer){
-  [IO.File]::WriteAllText("$out/recording-stopped.flag","engine exited")
-  if(!$packer.WaitForExit(300000) -or $packer.ExitCode -ne 0){throw 'Capture archive incomplete'}
  }
  if($recorder){[void]$recorder.WaitForExit(5000)}
  $proc.Refresh()

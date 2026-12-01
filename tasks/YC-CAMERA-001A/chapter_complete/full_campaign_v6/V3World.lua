@@ -7,7 +7,9 @@ local function model(root,id)
 end
 function W.install(c)
  local g=c.g;local legacy=c.dressing.nodes["distant-hills"];if legacy then legacy.visible=false end;g.root:addChild(assert(D.Model3D("landscape.glb")));g.root:addChild(assert(D.Model3D("overview/field-margin.glb")))
- local board=model(g.root,"board");board.position=D.Vec3(68.30,.01,69.15);board.angleY=35
+ local board=model(g.root,"board");board.position=D.Vec3(68.30,.01,69.15)
+ local lo,hi=board:getLocalBoundsMin(),board:getLocalBoundsMax()
+ c.dialogueBoard={node=board,radius=.5*math.sqrt((hi.x-lo.x)^2+(hi.z-lo.z)^2)+.07};board.angleY=35
  local echoes={};c.echoProps=echoes
  for j,echo in ipairs(S.echoes) do
   local p=S.point(c,echo[2]);local pedestal=D.Node3D();g.root:addChild(pedestal)
@@ -35,7 +37,7 @@ function W.install(c)
   time=time+dt
   local state=g.story.estate or {}
   familyKeeper.root.visible=state.job3==1;letter.visible=state.job1==1 and not state.taskproof1
-  if familyKeeper.root.visible then familyKeeper.root.angleY=math.deg(math.atan(g.map.x-familyPoint[1],g.map.y-familyPoint[2]));familyKeeper.right.angleX=10+4*math.sin(time*1.5) end
+  if familyKeeper.root.visible then familyKeeper.root.angleY=math.deg(math.atan(g.map.x-familyPoint[1],g.map.y-familyPoint[2]));require("APackActors").play(familyKeeper,"Idle") end
   local i=input or {};local active=self.homeMenu;local studio=active=="decor" or active=="restaurant"
   local worldInput=i
   if active then worldInput={right=0,forward=0,dx=0,dy=0,wheel=0,back=i.back};if active=="paper" and (i.interact or i.skip) then worldInput.back=true end end
@@ -48,8 +50,9 @@ function W.install(c)
    local e=E.state(g.story);local key="paper"..g.story.step
    if not e[key] then e[key]=1;self:openEstate("paper",g.story.step);self:emit("SFX_PAPER_FLIP");g:save() end
   end
+  local talking=g.story.page=="交谈" or g.uiState.roadText
   for j,n in ipairs(echoes) do
-   n.root.visible=(j~=3 or g.story.day>=6) and not ((g.story.estate or {})["echo"..j])
+   n.root.visible=not talking and (j~=3 or g.story.day>=6) and not ((g.story.estate or {})["echo"..j])
    if n.root.visible then n.bi.angleY=time*22+j*32;n.bi.y=.77+.035*math.sin(time*1.65+j)
     for k,m in ipairs(n.motes) do local f=(time*.42+k*.25)%1;local a=time*.75+k*1.57
      m.position=D.Vec3(.30*math.cos(a),.26+.68*f,.30*math.sin(a));local r=.024*math.sin(f*math.pi);m.scale=D.Vec3(r,r*1.4,r)
