@@ -68,7 +68,9 @@ function W.install(c)
   local sky=blend(a[1],b[1],t)
   if self._lastSky~=sky or self._lastAtmos~=name then
    self._lastSky=sky;self._lastAtmos=name
-   D.Director.clearColor=D.Color(0xff000000|sky);haze.baseColor=D.Color(0xff000000|sky)
+   local dir=self.h.dir
+   if not (dir.active and dir.shot[2]<=2) then D.Director.clearColor=D.Color(0xff000000|sky) end
+   haze.baseColor=D.Color(0xff000000|sky)
    g.daylight.color=D.Color3(blend(a[2],b[2],t));g.daylight.intensity=a[3]+(b[3]-a[3])*t
    g.daylight.angles=V(a[4]+(b[4]-a[4])*t,-32,0)
   end

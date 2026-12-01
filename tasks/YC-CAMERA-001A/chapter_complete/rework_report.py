@@ -93,7 +93,7 @@ def run():
     ['P0','田仓／铁匠铺','进入库房和炉边，检查同一机位近远层。','原占位较大、工作台缺功能物。','farm-crops-irrigation、granary-stocks、smith-chimney-bellows','田垄、作物、粮筐、炉/砧及过门复验','crop-row-wide.png / forge-work-wide.png / interiors.csv','粮仓部分筐被原家具挡住，非全角度可见'],
     ['P0','宗祠／校场／勘察区','从门前看宗祠，进入室内；随后前往校场和勘察地。','住宅与礼制建筑轮廓接近；训练地缺少人员尺度。','屋瓦、檐下柱梁、文书、训练架列队、survey-canvas','原生广角及近景、入室开合','ancestral-wide.png / hall-table-wide.png / yard-wide.png / survey-close.png','仍为灰模；勘察区保持开放'],
     ['P0','镜头穿遮与对话','沿门框进出、绕桥；对比宗祠镜16与17。','旧反打把王沛移回室外锚；近墙隐藏阈值过硬。','CamCampaign.lua、game.lua、QualityVillage.lua','同室反打、平滑恢复、实体门及屋顶淡出','hall-silent.mp4 / interiors.csv','六处入室通过；未穷举21栋及任意视角'],
-    ['P0','船家／主角','重看码头07–12，检查整缆、察觉、回身和问答。','旧静态方块代理与主角缺少表演对应。','QualityVillage.lua、CamCampaign.lua、ACT-R1','实机原速采样，含动作时钟、发言预览、摄影机姿态','boatman-silent.mp4 / intro-silent.mp4','船家为分件代理，四段绳随工作手方向牵引；手指接触和自然度待人工'],
+    ['P0','船家／主角','重看码头07–12，检查整缆、察觉、回身和问答。','旧静态方块代理与主角缺少表演对应。','QualityVillage.lua、CamCampaign.lua、ACT-R1','实机原速采样，含动作时钟、发言预览、摄影机姿态','boatman-silent.mp4 / cinematic-review.jpg','船家为分件代理，四段绳随工作手方向牵引；手指接触和自然度待人工'],
     ['P0','敌我接敌／战术标注','中低机位观察攻防并点选重叠队标。','朝向固定与抽象符号难以对应接敌；重叠文本遮挡选择。','BattleField.lua、BattleTactics.lua、battle.lua','按真实接触槽驱动弓矢、枪线、盾队受压；援护、ETA、战报退出','battle-silent.mp4 / web-checks.json','通过状态回归；兵种为编队代理，远程和真实个体伤害仍简化'],
     ['P0','战斗帧时间','相同 HD 部署测试，随后第三波低中高机位。','静态几何重复提交；战斗仍更新探索显示及多余射线。','batch_battle_world.py、QualityVillage.lua、BattleTactics.lua','同一硬件与脚本前后对比，另测连续帧、峰值内存','performance.csv','仅本机当前规模；三分位和样本数见表'],
     ['P0','界面、焦点和长文本','开舆图/行囊/对话并拖镜；以长姓名命名后重开。','原窗口自动扩宽；隐藏标注影响拾取；跨页快捷键争用。','CamChapterPanel.lua、CamCampaignRun.lua、battle-adapter.js','42字姓名、三档焦点、原型DOM点击回传原生状态','qualityUi*/、ui-checks.json、battle-ui-silent.mp4','界面为原型与原生宿主联调；未做真人可读性打分'],
@@ -108,7 +108,7 @@ def run():
 使用 Windows PowerShell，指令见 FIRST_PLAYTEST_GUIDE.md。玩家档 chapter-player.sav 和自动测试档分开。全部改动位于任务候选，正式入口没有接线。完整三日跑图日志为 {evidence('campaignTest')}，独立进程读档为 {evidence('continueTest')}。
 
 - [32 张机位图索引](chapter_complete/delivery_r1/regions-review.jpg)，[四区同一导航机位旧新对照](chapter_complete/delivery_r1/follow-comparison.jpg)。拼版为审阅缩略图，PNG 为真实 TGA 同尺寸转存。固定构图为摆拍，连续行走另见 {evidence('auditFHD','walk.csv')}。
-- [抽帧审阅图](chapter_complete/delivery_r1/cinematic-review.jpg)、[序章与玉佩](chapter_complete/delivery_r1/intro-silent.mp4)、[船家动作及对话](chapter_complete/delivery_r1/boatman-silent.mp4)、[宗祠入场及反打](chapter_complete/delivery_r1/hall-silent.mp4)、[探索镜头操作与回正](chapter_complete/delivery_r1/orbit-silent.mp4)。
+- [抽帧审阅图](chapter_complete/delivery_r1/cinematic-review.jpg)、[船家动作及对话](chapter_complete/delivery_r1/boatman-silent.mp4)、[宗祠入场及反打](chapter_complete/delivery_r1/hall-silent.mp4)、[探索镜头操作与回正](chapter_complete/delivery_r1/orbit-silent.mp4)。
 - [布阵到结算实机录像](chapter_complete/delivery_r1/battle-silent.mp4)、[Antigravity 原型与 Dora 合屏](chapter_complete/delivery_r1/battle-ui-silent.mp4)。合屏左侧为帧缓冲，右侧为 Edge 实际原型。按同机时间匹配，逐帧误差在 matched-wall.json。点击由 Playwright 执行。所有媒体均为 silent preview。
 
 ## 问题、修改与证据

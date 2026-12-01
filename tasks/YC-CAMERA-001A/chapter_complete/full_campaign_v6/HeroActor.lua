@@ -2,9 +2,11 @@ local D=require("Dora")
 local mat=require("R2Mat")
 local clips=require("ClipEvents")
 local tracks=require("AnchorTrails")
+local coatTrack=require("SiegeHitTrack")
 local Hero={};Hero.__index=Hero
+local actorModel="motion/GuSuchuan-ACT-R2.glb"
 function Hero.new(c)
- local n=D.Model3D("motion/GuSuchuan-ACT-R2.glb")
+ local n=D.Model3D(actorModel)
  if not n then c.log("ACT-R2 failed to load; rigid proxy retained");return end
  local names={};for i=0,n.animationCount-1 do names[n:getAnimationName(i)]=true end
  for name in pairs(clips) do if not names[name] then c.log("model missing "..name.."; retaining proxy");return end end
@@ -28,9 +30,10 @@ function Hero.new(c)
  end
  return setmetatable({swordRig=swordRig,blade=blade,guardBlade=guardBlade,node=n,anchor=anchor,sockets=sockets,c=c,elapsed=0},Hero)
 end
-function Hero:worldAnchor(name)
- local arr=tracks[self.clip or "Idle"][name]
- local t0=self.node.elapsed;local spec=clips[self.clip or "Idle"];if spec.loop=="loop" then t0=t0%spec.seconds end
+function Hero:worldAnchor(name,time,clip)
+ clip=clip or self.clip or "Idle"
+ local arr=tracks[clip][name]
+ local t0=time or self.node.elapsed;local spec=clips[clip];if spec.loop=="loop" then t0=t0%spec.seconds end
  local t=math.min(math.max(0,t0*30),#arr/3-1)
  local i=math.floor(t)*3+1;local j=math.min(i+3,#arr-2);local f=t-math.floor(t)
  local function axis(k) return (arr[i+k]+(arr[j+k]-arr[i+k])*f)*.413054415 end
@@ -41,6 +44,13 @@ function Hero:worldAnchor(name)
  local cs,sn=math.cos(a.heading),math.sin(a.heading)
  return {a.x+x*cs+z*sn,(a.floorY or 0)+mat.lift(a.x,a.z)+.039501042+y+(self.c.air or 0),a.z-x*sn+z*cs}
 end
+function Hero:prologueStrikeMark()
+ local x,y,z,dx,dy,dz=table.unpack(coatTrack)
+ local h=self.c.h.s.hero
+ local cs,sn=math.cos(h.heading),math.sin(h.heading)
+ local point=D.Vec3(h.x+x*cs+z*sn,(h.floorY or 0)+mat.lift(h.x,h.z)+y,h.z-x*sn+z*cs)
+ return point,D.Vec3(dx*cs+dz*sn,dy,dz*cs-dx*sn)
+end
 function Hero:set(name)
  if self.clip==name then return end
  local spec=assert(clips[name],name)
@@ -48,10 +58,41 @@ function Hero:set(name)
  assert(self.node:play(name,spec.loop=="loop")>0,name)
  self:events(-.00001,0)
 end
-function Hero:events(first,last)
- for _,m in ipairs(clips[self.clip].events) do
-  if m[1]/30>first and m[1]/30<=last then self.c:actorEvent(m[2],self.clip,m[1]) end
+function Hero:events(first,last,clip)
+ clip=clip or self.clip
+ for _,m in ipairs(clips[clip].events) do
+  if m[1]/30>first and m[1]/30<=last then self.c:actorEvent(m[2],clip,m[1]) end
  end
+end
+function Hero:prepareCutPose(clip,speed)
+ local pose=D.Model3D(actorModel)
+ if not pose then
+  self.c.log(clip.." pose unavailable; using primary actor")
+  return false
+ end
+ pose.visible=false
+ pose.scale=self.node.scale;pose.y=self.node.y;pose.angleY=self.node.angleY
+ self.anchor:addChild(pose)
+ -- A small advance lets us confirm that Dora has sampled the clip.
+ pose.speed=speed
+ if pose:play(clip,false)<=0 then
+  pose:removeFromParent()
+  self.c.log(clip.." pose clip unavailable; using primary actor")
+  return false
+ end
+ return pose
+end
+function Hero:wakeSettled()
+ return self.clip=="Wake" and not self.node.playing
+end
+local function wakeEase(frame,first,full,release,last)
+ local t=math.max(0,math.min(1,(frame-first)/(full-first),(last-frame)/(last-release)))
+ return t*t*(3-2*t)
+end
+local function wakeSpeed(elapsed)
+ -- Ease through the leg tuck and the transfer from palm to knee, keeping the authored contact poses.
+ local frame=elapsed*30
+ return 1-.47*wakeEase(frame,55,61,69,74)-.34*wakeEase(frame,88,93,100,105)
 end
 local acts={fall="Death",breach="Block",wake="Wake",jade="Death",rewind="Rewind",signal="TurnToYard",drill="WangThink",choice="TalkReply",listen="TalkListen",touch="DoorTouch",reveal="Look"}
 function Hero:update(dt)
@@ -60,6 +101,8 @@ function Hero:update(dt)
  self.anchor.visible=s.page~="声明" and not c.tactics.b
 
  if self.blade then self.blade.visible=c.tactics.b~=nil end
+ local shot=h.dir.active and h.dir.shot[1]
+ local namingAfterWake=s.page=="命名" and self:wakeSettled()
  local moving=math.sqrt(g.vx*g.vx+g.vz*g.vz);local wanted="Idle"
  if c.tactics.b then
   local b=c.tactics.b;local fighter=b.hero
@@ -68,15 +111,30 @@ function Hero:update(dt)
   wanted=fighter.hp<=0 and "Down" or (fighter.pushUntil or -1)>b.clock and "Dodge" or fighter.action
  elseif h.dir.active then
   local q=h.dir.shot;wanted=acts[q[9]] or "Idle"
+  local strike=h.dir.memory and h.dir.memory.strike
+  if shot=="05" or shot=="06" then wanted="Death" end
+  if h.dir.i>=3 and h.dir.i<=6 and strike and not strike.fallReady then wanted="Block" end
+  if shot=="02" and self.siegeGuardPose==nil then self.siegeGuardPose=self:prepareCutPose("Block",2) end
+  if shot=="06" then
+   if self.comaPose==nil then self.comaPose=self:prepareCutPose("ComaBreath",.01) end
+   local pose=self.comaPose
+   if pose and not pose.paused and pose.elapsed>0 then pose:pause() end
+  end
   if q[1]=="07" or q[1]=="08" then wanted="ComaBreath";self.waking=false end
-  if q[1]=="09" then
+  if (shot=="08" or shot=="09") and not self.waking then
+   if self.wakePose==nil then self.wakePose=self:prepareCutPose("Wake",.01) end
+   local pose=self.wakePose
+   if pose and not pose.paused and pose.elapsed>0 then pose:pause() end
+  end
+  if shot=="09" then
    -- Wait for the native breathing loop to cross its authored seam after the boatman approaches.
-   if self.clip=="ComaBreath" and h.dir.elapsed>.6 and (self.node.elapsed+.01<self.elapsed or math.floor(self.node.elapsed/clips.ComaBreath.seconds)>math.floor(self.elapsed/clips.ComaBreath.seconds)) then self.waking=true end
+   if self.clip=="ComaBreath" and (not self.wakePose or self.wakePose.paused) and h.dir.elapsed>.6 and
+    (self.node.elapsed+.01<self.elapsed or math.floor(self.node.elapsed/clips.ComaBreath.seconds)>math.floor(self.elapsed/clips.ComaBreath.seconds)) then self.waking=true end
    wanted=self.waking and "Wake" or "ComaBreath"
   end
   if q[1]=="11" then wanted="TalkListen" end
-  if q[1]=="06" then wanted="Rewind" end
   if q[1]=="22" then wanted=({[3]="Pickup",[4]="TalkReply",[8]="Inspect",[9]="Inspect",[10]="Look"})[s.step] or "TalkListen" end
+ elseif namingAfterWake then wanted="Wake"
  elseif moving<.16 and self.held and self.age<(clips[self.held].seconds) then wanted=self.held
  elseif s.page=="交谈" then wanted="TalkListen"
  elseif moving>.16 then
@@ -90,12 +148,42 @@ function Hero:update(dt)
  if wanted=="Attack01" then local seq=c.tactics.b.hero.swingSerial;if seq~=self.lastSwing then self.clip=nil;self.lastSwing=seq end end
  if not c.airAge and (g.dashTime or 0)>0 then wanted="Dodge" end
  self:set(wanted);self.age=self.age+dt
- self.node.speed=wanted=="Jump" and ((c.airAge<.10 or c.airAge>=.72) and (8/30)/.10 or (14/30)/.62) or c.tactics.b and (wanted=="Attack01" and (c.tactics.b.hero.chain==4 and 1.65 or 3.0) or 1) or wanted=="Walk" and math.max(.15,moving*clips.Walk.seconds/(2*.94)) or wanted=="Run" and math.max(.15,moving*clips.Run.seconds/(2*1.36)) or 1
+ self.node.speed=wanted=="Wake" and wakeSpeed(self.node.elapsed) or wanted=="Jump" and ((c.airAge<.10 or c.airAge>=.72) and (8/30)/.10 or (14/30)/.62) or c.tactics.b and (wanted=="Attack01" and (c.tactics.b.hero.chain==4 and 1.65 or 3.0) or 1) or wanted=="Walk" and math.max(.15,moving*clips.Walk.seconds/(2*.94)) or wanted=="Run" and math.max(.15,moving*clips.Run.seconds/(2*1.36)) or 1
  local t=self.node.elapsed;local prev=self.elapsed
  if t+1e-4<prev and clips[wanted].loop=="loop" then self:events(prev,clips[wanted].seconds);prev=-.00001 end
  self:events(math.max(prev,0),t)
  if t+1e-4<self.elapsed and clips[wanted].loop=="loop" then self:events(-.00001,0) end
  self.elapsed=t
+ if shot=="05" then
+  -- The battlefield rewinds while the hero holds the last Death pose.
+  self:events(self.rewindCueTime or -.00001,h.dir.elapsed,"Rewind")
+  self.rewindCueTime=h.dir.elapsed
+ else self.rewindCueTime=nil end
+ local siegeGuardPose=self.siegeGuardPose
+ local showSiegeGuard=shot=="03" and wanted=="Death" and t==0 and siegeGuardPose and not siegeGuardPose.playing
+ if showSiegeGuard then
+  siegeGuardPose.visible=true
+ elseif siegeGuardPose~=nil and shot~="02" and (shot~="03" or wanted=="Death") then
+  if siegeGuardPose then siegeGuardPose:removeFromParent() end
+  self.siegeGuardPose=nil
+ end
+ local wakePose=self.wakePose
+ local showWakePose=shot=="09" and wanted=="Wake" and t==0 and wakePose and wakePose.paused
+ if showWakePose then
+  -- play() resets the primary skeleton before Dora samples the first Wake pose.
+  wakePose.visible=true
+ elseif self.wakePose~=nil and (wanted=="Wake" or shot~="08" and shot~="09") then
+  if wakePose then wakePose:removeFromParent() end
+  self.wakePose=nil
+ end
+ local comaPose=self.comaPose
+ local showComaPose=shot=="07" and wanted=="ComaBreath" and t==0 and comaPose and comaPose.paused
+ if showComaPose then
+  comaPose.visible=true
+ elseif comaPose~=nil and shot~="06" then
+  if comaPose then comaPose:removeFromParent() end
+  self.comaPose=nil
+ end
  if self.guardBlade then
   local guarding=wanted=="Block" and c.tactics.b~=nil
   self.guardBlade.visible=guarding
@@ -113,20 +201,20 @@ function Hero:update(dt)
   local b=c.tactics.b;local hero=b and b.hero
   local x,z=hero and hero.x or g.map.x,hero and hero.z or g.map.y
   local water=g.map:waterAt(x,z) and g.map:bridgeHeight(x,z)<=0 and not c.airAge and not h.dir.active
-  local pose=water and "water_walk" or nil
+  local pose=water and not namingAfterWake and "water_walk" or nil
   local expSwing=not hero and (g.exploreSwingTime or 0)>0
   if hero and wanted~="Down" and wanted~="Jump" then
    if wanted=="Attack01" then pose=({"slash_1","slash_2","slash_3","heavy_break"})[hero.chain or 1]
    elseif wanted=="Block" then pose=nil
    elseif wanted=="Dodge" then pose="dodge_jade"
    elseif not water then pose=(wanted=="Run" or wanted=="Walk") and "run_sword" or "idle_sword" end
-  elseif not hero and not h.dir.active and wanted~="Down" and wanted~="Jump" and wanted~="TalkListen" then
+  elseif not hero and not h.dir.active and not namingAfterWake and wanted~="Down" and wanted~="Jump" and wanted~="TalkListen" then
    if expSwing then pose=({"slash_1","slash_2","slash_3"})[g.exploreSwingChain or 1]
    elseif wanted=="Dodge" then pose="dodge_jade"
    elseif not water then pose=(wanted=="Run" or wanted=="Walk") and "run_sword" or "idle_sword" end
   end
   self.sheathUntil=nil
-  self.node.visible=not pose;self.swordRig.visible=pose~=nil
+  self.swordRig.visible=pose~=nil
   local serial=(hero and wanted=="Attack01") and hero.swingSerial or (expSwing and g.exploreSwingSerial or nil)
   if pose and (pose~=self.swordPose or (serial and self.swordSerial~=serial)) then
    self.swordRig:play(pose,pose=="water_walk" or pose=="idle_sword" or pose=="run_sword")
@@ -143,6 +231,7 @@ function Hero:update(dt)
   else self.waterElapsed=nil end
   self.swordPose=pose;self.swordSerial=serial
  end
+ self.node.visible=not showComaPose and not showWakePose and not showSiegeGuard and not self.swordPose
 end
 function Hero:once(name) self.held=name;self:set(name);self.age=0 end
 return Hero

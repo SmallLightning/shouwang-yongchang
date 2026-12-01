@@ -63,6 +63,6 @@ R1 的 Wake 在 3.5 秒末尾仍是坐姿，源码蒙皮包围盒高约 0.65H，
 
 ## 审阅顺序
 
-先看 review/awakening-R1-left-R2-right.mp4 和 review/collapse-R1-left-R2-right.mp4。左侧是 R1，右侧是 R2，每段从同一叙事切点起播，各自保留原速，较短一侧停在尾帧。看行走节奏时依次播放 R2-dock-market、R2-market-grain-hall、R2-hall-yard 三段。首次真人试玩建议留意粮仓回宗祠这段，以及船家何时显得真正看到了主角。
+苏醒和倒地有 R1 与 R2 的历史实机对比，相关录像已清理。看行走节奏时依次播放 R2-dock-market、R2-market-grain-hall、R2-hall-yard 三段。首次真人试玩建议留意粮仓回宗祠这段，以及船家何时显得真正看到了主角。
 
 引擎原始 TGA 与各帧时间在 evidence，审阅 MP4 依原时间戳编码。PACING_AUDIT.csv 按日、路段、起终点、重复访问、可感知活动、各种时间和比例列出。额外的 1280×720 连续抓图在粮仓至宗祠段耗时 55.6 秒，最长无新标记 32.1 秒。高频同步截图明显拖慢该次运行，此结果单列，普通高清手玩帧时和感受仍需复核。版本清单与原帧 SHA-256 分别见 FILES_SHA256.csv 和 NATIVE_SHA256.csv。

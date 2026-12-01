@@ -2,6 +2,9 @@ local data=require("CamShots")
 local cues=require("CamCues")
 local D=require("Dora")
 local T={};T.__index=T
+local function restFragment(stage,i)
+ return stage.fragmentRest and stage.fragmentRest[i] or D.Vec3(88+i*.47,.18,-.7+i%3*.4)
+end
 function T.new(stage,rig,log)
  return setmetatable({s=stage,r=rig,log=log,events={},finishes=0},T)
 end
@@ -36,7 +39,7 @@ function T:finish(why)
  h.jade:getMaterial(0).emissive=D.Color3(0)
  for _,n in ipairs(self.s.trainingProps) do n.visible=false end
  for _,a in pairs(self.s.actors) do self.s:tickActor(a,"idle",0) end
- for i,n in ipairs(self.s.fragments) do n.position=D.Vec3(88+i*.47,.18,-.7+i%3*.4) end
+ for i,n in ipairs(self.s.fragments) do n.position=restFragment(self.s,i) end
  self.r:restore(self.saved);self.log("director exit "..why.." restored foot and orbit")
 end
 function T:advance()
@@ -70,7 +73,10 @@ function T:update(dt)
  if act=="rewind" then
   local released=not self.visualHero or self.visualHero.clip=="Rewind" and self.visualHero.node.elapsed>=41/30
   local r=self.i==5 and math.min(1,u/.8)^1.35 or released and f or 0;self.s.gate.angleY=-72*(1-r)
-  for i,n in ipairs(self.s.fragments) do n.position=D.Vec3(88+i*.47,.18+(1+i%3*.3)*r,-.7+i%3*.4-1.5*r) end
+  for i,n in ipairs(self.s.fragments) do
+   local rest=restFragment(self.s,i)
+   n.position=D.Vec3(rest.x,rest.y+(1+i%3*.3)*r,rest.z-1.5*r)
+  end
  end
  if u>=.35 and not self.events[q[1]] then
   self.events[q[1]]=true;local cue=cues[act]

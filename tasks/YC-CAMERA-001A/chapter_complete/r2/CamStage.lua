@@ -6,6 +6,7 @@ function Stage.new()
  local s=setmetatable({root=D.Node3D(),world=D.PhysicsWorld3D(),blocks={},actors={},time=0},Stage)
  D.Director.entry:addChild(s.root);D.Director.entry:addChild(s.world)
  local light=D.DirectionalLight3D();light.angles=V(-55,-32,0);light.intensity=.72;s.root:addChild(light)
+ s.keyLight=light
  function s:part(parent,x,y,z,w,h,d,color)
   local n=assert(D.Model3D("PLACEHOLDER_unit.glb"));parent:addChild(n)
   n.position=V(x,y,z);n.scale=V(w,h,d);n:getMaterial(0).baseColor=D.Color(0xff000000|color);return n
