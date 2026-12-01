@@ -169,7 +169,7 @@ assets/
 | 3D-PRD-001 | 铁匠铺 | 屋体、炉台、通风口 | P0 | 第一章 | 建筑共享 | 规划 | Koi7（TEAM-ASSET-001-C） |
 | 3D-PRD-002 | 粮仓 | 仓体、仓门、架空地基 | P0 | 第一章 | 建筑共享 | 规划 | Koi7（TEAM-ASSET-001-C） |
 | 3D-PRD-003 | 农具棚 | 棚架、储物区 | P0 | 第一章 | 建筑共享 | 规划 | Koi7（TEAM-ASSET-001-C） |
-| 3D-PRD-004 | 码头设施 | 木平台、栈桥、泊位、装卸区 | P0 | 第一章 | 运输共享 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-PRD-004 | 码头设施 | 木平台、栈桥、泊位、装卸区 | P0 | 第一章 | 运输共享 | [待复核](../asset_records/models/3D-PRD-004_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-PRD-005 | 工匠作业棚 | 棚架、建材储放区 | P2 | 筑堡 | 棚架复用 | 规划 | Koi7（TEAM-ASSET-001-C） |
 
 ### 军事设施
@@ -204,13 +204,13 @@ assets/
 
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
-| 3D-TER-001 | 草地地面 | 地形网格、草土材质 | P0 | 第一章 | 分区网格 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-TER-001 | 草地地面 | 地形网格、草土材质 | P0 | 第一章 | 分区网格 | [待复核](../asset_records/models/3D-TER-001_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-TER-002 | 泥土地面 | 泥土与踩踏区材质 | P0 | 第一章 | 分区网格 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-TER-003 | 石质地面 | 石地、碎石地 | P0 | 第一章 | 分区网格 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-TER-004 | 高低地形 | 坡面、台地、土坡 | P0 | 第一章 | 连续碰撞 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-TER-005 | 岩石 | 大小石块 | P0 | 第一章 | 实例复用 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-TER-006 | 农田 | 田块、田埂、种植沟 | P0 | 第一章 | 模块拼接 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-TER-007 | 菜地 | 菜畦、裸土 | P0 | 第一章 | 模块拼接 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-TER-006 | 农田 | 田块、田埂、种植沟 | P0 | 第一章 | 模块拼接 | [待复核](../asset_records/models/3D-TER-006_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-TER-007 | 菜地 | 菜畦、裸土 | P0 | 第一章 | 模块拼接 | [待复核](../asset_records/models/3D-TER-007_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-TER-008 | 远景地形 | 远山、边界遮挡 | P3 | 后续 | 低细节 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 
 ### 水系
@@ -219,10 +219,10 @@ assets/
 
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
-| 3D-WAT-001 | 河面 | 水面网格、材质 | P0 | 第一章 | 连续水面 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-WAT-001 | 河面 | 水面网格、材质 | P0 | 第一章 | 连续水面 | [待复核](../asset_records/models/3D-WAT-001_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-WAT-002 | 河床 | 主河道与浅滩网格 | P0 | 第一章 | 地图数据 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-WAT-003 | 石砌河岸 | 石基、转角、岸坡 | P0 | 第一章 | 模块拼接 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-WAT-004 | 自然河岸 | 土坡、浅滩、湿泥 | P0 | 第一章 | 地图数据 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-WAT-003 | 石砌河岸 | 石基、转角、岸坡 | P0 | 第一章 | 模块拼接 | [待复核](../asset_records/models/3D-WAT-003_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-WAT-004 | 自然河岸 | 土坡、浅滩、湿泥 | P0 | 第一章 | 地图数据 | [待复核](../asset_records/models/3D-WAT-004_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-WAT-005 | 水路接口 | 岸段与未来水门连接 | P2 | 筑堡 | 同底图 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 
 ### 植被
@@ -231,15 +231,15 @@ assets/
 
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
-| 3D-VEG-001 | 柳树 | 树干、枝叶、树冠 | P0 | 第一章 | 实例复用 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-002 | 其他乔木 | 两至三种树形候选 | P0 | 第一章 | 实例复用 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-001 | 柳树 | 树干、枝叶、树冠 | P0 | 第一章 | 实例复用 | [待复核](../asset_records/models/3D-VEG-001_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-002 | 其他乔木 | 两至三种树形候选 | P0 | 第一章 | 实例复用 | [待复核](../asset_records/models/3D-VEG-002_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-VEG-003 | 树桩 | 木桩、断面 | P3 | 后续 | 实例复用 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-004 | 草丛 | 多种小草簇 | P0 | 第一章 | 批量实例 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-005 | 野花 | 不同颜色小花簇 | P0 | 第一章 | 批量实例 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-006 | 灌木 | 低矮叶簇 | P0 | 第一章 | 批量实例 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-007 | 芦苇 | 茎叶、芦苇穗 | P0 | 第一章 | 批量实例 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-008 | 水生植物 | 荷叶等候选 | P3 | 后续 | 批量实例 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-VEG-009 | 作物 | 不同生长阶段候选 | P0 | 第一章 | 农田复用 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-004 | 草丛 | 多种小草簇 | P0 | 第一章 | 批量实例 | [待复核](../asset_records/models/3D-VEG-004_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-005 | 野花 | 不同颜色小花簇 | P0 | 第一章 | 批量实例 | [待复核](../asset_records/models/3D-VEG-005_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-006 | 灌木 | 低矮叶簇 | P0 | 第一章 | 批量实例 | [待复核](../asset_records/models/3D-VEG-006_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-007 | 芦苇 | 茎叶、芦苇穗 | P0 | 第一章 | 批量实例 | [待复核](../asset_records/models/3D-VEG-007_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-008 | 水生植物 | 荷叶等候选 | P3 | 后续 | 批量实例 | [待复核](../asset_records/models/3D-VEG-008_v01/) | Jasmine（TEAM-ASSET-001-D） |
+| 3D-VEG-009 | 作物 | 不同生长阶段候选 | P0 | 第一章 | 农田复用 | [待复核](../asset_records/models/3D-VEG-009_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-VEG-010 | 青苔与落叶 | 贴花或低面片 | P3 | 后续 | 非必需网格 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 
 ### 道路与桥梁
@@ -248,9 +248,9 @@ assets/
 
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
-| 3D-ROD-001 | 石板路 | 直段、路口、边缘 | P0 | 第一章 | 地面模块 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-ROD-001 | 石板路 | 直段、路口、边缘 | P0 | 第一章 | 地面模块 | [待复核](../asset_records/models/3D-ROD-001_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-ROD-002 | 泥路 | 直段、弯道与交接 | P0 | 第一章 | 地面模块 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-ROD-003 | 主石桥 | 桥面、拱券、桥墩、栏杆 | P0 | 第一章 | 独立碰撞 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-ROD-003 | 主石桥 | 桥面、拱券、桥墩、栏杆 | P0 | 第一章 | 独立碰撞 | [待复核](../asset_records/models/3D-ROD-003_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-ROD-004 | 次级便桥 | 桥面、支撑、栏杆 | P0 | 第一章 | 独立碰撞 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-ROD-005 | 石阶 | 台阶、平台 | P0 | 第一章 | 建筑共享 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-ROD-006 | 路沿与排水沟 | 石边、沟槽 | P0 | 第一章 | 模块拼接 | 规划 | Jasmine（TEAM-ASSET-001-D） |
@@ -568,7 +568,7 @@ assets/
 | 3D-CON-001 | 草泥地过渡 | 不规则边缘、材质衔接 | P0 | 第一章 | 地形网格或材质 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-CON-002 | 石板路磨损与缺口 | 少量破损替换件 | P1 | 第一章 | 不形成非预期障碍 | 规划 | Jasmine（TEAM-ASSET-001-D） |
 | 3D-CON-003 | 岸角连接套件 | 直角、弯角、石砌与土岸接头 | P0 | 第一章 | 水系复用 | 规划 | Jasmine（TEAM-ASSET-001-D） |
-| 3D-CON-004 | 临水石阶 | 台阶、水位交界 | P0 | 第一章 | 码头碰撞 | 规划 | Jasmine（TEAM-ASSET-001-D） |
+| 3D-CON-004 | 临水石阶 | 台阶、水位交界 | P0 | 第一章 | 码头碰撞 | [待复核](../asset_records/models/3D-CON-004_v01/) | Jasmine（TEAM-ASSET-001-D） |
 | 3D-CON-005 | 船篷与船舱模块 | 篷架、舱口、可见内部 | P1 | 第一章 | TRN-001细分 | 规划 | zzzkf（TEAM-ASSET-001-E） |
 | 3D-CON-006 | 船桨与竹篙 | 握点、支点与动作接口 | P1 | 第一章 | TRN-001及划船复用 | 规划 | zzzkf（TEAM-ASSET-001-E） |
 
