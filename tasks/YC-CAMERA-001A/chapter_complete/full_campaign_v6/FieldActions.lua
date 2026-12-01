@@ -1,4 +1,5 @@
 local Story=require("story")
+local Dialogue=require("DialogueActors")
 local F={}
 function F.options(c)
  local g=c.g;local s=g.story;local options={}
@@ -13,7 +14,13 @@ function F.options(c)
  if e and not s.optional["help_"..e[1]] then
   options[#options+1]={key=e[1],label=e[9],perform=function()
    if not c.road:use(e) then return false end
-   g.uiState.roadText=s.last;g.uiState.roadName=({porter="挑担人",ferry="船夫",sack="搬粮人",training="乡兵",runner="传信人",evacuees="乡亲",baskets="收筐人"})[e[1]] or "乡亲";return true
+   local name=Dialogue.roadNames[e[1]] or "乡亲"
+   local prefix,body=s.last:match("^(.-)：(.*)$")
+   g.uiState.roadText=prefix and not prefix:find("。",1,true) and body or s.last
+   g.uiState.roadDialogue={id=e[1],name=name,portrait=e[7]}
+   g.route=nil;g.vx,g.vz=0,0;g.marker.visible=false
+   c:holdDialogueCamera();c.avatar:update(0)
+   return true
   end}
  end
  local b=g.map:closest(g.map.x,g.map.y)

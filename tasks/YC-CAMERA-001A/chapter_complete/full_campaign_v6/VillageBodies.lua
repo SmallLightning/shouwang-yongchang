@@ -33,6 +33,10 @@ function Bodies.install(c)
    if d<limit and (not fromX or d<=distance2(fromX,fromZ,n)) then return true end
   end
  end
+ function m:waypointOccupied(x,z)
+  gather(x,z,self:elevation(x,z))
+  return blocked(x,z,Bodies.radius^2)
+ end
  function m:clear(x,z)
   if active and blocked(x,z,active,self.x,self.y) then return false end
   return baseClear(self,x,z)

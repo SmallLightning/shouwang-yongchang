@@ -1,9 +1,21 @@
 local D=require("Dora")
 local Story=require("story")
+local Dialogue=require("DialogueActors")
 local C=require("registry_data")
 local dock=require("DockBerth")
 local Campaign={};Campaign.__index=Campaign
 local function pt(x,z,y)return {x,y or 0,z} end
+local function boatDialogueEye(dx,dz,close)
+ local sep=math.sqrt(dx*dx+dz*dz)
+ if sep<.10 then return {-2.16,1.29,-1.20} end
+ local fx,fz=dx/sep,dz/sep
+ local sx,sz=-fz,fx
+ -- Film from the side clear of the dock marker and drying rack.
+ if sx*.874+sz*.486>0 then sx,sz=-sx,-sz end
+ local lateral=math.max(close and 2.20 or 2.45,sep*.98)
+ local shoulder=close and 1.05 or .40
+ return {sx*lateral-fx*shoulder,1.29,sz*lateral-fz*shoulder}
+end
 function Campaign.new(log,savePath)
  local h=require("CamHost").new(log)
  require("FutureGate").install(h.s)
@@ -22,8 +34,8 @@ function Campaign.new(log,savePath)
   update=function(_,dt,p)
    if not h.dir.active and not (self.tactics and self.tactics.b) then
     local a=h.s.hero;a.x,a.z,a.heading=p.x,p.z,g.angle;a.floorY=p.y
-    h.s:tickActor(a,math.abs(g.vx)+math.abs(g.vz)>.1 and "walk" or "idle",h.t)
-    rig:tick(dt,math.abs(g.vx)+math.abs(g.vz)>.03,0,0,not h.ui:ownsWorld())
+    h.s:tickActor(a,g.motion.speed>.1 and "walk" or "idle",h.t)
+    rig:tick(dt,g.motion.speed>.03,0,0,not h.ui:ownsWorld())
    end
   end}
  self.actorRoot=D.Node3D();D.Director.entry:addChild(self.actorRoot)
@@ -92,14 +104,21 @@ function Campaign.new(log,savePath)
     marks.boatman=pt(b.x,b.z,b.floorY or 0)
     marks.pair=pt((a.x+b.x)/2,(a.z+b.z)/2);a.heading=math.atan(b.x-a.x,b.z-a.z)
     b.heading=math.atan(a.x-b.x,a.z-b.z);h.s:tickActor(b,"listen",0)
-    local dx,dz=b.x-a.x,b.z-a.z;local sep=math.max(.1,math.sqrt(dx*dx+dz*dz));dx,dz=dx/sep,dz/sep
-    local nx,nz=.874,.486 -- Open bank side, shared by the master and both replies.
-    local radius=math.max(1.98,sep*.95)
-    local bias=q[1]=="11" and -.34 or -.03
-    local e={nx*radius+dx*bias,1.06,nz*radius+dz*bias}
+    local e=boatDialogueEye(b.x-a.x,b.z-a.z,q[1]=="11")
     local shot={table.unpack(q)}
-    shot[6]=e;shot[7]={e[1]*.98,e[2]-.025,e[3]*.98};shot[8]={0,.66,0}
+    shot[6]=e;shot[7]={e[1]*.98,e[2]-.025,e[3]*.98};shot[8]={0,.77,0}
     h.dir.shot=shot
+   end
+   if q[1]=="22" then
+    local frame=self:contactPose(false)
+    if frame then
+     marks.contact=pt(frame[4],frame[6],frame[5])
+     local shot={table.unpack(q)}
+     shot[6]={frame[1]-frame[4],frame[2]-frame[5],frame[3]-frame[6]}
+     shot[7]=shot[6];shot[8]={0,0,0}
+     dir.shot=shot
+    end
+    self:faceDialoguePartner()
    end
    if q[1]=="16" or q[1]=="17" then
     -- A rehearsal double inside the hall; NPC interaction coordinates stay fixed.
@@ -131,8 +150,85 @@ function Campaign.new(log,savePath)
  require("VillageBodies").install(self)
  return self
 end
+function Campaign:contactPose(useBoatFrame)
+ local g=self.g
+ local role=Dialogue.resolve(g)
+ if role and role.hero then
+  local target=Story.nodes[g.story.step]
+  if target and target[2]~="uncle" then role=Dialogue.named(g.story,g:target(target[2]).name) end
+ end
+ local actor=Dialogue.actor(self,role)
+ local root=actor and actor.root
+ if not root then return end
+ local dx,dz=root.x-g.map.x,root.z-g.map.y
+ local distance=math.sqrt(dx*dx+dz*dz)
+ if distance<.12 or distance>4.4 then return end
+ local x,z=(root.x+g.map.x)*.5,(root.z+g.map.y)*.5
+ local floor=(root.y+g.map.z)*.5
+ if useBoatFrame then
+  local e=boatDialogueEye(dx,dz,false)
+  return {x+e[1],floor+e[2],z+e[3],x,floor+.77,z}
+ end
+ local fx,fz=dx/distance,dz/distance
+ local current=self.h.r.pose
+ local radius=math.max(2.58,distance*1.02)
+ local best,score
+ local function crosses(n,clearance,ex,ez,px,pz)
+  if n==root or not n.visible then return false end
+  local dx,dz=px-ex,pz-ez
+  local t=math.max(0,math.min(.95,((n.x-ex)*dx+(n.z-ez)*dz)/(dx*dx+dz*dz)))
+  return (n.x-ex-dx*t)^2+(n.z-ez-dz*t)^2<clearance^2
+ end
+ local nearby={self.templeKin,self.dialogueGuest,self.worksiteGuard}
+ for _,n in pairs(self.dressing.actors) do nearby[#nearby+1]=n end
+ for _,side in ipairs({-1,1}) do
+  local ex,ey,ez=x-fz*radius*side-fx*.58,floor+1.42,z+fx*radius*side-fz*.58
+  if not g.native:hit(ex,ey,ez,root.x,root.y+.86,root.z)
+   and not g.native:hit(ex,ey,ez,g.map.x,g.map.z+.88,g.map.y) then
+   local change=(current[1]-ex)^2+(current[3]-ez)^2
+   for _,n in ipairs(nearby) do
+    if crosses(n.root,.36,ex,ez,root.x,root.z) or crosses(n.root,.36,ex,ez,g.map.x,g.map.y) then change=change+80 end
+   end
+   local board=self.dialogueBoard
+   if board and (crosses(board.node,board.radius,ex,ez,root.x,root.z)
+    or crosses(board.node,board.radius,ex,ez,g.map.x,g.map.y)) then change=change+500 end
+   if not score or change<score then best,score={ex,ey,ez,x,floor+.75,z},change end
+  end
+ end
+ return best
+end
+function Campaign:faceDialoguePartner()
+ local role=Dialogue.resolve(self.g)
+ local partner=Dialogue.actor(self,role)
+ if not partner and role and role.hero and self.g.story.step==1 then partner=self.dressing.actors.boatman end
+ if not partner or not partner.root.visible then return end
+ local hero=self.h.s.hero
+ local dx,dz=partner.root.x-hero.x,partner.root.z-hero.z
+ if dx^2+dz^2>=.12^2 and dx^2+dz^2<4.4^2 then hero.heading=math.atan(dx,dz) end
+end
+
+function Campaign:holdDialogueCamera()
+ if not self.dialogueOrbit then
+  self.dialogueOrbit=self.h.r:snapshot()
+  self.dialoguePose=self:contactPose(self.g.story.step==1 and not self.g.uiState.roadText)
+ end
+ if self.dialoguePose then self.h.r:look(self.dialoguePose) end
+ self:faceDialoguePartner()
+end
+
+function Campaign:completeDirectedScene(reply)
+ self:finishScene()
+ if reply and self.g.story.page=="交谈" and self.g.story.step==1 then self.g.story.last=reply end
+end
+
+function Campaign:advanceDialogueChoice(reply)
+ self.h.dir:advance()
+ if not self.h.dir.active then self:completeDirectedScene(reply) end
+end
+
 function Campaign:scene(first,last,after)
  self.h.caption.node.visible=true
+ if self.g.story.page=="交谈" then self.g.marker.visible=false end
  if self.h.dir:start(first,last) then self.after=after;self.log("cutscene "..first.."-"..last.." story="..self.g.story.step) end
 end
 function Campaign:finishScene()
@@ -177,16 +273,25 @@ function Campaign:tick(dt,i,draw)
   local p=g:target("scout").point;local scout=g.registry.items.scout.node;scout.position=D.Vec3(p[1],g.map:elevation(p[1],p[2]),p[2])
   local u=g:target("uncle").point;h.dir.marks.closing=pt(u[1],u[2])
  end
+ local inDialogue=s.page=="交谈" or g.uiState.roadText
+ if self.dialogueOrbit and (not inDialogue or self.lastStory~=s) then
+  h.r:restore(self.dialogueOrbit);self.dialogueOrbit,self.dialoguePose=nil,nil
+ end
  if self.lastStory~=s then self.played={};self.lastStory=s end
  if self.tactics:frame(dt,i,draw) then return end
  if h.dir.active then
   h.caption.node.visible=true
   if i.skip then h.dir:finish("chapter skip")
   elseif h.ui:ownsWorld() or h.ui.page=="dialogue" then
-   if h.dir.waiting and i.interact then h.dir:advance() else h.dir:update(dt) end
+   if h.dir.waiting and i.interact then
+    h.dir:advance()
+    if not h.dir.active then
+     self:completeDirectedScene("沿岸走，到石桥就是街市。");h.caption.node.visible=false;return
+    end
+   else h.dir:update(dt) end
   end
   h.caption:update()
-  if not h.dir.active then self:finishScene();h.caption.node.visible=false;if self.boatReply then s.last=self.boatReply;self.boatReply=nil end end
+  if not h.dir.active then self:completeDirectedScene();h.caption.node.visible=false end
   return
  end
  local world=h.ui:ownsWorld() and not (draw and g.panelHover)
@@ -205,14 +310,14 @@ function Campaign:tick(dt,i,draw)
   end
  end
  local dx,dy,w,r,f=h.ui:consume(i)
- if not world or (s.page~="探索" and s.page~="演练") then dx,dy,w,r,f=0,0,0,0,0 end
- if world and (s.page=="探索" or s.page=="演练") then
+ if not world or g.uiState.roadText or (s.page~="探索" and s.page~="演练") then dx,dy,w,r,f=0,0,0,0,0 end
+ if world and not g.uiState.roadText and (s.page=="探索" or s.page=="演练") then
   if i.guide then if g.route then g.route=nil else g:guide() end end
   if i.reset then h.r.goal.yaw=g.angle+math.pi;h.r.inactive=0 end
   if i.window then g:operate("window") end
   if i.aid and s.battle then s.battle:intent(g.sector or 1) end
  end
- if world and i.interact then
+ if world and i.interact and not g.uiState.roadText then
   if s.page=="探索" then require("FieldActions").useSelected(self) else g:interact() end
  end
  h.r:input(dx,dy,w);local x,z=h.r:axis(r,f)
@@ -224,10 +329,8 @@ function Campaign:tick(dt,i,draw)
  end
  if s.page=="声明" then
   h.r:look({56.5,3.1,65.2,48.4,.65,53.8})
- elseif s.page=="交谈" and s.step==1 then
-  local actor=h.s.actors.boatman
-  local x,z=(actor.x+g.map.x)*.5,(actor.z+g.map.y)*.5
-  h.r:look({x+1.8,1.05,z+1.0,x,.68,z})
+ elseif s.page=="交谈" or g.uiState.roadText then
+  self:holdDialogueCamera()
  end
  h.caption.node.text="";h.caption.node.visible=h.dir.active or h.ui.page~="hud"
  if h.ui.page~="hud" then h.caption:update() end
