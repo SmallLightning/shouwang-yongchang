@@ -1,0 +1,208 @@
+local D=require("Dora")
+local March=require("march")
+local People=require("CombatPeople")
+local V=D.Vec3
+local Field={};Field.__index=Field
+local colors={0x40666d,0x395581,0x746235,0x665372}
+local enemy=0x9d483a
+local function group(parent)
+ local n=D.Node3D();parent:addChild(n);return n
+end
+local function part(parent,x,y,z,w,h,d,rgb)
+ local m=assert(D.Model3D("PLACEHOLDER_unit.glb"));parent:addChild(m)
+ m.position=V(x,y,z);m.scale=V(w,h,d);m:getMaterial(0).baseColor=D.Color(0xff000000|rgb);return m
+end
+local function line(root,x,z,ex,ez,y,w,color)
+ local dx,dz=ex-x,ez-z
+ local n=part(root,(x+ex)/2,y,(z+ez)/2,w,.09,math.max(.01,math.sqrt(dx*dx+dz*dz)),color)
+ n.angleY=math.deg(math.atan(dx,dz));return n
+end
+local function label(root)
+ local t=D.Label("sarasa-mono-sc-regular",17);t.color3=D.Color3(0xfff3d8)
+ t.outlineWidth=.16;t.outlineColor=D.Color(0xff312f2a);root:addChild(t);return t
+end
+local function proxy(root,name,x,z)
+ local n=assert(D.Model3D((name=="hostile-bow" and "quality_models/" or "battle/models/")..name..".glb"));root:addChild(n)
+ if name:match("^unit") or name=="hostile-bow" then n.scale=V(.68,.68,.68) end
+ n.position=V(x or 0,0,z or 0);return n
+end
+local function pathAt(u)
+ local src=March[u.zone][u.zone].points[1]
+ if u.eta<=0 then return src[1],src[2],0 end
+ local t=(u.duration-u.eta)*2.45
+ for i=2,#u.path.points do
+  local a,b=u.path.points[i-1],u.path.points[i];local dx,dz=b[1]-a[1],b[2]-a[2];local len=math.sqrt(dx*dx+dz*dz)
+  if len>.00001 and t<=len then return a[1]+dx*t/len,a[2]+dz*t/len,math.deg(math.atan(dx,dz)) end
+  t=t-len
+ end
+ local p=u.path.points[#u.path.points];return p[1],p[2],0
+end
+function Field.new(parent)
+ local self=setmetatable({root=group(parent),squads={},zones={},pads={},routes={},time=0},Field)
+ self.overlay=D.Node();D.Director.ui:addChild(self.overlay)
+ for i=1,4 do
+  local p=March[i][i].points[1];self.pads[i]=p
+  local n=group(self.root);local men={}
+  for j=1,6 do men[j]=proxy(n,"unit"..i,((j-1)%3-1)*1.12,j>3 and 1.0 or -.4) end
+  proxy(n,"flag"..i)
+  local badge=assert(D.Model3D("flags/"..require("ArtIcons").units[i]..".glb"));n:addChild(badge);badge.position=V(0,2.35,0)
+  local sel=assert(D.Model3D("fx/corners.glb"));n:addChild(sel);sel.scale=V(.64,.65,.65)
+  local text=label(self.overlay)
+  local missile=part(self.root,0,0,0,.045,.045,.68,0xbcb292);missile.visible=false
+  self.squads[i]={node=n,men=men,sel=sel,text=text,missile=missile,badge=badge}
+ end
+ -- Short approach glyphs describe game pressure, without introducing new world routes.
+ local bearings=require("CombatPeople").bearing
+ for i=1,3 do
+  local p=self.pads[i];local n=group(self.root);n.position=V(p[1],.12,p[2])
+  local edge=assert(D.Model3D("fx/corners.glb"));n:addChild(edge)
+  local dir=bearings[i];local marks=group(n);local wave=group(n)
+  for j=1,3 do
+   local z=5.5+2*j;local x0,z0=dir[1]*z,dir[2]*z
+   for _,sg in ipairs({-1,1}) do line(marks,x0,z0,x0+dir[1]*1.1+sg*dir[2]*.72,z0+dir[2]*1.1-sg*dir[1]*.72,.32,.23,enemy) end
+  end
+  local hostile={}
+  local txt=label(self.overlay)
+  local bar=part(n,0,4.2,0,3.8,.25,.35,enemy)
+  self.zones[i]={node=n,marks=marks,wave=wave,dir=dir,hostile=hostile,bar=bar,text=txt}
+ end
+ return self
+end
+function Field:route(i,path)
+ local prev=self.routes[i];if prev and prev.path==path then return prev end
+ if prev then prev.node:removeFromParent();self.routes[i]=nil end
+ if not path then return end
+ local root=group(self.root);local route={path=path,node=root,arrows={},segments={}};self.routes[i]=route
+ for j=2,#path.points do
+  local a,b=path.points[j-1],path.points[j];local dx,dz=b[1]-a[1],b[2]-a[2];local len=(dx*dx+dz*dz)^.5
+  if len>.005 then
+   local y1=self.map and self.map:elevation(a[1],a[2]) or 0;local y2=self.map and self.map:elevation(b[1],b[2]) or 0
+   local border=line(root,a[1],a[2],b[1],b[2],.24+(y1+y2)*.5,.72,0x694b39);border.angleX=-math.deg(math.atan((y2-y1)/len))
+   local n=line(root,a[1],a[2],b[1],b[2],.31+(y1+y2)*.5,.39,0xe8ba70);n.angleX=-math.deg(math.atan((y2-y1)/len))
+   route.segments[#route.segments+1]={a[1],a[2],dx,dz,len,y1,y2}
+  end
+ end
+ for j=1,4 do local n=group(root);route.arrows[j]=n
+  for _,side in ipairs({-1,1}) do line(n,side*.64,-.75,0,.38,.09,.27,0xffe3a2) end
+ end
+ return route
+end
+local function pose(n,a,clock,baseX,baseZ)
+ n.visible=not a.escaped and (a.hp>0 or a.deadAt and clock-a.deadAt<.75)
+ if not n.visible then return end
+ n.position=V(a.x-baseX,a.floorY or 0,a.z-baseZ);n.angleY=math.deg(a.yaw)
+ local attack=math.max(0,1-(clock-(a.attackAt or -5))/.22)
+ local hit=math.max(0,1-(clock-(a.hitAt or -5))/.19)
+ n.angleX=a.hp>0 and (15*hit-18*attack+(a.tilt or 0)) or math.min(85,(clock-a.deadAt)*240)
+end
+function Field:update(b,selectedZone,dt)
+ self.time=self.time+dt
+ if not self.effects then self.effects=require("BattleFX").new(self.root);b.visualHit=function(kind,a)self.effects:emit(kind,a)end end
+ self.effects:update(dt);require("SiegePlay").draw(self,b)
+ for i,u in ipairs(b.units) do
+  local s=self.squads[i];local x,z=pathAt(u)
+  s.x,s.z=x,z;s.node.position=V(x,.23,z);s.sel.visible=i==b.selected
+  s.text.text=(i==4 and "预备" or b.types[u.kind]).." · "..u.count..(u.eta>0 and ("　ETA %.1fs"):format(u.eta) or "")
+  local preview=b.phase~="交战" and b.phase~="结束" and b.selected==i and March[u.zone][selectedZone]
+  local route=self:route(i,u.eta>0 and u.path or preview and preview.length>.01 and preview or nil)
+  if route then
+   for j,n in ipairs(route.arrows) do local at=((self.time*.12+j*.25)%1)*route.path.length
+    for _,seg in ipairs(route.segments) do
+     if at<=seg[5] then local f=at/seg[5];n.position=V(seg[1]+seg[3]*f,.40+seg[6]+(seg[7]-seg[6])*f,seg[2]+seg[4]*f);n.angleY=math.deg(math.atan(seg[3],seg[4]));break end
+     at=at-seg[5]
+    end
+   end
+  end
+  for j=1,u.roster do local n=s.men[j];if not n then n=proxy(s.node,"unit"..i);s.men[j]=n end;pose(n,b.allies[u.first+j-1],b.clock,x,z) end
+ end
+ for z,s in ipairs(self.zones) do
+  local p=self.pads[z];local pressure=b.pressure[z];s.wave.visible=b.phase=="交战" or b.phase=="结束"
+  s.wave.position=V(0,0,0);s.wave.angleY=0;s.marks.visible=b.phase~="结束" and (pressure>0 or z==(4-b.wave)%3+1)
+  s.bar.visible=pressure>0;s.bar.scale=V(math.max(.05,pressure*.55),.26,.3)
+  s.text.text=(z==selectedZone and "◇" or "")..b.zones[z]..(pressure>0 and (" %.1f"):format(pressure) or "")
+  local index=0
+  for _,e in ipairs(b.enemies) do if e.zone==z then
+   index=index+1
+   s.kinds=s.kinds or {};if s.kinds[index]~=e.kind then
+    if s.hostile[index] then s.hostile[index]:removeFromParent() end
+    s.hostile[index]=proxy(s.wave,e.kind==1 and "hostile-bow" or "unit5");s.kinds[index]=e.kind
+   end
+   local body=s.hostile[index]
+   pose(body,e,b.clock,p[1],p[2])
+   s.health=s.health or {}
+   local health=s.health[index]
+   if not health and e.hp>0 and e.hp<e.maxhp then
+    health=part(s.wave,0,1.32,0,.55,.052,.11,0xb85a42);s.health[index]=health
+   end
+   if health then
+    health.visible=e.hp>0 and e.hp<e.maxhp and b.phase=="交战"
+    if health.visible then health.position=V(e.x-p[1],1.3,e.z-p[2]);health.scale=V(.66*e.hp/e.maxhp,.055,.105) end
+   end
+   local flash=e.flashUntil and b.clock<e.flashUntil or false
+   s.flash=s.flash or {}
+   if flash~=(s.flash[index]~=nil) then
+    local material=body:getMaterial(0)
+    if flash then s.flash[index]=material.emissive;material.emissive=D.Color3(0xfff1d9)
+    else material.emissive=s.flash[index];s.flash[index]=nil end
+   end
+  end end
+  for j=index+1,#s.hostile do s.hostile[j].visible=false;if s.health and s.health[j] then s.health[j].visible=false end end
+ end
+ self.shotPool=self.shotPool or {}
+ for j,a in ipairs(b.arrows) do
+  local m=self.shotPool[j]
+  if not m then m=assert(D.Model3D("fx/arrow.glb"));self.root:addChild(m);self.shotPool[j]=m end
+  local t=math.min(1,a.t/a.duration);m.visible=true
+  m.position=V(a.x+(a.tx-a.x)*t,1.04+3.3*t*(1-t)+(a.source.floorY or 0)*(1-t)+(a.target.floorY or 0)*t,a.z+(a.tz-a.z)*t)
+  m.angleY=math.deg(math.atan(a.tx-a.x,a.tz-a.z))
+ end
+ for j=#b.arrows+1,#self.shotPool do self.shotPool[j].visible=false end
+end
+function Field:labels(pose)
+ local x,y,z=pose[1],pose[2],pose[3]
+ local fx,fy,fz=pose[4]-x,pose[5]-y,pose[6]-z
+ local length=math.sqrt(fx*fx+fy*fy+fz*fz);fx,fy,fz=fx/length,fy/length,fz/length
+ local horiz=math.sqrt(fx*fx+fz*fz);local rx,rz=-fz/horiz,fx/horiz
+ local ux,uy,uz=-fy*fx/horiz,horiz,-fy*fz/horiz
+ local face=math.deg(math.atan(-rz,rx))
+ for _,zone in ipairs(self.zones) do for _,bar in pairs(zone.health or {}) do if bar.visible then bar.angleY=face end end end
+ local size=D.View.size;local scale=size.height*.5/math.tan(math.rad(D.View.fieldOfView)*.5)
+ local function place(item,px,pz,height,offset)
+  local ax,ay,az=px-x,height-y,pz-z;local depth=ax*fx+ay*fy+az*fz
+  item.inFront=depth>.1;item.text.visible=item.inFront
+  if depth>.1 then
+   local sx=(ax*rx+az*rz)*scale/depth;local sy=(ax*ux+ay*uy+az*uz)*scale/depth+offset
+   item.text.position=D.Vec2(sx,sy)
+   item.screenX,item.screenY=size.width*.5+sx,size.height*.5-sy
+  end
+ end
+ for _,s in ipairs(self.squads) do place(s,s.x,s.z,1.4,-14);s.selected=s.sel.visible
+  s.badge.angleY=math.deg(math.atan(x-s.x,z-s.z));local dist=((x-s.x)^2+y^2+(z-s.z)^2)^.5
+  local k=math.max(.64,math.min(4.6,dist*.042));s.badge.scale=V(k,k,k) end
+ for i,s in ipairs(self.zones) do local p=self.pads[i];place(s,p[1],p[2],3.4,14) end
+ -- Prefer the selected squad label where two projections overlap. Hit targets retain world anchors.
+ local occupied={}
+ local function declutter(s)
+  if not s.text.visible then return end
+  for _,o in ipairs(occupied) do
+   if math.abs(o[1]-s.screenX)<73 and math.abs(o[2]-s.screenY)<20 then s.text.visible=false;return end
+  end
+  occupied[#occupied+1]={s.screenX,s.screenY}
+ end
+ for _,s in ipairs(self.squads) do if s.selected then declutter(s) end end
+ for _,s in ipairs(self.squads) do if not s.selected then declutter(s) end end
+ for _,s in ipairs(self.zones) do declutter(s) end
+end
+function Field:pick(mx,my)
+ local v,win=D.View.size,D.App.visualSize;local x,y=mx*v.width/win.width,my*v.height/win.height
+ local best,kind,id=math.huge
+ for _,list in ipairs({{self.squads,"squad"},{self.zones,"zone"}}) do
+  for i,s in ipairs(list[1]) do if s.inFront and s.screenX then
+   local dx,dy=x-s.screenX,y-s.screenY;local d=(dx/40)^2+(dy/18)^2
+   if d<1 and d<best then best,kind,id=d,list[2],i end
+  end end
+ end
+ return kind,id
+end
+function Field:close()self.root:removeFromParent();self.overlay:removeFromParent()end
+return Field

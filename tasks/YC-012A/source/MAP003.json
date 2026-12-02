@@ -1,0 +1,585 @@
+{
+  "status": "Draft / 待浮风审批",
+  "units": "示意图绘制单位，非游戏坐标",
+  "size": [1160, 760],
+  "river": {
+    "curves": [
+      [
+        [0, 555],
+        [158, 555],
+        [189, 377],
+        [313, 340]
+      ],
+      [
+        [313, 340],
+        [454, 298],
+        [498, 358],
+        [573, 416]
+      ],
+      [
+        [573, 416],
+        [652, 477],
+        [724, 550],
+        [831, 529]
+      ],
+      [
+        [831, 529],
+        [978, 500],
+        [1000, 360],
+        [1160, 354]
+      ]
+    ],
+    "widths": [
+      [0, 88],
+      [160, 76],
+      [380, 86],
+      [573, 52],
+      [800, 102],
+      [1000, 84],
+      [1160, 90]
+    ]
+  },
+  "wall": [
+    [118, 375],
+    [198, 228],
+    [355, 133],
+    [613, 112],
+    [876, 139],
+    [1064, 184],
+    [1110, 314],
+    [1085, 501],
+    [1005, 612],
+    [876, 714],
+    [700, 737],
+    [466, 733],
+    [282, 704],
+    [160, 675],
+    [91, 578],
+    [96, 469]
+  ],
+  "nodes": {
+    "dock": [346, 456],
+    "quayside": [432, 440],
+    "market": [470, 477],
+    "market_south": [484, 570],
+    "main_s": [526, 477],
+    "main_n": [620, 355],
+    "north_main": [680, 305],
+    "ancestral": [760, 256],
+    "smith": [836, 366],
+    "yard": [979, 301],
+    "supply": [602, 669],
+    "granary": [689, 661],
+    "farm": [963, 722],
+    "exterior": [1150, 724],
+    "loop_s": [663, 618],
+    "housing_s": [632, 585],
+    "housing_n": [376, 258],
+    "upper_quay": [376, 278],
+    "second_n": [136, 399],
+    "second_s": [227, 502],
+    "south_quay": [267, 475],
+    "survey": [259, 581]
+  },
+  "edges": [
+    [
+      "dock_walk",
+      "main",
+      "dock",
+      "quayside",
+      [
+        [382, 443],
+        [407, 437]
+      ]
+    ],
+    [
+      "market_walk",
+      "main",
+      "quayside",
+      "market",
+      [
+        [453, 454]
+      ]
+    ],
+    [
+      "market_head",
+      "main",
+      "market",
+      "main_s",
+      [
+        [498, 465]
+      ]
+    ],
+    [
+      "main_bridge",
+      "main",
+      "main_s",
+      "main_n",
+      [
+        [573, 416]
+      ]
+    ],
+    [
+      "north_road",
+      "main",
+      "main_n",
+      "north_main",
+      [
+        [650, 332]
+      ]
+    ],
+    [
+      "hall_road",
+      "main",
+      "north_main",
+      "ancestral",
+      [
+        [718, 280]
+      ]
+    ],
+    [
+      "smith_road",
+      "military",
+      "north_main",
+      "smith",
+      [
+        [745, 314],
+        [782, 368]
+      ]
+    ],
+    [
+      "yard_road",
+      "military",
+      "smith",
+      "yard",
+      [
+        [901, 371],
+        [950, 353]
+      ]
+    ],
+    [
+      "market_service",
+      "production",
+      "market",
+      "market_south",
+      [
+        [492, 513]
+      ]
+    ],
+    [
+      "supply_road",
+      "production",
+      "market_south",
+      "supply",
+      [
+        [514, 618],
+        [548, 651]
+      ]
+    ],
+    [
+      "granary_road",
+      "production",
+      "supply",
+      "granary",
+      [
+        [645, 661]
+      ]
+    ],
+    [
+      "farm_road",
+      "production",
+      "granary",
+      "farm",
+      [
+        [710, 707],
+        [788, 712],
+        [872, 726],
+        [916, 720]
+      ]
+    ],
+    [
+      "out_road",
+      "production",
+      "farm",
+      "exterior",
+      [
+        [1028, 722],
+        [1097, 724]
+      ]
+    ],
+    [
+      "south_loop",
+      "loop",
+      "main_s",
+      "loop_s",
+      [
+        [554, 513],
+        [618, 519],
+        [655, 541]
+      ]
+    ],
+    [
+      "lower_loop",
+      "loop",
+      "loop_s",
+      "supply",
+      [
+        [654, 644]
+      ]
+    ],
+    [
+      "southern_homes",
+      "loop",
+      "loop_s",
+      "housing_s",
+      [
+        [655, 591]
+      ]
+    ],
+    [
+      "upper_walk_e",
+      "bank",
+      "main_n",
+      "upper_quay",
+      [
+        [574, 341],
+        [530, 316],
+        [482, 284],
+        [430, 269]
+      ]
+    ],
+    [
+      "upper_walk_w",
+      "bank",
+      "upper_quay",
+      "second_n",
+      [
+        [322, 265],
+        [276, 287],
+        [228, 316],
+        [178, 359]
+      ]
+    ],
+    [
+      "northern_homes",
+      "loop",
+      "upper_quay",
+      "housing_n",
+      []
+    ],
+    [
+      "second_bridge",
+      "second",
+      "second_n",
+      "second_s",
+      [
+        [181, 450]
+      ]
+    ],
+    [
+      "lower_walk_w",
+      "bank",
+      "second_s",
+      "south_quay",
+      [
+        [244, 489]
+      ]
+    ],
+    [
+      "lower_walk_e",
+      "bank",
+      "south_quay",
+      "dock",
+      [
+        [291, 451],
+        [319, 446]
+      ]
+    ],
+    [
+      "survey_approach",
+      "loop",
+      "south_quay",
+      "survey",
+      [
+        [248, 530],
+        [260, 553]
+      ]
+    ]
+  ],
+  "regions": [
+    {
+      "id": "housing_n",
+      "title": "上岸民居",
+      "detail": "巷道组团一",
+      "rect": [286, 184, 501, 258],
+      "label": [304, 210],
+      "entry": "housing_n",
+      "inside": true,
+      "palette": "green"
+    },
+    {
+      "id": "ancestral",
+      "title": "王氏宗祠",
+      "detail": "家族院落",
+      "rect": [713, 168, 886, 256],
+      "label": [732, 200],
+      "entry": "ancestral",
+      "inside": true,
+      "palette": "warm"
+    },
+    {
+      "id": "yard",
+      "title": "乡兵校场",
+      "detail": "集结空地",
+      "rect": [912, 222, 1039, 301],
+      "label": [925, 248],
+      "entry": "yard",
+      "inside": true,
+      "palette": "green"
+    },
+    {
+      "id": "smith",
+      "title": "铁匠铺",
+      "detail": "修理作坊",
+      "rect": [788, 305, 908, 366],
+      "label": [804, 330],
+      "entry": "smith",
+      "inside": true,
+      "palette": "clay"
+    },
+    {
+      "id": "dock",
+      "title": "内弯码头",
+      "detail": "装卸作业区",
+      "polygon": [
+        [282, 413],
+        [303, 399],
+        [353, 387],
+        [382, 385],
+        [391, 406],
+        [380, 449],
+        [346, 456],
+        [288, 461]
+      ],
+      "label": [299, 420],
+      "entry": "dock",
+      "inside": true,
+      "palette": "water"
+    },
+    {
+      "id": "market",
+      "title": "水乡街市",
+      "detail": "桥头生活中心",
+      "rect": [370, 477, 507, 570],
+      "label": [384, 521],
+      "entry": "market",
+      "extra_entries": [
+        "market_south"
+      ],
+      "inside": true,
+      "palette": "warm"
+    },
+    {
+      "id": "housing_s",
+      "title": "下岸民居",
+      "detail": "巷道组团二",
+      "rect": [530, 546, 632, 610],
+      "label": [542, 571],
+      "entry": "housing_s",
+      "inside": true,
+      "palette": "green"
+    },
+    {
+      "id": "survey",
+      "title": "筑堡勘察",
+      "detail": "未来施工预留区",
+      "rect": [153, 568, 259, 650],
+      "label": [166, 600],
+      "entry": "survey",
+      "inside": true,
+      "palette": "neutral"
+    },
+    {
+      "id": "granary",
+      "title": "粮仓",
+      "detail": "核心仓储区 · 墙内",
+      "rect": [689, 620, 812, 701],
+      "label": [705, 646],
+      "entry": "granary",
+      "inside": true,
+      "palette": "gold"
+    },
+    {
+      "id": "farm",
+      "title": "外围农田",
+      "detail": "生产空间 · 建议墙外",
+      "rect": [963, 657, 1141, 745],
+      "label": [980, 682],
+      "entry": "farm",
+      "inside": false,
+      "palette": "green"
+    }
+  ],
+  "berth": [
+    [310, 364],
+    [365, 353],
+    [368, 370],
+    [318, 381]
+  ],
+  "wards": [
+    {
+      "id": "main",
+      "name": "主陆路防区",
+      "label": [1039, 605],
+      "side": [1120, 627],
+      "target": [1052, 604],
+      "short": "外围生产路一侧"
+    },
+    {
+      "id": "side",
+      "name": "侧翼陆路防区",
+      "label": [18, 713],
+      "side": [64, 682],
+      "target": [122, 655],
+      "short": "勘察区外侧"
+    },
+    {
+      "id": "water",
+      "name": "水路防区",
+      "label": [16, 504],
+      "side": [26, 518],
+      "target": [62, 533],
+      "short": "河端水陆交界"
+    }
+  ],
+  "loading_link": [
+    [350, 399],
+    [343, 370]
+  ],
+  "r1": {
+    "status": "v02 / Draft / 待浮风确认",
+    "nodes": {
+      "main_exterior": [1136, 44],
+      "main_gate": [1010, 171.0744680851064],
+      "main_inner": [973, 205],
+      "side_exterior": [31, 734],
+      "side_gate": [236, 693.0655737704918],
+      "side_inner": [273, 663]
+    },
+    "edges": [
+      [
+        "main_approach",
+        "r1_main",
+        "main_exterior",
+        "main_gate",
+        [
+          [1085, 75],
+          [1030, 111]
+        ]
+      ],
+      [
+        "main_apron",
+        "r1_main",
+        "main_gate",
+        "main_inner",
+        []
+      ],
+      [
+        "main_tie",
+        "r1_main",
+        "main_inner",
+        "ancestral",
+        [
+          [900, 207],
+          [899, 271],
+          [831, 278]
+        ]
+      ],
+      [
+        "side_approach",
+        "r1_side",
+        "side_exterior",
+        "side_gate",
+        [
+          [109, 735],
+          [170, 727],
+          [208, 710]
+        ]
+      ],
+      [
+        "side_apron",
+        "r1_side",
+        "side_gate",
+        "side_inner",
+        []
+      ],
+      [
+        "side_tie",
+        "r1_side",
+        "side_inner",
+        "survey",
+        [
+          [290, 632],
+          [286, 598]
+        ]
+      ]
+    ],
+    "gates": [
+      {
+        "id": "main",
+        "node": "main_gate",
+        "title": "主门候选",
+        "wall_segment": [4, 5],
+        "wall_fraction": [134, 188],
+        "junctions": [
+          "main_exterior",
+          "main_gate",
+          "main_inner",
+          "ancestral"
+        ],
+        "edge_ids": [
+          "main_approach",
+          "main_apron",
+          "main_tie"
+        ]
+      },
+      {
+        "id": "side",
+        "node": "side_gate",
+        "title": "侧门 / 小门候选",
+        "wall_segment": [12, 13],
+        "wall_fraction": [46, 122],
+        "junctions": [
+          "side_exterior",
+          "side_gate",
+          "side_inner",
+          "survey"
+        ],
+        "edge_ids": [
+          "side_approach",
+          "side_apron",
+          "side_tie"
+        ]
+      }
+    ],
+    "transport": {
+      "edge": "farm_road",
+      "kind": "A",
+      "title": "粮草运输口候选",
+      "status": "待浮风确认",
+      "wartime": "平时运粮；战时建议可关闭，必要时由守军看守。独立于两个常规战斗入口。"
+    },
+    "water": [
+      {
+        "id": "west",
+        "from_x": 10,
+        "to_x": 266
+      },
+      {
+        "id": "east",
+        "from_x": 1149,
+        "to_x": 877
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 # 《守望·永昌》GitHub 工作流 v0.1
-> 2026-11-27 · 团队试行规范。首轮美术使用 TEAM-ASSET-001 专项分支规则。权限、分支保护和许可证由负责人分别确认。
+> 2026-11-27 · 团队试行规范。与 TEAM_WORKFLOW.md、TEAM_MODELING_TASK_GUIDE.md 一致；仅为本地文档，不表示已配置远程权限、分支保护或许可证。
 
 ## 1. 仓库与分支
 - main 保持已批准、可运行的基线；不得把研究原型或未验收资产直接合入。
 - 现有建模指南以 modeling-list（建模清单分支）作为本批资产任务基线，实际分支名和PR目标以 Issue 为准。一般代码任务从最新 main 建分支，PR 目标 main；依赖任务未合并前不可私自从过期分支续开发。
-- 一般任务分支使用 task/YC-XXX-short-name。TEAM-ASSET-001 使用各包的 task/TEAM-ASSET-001-字母-名称，资产 ID 写进任务卡和 PR。先最多2个并行修改代码的任务，其他成员可做资产、资料、测试；不改变中央设计与接力模式。
+- 任务分支统一 task/YC-XXX-short-name，独立资产任务也应以 Issue 指定的任务编号命名，资产ID写进任务卡和PR。先最多2个并行修改代码的任务，其他成员可做资产、资料、测试；不改变中央设计与接力模式。
 - 负责人浮风最终审批与合并；泠朔复核设计、资产和交付；队员不得自行合并main或建模清单分支。建议负责人在GitHub上配置保护规则和审核要求，尚未由本文件操作。
 
 ## 2. 每项任务的最短流程
@@ -14,8 +14,6 @@
 4. 提交同版源、导出、参考、预览、报告、授权与校验；代码任务另附运行测试、接口变化及剩余问题。
 5. push 自己的任务分支，开 PR 指向 Issue 指定目标，状态待复核。由复核人和浮风验收，合并后更新清单及交接。
 
-本批五包使用同一清单基线并行出图建模。所有 PR 目标为建模清单分支。各资产只由一个主责包登记，复用件保留原编号。待实际 GitHub 账号和仓库权限核实后由浮风分配 Issue。
-
 ## 3. 命令示例（仅供队员使用）
 首次确认远程地址和目标分支，不在有未提交更改的工作区强制切换。
 ```bash
@@ -23,14 +21,14 @@ git status
 git fetch origin
 git switch modeling-list
 git pull --ff-only origin modeling-list
-git switch -c task/TEAM-ASSET-001-A-residents
+git switch -c task/YC-XXX-short-name
 # 完成并自检后，仅暂存任务相关文件
 git add <本任务文件路径>
 git diff --cached --stat
-git commit -m "feat(assets): TEAM-ASSET-001-A asset delivery"
-git push -u origin task/TEAM-ASSET-001-A-residents
+git commit -m "feat(assets): YC-XXX asset delivery"
+git push -u origin task/YC-XXX-short-name
 ```
-示例以 A 包为例，其他成员换成各自任务卡的分支名。一般代码任务把 modeling-list 换为 Issue 指定基线。不得使用 git add . 无差别上传，不随意 force push、reset --hard、覆盖他人成果。二进制冲突由资产负责人协调版本，不能假装可以自动合并。
+代码任务把 modeling-list 换为 Issue 指定的 main。不得使用 git add . 无差别上传，不随意 force push、reset --hard、覆盖他人成果。二进制冲突由资产负责人协调版本，不能假装可以自动合并。
 
 ## 4. 仓库提交范围
 | 应纳入团队仓库 | 默认本机归档/检查后再纳入 |

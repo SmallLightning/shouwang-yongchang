@@ -1,0 +1,30 @@
+-- Coordinate source: docs/MAP_DESIGN.md §§2–3. Draft data only.
+return {
+    schemaVersion = 1,
+    mapId = "yongchang",
+    year = 1556,
+    status = "draft",
+    layoutVersion = "draft-v01",
+    width = 64,
+    height = 48,
+    spawnActor = "player",
+    regions = {
+        {id="ancestral_hall", name="王氏宗祠", left=15, top=5, right=28, bottom=16},
+        {id="training_ground", name="乡兵校场", left=40, top=6, right=54, bottom=18},
+        {id="market", name="水乡街市", left=7, top=19, right=23, bottom=30},
+        {id="smithy", name="铁匠铺", left=35, top=20, right=45, bottom=29},
+        {id="fields", name="农田粮仓", left=46, top=27, right=61, bottom=40},
+        {id="dock", name="河边码头", left=5, top=35, right=17, bottom=46},
+        {id="survey", name="未来筑堡勘察区", left=25, top=34, right=44, bottom=46},
+    },
+    actors = {
+        {id="player", name="主角", kind="player", x=11, y=41, region="dock"},
+        {id="boatman", name="老船家", kind="npc", x=13, y=39, region="dock"},
+        {id="merchant", name="商贩", kind="npc", x=16, y=24, region="market"},
+        {id="farmer", name="农户", kind="npc", x=52, y=32, region="fields"},
+        {id="blacksmith", name="铁匠", kind="npc", x=40, y=25, region="smithy"},
+        {id="wang_pei", name="王沛", kind="npc", x=22, y=12, region="ancestral_hall"},
+        {id="wang_de", name="王德", kind="npc", x=46, y=12, region="training_ground"},
+        {id="wang_shugao", name="王叔杲", kind="npc", x=39, y=39, region="survey"},
+    },
+}

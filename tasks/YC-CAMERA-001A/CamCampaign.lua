@@ -1,0 +1,179 @@
+local D=require("Dora")
+local Story=require("story")
+local C=require("registry_data")
+local Campaign={};Campaign.__index=Campaign
+local function pt(x,z,y)return {x,y or 0,z} end
+function Campaign.new(log,savePath)
+ local h=require("CamHost").new(log)
+ h.chapter=true
+ local self=setmetatable({h=h,log=log,played={},menu=false},Campaign)
+ local g=require("game").new(log,savePath);self.g=g
+ -- Remove the legacy camera once. The existing village update reads this adapter.
+ D.Director:removeCamera(g.cam.node)
+ local rig=h.r;rig.followX=nil;rig.followZ=nil;rig.safeDist=nil
+ D.View.fieldOfView=52;D.View.nearPlaneDistance=.045;D.View.farPlaneDistance=180
+ g.cam={node=rig.node,mode="Explore",t=1,
+  switch=function()rig.mode="explore";rig.followX=nil end,
+  update=function(_,dt,p)
+   if not h.dir.active and not (self.tactics and self.tactics.b) then
+    local a=h.s.hero;a.x,a.z,a.heading=p.x,p.z,g.angle;a.floorY=p.y
+    h.s:tickActor(a,math.abs(g.vx)+math.abs(g.vz)>.1 and "walk" or "idle",h.t)
+    rig:tick(dt,math.abs(g.vx)+math.abs(g.vz)>.03,0,0,not h.ui:ownsWorld())
+   end
+  end}
+ self.actorRoot=D.Node3D();D.Director.entry:addChild(self.actorRoot)
+ for _,a in pairs(h.s.actors) do a.root:removeFromParent(false);self.actorRoot:addChild(a.root) end
+ h.s.root.visible=false
+ self.labWorld=h.s.world;h.r.stage={hero=h.s.hero,blocks={},world=g.native.world}
+ local names={boatman="boat",pei="pei",de="de",uncle="uncle",vendor="merchant",smith="smith",farmer="farmer",resident="keeper",instructor="de"}
+ for key,id in pairs(names) do
+  local a=h.s.actors[key];local pos=C.targets[id].point
+  a.x=pos[1]+(key=="instructor" and 1.4 or 0);a.z=pos[2];h.s:tickActor(a,"idle",0)
+  g.registry.items[id].node.visible=false
+ end
+ local hall=C.buildings["ancestral-main"];local boat=C.targets.boat.point;local yard=C.targets.de.point
+ local uncle=C.targets.uncle.point;local pei=C.targets.pei.point
+ local base=require("CamShots").marks;local marks={};for id,p in pairs(base) do marks[id]=p end
+ marks.dock=pt(C.spawn[1],C.spawn[2]);marks.boatman=pt(boat[1],boat[2]);marks.boat=pt(boat[1]-.8,boat[2]+1.1)
+ marks.pair=pt((boat[1]+C.spawn[1])/2,(boat[2]+C.spawn[2])/2)
+ -- The source berth is a flat pad; add a removable filming boat on its approved axis.
+ local berth=C.variants.berth.bounds;marks.boat=pt((berth[1][1]+berth[2][1])/2,(berth[1][3]+berth[2][3])/2)
+ local bx,bz=marks.boat[1],marks.boat[3]
+ h.s:part(g.root,bx,.11,bz,2.5,.20,.72,0x78543d)
+ for _,side in ipairs({-1,1}) do h.s:part(g.root,bx,.26,bz+side*.32,2.4,.17,.08,0x886348) end
+ for j=-1,1 do h.s:part(g.root,bx+j*.83,.26,bz,.16,.1,.55,0xab8b64) end
+ marks.hall=pt(hall.threshold[1],hall.threshold[2]-1.75)
+ marks.inside=pt(hall.center[1],hall.center[2]+1.0)
+ marks.pei=pt(pei[1],pei[2]);marks.de=pt(yard[1],yard[2]);marks.yard=pt(yard[1]+1.4,yard[2])
+ marks.bridge=pt(77.24727,70.05123);marks.closing=pt(uncle[1],uncle[2])
+ marks.inside=pt(hall.center[1],hall.center[2],.28)
+ h.dir.marks=marks;h.dir.variants={}
+ local function angles(index,eye,finish,at)
+  local q={table.unpack(require("CamShots").shots[index])};q[6],q[7],q[8]=eye,finish,at;h.dir.variants[index]=q
+ end
+ angles(14,{4.8,2.7,7.4},{3.7,2.1,6.6},{0,1.8,-.4})
+ angles(15,{2.9,.95,5.6},{2.55,.90,4.8},{0,2.96,1.15})
+ angles(16,{-.35,1.05,1.6},{-.1,.96,1.46},{0,.67,-.59})
+ angles(17,{1.05,.96,1.30},{.88,.92,1.26},{0,.74,0})
+ angles(18,{1.10,1.05,1.65},{1,.97,1.52},{0,.7,0})
+ h.dir.placement=function(_,q)
+  local future=q[2]<=2;h.s.root.visible=future;g.root.visible=not future
+  if not future then
+   local a=h.s.hero;a.x,a.z,a.heading=g.map.x,g.map.y,g.angle;a.floorY=g.map.z
+   if q[1]=="10" or q[1]=="11" or q[1]=="12" then
+    local b=h.s.actors.boatman
+    marks.pair=pt((a.x+b.x)/2,(a.z+b.z)/2);a.heading=math.atan(b.x-a.x,b.z-a.z)
+    b.heading=math.atan(a.x-b.x,a.z-b.z);h.s:tickActor(b,"listen",0)
+    local dx,dz=b.x-a.x,b.z-a.z;local sep=math.max(.1,math.sqrt(dx*dx+dz*dz));dx,dz=dx/sep,dz/sep
+    local nx,nz=-dz,dx;if nz<0 then nx,nz=-nx,-nz end
+    local function eye(radius,height,bias)return {nx*radius+dx*bias,height,nz*radius+dz*bias} end
+    local shot={table.unpack(q)}
+    if q[3]=="pair" then
+     local radius=math.max(2.25,sep*1.12)
+     shot[6]=eye(radius,1.07,.16);shot[7]=q[1]=="12" and shot[6] or eye(radius-.12,1.01,.05)
+    else
+     shot[6]={-dx*(sep+.46)+nx*.36,1.02,-dz*(sep+.46)+nz*.36}
+     shot[7]={shot[6][1]+nx*.09,.97,shot[6][3]+nz*.09}
+    end
+    h.dir.shot=shot
+   end
+   if q[1]=="16" then
+    -- A rehearsal double inside the hall; NPC interaction coordinates stay fixed.
+    local host=h.s.actors.pei;host.x,host.z=marks.inside[1],marks.inside[3]-.65;host.floorY=.28;h.s:tickActor(host,"listen",0)
+    local de=h.s.actors.de;de.x,de.z,de.floorY=marks.inside[1]+.61,marks.inside[3]-.82,.28;h.s:tickActor(de,"listen",0)
+   elseif q[1]=="17" then
+    local host=h.s.actors.pei;host.x,host.z,host.floorY=pei[1],pei[2],0;h.s:tickActor(host,"listen",0)
+   end
+  else h.s.hero.floorY=0 end
+ end
+ self.panel=require("CamChapterPanel")(g)
+ self.tactics=require("BattleTactics").new(self);h.battleTactics=self.tactics
+ h.r.goal.yaw=2.8;h.r.yaw=2.8
+ g:tick(0,0,0);g.registry.items.player.node.visible=false
+ return self
+end
+function Campaign:scene(first,last,after)
+ self.h.caption.node.visible=true
+ if self.h.dir:start(first,last) then self.after=after;self.log("cutscene "..first.."-"..last.." story="..self.g.story.step) end
+end
+function Campaign:finishScene()
+ local h,g=self.h,self.g
+ h.s.root.visible=false;g.root.visible=true
+ local pei=C.targets.pei.point;local a=h.s.actors.pei;a.x,a.z,a.floorY=pei[1],pei[2],0;h.s:tickActor(a,"idle",0)
+ local de=C.targets.de.point;local d=h.s.actors.de;d.x,d.z,d.floorY=de[1],de[2],0;h.s:tickActor(d,"idle",0)
+ local callback=self.after;self.after=nil;if callback then callback() end
+ h.ui:flush()
+end
+function Campaign:tick(dt,i,draw)
+ local g,h=self.g,self.h;local s=g.story;h.t=h.t+dt
+ if self.lastStory~=s then self.played={};self.lastStory=s end
+ if self.tactics:frame(dt,i,draw) then return end
+ if h.dir.active then
+  h.caption.node.visible=true
+  if i.skip then h.dir:finish("chapter skip")
+  elseif h.ui:ownsWorld() or h.ui.page=="dialogue" then
+   if h.dir.waiting and i.interact then h.dir:advance() else h.dir:update(dt) end
+  end
+  h.caption:update()
+  if not h.dir.active then self:finishScene();h.caption.node.visible=false end
+  return
+ end
+ if draw and not self.menu and h.ui:ownsWorld() and s.page~="序章" then self.panel() end
+ -- UI ownership is sampled after drawing so the opening click never initiates a drag.
+ local world=h.ui:ownsWorld() and not (draw and g.panelHover)
+ if i.back and h.ui.page~="hud" then h.ui:setPage("hud");world=false
+ elseif i.back and s.page~="声明" then
+  if self.menu then self.menu=false else self.menu=true end
+  h.ui:flush();world=false
+ end
+ if self.menu then
+  if draw then
+   local UI=require("ImGui");UI.Begin("章节进度",{"AlwaysAutoResize","NoSavedSettings"},function()
+    if UI.Button("回到游戏") then self.menu=false;h.ui:flush() end
+    UI.SameLine();if UI.Button("返回标题") then self:title() end
+   end)
+  end
+  return
+ end
+ if s.page=="序章" then
+  self:scene(1,9,function()if s.page=="序章" then s:advanceIntro() end end);return
+ end
+ local key=s.page..s.step
+ if s.page=="交谈" and not self.played[key] then
+  local range=({[1]={10,12},[5]={14,17},[6]={18,19},[14]={20,20}})[s.step]
+  self.played[key]=true
+  if range then self:scene(range[1],range[2]);return end
+ end
+ local dx,dy,w,r,f=h.ui:consume(i)
+ if not world or (s.page~="探索" and s.page~="演练") then dx,dy,w,r,f=0,0,0,0,0 end
+ if world and (s.page=="探索" or s.page=="演练") then
+  if i.guide then if g.route then g.route=nil else g:guide() end end
+  if i.reset then h.r.goal.yaw=g.angle+math.pi;h.r.inactive=0 end
+  if i.window then g:operate("window") end
+  if i.aid and s.battle then s.battle:intent(g.sector or 1) end
+ end
+ if world and i.interact then if not g:interact() and s.page=="探索" then g:operate("door") end end
+ h.r:input(dx,dy,w);local x,z=h.r:axis(r,f)
+ if not h.ui:ownsWorld() and g.route then self.heldRoute=g.route;g.route=nil
+ elseif h.ui:ownsWorld() and self.heldRoute then g.route=self.heldRoute;self.heldRoute=nil end
+ g:tick(dt,x,z);g.registry.items.player.node.visible=false
+ if s.page=="探索" and not self.played.bridge and (g.map.x-77.24727)^2+(g.map.y-70.05123)^2<6 then
+  self.played.bridge=true;self:scene(13,13)
+ end
+ h.caption.node.text="";h.caption.node.visible=h.dir.active or h.ui.page~="hud"
+ if h.ui.page~="hud" then h.caption:update() end
+end
+function Campaign:title()
+ if self.tactics.b then self.tactics:finish() end
+ self.menu=false;self.heldRoute=nil;local g=self.g
+ g.route=nil;g.vx,g.vz=0,0;g.story=Story.new();g.map.x,g.map.y=table.unpack(C.spawn);g.map.z=g.map:elevation(g.map.x,g.map.y)
+ self.h.ui:setPage("hud");self.h.ui:flush()
+end
+function Campaign:close()
+ if self.tactics.b then self.tactics:finish() end
+ local g,h=self.g,self.h
+ -- Game.close owns the active camera removal; the lab shell owns its own static world.
+ g:close();h.caption.node:removeFromParent();h.listener:removeFromParent();h.s:close();self.actorRoot:removeFromParent()
+ D.View.fieldOfView,D.View.nearPlaneDistance,D.View.farPlaneDistance,D.Director.clearColor=table.unpack(h.old)
+end
+return Campaign

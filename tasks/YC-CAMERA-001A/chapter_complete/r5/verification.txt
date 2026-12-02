@@ -1,0 +1,19 @@
+PASS campaignTest campaignTest-92750154
+PASS continueTest continueTest-8db8b250
+PASS checks checks-80c747b7
+PASS rulesAudit rulesAudit-66b81e28
+PASS settingsAudit settingsAudit-de13cfc7
+PASS reviewHD reviewHD-34676672
+PASS native RGB comparison reviewHD 15 screens; sampled buttons 91
+PASS reviewFHD reviewFHD-fe66fe6a
+PASS native RGB comparison reviewFHD 15 screens; sampled buttons 91
+PASS reviewQHD reviewQHD-f2ab9ee2
+PASS native RGB comparison reviewQHD 15 screens; sampled buttons 91
+PASS portraits and 6 single-primitive GLBs
+PASS 59 original WAV hashes; no draft bindings
+PASS native showcase decoded with its process loopback {'run': 'reviewFilm-4aad9a6e', 'size': [1280, 720], 'duration_s': 48.291666666666664, 'native_samples': 320, 'presentation_fps': 24, 'median_native_interval': 0.15000100000000005, 'audio': 'PID-specific WASAPI process loopback, captured live; stereo PCM encoded to AAC', 'offset_s': 2.2143659591674805, 'peak_pcm16': 32754, 'readback_residual_p95_s': 0.07712191343307495, 'alignment': 'Windows native TGA readback timestamps fit to Dora frame times (10th percentile intercept); audio QPC and precise FILETIME; presented at 24fps holding last native sample'}
+protected 21190
+MEASURED {'view': 'low', 'buffer_width': '1920', 'buffer_height': '1080', 'frames': '300', 'fps': '59.85', 'p50_ms': '16.667', 'p95_ms': '16.703', 'p99_ms': '16.84', 'max_ms': '27.63', 'peak_draw_calls': '170', 'peak_live_enemies': '17', 'peak_available_allies': '23', 'process_peak_private_MiB': '609.7', 'run': 'combatAudit-e2a10cd7'}
+MEASURED {'view': 'high', 'buffer_width': '1920', 'buffer_height': '1080', 'frames': '300', 'fps': '59.96', 'p50_ms': '16.667', 'p95_ms': '16.731', 'p99_ms': '16.809', 'max_ms': '16.932', 'peak_draw_calls': '204', 'peak_live_enemies': '17', 'peak_available_allies': '24', 'process_peak_private_MiB': '609.7', 'run': 'combatAudit-e2a10cd7'}
+HUD geometry {'width': '1920', 'height': '1080', 'panel_envelopes_px': '200256', 'clear_fraction': '0.903425925925926'}
+PASS pointerAudit pointerAudit-c20363fa

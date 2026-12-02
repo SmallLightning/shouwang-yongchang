@@ -1,0 +1,217 @@
+local March=require("march")
+local P={}
+P.bearing={{.88,-.47},{-.64,.77},{-.30,-.954}}
+local function clone(o)
+ if type(o)~="table" then return o end
+ local copy={};for k,v in pairs(o) do if k~="target" then copy[k]=clone(v) end end;return copy
+end
+local function dist(a,b)return ((a.x-b.x)^2+(a.z-b.z)^2)^.5 end
+local function closest(a,list,filter,limit)
+ local best,d=nil,limit or math.huge
+ for _,b in ipairs(list) do if b.hp>0 and (not filter or filter(b)) then
+  local v=dist(a,b);if v<d then best,d=b,v end
+ end end
+ return best,d
+end
+local function head(a,b)
+ a.yaw=math.atan(b.x-a.x,b.z-a.z)
+end
+local function toward(a,b,speed,dt)
+ local d=dist(a,b);if d<.025 then return end
+ head(a,b);local f=math.min(1,dt*speed/d);a.x=a.x+(b.x-a.x)*f;a.z=a.z+(b.z-a.z)*f
+end
+local function sound(b,id)
+ if b.sound then b.sound(id) end
+end
+function P.home(u,slot)
+ local p=March[u.zone][u.zone].points[1];local x,z=p[1],p[2]
+ if u.eta>0 then
+  local progress=(u.duration-u.eta)*2.45
+  for i=2,#u.path.points do
+   local a,n=u.path.points[i-1],u.path.points[i];local dx,dz=n[1]-a[1],n[2]-a[2];local len=(dx*dx+dz*dz)^.5
+   x,z=n[1],n[2]
+   if len>0 and progress<=len then x,z=a[1]+dx*progress/len,a[2]+dz*progress/len;break end
+   progress=progress-len
+  end
+ end
+ local v=P.bearing[u.zone] or {0,1};local lateral=((slot-1)%3-1)*.75;local row=slot<=3 and .45 or -.65
+ return {x=x+lateral*v[2]+row*v[1],z=z-lateral*v[1]+row*v[2]}
+end
+function P.init(b)
+ b.allies={};b.enemies={};b.arrows={};b.kills=0;b.escaped=0;b.shots=0;b.impacts=0;b.blocks=0;b.heroHits=0;b.zoneLoss={0,0,0}
+ local p=March[1][1].points[1]
+ b.hero={x=p[1],z=p[2],hp=48,maxhp=48,yaw=0,cool=0,stun=0,actionAge=0,guard=false,action="Grip",team="hero"}
+ for i,u in ipairs(b.units) do for slot=1,u.count do
+  local a=P.home(u,slot)
+  a.team="ally";a.squad=i;a.slot=slot;a.hp=18;a.maxhp=18;a.kind=u.kind;a.yaw=0;a.cool=slot*.11;a.stun=0
+  b.allies[#b.allies+1]=a
+ end end
+end
+local saved={"units","allies","hero","loss","aid","wounded","suppliesLost","rescued","kills","escaped","zoneLoss","shots","impacts","blocks","heroHits"}
+function P.capture(b)
+ if b.savedWave==b.wave then return end
+ b.savedWave=b.wave
+ for _,a in ipairs(b.allies) do if a.hp==0 then a.deadAt=-100 end end
+ b.checkpoint={};for _,k in ipairs(saved) do b.checkpoint[k]=clone(b[k]) end
+end
+function P.start(b)
+ P.capture(b)
+ b.enemies={};b.arrows={};b.pressure={0,0,0};b.lastContact={};b.breaches={0,0,0};b.cooldown=0;b.clock=0;b.phase="交战"
+ local threat=(4-b.wave)%3+1
+ for z=1,3 do
+  local p=March[z][z].points[1];local v=P.bearing[z]
+  for slot=1,2+b.wave+(z==threat and 2 or 0) do
+   local offset=((slot-1)%3-1)*.88;local d=5+math.floor((slot-1)/3)*1.4
+   b.enemies[#b.enemies+1]={id=#b.enemies+1,team="enemy",zone=z,kind=slot%4==0 and 1 or 2,
+    x=p[1]+v[1]*d+v[2]*offset,z=p[2]+v[2]*d-v[1]*offset,yaw=math.atan(-v[1],-v[2]),hp=10+b.wave,maxhp=10+b.wave,stun=0,cool=slot*.12}
+   b.pressure[z]=b.pressure[z]+1
+  end
+ end
+end
+function P.rewind(b)
+ if b.phase~="交战" or b.rewound==b.wave or not b.checkpoint then return false end
+ local oldHero=b.hero
+ if b.visualHit then b.visualHit("jade",oldHero) end
+ for _,k in ipairs(saved) do b[k]=clone(b.checkpoint[k]) end
+ b.rewound=b.wave;b.phase="部署";b.orders=2;b.pressure={0,0,0};b.enemies={};b.arrows={};b.lastContact={};b.clock=0
+ sound(b,"SFX_REWIND_START");sound(b,"SFX_JADE_MUSIC_RELEASE");return true
+end
+local function hit(b,a,target,damage,shield)
+ if target.hp<=0 then return end
+ if target.team=="hero" then
+  if target.action=="Roll" and target.actionAge<.65 then return end
+  if target.guard and math.cos(target.yaw)*(a.z-target.z)+math.sin(target.yaw)*(a.x-target.x)>0 then
+   if b.visualHit then b.visualHit("spark",target) end
+   damage=damage*.18;b.blocks=b.blocks+1;sound(b,"SFX_METAL_CLASH")
+  end
+ elseif shield and target.kind==3 then damage=damage*.55;sound(b,"SFX_SHIELD_HIT") end
+ target.hp=math.max(0,target.hp-damage);target.stun=.18;target.hitAt=b.clock
+ local d=math.max(.1,dist(a,target))
+ if target.team=="enemy" then target.x=target.x+.18*(target.x-a.x)/d;target.z=target.z+.18*(target.z-a.z)/d end
+ if target.hp==0 then
+  target.deadAt=b.clock
+  if target.team=="enemy" then b.kills=b.kills+1
+  elseif target.team=="ally" then
+   local u=b.units[target.squad];u.count=u.count-1;u.morale=math.max(.45,u.morale-.055);b.wounded=b.wounded+1;b.loss=b.loss+1
+  end
+ end
+end
+local function attack(b,a,target,dt,morale)
+ a.target=target;local ranged=a.kind==1
+ local reach=ranged and 7.6 or a.kind==2 and 1.65 or 1.18
+ if dist(a,target)>reach then toward(a,target,a.team=="enemy" and 1.45 or 1.85,dt);return end
+ head(a,target)
+ if a.cool>0 then return end
+ a.cool=(ranged and 1.35 or 1.04)/morale;a.attackAt=b.clock
+ if ranged then
+  local length=dist(a,target)
+  b.arrows[#b.arrows+1]={x=a.x,z=a.z,tx=target.x,tz=target.z,t=0,duration=math.max(.16,length/10),source=a,target=target}
+  b.shots=b.shots+1;sound(b,"SFX_BOW_DRAW");sound(b,"SFX_ARROW_RELEASE")
+ else
+  hit(b,a,target,a.team=="enemy" and 3.5 or 4,true);sound(b,a.kind==2 and "SFX_SPEAR_SWING" or "SFX_METAL_CLASH")
+ end
+end
+function P.heroInput(b,i,yaw,dt,map)
+ local h=b.hero
+ if not b.heroMode or b.phase=="结束" or h.hp<=0 then h.guard=false;return end
+ local dx,dz=i.right or 0,i.forward or 0;local n=math.max(1,(dx*dx+dz*dz)^.5)
+ local x,z=(dx*math.cos(yaw)-dz*math.sin(yaw))/n,(-dx*math.sin(yaw)-dz*math.cos(yaw))/n
+ local engaged=b.phase=="交战"
+ if not engaged then h.cool=math.max(0,h.cool-dt);h.actionAge=h.actionAge+dt end
+ h.guard=engaged and i.guard or false
+ if engaged and i.roll and h.cool<=0 then h.action="Roll";h.actionAge=0;h.cool=1.1
+ elseif engaged and i.strike and h.cool<=0 then h.action="Attack01";h.actionAge=0;h.cool=1.04;h.struck=false end
+ local span=h.action=="Roll" and 1.1 or h.action=="Attack01" and 1.04 or 0
+ if h.actionAge>=span then h.action=h.guard and "Block" or (dx~=0 or dz~=0) and (i.run and "Run" or "Walk") or "Grip" end
+ if x~=0 or z~=0 then h.yaw=math.atan(x,z) end
+ local speed=h.guard and 1.1 or i.run and 3.5 or 2.45
+ if h.action=="Roll" then x,z=math.sin(h.yaw),math.cos(h.yaw);speed=h.actionAge<.65 and 4.6 or .5
+ elseif h.action=="Attack01" then speed=.45 end
+ local nx,nz=h.x+x*speed*dt,h.z+z*speed*dt
+ if map:clear(nx,h.z) then h.x=nx end;if map:clear(h.x,nz) then h.z=nz end
+end
+function P.strike(b)
+ local h=b.hero
+ if h.action~="Attack01" or h.struck or h.hp<=0 then return end
+ h.struck=true
+ for _,e in ipairs(b.enemies) do if e.hp>0 and dist(h,e)<2.22 and (e.x-h.x)*math.sin(h.yaw)+(e.z-h.z)*math.cos(h.yaw)>-.16 then
+  hit(b,h,e,6,false);e.stun=.42;b.heroHits=b.heroHits+1
+  for _,u in ipairs(b.units) do if u.zone==e.zone and u.eta<=0 then u.morale=math.min(1.12,u.morale+.023) end end
+ end end
+end
+function P.aid(b,z)
+ if b.phase~="交战" or b.cooldown>0 then return false end
+ for _,e in ipairs(b.enemies) do if e.zone==z and e.hp>0 then
+  hit(b,b.hero,e,1.75,false);b.cooldown=1.65;b.aid=b.aid+1;return true
+ end end
+ return false
+end
+-- Keep melee ranks individually legible even when two agents lock the same target.
+local function separate(list,dt)
+ for i=1,#list-1 do
+  local a=list[i]
+  if a.hp>0 then for j=i+1,#list do
+   local other=list[j]
+   if other.hp>0 and (not a.zone or a.zone==other.zone) then
+    local dx,dz=a.x-other.x,a.z-other.z
+    local d2=dx*dx+dz*dz
+    if d2<.48^2 then
+     local d=math.sqrt(d2)
+     if d<.001 then dx,dz,d=1,0,1 else dx,dz=dx/d,dz/d end
+     local push=math.min(.075,(.48-math.sqrt(d2))*dt*5)
+     a.x,a.z=a.x+dx*push,a.z+dz*push;other.x,other.z=other.x-dx*push,other.z-dz*push
+    end
+   end
+  end end
+ end
+end
+local function advance(b,dt)
+ b.clock=b.clock+dt;b.cooldown=math.max(0,b.cooldown-dt)
+ local h=b.hero;h.cool=math.max(0,h.cool-dt);h.actionAge=h.actionAge+dt
+ for _,u in ipairs(b.units) do if u.eta>0 then u.eta=math.max(0,u.eta-dt);if u.eta==0 then u.zone=u.to end end end
+ for _,a in ipairs(b.allies) do if a.hp>0 then
+  local u=b.units[a.squad];a.cool=a.cool-dt;a.stun=math.max(0,a.stun-dt)
+  if u.eta>0 or u.zone==4 then local p=P.home(u,a.slot);a.x,a.z=p.x,p.z;a.target=nil
+  elseif a.stun==0 then
+   local e=closest(a,b.enemies,function(e)return e.zone==u.zone end)
+   if e then attack(b,a,e,dt,u.morale) else toward(a,P.home(u,a.slot),1.85,dt) end
+  end
+ end end
+ for _,e in ipairs(b.enemies) do if e.hp>0 then
+  e.cool=e.cool-dt;e.stun=math.max(0,e.stun-dt)
+  if e.stun==0 then
+   local a,d=closest(e,b.allies,function(f)local u=b.units[f.squad];return u.zone==e.zone and u.eta==0 end)
+   if h.hp>0 and dist(e,h)<math.min(3,d) then a=h end
+   if a then attack(b,e,a,dt,1)
+   else
+    local p=March[e.zone][e.zone].points[1];local endpt={x=p[1],z=p[2]}
+    toward(e,endpt,1.55,dt)
+    if dist(e,endpt)<.48 then
+     e.hp=0;e.escaped=true;b.escaped=b.escaped+1;b.breaches[e.zone]=b.breaches[e.zone]+1
+     b.zoneLoss[e.zone]=b.zoneLoss[e.zone]+1;b.suppliesLost=b.suppliesLost+1;b.loss=b.loss+1
+    end
+   end
+  end
+ end end
+ separate(b.enemies,dt);separate(b.allies,dt)
+ for i=#b.arrows,1,-1 do
+  local a=b.arrows[i];a.t=a.t+dt
+  if a.t>=a.duration then
+   if a.target.hp>0 and (a.target.x-a.tx)^2+(a.target.z-a.tz)^2<1.2^2 then hit(b,a.source,a.target,3,true);b.impacts=b.impacts+1;if b.visualHit then b.visualHit("impact",a.target) end;sound(b,"SFX_ARROW_TARGET") end
+   table.remove(b.arrows,i)
+  end
+ end
+ local live=0;b.pressure={0,0,0}
+ for _,e in ipairs(b.enemies) do if e.hp>0 then b.pressure[e.zone]=b.pressure[e.zone]+e.hp/e.maxhp;live=live+1 end end
+ if live==0 then
+  for z=1,3 do if b.breaches[z]==0 then b.rescued=b.rescued+1 end end
+  if b.wave==b.waves then b.phase="结束" else
+   b.wave=b.wave+1;b.phase="间歇";b.orders=2
+   if h.hp<=0 then h.hp=18;h.action="GetUp";h.actionAge=0;h.guard=false;h.cool=1.7 end
+  end
+ end
+end
+function P.tick(b,dt)
+ while dt>.000001 and b.phase=="交战" do local step=math.min(.04,dt);advance(b,step);dt=dt-step end
+end
+return P
