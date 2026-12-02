@@ -1,0 +1,3621 @@
+{
+  "source_commit": "d10af45ba4a5b3734038e0850355433fa5ca15ce",
+  "date": "2026-12-01",
+  "owner": "Koi7 / duyuxuan922",
+  "format": "每资产一套图板，每主构件独立放大面板，每板最多4个主构件",
+  "scope": "47项全包，先27项首轮，再20项后续；组件按制作说明构造单元，不是逐个体素或重复瓦片",
+  "tool": "built-in image_gen",
+  "status": "all_boards_generated_selfchecked_team_review_pending",
+  "jobs": [
+    {
+      "key": "3D-RES-001_B01",
+      "asset_id": "3D-RES-001",
+      "asset_name": "普通独栋民居",
+      "batch": "1 样板与接口收口",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "地台、凸出石基与三阶踏步 / PLINTH",
+        "外墙体：正背侧与门窗洞口层次 / WALL SHELL",
+        "可拆瓦屋顶：瓦垄、脊瓦、边瓦和檐底 / ROOF",
+        "梁柱架、椽头与柱脚承托 / TIMBER FRAME"
+      ],
+      "prompt": "3D-RES-001\\3D-RES-001_B01_PROMPT.txt",
+      "output": "3D-RES-001\\3D-RES-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "8721a1affc9b4cd3acfc5b92dcb4a91084f77a07b9a762745af73a0ee99021be",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "四类主构件面板已出。阶梯剖面出现 Equal Rise/TBD 等概念标注；实际步高必须回到登记0.18/0.12/0.06H。墙壳单独图需继续核实门窗数量和相同开洞位置，图像不替代接口。 阶梯图中的 Equal Rise/TBD 不作为高度依据；按登记三阶 0.18/0.12/0.06H 回核。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-RES-001_B02",
+      "asset_id": "3D-RES-001",
+      "asset_name": "普通独栋民居",
+      "batch": "1 样板与接口收口",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "独立单扇门：门板、横档、镂空把手 / DOOR",
+        "固定窗框与格棂，暗色不透明内衬 / WINDOW FRAME",
+        "活动窗扇、侧轴及开闭扫掠 / WINDOW LEAF",
+        "室内可见墙面与地坪、门槛内沿 / INTERIOR"
+      ],
+      "prompt": "3D-RES-001\\3D-RES-001_B02_PROMPT.txt",
+      "output": "3D-RES-001\\3D-RES-001_B02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "d3d8679e81ebc1c772d3f68c3d6fcac7acd350801abc7acecc10dd88153452d8",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已检查可读性与部件覆盖；尺寸文字、接口和史实仍待负责人复核，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-SHR-013_B01",
+      "asset_id": "3D-SHR-013",
+      "asset_name": "建筑模块与接口模板",
+      "batch": "1 样板与接口收口",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "地台原点与朝向约定 / ORIGIN",
+        "墙端直拼、阴阳转角接口 / WALL JOINT",
+        "可拆屋顶分组和控制锚 / ROOF SOCKET",
+        "门洞净空、门轴和扫掠 / DOOR INTERFACE"
+      ],
+      "prompt": "3D-SHR-013\\3D-SHR-013_B01_r03_PROMPT.txt",
+      "output": "3D-SHR-013\\3D-SHR-013_B01_r03.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "4c13f568386d4a8df1900e10cd396ced56a2cbbd19340a66fe743201a2d7620c",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已移除错误原点、屋顶控制锚及坐标示意；定位仅使用 INTERFACE_AXES.svg 与登记契约。构造仍待团队审图。 原点与控制锚看独立 INTERFACE_AXES.svg；生成式板只提供物理构造。",
+      "revisions": [
+        {
+          "output": "3D-SHR-013\\3D-SHR-013_B01.png",
+          "sha256": "1ee2cc0d27c3f92c2a54427c8ee437af62fe2b653352120977d833dabe69c988",
+          "status": "rejected_for_interface_text",
+          "reason": "Generated origin at front-left top, contradicts bottom-centre ground origin; invented corner control anchors.",
+          "disposition": "superseded_not_current_reference"
+        },
+        {
+          "key": "3D-SHR-013_B01",
+          "asset_id": "3D-SHR-013",
+          "asset_name": "建筑模块与接口模板",
+          "batch": "1 样板与接口收口",
+          "round": "首轮必做",
+          "board": 1,
+          "boards": 2,
+          "parts": [
+            "地台原点与朝向约定 / ORIGIN",
+            "墙端直拼、阴阳转角接口 / WALL JOINT",
+            "可拆屋顶分组和控制锚 / ROOF SOCKET",
+            "门洞净空、门轴和扫掠 / DOOR INTERFACE"
+          ],
+          "prompt": "3D-SHR-013\\3D-SHR-013_B01_PROMPT.txt",
+          "output": "3D-SHR-013/3D-SHR-013_B01_r02.png",
+          "status": "generated",
+          "review": "needs_engineering_annotation_correction",
+          "sha256": "0f6ff88a4518da8e16c20463ca36a8ae93c6a8922d34b477e49484f810ddb917",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "r02结构示意可读，但原点O仍画在门槛附近、控制锚示意亦不准确；不得使用图内坐标定位。精确原点/锚点必须用机读契约及独立工程示意。尚未确认。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-SHR-013_B02",
+      "asset_id": "3D-SHR-013",
+      "asset_name": "建筑模块与接口模板",
+      "batch": "1 样板与接口收口",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "窗框墙面接口与活动窗轴 / WINDOW INTERFACE",
+        "两类实际拼装例、接缝和命名对应 / ASSEMBLY"
+      ],
+      "prompt": "3D-SHR-013\\3D-SHR-013_B02_PROMPT.txt",
+      "output": "3D-SHR-013\\3D-SHR-013_B02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "bbcec714828d1a1ac88940a42a4edffe4334d2878c71f7e2c555cc1f624a0a54",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "结构装配图已出，真实窗洞和碰撞仍未授权；开窗示意与正式开洞分别审核。 真实窗洞、活动窗扫掠和碰撞未自动获批；此板的开洞仅是构造候选。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-RES-005_B01",
+      "asset_id": "3D-RES-005",
+      "asset_name": "住宅模块套件",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "登记的独立单扇门板与横档 / DOOR LEAF",
+        "门侧铰链枢轴接口 / HINGE",
+        "门上小方环把手与连接脚 / HANDLE",
+        "闭合、Y轴+90度、扫掠与门框关系 / SWING"
+      ],
+      "prompt": "3D-RES-005\\3D-RES-005_B01_r02_PROMPT.txt",
+      "output": "3D-RES-005\\3D-RES-005_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "897d49c3afea911b317015706573008945b22196a82e4ccb0c6366544f17762c",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已将把手、底板和连接脚统一改为暗铁，木门和木枢保持原构造；待团队审图。",
+      "revisions": [
+        {
+          "key": "3D-RES-005_B01",
+          "asset_id": "3D-RES-005",
+          "asset_name": "住宅模块套件",
+          "batch": "2 通用组件整理",
+          "round": "首轮必做",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "登记的独立单扇门板与横档 / DOOR LEAF",
+            "门侧铰链枢轴接口 / HINGE",
+            "门上小方环把手与连接脚 / HANDLE",
+            "闭合、Y轴+90度、扫掠与门框关系 / SWING"
+          ],
+          "prompt": "3D-RES-005\\3D-RES-005_B01_PROMPT.txt",
+          "output": "3D-RES-005\\3D-RES-005_B01.png",
+          "status": "generated",
+          "review": "needs_targeted_revision",
+          "sha256": "106f4c5964354cb1eb0e46aae9184cc481141a1077b35f4561f2eb409ecef16a",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "部件覆盖已出，方环把手被画成木色，应改为暗铁，与首件五金统一；尚未确认。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-001_B01",
+      "asset_id": "3D-DET-001",
+      "asset_name": "屋顶内侧与天花",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "顶内层",
+        "檐底",
+        "室内天花独立"
+      ],
+      "prompt": "3D-DET-001\\3D-DET-001_B01_PROMPT.txt",
+      "output": "3D-DET-001\\3D-DET-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "cb99f2aaa42bd46115c3dd55ded0d93589403d1af07b6c674616c62e1f743cf9",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-002_B01",
+      "asset_id": "3D-DET-002",
+      "asset_name": "横梁与榫卯",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "横梁",
+        "牛腿",
+        "端帽",
+        "可插接短件"
+      ],
+      "prompt": "3D-DET-002\\3D-DET-002_B01_PROMPT.txt",
+      "output": "3D-DET-002\\3D-DET-002_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "1e71c121a006768802f9de709aca42cefdbed5210b3e43ae95e3760b95c6b3e0",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-003_B01",
+      "asset_id": "3D-DET-003",
+      "asset_name": "门槛与窗台",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "门槛",
+        "窗台各独立"
+      ],
+      "prompt": "3D-DET-003\\3D-DET-003_B01_PROMPT.txt",
+      "output": "3D-DET-003\\3D-DET-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "569fbf0ed4ff112a6d7636d35ffd9defae9f0e3cdbac97cece46835c9d32d665",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-004_B01",
+      "asset_id": "3D-DET-004",
+      "asset_name": "墙角及墙脚",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "阴角",
+        "阳角",
+        "直段脚石及端头"
+      ],
+      "prompt": "3D-DET-004\\3D-DET-004_B01_PROMPT.txt",
+      "output": "3D-DET-004\\3D-DET-004_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "21799e638c40510ef9be00bb8fc375cce54c07f019d449ffb8358a43dff3fe10",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-005_B01",
+      "asset_id": "3D-DET-005",
+      "asset_name": "瓦当及屋脊装饰",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "檐端模块",
+        "脊件",
+        "角件",
+        "收头可分"
+      ],
+      "prompt": "3D-DET-005\\3D-DET-005_B01_PROMPT.txt",
+      "output": "3D-DET-005\\3D-DET-005_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "246a13fbabb831de9a5147c59c935205f6dd17de2b6c15beedf327d941a79cf0",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-006_B01",
+      "asset_id": "3D-DET-006",
+      "asset_name": "窗框与窗格",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "固定框",
+        "格",
+        "墙内侧接口"
+      ],
+      "prompt": "3D-DET-006\\3D-DET-006_B01_PROMPT.txt",
+      "output": "3D-DET-006\\3D-DET-006_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "3c6801773f10549b20bb2b8c0f3d26da070ff132a12d6380955588fe1d6d1612",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-007_B01",
+      "asset_id": "3D-DET-007",
+      "asset_name": "活动窗扇及开闭状态",
+      "batch": "2 通用组件整理",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "登记的单扇窗框骨架 / LEAF FRAME",
+        "格棂与不透明暗色内衬 / LATTICE",
+        "侧边Y轴、止口与栓候选 / PIVOT",
+        "闭合、+90度、俯视扫掠 / MOTION"
+      ],
+      "prompt": "3D-DET-007\\3D-DET-007_B01_PROMPT.txt",
+      "output": "3D-DET-007\\3D-DET-007_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "bbe6fbdc7ec4f0960a69b6ecc433475ff733e0b7ec2e733790e77861f08b09ba",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-COM-002_B01",
+      "asset_id": "3D-COM-002",
+      "asset_name": "摊棚",
+      "batch": "3 同系批量制作",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "固定杆架",
+        "顶布",
+        "杆脚"
+      ],
+      "prompt": "3D-COM-002\\3D-COM-002_B01_PROMPT.txt",
+      "output": "3D-COM-002\\3D-COM-002_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "f43647ac115e1772f26b39274423a90015fdb411db5fcb051e5c4fce8c592b24",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-COM-003_B01",
+      "asset_id": "3D-COM-003",
+      "asset_name": "装卸棚",
+      "batch": "3 同系批量制作",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "棚顶",
+        "梁柱",
+        "底台"
+      ],
+      "prompt": "3D-COM-003\\3D-COM-003_B01_PROMPT.txt",
+      "output": "3D-COM-003\\3D-COM-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "c91fa02799f3abc4a20379849bdc3802fa3471b2ea3bfecb11fd3ac1cdc30f7e",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-PRD-003_B01",
+      "asset_id": "3D-PRD-003",
+      "asset_name": "农具棚",
+      "batch": "3 同系批量制作",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "轻墙",
+        "底梁",
+        "棚顶"
+      ],
+      "prompt": "3D-PRD-003\\3D-PRD-003_B01_r02_PROMPT.txt",
+      "output": "3D-PRD-003\\3D-PRD-003_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "88ff44adfa55caeb2dfc61874cedb82f7704c85e31d206baf2eb28f86ad6dc51",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已将错误双坡屋脊细节改为单坡高边收口，与主图统一；待团队审图。",
+      "revisions": [
+        {
+          "key": "3D-PRD-003_B01",
+          "asset_id": "3D-PRD-003",
+          "asset_name": "农具棚",
+          "batch": "3 同系批量制作",
+          "round": "首轮必做",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "轻墙",
+            "底梁",
+            "棚顶"
+          ],
+          "prompt": "3D-PRD-003\\3D-PRD-003_B01_PROMPT.txt",
+          "output": "3D-PRD-003\\3D-PRD-003_B01.png",
+          "status": "generated",
+          "review": "needs_targeted_revision",
+          "sha256": "3a9d36016f4eb4c6b23c3e80bc9f64beb4d2c75dc5ac2574891eafb886aa0e2b",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "主视为单坡棚顶，右下屋脊细节却出现双坡构件，结构不一致；需统一坡向后才能用于建模。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-RES-002_B01",
+      "asset_id": "3D-RES-002",
+      "asset_name": "联排民居",
+      "batch": "3 同系批量制作",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "端头",
+        "重复开间",
+        "隔墙",
+        "单扇门分组"
+      ],
+      "prompt": "3D-RES-002\\3D-RES-002_B01_PROMPT.txt",
+      "output": "3D-RES-002\\3D-RES-002_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "38ac52ee66bc94e1ce7c95f2c8f751ac47f9822d092430917a091930201c60d8",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-RES-004_B01",
+      "asset_id": "3D-RES-004",
+      "asset_name": "住宅背景壳",
+      "batch": "3 同系批量制作",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "封闭院壳",
+        "屋顶",
+        "端帽"
+      ],
+      "prompt": "3D-RES-004\\3D-RES-004_B01_r02_PROMPT.txt",
+      "output": "3D-RES-004\\3D-RES-004_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "c4ee6185bb316a5bdeb518cff923537a6466085cd0c27875a4782a9a92ca1e8b",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已取消活动门展示，改为封闭门面浮雕与暗色不透明窗背板；背景壳保持静态候选。",
+      "revisions": [
+        {
+          "key": "3D-RES-004_B01",
+          "asset_id": "3D-RES-004",
+          "asset_name": "住宅背景壳",
+          "batch": "3 同系批量制作",
+          "round": "首轮必做",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "封闭院壳",
+            "屋顶",
+            "端帽"
+          ],
+          "prompt": "3D-RES-004\\3D-RES-004_B01_PROMPT.txt",
+          "output": "3D-RES-004\\3D-RES-004_B01.png",
+          "status": "generated",
+          "review": "needs_targeted_revision",
+          "sha256": "22cfb69b1a169cecf1251a6485c1b25310a3ca10ee14631519e50c5522297bfb",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "固定背景壳误加开门示意，需删除活动表达并简化细节密度；不得把图中OPEN当作交互授权。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-009_B01",
+      "asset_id": "3D-DET-009",
+      "asset_name": "室内屏风与隔断",
+      "batch": "3 同系批量制作",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "屏风扇",
+        "底脚",
+        "可折接口候选"
+      ],
+      "prompt": "3D-DET-009\\3D-DET-009_B01_PROMPT.txt",
+      "output": "3D-DET-009\\3D-DET-009_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "last_error": "image generation failed: connection failed: error sending request",
+      "sha256": "933007cf34992ce5131c4f1b6d7c309a96a00e398fe0344fc217509a2070a839",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-COM-001_B01",
+      "asset_id": "3D-COM-001",
+      "asset_name": "沿街店铺",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "地台与入口门槛 / PLINTH",
+        "墙体与可进入开间 / WALL BAY",
+        "独立铺顶与共檐接口 / ROOF",
+        "前门扇与开向 / DOOR"
+      ],
+      "prompt": "3D-COM-001\\3D-COM-001_B01_PROMPT.txt",
+      "output": "3D-COM-001\\3D-COM-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "a05eb89cfe9d2e1230c4d977ca773b7535413f9e6c692aa769db24d287be6c37",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-COM-001_B02",
+      "asset_id": "3D-COM-001",
+      "asset_name": "沿街店铺",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "前窗及框格 / WINDOW",
+        "固定招牌挂位，文字空白 / SIGN SOCKET"
+      ],
+      "prompt": "3D-COM-001\\3D-COM-001_B02_r02_PROMPT.txt",
+      "output": "3D-COM-001\\3D-COM-001_B02_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "64e5447d93a2015e288824fea8e92c3d70c0cc66db39af770a3bb03c89a38f65",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "前窗已取消双扇开合示意，补固定框格剖面与不透明背板；活动窗及真实开洞另按契约审核。",
+      "revisions": [
+        {
+          "key": "3D-COM-001_B02",
+          "asset_id": "3D-COM-001",
+          "asset_name": "沿街店铺",
+          "batch": "4 住宅街市场景",
+          "round": "首轮必做",
+          "board": 2,
+          "boards": 2,
+          "parts": [
+            "前窗及框格 / WINDOW",
+            "固定招牌挂位，文字空白 / SIGN SOCKET"
+          ],
+          "prompt": "3D-COM-001\\3D-COM-001_B02_PROMPT.txt",
+          "output": "3D-COM-001\\3D-COM-001_B02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "9c9e245286ab810753913052608fd3c152e839ff643e8aeb53bf0316bb5c1f7a",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-PRD-002_B01",
+      "asset_id": "3D-PRD-002",
+      "asset_name": "粮仓",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "仓台及架空底部 / RAISED BASE",
+        "仓墙与侧通风 / WALL",
+        "独立仓门与门轴 / DOOR",
+        "可见内架 / INNER FRAME"
+      ],
+      "prompt": "3D-PRD-002\\3D-PRD-002_B01_r02_PROMPT.txt",
+      "output": "3D-PRD-002\\3D-PRD-002_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "ec992371b30534bff381c6c15436d995fff51ff1871e457a90ac356b30e8b8f3",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "仓门已改为单扇、单侧轴及单扫掠，登记净空不因扇数变化；待正式接口复核。",
+      "revisions": [
+        {
+          "key": "3D-PRD-002_B01",
+          "asset_id": "3D-PRD-002",
+          "asset_name": "粮仓",
+          "batch": "4 住宅街市场景",
+          "round": "首轮必做",
+          "board": 1,
+          "boards": 2,
+          "parts": [
+            "仓台及架空底部 / RAISED BASE",
+            "仓墙与侧通风 / WALL",
+            "独立仓门与门轴 / DOOR",
+            "可见内架 / INNER FRAME"
+          ],
+          "prompt": "3D-PRD-002\\3D-PRD-002_B01_PROMPT.txt",
+          "output": "3D-PRD-002\\3D-PRD-002_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "bd6b7d40e8a016bfb5823e604d878156c06ace4b37d104ce1d238e4b49c2a682",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-PRD-002_B02",
+      "asset_id": "3D-PRD-002",
+      "asset_name": "粮仓",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "可拆瓦顶与脊 / ROOF"
+      ],
+      "prompt": "3D-PRD-002\\3D-PRD-002_B02_r02_PROMPT.txt",
+      "output": "3D-PRD-002\\3D-PRD-002_B02_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "a2dae2cc6f02d8055bfd765d19b9e8d9f73c619572edbf958e918012fb33de9d",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "第二板已专用于可拆仓顶、瓦脊、檐底与落位剖面，取消重复墙门面板。",
+      "revisions": [
+        {
+          "key": "3D-PRD-002_B02",
+          "asset_id": "3D-PRD-002",
+          "asset_name": "粮仓",
+          "batch": "4 住宅街市场景",
+          "round": "首轮必做",
+          "board": 2,
+          "boards": 2,
+          "parts": [
+            "可拆瓦顶与脊 / ROOF"
+          ],
+          "prompt": "3D-PRD-002\\3D-PRD-002_B02_PROMPT.txt",
+          "output": "3D-PRD-002\\3D-PRD-002_B02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "1995fe385ff90edb64ae309abfb392881aef69adb7f119430e12e6543d0d696e",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-RES-003_B01",
+      "asset_id": "3D-RES-003",
+      "asset_name": "院落民居",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "门廊与院门 / ENTRANCE",
+        "围墙与转角 / COURT WALL",
+        "院坪与排水接缝 / PAVING",
+        "主屋后房与墙面 / MAIN HOUSE"
+      ],
+      "prompt": "3D-RES-003\\3D-RES-003_B01_PROMPT.txt",
+      "output": "3D-RES-003\\3D-RES-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "6c0bf43e345dadbe11799bf9a37840dcee495a105636276f701568a6605a0f54",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-RES-003_B02",
+      "asset_id": "3D-RES-003",
+      "asset_name": "院落民居",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "厢房与主屋接口 / SIDE WING",
+        "可拆屋顶及内檐 / ROOF"
+      ],
+      "prompt": "3D-RES-003\\3D-RES-003_B02_PROMPT.txt",
+      "output": "3D-RES-003\\3D-RES-003_B02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "1414fb42ea54555495e8471ff151bd25646afba719c154c17bb31d2c7f436381",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已补存中断前生成的第二板；厢房连接与屋顶面板齐全，接口凸榫和透窗仅作构造候选，不能替代登记尺寸或开洞审批。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-HAL-002_B01",
+      "asset_id": "3D-HAL-002",
+      "asset_name": "宗祠院落",
+      "batch": "4 住宅街市场景",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "院铺",
+        "围墙转角",
+        "前门",
+        "台阶拼件"
+      ],
+      "prompt": "3D-HAL-002\\3D-HAL-002_B01_r02_PROMPT.txt",
+      "output": "3D-HAL-002\\3D-HAL-002_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "0ba9d79924a36a381f79dd342c4c7c4a0dcd292f9d309fc8be8f5d52b5c8be35",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已将误画的“院内店铺”替换为院落石铺，补中心通行带、侧留空及背接宗祠地基边。",
+      "revisions": [
+        {
+          "key": "3D-HAL-002_B01",
+          "asset_id": "3D-HAL-002",
+          "asset_name": "宗祠院落",
+          "batch": "4 住宅街市场景",
+          "round": "首轮必做",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "院铺",
+            "围墙转角",
+            "前门",
+            "台阶拼件"
+          ],
+          "prompt": "3D-HAL-002\\3D-HAL-002_B01_PROMPT.txt",
+          "output": "3D-HAL-002\\3D-HAL-002_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "5dacf7b662983771c8dd396b2eabb0bb0ea4b328580bb6ee7a2aa732d13cc0db",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-HAL-001_B01",
+      "asset_id": "3D-HAL-001",
+      "asset_name": "王氏宗祠",
+      "batch": "5 关键建筑与校场",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "台基、石阶、柱础 / BASE",
+        "前门及门洞剖 / FRONT GATE",
+        "厅侧墙与内侧 / SIDE WALL",
+        "后墙及围合接口 / REAR WALL"
+      ],
+      "prompt": "3D-HAL-001\\3D-HAL-001_B01_PROMPT.txt",
+      "output": "3D-HAL-001\\3D-HAL-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "a96338550fcfbb3f6e8255e8e5aec1d1febee2de1c70b4cdd47d7abddd8ec406",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-HAL-001_B02",
+      "asset_id": "3D-HAL-001",
+      "asset_name": "王氏宗祠",
+      "batch": "5 关键建筑与校场",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "梁柱架与节点 / TIMBER",
+        "可拆黛瓦顶及内侧 / ROOF",
+        "附着牌匾槽，文字留空 / PLAQUE SOCKET"
+      ],
+      "prompt": "3D-HAL-001\\3D-HAL-001_B02_PROMPT.txt",
+      "output": "3D-HAL-001\\3D-HAL-001_B02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "518f8aca85f052da0efe8af0724d9993e89779a3343eea2bdc3c8cff7677ad12",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-CUL-001_B01",
+      "asset_id": "3D-CUL-001",
+      "asset_name": "宗祠牌匾",
+      "batch": "5 关键建筑与校场",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "匾体背板",
+        "边框",
+        "挂点",
+        "待批文字贴图区可分"
+      ],
+      "prompt": "3D-CUL-001\\3D-CUL-001_B01_PROMPT.txt",
+      "output": "3D-CUL-001\\3D-CUL-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "43eaa10fe8fefffc8a54a706f0bc23d9bc5a1d9ebfd74b31fd2c309a661165fc",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-PRD-001_B01",
+      "asset_id": "3D-PRD-001",
+      "asset_name": "铁匠铺",
+      "batch": "5 关键建筑与校场",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "外墙与烟熏面 / WALL",
+        "开放作业开间 / WORK BAY",
+        "可拆屋顶与通风口 / ROOF VENT",
+        "固定炉台与工作底座接口 / FIXED BASE"
+      ],
+      "prompt": "3D-PRD-001\\3D-PRD-001_B01_PROMPT.txt",
+      "output": "3D-PRD-001\\3D-PRD-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "2d9aaf692c95aaace2649bc086bc849f81a8e25aad60a62f6a7066fafe0a9980",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-PRD-001_B02",
+      "asset_id": "3D-PRD-001",
+      "asset_name": "铁匠铺",
+      "batch": "5 关键建筑与校场",
+      "round": "首轮必做",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "地台与工位安全净空 / WORK CLEARANCE"
+      ],
+      "prompt": "3D-PRD-001\\3D-PRD-001_B02_PROMPT.txt",
+      "output": "3D-PRD-001\\3D-PRD-001_B02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "a04ff8f9954d2f4ffbcf6dde3d99bf3fed556abd43fd1f2ae19f01226a1e34db",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。 顶视净空区和图内窗片仅是示意；工位布置、固定炉台接口及运行净空回到灰模签认。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-MIL-001_B01",
+      "asset_id": "3D-MIL-001",
+      "asset_name": "乡兵校场",
+      "batch": "5 关键建筑与校场",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "场边",
+        "固定入口",
+        "基座"
+      ],
+      "prompt": "3D-MIL-001\\3D-MIL-001_B01_PROMPT.txt",
+      "output": "3D-MIL-001\\3D-MIL-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "ab10c0869050c47a67d6a0e990d06373e6a7e9e696325c6445f266723399483c",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-LIF-001_B01",
+      "asset_id": "3D-LIF-001",
+      "asset_name": "布幌及店铺招牌",
+      "batch": "6 其他首轮项",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "固定支架",
+        "挂布",
+        "图形贴图分别编号"
+      ],
+      "prompt": "3D-LIF-001\\3D-LIF-001_B01_PROMPT.txt",
+      "output": "3D-LIF-001\\3D-LIF-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "b277476d95ad55c348be3e36292dbfd1c8b2dcbe7884bc161090b9faa734a28e",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。 图案为候选占位，并未批准店名、字号、历史图样或最终招牌文案。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-LIF-003_B01",
+      "asset_id": "3D-LIF-003",
+      "asset_name": "水井及井盖",
+      "batch": "6 其他首轮项",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "水井圈",
+        "内壁可见部",
+        "盖板",
+        "防护架候选"
+      ],
+      "prompt": "3D-LIF-003\\3D-LIF-003_B01_PROMPT.txt",
+      "output": "3D-LIF-003\\3D-LIF-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "4a2724008f4bb8237fc0862b5fb4deabd707e3e92f45eb181158f6156257537c",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-STG-001_B01",
+      "asset_id": "3D-STG-001",
+      "asset_name": "未来防线场景组件",
+      "batch": "6 其他首轮项",
+      "round": "首轮必做",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "可复用墙段外壳",
+        "观景台",
+        "场景微变体"
+      ],
+      "prompt": "3D-STG-001\\3D-STG-001_B01_PROMPT.txt",
+      "output": "3D-STG-001\\3D-STG-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "b82fe8cdd757c0390b296dc3184ce502a3779d00a00ed260f6032c95e7d3ef8d",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-001_B01",
+      "asset_id": "3D-FRT-001",
+      "asset_name": "城墙模块",
+      "batch": "7 后续城防基础",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "直墙段内外面 / STRAIGHT WALL",
+        "内外转角 / CORNER",
+        "墙端收头 / END CAP",
+        "垛口及墙顶步道 / PARAPET WALKWAY"
+      ],
+      "prompt": "3D-FRT-001\\3D-FRT-001_B01_PROMPT.txt",
+      "output": "3D-FRT-001\\3D-FRT-001_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "d130abda49c37c6d453508df1363a3b111e783b7aede7d3e619dfae9d3209f4a",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-001_B02",
+      "asset_id": "3D-FRT-001",
+      "asset_name": "城墙模块",
+      "batch": "7 后续城防基础",
+      "round": "后续候选",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "墙脚坡面与拼接 / FOOT JOINT"
+      ],
+      "prompt": "3D-FRT-001\\3D-FRT-001_B02_r02_PROMPT.txt",
+      "output": "3D-FRT-001\\3D-FRT-001_B02_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "b8f47b248d014a09460905cd236d0785ce5728a9c03ab2ae7e17e024e02e669f",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "第二板已重排为墙脚坡面与拼接专项大图，补直拼、内外角与底面落位；具体公差待契约。 坡脚层次及拼接面是建模候选，不作为历史测绘或已登记榫口尺寸。",
+      "revisions": [
+        {
+          "key": "3D-FRT-001_B02",
+          "asset_id": "3D-FRT-001",
+          "asset_name": "城墙模块",
+          "batch": "7 后续城防基础",
+          "round": "后续候选",
+          "board": 2,
+          "boards": 2,
+          "parts": [
+            "墙脚坡面与拼接 / FOOT JOINT"
+          ],
+          "prompt": "3D-FRT-001\\3D-FRT-001_B02_PROMPT.txt",
+          "output": "3D-FRT-001\\3D-FRT-001_B02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "80a8c890a9699daad9cb0fc5cb71465a0069bc6538e74b6cda47bd44890c09d1",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-008_B01",
+      "asset_id": "3D-FRT-008",
+      "asset_name": "施工脚手架",
+      "batch": "7 后续城防基础",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "支架",
+        "踏板",
+        "斜撑为可复用件"
+      ],
+      "prompt": "3D-FRT-008\\3D-FRT-008_B01_PROMPT.txt",
+      "output": "3D-FRT-008\\3D-FRT-008_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "a8da6cfeb76db8dc9a3a9badc1f36e51a893e1ce5b797fee4d0247577070c8ad",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-ENG-001_B01",
+      "asset_id": "3D-ENG-001",
+      "asset_name": "未完工墙段",
+      "batch": "7 后续城防基础",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "底段",
+        "半高段",
+        "墙芯",
+        "端部"
+      ],
+      "prompt": "3D-ENG-001\\3D-ENG-001_B01_r02_PROMPT.txt",
+      "output": "3D-ENG-001\\3D-ENG-001_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "a6550514ed3c1604a878050edbb58e8d9ae4de64ce9e8277f55cd61660f8bdeb",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已重画为石砌外皮和夯土墙芯施工状态，取消错误民居木边框；与 FRT-001 同锚替换仍待接口签认。",
+      "revisions": [
+        {
+          "key": "3D-ENG-001_B01",
+          "asset_id": "3D-ENG-001",
+          "asset_name": "未完工墙段",
+          "batch": "7 后续城防基础",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "底段",
+            "半高段",
+            "墙芯",
+            "端部"
+          ],
+          "prompt": "3D-ENG-001\\3D-ENG-001_B01_PROMPT.txt",
+          "output": "3D-ENG-001\\3D-ENG-001_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "7f69d95e2af29ad9ca9092abb7fbc529aefd196774c214275568bfb7da65cf94",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-PRD-005_B01",
+      "asset_id": "3D-PRD-005",
+      "asset_name": "工匠作业棚",
+      "batch": "7 后续城防基础",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "棚梁",
+        "矮边墙",
+        "独立棚顶",
+        "固定工作夹位"
+      ],
+      "prompt": "3D-PRD-005\\3D-PRD-005_B01_PROMPT.txt",
+      "output": "3D-PRD-005\\3D-PRD-005_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "4c7ee35f49add53ae50be5d5c418d0138eee2f85925a63899479577bf6c28754",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-008_B01",
+      "asset_id": "3D-DET-008",
+      "asset_name": "修缮中建筑组件",
+      "batch": "7 后续城防基础",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "临时板",
+        "支撑",
+        "缺口罩",
+        "标准段"
+      ],
+      "prompt": "3D-DET-008\\3D-DET-008_B01_PROMPT.txt",
+      "output": "3D-DET-008\\3D-DET-008_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "71e687ec5ae40ce698cf0a5b96c4294352c0b7aedc447d47997fc0e2cb63c6ba",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-002_B01",
+      "asset_id": "3D-FRT-002",
+      "asset_name": "陆路城门",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 2,
+      "parts": [
+        "石墙与门洞壳 / GATE SHELL",
+        "门楼候选 / GATEHOUSE",
+        "木门扇和背部横档 / LEAF",
+        "Y轴枢轴及门框 / HINGE"
+      ],
+      "prompt": "3D-FRT-002\\3D-FRT-002_B01_r03_PROMPT.txt",
+      "output": "3D-FRT-002\\3D-FRT-002_B01_r03.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "0c442f544eb0a81de36361c89c520295257b06c2b643c25e9a63c97ff587e07f",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已移除首板与闭门铰位不一致的小开门图，改为背面构造；数值开角移交灰模签认。 后续阶段城门；不得把本候选的铰位、门楼或图示扫掠当作已签接口。",
+      "revisions": [
+        {
+          "key": "3D-FRT-002_B01",
+          "asset_id": "3D-FRT-002",
+          "asset_name": "陆路城门",
+          "batch": "8 后续城防通行",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 2,
+          "parts": [
+            "石墙与门洞壳 / GATE SHELL",
+            "门楼候选 / GATEHOUSE",
+            "木门扇和背部横档 / LEAF",
+            "Y轴枢轴及门框 / HINGE"
+          ],
+          "prompt": "3D-FRT-002\\3D-FRT-002_B01_PROMPT.txt",
+          "output": "3D-FRT-002\\3D-FRT-002_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "a358064057ad08a7855a335afc9df1e675f80d6765a3a2e5925c50a87abd9ca9",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        },
+        {
+          "key": "3D-FRT-002_B01",
+          "asset_id": "3D-FRT-002",
+          "asset_name": "陆路城门",
+          "batch": "8 后续城防通行",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 2,
+          "parts": [
+            "石墙与门洞壳 / GATE SHELL",
+            "门楼候选 / GATEHOUSE",
+            "木门扇和背部横档 / LEAF",
+            "Y轴枢轴及门框 / HINGE"
+          ],
+          "prompt": "3D-FRT-002\\3D-FRT-002_B01_r02_PROMPT.txt",
+          "output": "3D-FRT-002\\3D-FRT-002_B01_r02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "00cdf02dad764d659172832d2ffd9ebb2937f50cdd0f719fa04433a99b3fc0a5",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已删除错误英文标签 NOT A FORTRESS。门轴侧、角度和通行净空仍属候选，正式参数由灰模签。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-002_B02",
+      "asset_id": "3D-FRT-002",
+      "asset_name": "陆路城门",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 2,
+      "boards": 2,
+      "parts": [
+        "背闩及暗铁接件 / BOLT",
+        "门内通行和最大开角 / CLEARANCE"
+      ],
+      "prompt": "3D-FRT-002\\3D-FRT-002_B02_r03_PROMPT.txt",
+      "output": "3D-FRT-002\\3D-FRT-002_B02_r03.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "c9252873054f56a8e0410274be59dc9516c859b885a20fe694e3319f48cc9aa4",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "第二板大图改为正面闭门放大，明确前左铰位与右侧把手；保留候选开合小图，净空及开角待签。 净空和最大角度未签；OPEN / REVIEW 示意不代表运行参数。",
+      "revisions": [
+        {
+          "key": "3D-FRT-002_B02",
+          "asset_id": "3D-FRT-002",
+          "asset_name": "陆路城门",
+          "batch": "8 后续城防通行",
+          "round": "后续候选",
+          "board": 2,
+          "boards": 2,
+          "parts": [
+            "背闩及暗铁接件 / BOLT",
+            "门内通行和最大开角 / CLEARANCE"
+          ],
+          "prompt": "3D-FRT-002\\3D-FRT-002_B02_PROMPT.txt",
+          "output": "3D-FRT-002\\3D-FRT-002_B02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "f053734daf3f0e2c43a2f2d04c376aa2c22d1e4863c793d3abe20d86c4de14de",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        },
+        {
+          "key": "3D-FRT-002_B02",
+          "asset_id": "3D-FRT-002",
+          "asset_name": "陆路城门",
+          "batch": "8 后续城防通行",
+          "round": "后续候选",
+          "board": 2,
+          "boards": 2,
+          "parts": [
+            "背闩及暗铁接件 / BOLT",
+            "门内通行和最大开角 / CLEARANCE"
+          ],
+          "prompt": "3D-FRT-002\\3D-FRT-002_B02_r02_PROMPT.txt",
+          "output": "3D-FRT-002\\3D-FRT-002_B02_r02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "a50f0ea98da6c777a356073af8d6b18e599efd768673b04a569082d7a962df79",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已统一第二板候选门轴与第一板正面左侧铰位，去除未签最大角度宣称及错误英文标签；实际开角待灰模签。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-003_B01",
+      "asset_id": "3D-FRT-003",
+      "asset_name": "水门",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "桥式主体",
+        "墙端",
+        "闸叶候选",
+        "D水位接头"
+      ],
+      "prompt": "3D-FRT-003\\3D-FRT-003_B01_PROMPT.txt",
+      "output": "3D-FRT-003\\3D-FRT-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "b68ebe9bf8005576e05c474e90d53c9b7cbe95c98f41a65108f3dfb66cbda608",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-004_B01",
+      "asset_id": "3D-FRT-004",
+      "asset_name": "敌台",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "平台",
+        "墙端",
+        "垛口候选",
+        "内坡衔"
+      ],
+      "prompt": "3D-FRT-004\\3D-FRT-004_B01_PROMPT.txt",
+      "output": "3D-FRT-004\\3D-FRT-004_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "47512d0f2f4a603982283b59e72f964ba4ffe6e1bf379220cfb958653f8a9595",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-006_B01",
+      "asset_id": "3D-FRT-006",
+      "asset_name": "独立粮草运输口",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "门洞壳",
+        "独立门扇",
+        "接路坪"
+      ],
+      "prompt": "3D-FRT-006\\3D-FRT-006_B01_PROMPT.txt",
+      "output": "3D-FRT-006\\3D-FRT-006_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "db0dc2bdb3ec938f0faddfbdc525683de9421de29193aab141b7b01ac2e5f857",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-007_B01",
+      "asset_id": "3D-FRT-007",
+      "asset_name": "城墙通行设施",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "梯段",
+        "平台",
+        "护边",
+        "墙接口"
+      ],
+      "prompt": "3D-FRT-007\\3D-FRT-007_B01_PROMPT.txt",
+      "output": "3D-FRT-007\\3D-FRT-007_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "11f1a95200b704882327a5262e67c2b8b7b5642262ba0e47c678317486ccff52",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-ENG-003_B01",
+      "asset_id": "3D-ENG-003",
+      "asset_name": "起重木架",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "架体",
+        "轴候选",
+        "横臂",
+        "挂绳端"
+      ],
+      "prompt": "3D-ENG-003\\3D-ENG-003_B01_PROMPT.txt",
+      "output": "3D-ENG-003\\3D-ENG-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "4d770ceee9f069ef8d722870b6bfdb05216ff3df9e76b0698f15b22429a9f84b",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-ENG-004_B01",
+      "asset_id": "3D-ENG-004",
+      "asset_name": "登城梯与连接设施",
+      "batch": "8 后续城防通行",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "梯架",
+        "落脚平台",
+        "接口底座"
+      ],
+      "prompt": "3D-ENG-004\\3D-ENG-004_B01_PROMPT.txt",
+      "output": "3D-ENG-004\\3D-ENG-004_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "fb04d41fd2a76543de0d70e78e107e6e248a8833dcedd54814bba0ce7180b734",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-MIL-002_B01",
+      "asset_id": "3D-MIL-002",
+      "asset_name": "临时哨棚",
+      "batch": "9 后续营地与室内",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "柱梁",
+        "站台",
+        "独立顶",
+        "可选登高点由灰模签"
+      ],
+      "prompt": "3D-MIL-002\\3D-MIL-002_B01_r03_PROMPT.txt",
+      "output": "3D-MIL-002\\3D-MIL-002_B01_r03.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "4e33d9a08ca9134c5df74ccac444739dfaaa0bd8490866195806a1bccd5a5904",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "麻布棚顶已进一步统一为阶梯体块和简洁像素色块；保留轻棚材料，不采用写实布料曲面。 灰布顶采用阶梯体块近似；制作时保留折边和绑角，避免读成重瓦。",
+      "revisions": [
+        {
+          "key": "3D-MIL-002_B01",
+          "asset_id": "3D-MIL-002",
+          "asset_name": "临时哨棚",
+          "batch": "9 后续营地与室内",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "柱梁",
+            "站台",
+            "独立顶",
+            "可选登高点由灰模签"
+          ],
+          "prompt": "3D-MIL-002\\3D-MIL-002_B01_PROMPT.txt",
+          "output": "3D-MIL-002\\3D-MIL-002_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "4c61d2e7fc5ccb2bf089ba433efd1b1f50923ba53294adb5facc456e631b0c19",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        },
+        {
+          "key": "3D-MIL-002_B01",
+          "asset_id": "3D-MIL-002",
+          "asset_name": "临时哨棚",
+          "batch": "9 后续营地与室内",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "柱梁",
+            "站台",
+            "独立顶",
+            "可选登高点由灰模签"
+          ],
+          "prompt": "3D-MIL-002\\3D-MIL-002_B01_r02_PROMPT.txt",
+          "output": "3D-MIL-002\\3D-MIL-002_B01_r02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "a4f9c07e1daed596f254d56b855ea5bdfa860604192210af774dc7bcd2b99920",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "独立顶已由错误瓦顶改为暗灰麻布轻棚，补折边、绑角和内侧支撑；登高点仍候灰模签认。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-MIL-003_B01",
+      "asset_id": "3D-MIL-003",
+      "asset_name": "临时营地",
+      "batch": "9 后续营地与室内",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "帐框",
+        "罩布",
+        "固定营地钉位"
+      ],
+      "prompt": "3D-MIL-003\\3D-MIL-003_B01_PROMPT.txt",
+      "output": "3D-MIL-003\\3D-MIL-003_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "184beb3e924b46c165466b86ddafd1fb2ae7ce328d9ca8648dfa9767c86d3cb3",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-ENG-005_B01",
+      "asset_id": "3D-ENG-005",
+      "asset_name": "守军休息棚与军需箱",
+      "batch": "9 后续营地与室内",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "固定小棚",
+        "长凳固定基座"
+      ],
+      "prompt": "3D-ENG-005\\3D-ENG-005_B01_PROMPT.txt",
+      "output": "3D-ENG-005\\3D-ENG-005_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "981f2d384f420cbfd0c87d17af7afea899c389c96d70774b07fc60b6825c8a52",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。 C 包交固定棚体和固定长凳基座；图中军需箱只作 E 包复用定位参照，不计本包新增箱组件。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-DET-010_B01",
+      "asset_id": "3D-DET-010",
+      "asset_name": "室内楼梯与梯子",
+      "batch": "9 后续营地与室内",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "阶级",
+        "端台",
+        "扶边",
+        "固定梯"
+      ],
+      "prompt": "3D-DET-010\\3D-DET-010_B01_PROMPT.txt",
+      "output": "3D-DET-010\\3D-DET-010_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "5a0cad4451bcb813061c3d42f8a6e16a56fca20501fec7138019fdb400e581f1",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-FRT-009_B01",
+      "asset_id": "3D-FRT-009",
+      "asset_name": "城防破损状态",
+      "batch": "10 后续状态与尾声",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "破损外壳",
+        "可选碎石分组"
+      ],
+      "prompt": "3D-FRT-009\\3D-FRT-009_B01_r03_PROMPT.txt",
+      "output": "3D-FRT-009\\3D-FRT-009_B01_r03.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "e04fe22e125422d70e463d591630d192ec5b0c9faa81f2e9fa53bda9830d66de",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "城防破损壳进一步校正为直墙厚墙体，展示石皮／墙芯断口；替换轮廓按完整城墙统一。",
+      "revisions": [
+        {
+          "key": "3D-FRT-009_B01",
+          "asset_id": "3D-FRT-009",
+          "asset_name": "城防破损状态",
+          "batch": "10 后续状态与尾声",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "破损外壳",
+            "可选碎石分组"
+          ],
+          "prompt": "3D-FRT-009\\3D-FRT-009_B01_PROMPT.txt",
+          "output": "3D-FRT-009\\3D-FRT-009_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "88a77c567edbb074a758ab1715be9b8d98b44f299bad49213b88a382cf57e9a4",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        },
+        {
+          "key": "3D-FRT-009_B01",
+          "asset_id": "3D-FRT-009",
+          "asset_name": "城防破损状态",
+          "batch": "10 后续状态与尾声",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "破损外壳",
+            "可选碎石分组"
+          ],
+          "prompt": "3D-FRT-009\\3D-FRT-009_B01_r02_PROMPT.txt",
+          "output": "3D-FRT-009\\3D-FRT-009_B01_r02.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "df80957fa4117e9f8b40d28b6dee63bdc34c11119efb8b1eeabe16d797ed2450",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已将错误房屋废墟重画为与 FRT-001 对应的城防厚墙破损壳，独立碎石组保留；碰撞和通行阶段另核。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-ENG-007_B01",
+      "asset_id": "3D-ENG-007",
+      "asset_name": "战场废墟模块",
+      "batch": "10 后续状态与尾声",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "破墙",
+        "半屋面",
+        "断梁",
+        "受限碎件"
+      ],
+      "prompt": "3D-ENG-007\\3D-ENG-007_B01_PROMPT.txt",
+      "output": "3D-ENG-007\\3D-ENG-007_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "164711e7e6e46f8ef82862626fd350edeabde6cc9f69e3bba0a0dd42f188c55c",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。 烟熏木仍需贴图时对照材料色板；碎件数量及碰撞预算按场景另核。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-STG-004_B01",
+      "asset_id": "3D-STG-004",
+      "asset_name": "记忆碎片空间组件",
+      "batch": "10 后续状态与尾声",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "同源墙角",
+        "悬空副块各自锚点"
+      ],
+      "prompt": "3D-STG-004\\3D-STG-004_B01_PROMPT.txt",
+      "output": "3D-STG-004\\3D-STG-004_B01.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "bf8c802d4bb255123075f01417f683958d0f4ed4e25634964080b237b0048be5",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    },
+    {
+      "key": "3D-STG-005_B01",
+      "asset_id": "3D-STG-005",
+      "asset_name": "现代永昌堡展示设施",
+      "batch": "10 后续状态与尾声",
+      "round": "后续候选",
+      "board": 1,
+      "boards": 1,
+      "parts": [
+        "牌面空白",
+        "底座",
+        "可替换展物挂位"
+      ],
+      "prompt": "3D-STG-005\\3D-STG-005_B01_r02_PROMPT.txt",
+      "output": "3D-STG-005\\3D-STG-005_B01_r02.png",
+      "status": "generated",
+      "review": "visual_selfcheck_done_team_review_pending",
+      "sha256": "019300f043b0b14aebf49063af23436242a5b94d83965c1a8e12d44ef36f0419",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "notes": "已将橙色结构统一改为墨深结构，保留中性灰石底座、米白空白牌面；展陈文案和授权另审。",
+      "revisions": [
+        {
+          "key": "3D-STG-005_B01",
+          "asset_id": "3D-STG-005",
+          "asset_name": "现代永昌堡展示设施",
+          "batch": "10 后续状态与尾声",
+          "round": "后续候选",
+          "board": 1,
+          "boards": 1,
+          "parts": [
+            "牌面空白",
+            "底座",
+            "可替换展物挂位"
+          ],
+          "prompt": "3D-STG-005\\3D-STG-005_B01_PROMPT.txt",
+          "output": "3D-STG-005\\3D-STG-005_B01.png",
+          "status": "generated",
+          "review": "draft_needs_review",
+          "sha256": "9125bec51ae8cb35b7358339349ccf265875e4e027b39b242ede1be765cbc090",
+          "image_size": [
+            1536,
+            1024
+          ],
+          "notes": "已生成并归档；面板覆盖、尺寸文字和结构一致性仍待校读，未视为最终批准。",
+          "disposition": "superseded_not_current_reference"
+        }
+      ],
+      "visual_selfcheck": {
+        "done": true,
+        "scope": "主体类别、主构件面板覆盖、明显材质与多视图一致性；不等于尺寸／史实／运行验收",
+        "engineering_approval": false,
+        "team_approval": false
+      }
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "3D-RES-001",
+      "name": "普通独栋民居",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "地台、凸出石基与三阶踏步 / PLINTH",
+        "外墙体：正背侧与门窗洞口层次 / WALL SHELL",
+        "可拆瓦屋顶：瓦垄、脊瓦、边瓦和檐底 / ROOF",
+        "梁柱架、椽头与柱脚承托 / TIMBER FRAME",
+        "独立单扇门：门板、横档、镂空把手 / DOOR",
+        "固定窗框与格棂，暗色不透明内衬 / WINDOW FRAME",
+        "活动窗扇、侧轴及开闭扫掠 / WINDOW LEAF",
+        "室内可见墙面与地坪、门槛内沿 / INTERIOR"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-RES-001 · 普通独栋民居\r\n\r\n- **阶段与摆放**　第一章 · P0。水乡住家，单开间门廊、压低侧檐，檐口露椽。墙脚高于街面。\r\n- **几何、拆分和活动件**　地台、可拆屋顶、独立门扇和墙内面。前门轴沿Y。\r\n- **材料和候选色**　灰泥、黛瓦、栗木。\r\n- **同一资产参照板**　正门槛／侧檐深／背立面／顶屋脊／门洞剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　普通独栋按实例结构 6.2×3.72×4.8H、门洞 1.04×1.52H、屋顶锚 [0,2.72,0]H。南岸 01 八部件实跑替换。 R1 建筑比例只供造型对照。外廊、檐口披覆和共用开间另审，冻结混用不同基线的工程值。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-res-001)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（B 普通独栋，H 高为屋脊高）。紧凑 2.85×2.45×2.18 H，洞宽×高 0.9×1.32 H。均衡 3.2×2.86×2.57 H，洞宽×高 1.02×1.48 H。宽裕 3.55×3.23×2.93 H，洞宽×高 1.1×1.6 H。依据 YC-006A 建筑比例 v2 / D032 / B 普通独栋。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-RES-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。屋顶隐藏后从门口能看见内室，沿用独栋比例族。\r\n- **提交目录**　`asset_records/models/3D-RES-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-res-002\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "north-house-01_floor",
+          "north-house-01_front",
+          "north-house-01_rear",
+          "north-house-01_left",
+          "north-house-01_right",
+          "north-house-01_roof",
+          "north-house-02_floor",
+          "north-house-02_front",
+          "north-house-02_rear",
+          "north-house-02_left",
+          "north-house-02_right",
+          "north-house-02_roof",
+          "north-house-03_floor",
+          "north-house-03_front",
+          "north-house-03_rear",
+          "north-house-03_left",
+          "north-house-03_right",
+          "north-house-03_roof",
+          "south-house-01_floor",
+          "south-house-01_front",
+          "south-house-01_rear",
+          "south-house-01_left",
+          "south-house-01_right",
+          "south-house-01_roof",
+          "south-house-02_floor",
+          "south-house-02_front",
+          "south-house-02_rear",
+          "south-house-02_left",
+          "south-house-02_right",
+          "south-house-02_roof",
+          "south-house-03_floor",
+          "south-house-03_front",
+          "south-house-03_rear",
+          "south-house-03_left",
+          "south-house-03_right",
+          "south-house-03_roof"
+        ],
+        "related_buildings": [
+          "north-house-01",
+          "north-house-02",
+          "north-house-03",
+          "south-house-01",
+          "south-house-02",
+          "south-house-03"
+        ],
+        "runtime_evidence_by_variant": {
+          "north-house-01_floor": [
+            "building_part_display_or_traversal"
+          ],
+          "north-house-01_front": [
+            "building_part_display_or_traversal"
+          ],
+          "north-house-01_rear": [
+            "building_part_display_or_traversal"
+          ],
+          "north-house-01_left": [
+            "building_part_display_or_traversal"
+          ],
+          "north-house-01_right": [
+            "building_part_display_or_traversal"
+          ],
+          "north-house-01_roof": [
+            "building_part_display_or_traversal"
+          ],
+          "south-house-01_floor": [
+            "runtime_test_replacement",
+            "building_part_display_or_traversal"
+          ],
+          "south-house-01_front": [
+            "runtime_test_replacement",
+            "building_part_display_or_traversal"
+          ],
+          "south-house-01_rear": [
+            "runtime_test_replacement",
+            "building_part_display_or_traversal"
+          ],
+          "south-house-01_left": [
+            "runtime_test_replacement",
+            "building_part_display_or_traversal"
+          ],
+          "south-house-01_right": [
+            "runtime_test_replacement",
+            "building_part_display_or_traversal"
+          ],
+          "south-house-01_roof": [
+            "runtime_test_replacement",
+            "building_part_display_or_traversal"
+          ]
+        },
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "B 普通独栋",
+          "variants": {
+            "紧凑": {
+              "width": 2.85,
+              "height_to_ridge": 2.45,
+              "depth": 2.18,
+              "opening_clear_width": 0.9,
+              "opening_clear_height": 1.32
+            },
+            "均衡": {
+              "width": 3.2,
+              "height_to_ridge": 2.86,
+              "depth": 2.57,
+              "opening_clear_width": 1.02,
+              "opening_clear_height": 1.48
+            },
+            "宽裕": {
+              "width": 3.55,
+              "height_to_ridge": 3.23,
+              "depth": 2.93,
+              "opening_clear_width": 1.1,
+              "opening_clear_height": 1.6
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / B 普通独栋",
+        "comparison": "普通独栋按实例结构 6.2×3.72×4.8H、门洞 1.04×1.52H、屋顶锚 [0,2.72,0]H。南岸 01 八部件实跑替换。",
+        "pending_design_or_interface": "R1 建筑比例只供造型对照。外廊、檐口披覆和共用开间另审，冻结混用不同基线的工程值。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "south-house-01 structure W6.2 H3.72 D4.8H, eave2.72, base0.18, roof outer W6.76 D5.36, door clear1.04x1.52. Door pivot[-0.52,0.18,2.4]H, active window pivot[-2.232,1.12,2.418]H. Old strict slot vs expanded trim must be distinguished; render useful shallow reveals inside the original module envelope, do not silently expand footprint. Other five houses retain their own registered variants."
+    },
+    {
+      "asset_id": "3D-SHR-013",
+      "name": "建筑模块与接口模板",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "地台原点与朝向约定 / ORIGIN",
+        "墙端直拼、阴阳转角接口 / WALL JOINT",
+        "可拆屋顶分组和控制锚 / ROOF SOCKET",
+        "门洞净空、门轴和扫掠 / DOOR INTERFACE",
+        "窗框墙面接口与活动窗轴 / WINDOW INTERFACE",
+        "两类实际拼装例、接缝和命名对应 / ASSEMBLY"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-SHR-013 · 建筑模块与接口模板\r\n\r\n- **阶段与摆放**　第一章 · P0。建筑公共结构约定，板件示意用实拼验证。\r\n- **几何、拆分和活动件**　记录地台原点、朝向、墙端、屋顶分组和门轴命名。\r\n- **材料和候选色**　沿用公共色板，接口图可用标注色。\r\n- **同一资产参照板**　正背侧顶空白模块／两类对接示例／门洞剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　复用原版姿态、轴点或贴图接口。本项记录实际使用的基准。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　复用已签源或接口的 W×H×D，本条不另设运行尺寸，未签源值记 TBD。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-SHR-013` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　标准或资源包。交规则与现有拼接样件，无独立普通运行GLB。\r\n- **提交目录**　`asset_records/models/3D-SHR-013_vNN/`。交 模块接口图、接缝记录及拼装样例、REPORT.md、审批或复用来源、预览及校验。独立运行 GLB 无强制要求。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-RES-005",
+      "name": "住宅模块套件",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "登记的独立单扇门板与横档 / DOOR LEAF",
+        "门侧铰链枢轴接口 / HINGE",
+        "门上小方环把手与连接脚 / HANDLE",
+        "闭合、Y轴+90度、扫掠与门框关系 / SWING"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-RES-005 · 住宅模块套件\r\n\r\n- **阶段与摆放**　第一章 · P0。建筑拼装，直墙、阴阳角、门洞和屋脊分为专块。\r\n- **几何、拆分和活动件**　开间基准、屋檐、墙、窗、地台接口。标记各段局部插接点。\r\n- **材料和候选色**　共享墙灰、木梁棕、瓦灰蓝。\r\n- **同一资产参照板**　各件正侧背顶／对接爆炸图／极端组合。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　9 个实例是独立门扇，门 QA 使用局部铰链作原点，实跑部分建筑+南岸门替换。 R1 建筑套件大于本 ID 的游戏使用范围。墙、屋顶和通用拼件仍按相应建筑和母版约定。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-res-005)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-RES-005` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。验证直拼、转角和屋脊端头三套，不复制墙体堆叠。\r\n- **提交目录**　`asset_records/models/3D-RES-005_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-com-001\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "north-court-home-01_door",
+          "north-court-home-02_door",
+          "north-house-01_door",
+          "ancestral-main_door",
+          "smith-main_door",
+          "market-row-01_door",
+          "market-row-02_door",
+          "south-house-01_door",
+          "granary-main_door"
+        ],
+        "related_buildings": [
+          "north-court-home-01",
+          "north-court-home-02",
+          "north-house-01",
+          "ancestral-main",
+          "smith-main",
+          "market-row-01",
+          "market-row-02",
+          "south-house-01",
+          "granary-main"
+        ],
+        "runtime_evidence_by_variant": {
+          "north-house-01_door": [
+            "door_state_and_native_clearance_probes"
+          ],
+          "ancestral-main_door": [
+            "door_state_and_native_clearance_probes"
+          ],
+          "smith-main_door": [
+            "area_route_only"
+          ],
+          "south-house-01_door": [
+            "runtime_test_replacement",
+            "door_state_and_native_clearance_probes"
+          ],
+          "granary-main_door": [
+            "door_state_and_native_clearance_probes"
+          ]
+        },
+        "previous_planning_values": null,
+        "previous_scope": "MAP-003 v02 / MAP-007 C / D031、D035",
+        "comparison": "9 个实例是独立门扇，门 QA 使用局部铰链作原点，实跑部分建筑+南岸门替换。",
+        "pending_design_or_interface": "R1 建筑套件大于本 ID 的游戏使用范围。墙、屋顶和通用拼件仍按相应建筑和母版约定。",
+        "interface_freeze_keys": []
+      },
+      "constraints": "Current runtime scope is NINE independent single-door variants, not a whole wall kit. Leaf pivots are local side hinges. Preserve per-variant bounds; the known south-house-01 leaf is1.04x1.52x0.055H, local[0,0,-.0275]..[1.04,1.52,.0275]. If enlarged hardware needs more depth label it VISUAL OPTION / INTERFACE REVIEW, not a frozen match."
+    },
+    {
+      "asset_id": "3D-DET-001",
+      "name": "屋顶内侧与天花",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "顶内层",
+        "檐底",
+        "室内天花独立"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-001 · 屋顶内侧与天花\r\n\r\n- **阶段与摆放**　第一章 · P0。进入室内抬头所见，檐板下沿、椽底和转角厚度分明。\r\n- **几何、拆分和活动件**　顶内层、檐底、室内天花独立，随顶可隐藏。\r\n- **材料和候选色**　暖烟木、微灰瓦底。\r\n- **同一资产参照板**　正室内／侧檐底／背顶尾／顶分层／天花近景。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。第一人称无透顶，关顶后内墙不消失。\r\n- **提交目录**　`asset_records/models/3D-DET-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-002\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-002",
+      "name": "横梁与榫卯",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "横梁",
+        "牛腿",
+        "端帽",
+        "可插接短件"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-002 · 横梁与榫卯\r\n\r\n- **阶段与摆放**　第一章 · P1。檐下横梁和节点，用交错台阶表示榫接。\r\n- **几何、拆分和活动件**　横梁、牛腿、端帽与可插接短件，固定。\r\n- **材料和候选色**　褐木，切端浅一阶。\r\n- **同一资产参照板**　正长梁／侧剖／背端／顶连接／榫卯近景。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。转角可复用，榫样为游戏视觉候选。\r\n- **提交目录**　`asset_records/models/3D-DET-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-003\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-003",
+      "name": "门槛与窗台",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "门槛",
+        "窗台各独立"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-003 · 门槛与窗台\r\n\r\n- **阶段与摆放**　第一章 · P0。进入和探窗处，门下压边、台口内外深度不同。\r\n- **几何、拆分和活动件**　门槛、窗台各独立，按洞宽拼接，无活动。\r\n- **材料和候选色**　受磨青灰石、旧木。\r\n- **同一资产参照板**　正细边／侧高度／背内沿／顶长度／洞口剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。合同灰模门槛高差，脚步无卡位。\r\n- **提交目录**　`asset_records/models/3D-DET-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-004\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-004",
+      "name": "墙角及墙脚",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "阴角",
+        "阳角",
+        "直段脚石及端头"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-004 · 墙角及墙脚\r\n\r\n- **阶段与摆放**　第一章 · P0。墙体折角，墙和脚砖厚度区分，预留内外角。\r\n- **几何、拆分和活动件**　阴角、阳角、直段脚石及端头。应对相反朝向。\r\n- **材料和候选色**　白灰墙、灰砂石。\r\n- **同一资产参照板**　正内角／侧剖／背外角／顶脚线／端头。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-004` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。连续拐角无漏缝和重面。\r\n- **提交目录**　`asset_records/models/3D-DET-004_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-005\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-005",
+      "name": "瓦当及屋脊装饰",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "檐端模块",
+        "脊件",
+        "角件",
+        "收头可分"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-005 · 瓦当及屋脊装饰\r\n\r\n- **阶段与摆放**　第一章 · P1。从高机位突出屋脊，瓦当只用近距能读的几何层。\r\n- **几何、拆分和活动件**　檐端模块、脊件、角件、收头可分。固定。\r\n- **材料和候选色**　黛青瓦、浅灰边缘。\r\n- **同一资产参照板**　正瓦当／侧抬角／背连接／顶脊／断帽。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-005` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。侧背有厚度，远景不出现密集棋盘闪烁。\r\n- **提交目录**　`asset_records/models/3D-DET-005_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-006\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-006",
+      "name": "窗框与窗格",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "固定框",
+        "格",
+        "墙内侧接口"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-006 · 窗框与窗格\r\n\r\n- **阶段与摆放**　第一章 · P0。固定窗格，横竖条厚度足够、窗洞有内侧面。\r\n- **几何、拆分和活动件**　固定框、格、墙内侧接口。活动见DET-007。\r\n- **材料和候选色**　栗木、素灰墙。\r\n- **同一资产参照板**　正分格／侧槽／背内立面／顶洞深／角节点。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-006` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。两面都可见，不用整面黑平板替代洞口。\r\n- **提交目录**　`asset_records/models/3D-DET-006_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-007\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-007",
+      "name": "活动窗扇及开闭状态",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "登记的单扇窗框骨架 / LEAF FRAME",
+        "格棂与不透明暗色内衬 / LATTICE",
+        "侧边Y轴、止口与栓候选 / PIVOT",
+        "闭合、+90度、俯视扫掠 / MOTION"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-007 · 活动窗扇及开闭状态\r\n\r\n- **阶段与摆放**　第一章 · P1。可开窗，窗扇独立实现开缝，门样参考仅用转轴。\r\n- **几何、拆分和活动件**　固定窗框、两扇和栓候选。各Y轴与灰模确认。\r\n- **材料和候选色**　暗木、浅麻纸候选。\r\n- **同一资产参照板**　正闭／侧开角／背室内／顶扫掠／轴细节。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　9 个实例是可旋转窗扇，Y 轴旋转 +90°；源局部簇从 +X 伸出，按所在建筑实际位置接。 墙后真实窗洞、窗框、净空和单独碰撞待审。窗扇能开与墙洞验收分别记录。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-det-007)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-007` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。开闭无穿墙穿轴，局部转轴在窗边。\r\n- **提交目录**　`asset_records/models/3D-DET-007_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-008\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "north-court-home-01_window",
+          "north-court-home-02_window",
+          "north-house-01_window",
+          "ancestral-main_window",
+          "smith-main_window",
+          "market-row-01_window",
+          "market-row-02_window",
+          "south-house-01_window",
+          "granary-main_window"
+        ],
+        "related_buildings": [
+          "north-court-home-01",
+          "north-court-home-02",
+          "north-house-01",
+          "ancestral-main",
+          "smith-main",
+          "market-row-01",
+          "market-row-02",
+          "south-house-01",
+          "granary-main"
+        ],
+        "runtime_evidence_by_variant": {
+          "north-house-01_window": [
+            "visual_hinge_toggle"
+          ],
+          "ancestral-main_window": [
+            "visual_hinge_toggle"
+          ],
+          "smith-main_window": [
+            "area_route_only"
+          ],
+          "south-house-01_window": [
+            "runtime_test_replacement",
+            "visual_hinge_toggle"
+          ],
+          "granary-main_window": [
+            "visual_hinge_toggle"
+          ]
+        },
+        "previous_planning_values": null,
+        "previous_scope": "MAP-003 v02 / MAP-007 C / D031、D035",
+        "comparison": "9 个实例是可旋转窗扇，Y 轴旋转 +90°；源局部簇从 +X 伸出，按所在建筑实际位置接。",
+        "pending_design_or_interface": "墙后真实窗洞、窗框、净空和单独碰撞待审。窗扇能开与墙洞验收分别记录。",
+        "interface_freeze_keys": [
+          "shutter_opening"
+        ]
+      },
+      "constraints": "Current runtime scope is nine single articulated leaves at their registered Y pivots, +90 degrees. Do not invent a paired double sash because a general prose candidate mentions two leaves. South-house-01 leaf .65x.62x.04H. Backing remains opaque; a working swing does not authorize a new real wall aperture."
+    },
+    {
+      "asset_id": "3D-COM-002",
+      "name": "摊棚",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "固定杆架",
+        "顶布",
+        "杆脚"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-COM-002 · 摊棚\r\n\r\n- **阶段与摆放**　第一章 · P0。街市临时摊，四柱或前二柱配后支，布檐略垂。\r\n- **几何、拆分和活动件**　固定杆架、顶布、杆脚。E负责商品和摊上杂件。\r\n- **材料和候选色**　松木、土白或褪青布。\r\n- **同一资产参照板**　正摊面／侧布坠／背绑位／顶布面／柱脚。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　三摊各 2.9×2.25×2.15H；朝向和实际进入状态不同。提供开敞范围与棚顶，未注册门扇或窗。 正式布棚、货架和挂绳规格另审。名义开口用于阅读布局。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-com-002)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（F 街市摊棚，H 高为屋脊高）。敞棚 1.91×1.99×1.29 H，洞宽×高 1.33×1.32 H。依据 YC-006A 建筑比例 v2 / D032 / F 街市摊棚。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-COM-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。保留买卖双方净区，场地碰撞采用承签灰模。\r\n- **提交目录**　`asset_records/models/3D-COM-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-com-003\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "market-stall-01_floor",
+          "market-stall-01_front",
+          "market-stall-01_rear",
+          "market-stall-01_left",
+          "market-stall-01_right",
+          "market-stall-01_roof",
+          "market-stall-02_floor",
+          "market-stall-02_front",
+          "market-stall-02_rear",
+          "market-stall-02_left",
+          "market-stall-02_right",
+          "market-stall-02_roof",
+          "market-stall-03_floor",
+          "market-stall-03_front",
+          "market-stall-03_rear",
+          "market-stall-03_left",
+          "market-stall-03_right",
+          "market-stall-03_roof"
+        ],
+        "related_buildings": [
+          "market-stall-01",
+          "market-stall-02",
+          "market-stall-03"
+        ],
+        "runtime_evidence_by_variant": {},
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "F 街市摊棚",
+          "variants": {
+            "敞棚": {
+              "width": 1.91,
+              "height_to_ridge": 1.99,
+              "depth": 1.29,
+              "opening_clear_width": 1.33,
+              "opening_clear_height": 1.32
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / F 街市摊棚",
+        "comparison": "三摊各 2.9×2.25×2.15H；朝向和实际进入状态不同。提供开敞范围与棚顶，未注册门扇或窗。",
+        "pending_design_or_interface": "正式布棚、货架和挂绳规格另审。名义开口用于阅读布局。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "Registered three stalls each W2.9 H2.25 D2.15H; preserve their distinct orientations and entering states. No registered door/window leaves. Cloth and rope shapes are visual candidates, no invented rigid opening dimensions."
+    },
+    {
+      "asset_id": "3D-COM-003",
+      "name": "装卸棚",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "棚顶",
+        "梁柱",
+        "底台"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-COM-003 · 装卸棚\r\n\r\n- **阶段与摆放**　第一章 · P0。临码头周转，宽跨开敞棚，面水侧留宽装卸口。\r\n- **几何、拆分和活动件**　棚顶、梁柱、底台。与D平台接缝，E货物可移动。\r\n- **材料和候选色**　潮木、褪灰瓦或布候选。\r\n- **同一资产参照板**　正宽口／侧挑檐／背货口／顶支跨／底台接口。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　码头装卸棚 3.3×2.23×2.45H，开口名义 1.82×1.52H。开放棚结构，只保留六部件。 无门窗槽。半开侧板、船桥连接和受力造型按任务单独审。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-com-003)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（仅供装卸棚比较，H 高为屋脊高）。轻型棚 1.86×1.91×1.38 H，洞宽×高 1.17×1.24 H。依据 YC-006A 建筑比例 v2 / D032 / F 临水附属参照。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-COM-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。测试地坪齐平和货物绕行，棚柱不侵入主路线。\r\n- **提交目录**　`asset_records/models/3D-COM-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-hal-001\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "dock-landing_floor",
+          "dock-landing_front",
+          "dock-landing_rear",
+          "dock-landing_left",
+          "dock-landing_right",
+          "dock-landing_roof"
+        ],
+        "related_buildings": [
+          "dock-landing"
+        ],
+        "runtime_evidence_by_variant": {},
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "仅供装卸棚比较",
+          "variants": {
+            "轻型棚": {
+              "width": 1.86,
+              "height_to_ridge": 1.91,
+              "depth": 1.38,
+              "opening_clear_width": 1.17,
+              "opening_clear_height": 1.24
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / F 临水附属参照",
+        "comparison": "码头装卸棚 3.3×2.23×2.45H，开口名义 1.82×1.52H。开放棚结构，只保留六部件。",
+        "pending_design_or_interface": "无门窗槽。半开侧板、船桥连接和受力造型按任务单独审。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "Registered loading shelter W3.3 H2.23 D2.45H; nominal opening1.82x1.52H, six structural parts, open structure without door/window slots. Dock platform belongs D; cargo belongs E."
+    },
+    {
+      "asset_id": "3D-PRD-003",
+      "name": "农具棚",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "轻墙",
+        "底梁",
+        "棚顶"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-PRD-003 · 农具棚\r\n\r\n- **阶段与摆放**　第一章 · P0。田边农具小棚，低单坡、半围合，靠侧墙留杆具空间。\r\n- **几何、拆分和活动件**　轻墙、底梁、棚顶。E交锄镰扁担。\r\n- **材料和候选色**　土灰、原木、浅泥面。\r\n- **同一资产参照板**　正取用口／侧斜坡／背横条／顶坡向／角柱。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　三个棚共 18 槽，结构 WHD 相同但朝向、坐标及各部件独立。当前为开敞棚，无活动门窗。 开门版本、新围板或扩大净空由游戏线核。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-prd-003)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-PRD-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。背立面封面正确，近路取用空间未被柱脚堵住。\r\n- **提交目录**　`asset_records/models/3D-PRD-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-prd-005\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "yard-tool_floor",
+          "yard-tool_front",
+          "yard-tool_rear",
+          "yard-tool_left",
+          "yard-tool_right",
+          "yard-tool_roof",
+          "survey-tool_floor",
+          "survey-tool_front",
+          "survey-tool_rear",
+          "survey-tool_left",
+          "survey-tool_right",
+          "survey-tool_roof",
+          "farm-tool_floor",
+          "farm-tool_front",
+          "farm-tool_rear",
+          "farm-tool_left",
+          "farm-tool_right",
+          "farm-tool_roof"
+        ],
+        "related_buildings": [
+          "yard-tool",
+          "survey-tool",
+          "farm-tool"
+        ],
+        "runtime_evidence_by_variant": {},
+        "previous_planning_values": null,
+        "previous_scope": "MAP-003 v02 / MAP-007 C / D031、D035",
+        "comparison": "三个棚共 18 槽，结构 WHD 相同但朝向、坐标及各部件独立。当前为开敞棚，无活动门窗。",
+        "pending_design_or_interface": "开门版本、新围板或扩大净空由游戏线核。",
+        "interface_freeze_keys": []
+      },
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-RES-002",
+      "name": "联排民居",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "端头",
+        "重复开间",
+        "隔墙",
+        "单扇门分组"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-RES-002 · 联排民居\r\n\r\n- **阶段与摆放**　第一章 · P0。街巷连续住家，两三开间错开门位，屋脊连续而檐口微差。\r\n- **几何、拆分和活动件**　端头、重复开间、隔墙和单扇门分组。侧墙对接。\r\n- **材料和候选色**　灰白抹灰、青瓦、烟木。\r\n- **同一资产参照板**　正立面门列／侧接头／背屋面／顶连续檐／端墙剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（族样板表值，整栋与开间关系待定，H 高为屋脊高）。紧凑 1.68×2.31×1.78 H，洞宽×高 0.82×1.28 H。均衡 1.84×2.64×2.05 H，洞宽×高 0.94×1.4 H。宽裕 2.03×2.94×2.29 H，洞宽×高 1.04×1.53 H。依据 YC-006A 建筑比例 v2 / D032 / A 沿街联排。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-RES-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。同段复制后缝内不露底色，不把家门并成大门。\r\n- **提交目录**　`asset_records/models/3D-RES-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-res-003\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-RES-004",
+      "name": "住宅背景壳",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "封闭院壳",
+        "屋顶",
+        "端帽"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-RES-004 · 住宅背景壳\r\n\r\n- **阶段与摆放**　第一章 · P0。远处住宅体块，压缩细节保留高低错落、暗窗凹面和尾墙。\r\n- **几何、拆分和活动件**　封闭院壳、屋顶和端帽。固定，无交互窗轴。\r\n- **材料和候选色**　低饱和灰瓦、泥墙。\r\n- **同一资产参照板**　街角正侧／背封底／顶轮廓／剪影远比。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-RES-004` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。绕看无漏面，无假门碰撞。远景剪影与RES-001同语言。\r\n- **提交目录**　`asset_records/models/3D-RES-004_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-res-005\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-009",
+      "name": "室内屏风与隔断",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "屏风扇",
+        "底脚",
+        "可折接口候选"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-009 · 室内屏风与隔断\r\n\r\n- **阶段与摆放**　第一章 · P1。室内区分前后，屏风厚框、纸面留大色域。\r\n- **几何、拆分和活动件**　屏风扇、底脚、可折接口候选。活动轴待签。\r\n- **材料和候选色**　深木、素麻、灰青。\r\n- **同一资产参照板**　正分扇／侧厚／背脚／顶折线／底脚。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-009` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。藏于斜俯视不遮导航，移动形式按任务核定。\r\n- **提交目录**　`asset_records/models/3D-DET-009_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-010\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-COM-001",
+      "name": "沿街店铺",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "地台与入口门槛 / PLINTH",
+        "墙体与可进入开间 / WALL BAY",
+        "独立铺顶与共檐接口 / ROOF",
+        "前门扇与开向 / DOOR",
+        "前窗及框格 / WINDOW",
+        "固定招牌挂位，文字空白 / SIGN SOCKET"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-COM-001 · 沿街店铺\r\n\r\n- **阶段与摆放**　第一章 · P0。街市临街铺，深内间前接开敞卖面，横向低檐识别。\r\n- **几何、拆分和活动件**　铺顶、可开前门窗、墙、地台。E提供可移动柜台。\r\n- **材料和候选色**　烟棕梁、灰泥、暖麻布。\r\n- **同一资产参照板**　正开口／侧檐棚／后门候选／顶地块／内柜边。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　三开间各 3.45×3.25×5.35H、朝北，门洞名义 1.16×1.58H；仅前两槽有门/窗，03 为背景。 当前固定尺寸是沿街铺开间。3D-RES-002 的住宅联排候选不直接套用。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-com-001)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-COM-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　主件与道具组合。依赖 `3D-LIF-001`、`3D-DAY-009`。开铺面后路人和进店口能区分，檐下高差服从灰模。\r\n- **提交目录**　`asset_records/models/3D-COM-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-com-002\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "market-row-01_floor",
+          "market-row-01_front",
+          "market-row-01_rear",
+          "market-row-01_left",
+          "market-row-01_right",
+          "market-row-01_roof",
+          "market-row-02_floor",
+          "market-row-02_front",
+          "market-row-02_rear",
+          "market-row-02_left",
+          "market-row-02_right",
+          "market-row-02_roof",
+          "market-row-03_floor",
+          "market-row-03_front",
+          "market-row-03_rear",
+          "market-row-03_left",
+          "market-row-03_right",
+          "market-row-03_roof"
+        ],
+        "related_buildings": [
+          "market-row-01",
+          "market-row-02",
+          "market-row-03"
+        ],
+        "runtime_evidence_by_variant": {},
+        "previous_planning_values": null,
+        "previous_scope": "MAP-003 v02 / MAP-007 C / D031、D035",
+        "comparison": "三开间各 3.45×3.25×5.35H、朝北，门洞名义 1.16×1.58H；仅前两槽有门/窗，03 为背景。",
+        "pending_design_or_interface": "当前固定尺寸是沿街铺开间。3D-RES-002 的住宅联排候选不直接套用。",
+        "interface_freeze_keys": []
+      },
+      "constraints": "Registered three shop bays each W3.45 H3.25 D5.35H, facing north; nominal doorway1.16x1.58H. Only first two bays have door/window slots; third is background. Do not substitute residential linked-house dimensions."
+    },
+    {
+      "asset_id": "3D-PRD-002",
+      "name": "粮仓",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "仓台及架空底部 / RAISED BASE",
+        "仓墙与侧通风 / WALL",
+        "独立仓门与门轴 / DOOR",
+        "可见内架 / INNER FRAME",
+        "可拆瓦顶与脊 / ROOF"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-PRD-002 · 粮仓\r\n\r\n- **阶段与摆放**　第一章 · P0。粮仓，略抬仓底，通风短窗和厚门形成清晰轮廓。\r\n- **几何、拆分和活动件**　仓台、仓墙、门扇、可见内架与可拆顶。E交粮袋。\r\n- **材料和候选色**　灰砖、褐木、麦色极少点缀。\r\n- **同一资产参照板**　正大门／侧通风／背基座／顶脊／架与门剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　粮仓 5.5×3.59×4.65H，门洞 1.64×1.70H，朝西，门/窗与室内净空已在原候选验证。 仓内粮草包装、交粮动画和正式历史形制待确认。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-prd-002)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（E 粮仓，H 高为屋脊高）。仓屋 3.4×3.05×2.48 H，洞宽×高 1.33×1.58 H。依据 YC-006A 建筑比例 v2 / D032 / E 粮仓。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-PRD-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。堆货仅进预留区，门口可进入判定待灰模。\r\n- **提交目录**　`asset_records/models/3D-PRD-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-prd-003\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "granary-main_floor",
+          "granary-main_front",
+          "granary-main_rear",
+          "granary-main_left",
+          "granary-main_right",
+          "granary-main_roof"
+        ],
+        "related_buildings": [
+          "granary-main"
+        ],
+        "runtime_evidence_by_variant": {
+          "granary-main_floor": [
+            "building_part_display_or_traversal"
+          ],
+          "granary-main_front": [
+            "building_part_display_or_traversal"
+          ],
+          "granary-main_rear": [
+            "building_part_display_or_traversal"
+          ],
+          "granary-main_left": [
+            "building_part_display_or_traversal"
+          ],
+          "granary-main_right": [
+            "building_part_display_or_traversal"
+          ],
+          "granary-main_roof": [
+            "building_part_display_or_traversal"
+          ]
+        },
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "E 粮仓",
+          "variants": {
+            "仓屋": {
+              "width": 3.4,
+              "height_to_ridge": 3.05,
+              "depth": 2.48,
+              "opening_clear_width": 1.33,
+              "opening_clear_height": 1.58
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / E 粮仓",
+        "comparison": "粮仓 5.5×3.59×4.65H，门洞 1.64×1.70H，朝西，门/窗与室内净空已在原候选验证。",
+        "pending_design_or_interface": "仓内粮草包装、交粮动画和正式历史形制待确认。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-RES-003",
+      "name": "院落民居",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "门廊与院门 / ENTRANCE",
+        "围墙与转角 / COURT WALL",
+        "院坪与排水接缝 / PAVING",
+        "主屋后房与墙面 / MAIN HOUSE",
+        "厢房与主屋接口 / SIDE WING",
+        "可拆屋顶及内檐 / ROOF"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-RES-003 · 院落民居\r\n\r\n- **阶段与摆放**　第一章 · P0。巷内院居，前墙夹门、中间留实院，后屋形成层次。\r\n- **几何、拆分和活动件**　门廊、围墙、院坪、后房、可拆顶。各净高分别记。\r\n- **材料和候选色**　暖灰石铺、墨瓦、深木。\r\n- **同一资产参照板**　正入口／侧围墙／背屋／顶入院路线／内檐。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　两座院宅主体分别校对结构净高、位置和朝向；同 ID 还有 north-court-home-boundary 院围网格，按不同几何部件读取。 族样片是单体对照，院落通行、围墙接口和正式门窗另审。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-res-003)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（单体候选，整院占地待定，H 高为屋脊高）。主屋均衡 2.85×2.72×2.1 H，洞宽×高 0.96×1.38 H。侧屋均衡 1.91×2.27×1.73 H，洞宽×高 0.84×1.25 H。依据 YC-006A 建筑比例 v2 / D032 / C 院主屋及院侧屋。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-RES-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。院坪和室内门槛接齐，院落入口保留真实空间。\r\n- **提交目录**　`asset_records/models/3D-RES-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-res-004\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "north-court-home-01_floor",
+          "north-court-home-01_front",
+          "north-court-home-01_rear",
+          "north-court-home-01_left",
+          "north-court-home-01_right",
+          "north-court-home-01_roof",
+          "north-court-home-02_floor",
+          "north-court-home-02_front",
+          "north-court-home-02_rear",
+          "north-court-home-02_left",
+          "north-court-home-02_right",
+          "north-court-home-02_roof",
+          "north-court-home-boundary"
+        ],
+        "related_buildings": [
+          "north-court-home-01",
+          "north-court-home-02"
+        ],
+        "runtime_evidence_by_variant": {},
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "单体候选，整院占地待定",
+          "variants": {
+            "主屋均衡": {
+              "width": 2.85,
+              "height_to_ridge": 2.72,
+              "depth": 2.1,
+              "opening_clear_width": 0.96,
+              "opening_clear_height": 1.38
+            },
+            "侧屋均衡": {
+              "width": 1.91,
+              "height_to_ridge": 2.27,
+              "depth": 1.73,
+              "opening_clear_width": 0.84,
+              "opening_clear_height": 1.25
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / C 院主屋及院侧屋",
+        "comparison": "两座院宅主体分别校对结构净高、位置和朝向；同 ID 还有 north-court-home-boundary 院围网格，按不同几何部件读取。",
+        "pending_design_or_interface": "族样片是单体对照，院落通行、围墙接口和正式门窗另审。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-HAL-002",
+      "name": "宗祠院落",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "院铺",
+        "围墙转角",
+        "前门",
+        "台阶拼件"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-HAL-002 · 宗祠院落\r\n\r\n- **阶段与摆放**　第一章 · P0。宗祠前院，轴道通厅、两侧留阅读空间，围墙转折饱满。\r\n- **几何、拆分和活动件**　院铺、围墙转角、前门、台阶拼件。预留HAL-001锚点。\r\n- **材料和候选色**　浅灰石、灰白墙、烟木。\r\n- **同一资产参照板**　正院门／侧围墙／背接厅／顶队列区／三阶剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-HAL-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。庭院通行净区、会合点和宗祠地基对齐。\r\n- **提交目录**　`asset_records/models/3D-HAL-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-prd-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-HAL-001",
+      "name": "王氏宗祠",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "台基、石阶、柱础 / BASE",
+        "前门及门洞剖 / FRONT GATE",
+        "厅侧墙与内侧 / SIDE WALL",
+        "后墙及围合接口 / REAR WALL",
+        "梁柱架与节点 / TIMBER",
+        "可拆黛瓦顶及内侧 / ROOF",
+        "附着牌匾槽，文字留空 / PLAQUE SOCKET"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-HAL-001 · 王氏宗祠\r\n\r\n- **阶段与摆放**　第一章 · P0。王氏议事空间，入口层级、明暗轴线和深檐突出，保留内墙与梁。\r\n- **几何、拆分和活动件**　台基、前门、厅墙、后墙、梁顶、牌匾槽。屋顶可切换独立节点。\r\n- **材料和候选色**　黛瓦、素石、深褐木，牌匾文字待核。\r\n- **同一资产参照板**　正门级／侧檐／背围合／顶轴线／内厅视角和门楣。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　宗祠主殿 8.3×4.38×5.75H，门洞 1.92×1.90H，当前阶段有门、窗和室内揭顶。 正式宗祠措形和题字待批。整个院落及堂内席位沿各自接口。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-hal-001)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（主殿候选，不含整院，H 高为屋脊高）。紧凑 4.7×3.9×3.8 H，洞宽×高 1.38×1.79 H。较宽 5.5×4.6×4.45 H，洞宽×高 1.6×2.06 H。依据 YC-006A 建筑比例 v2 / D032 / D 宗祠主殿。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-HAL-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　主件与道具组合。依赖 `3D-CUL-001`、`3D-CUL-002`。能从院入厅并隐藏屋顶，宗祠形式和题字单独审。\r\n- **提交目录**　`asset_records/models/3D-HAL-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-hal-002\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "ancestral-main_floor",
+          "ancestral-main_front",
+          "ancestral-main_rear",
+          "ancestral-main_left",
+          "ancestral-main_right",
+          "ancestral-main_roof"
+        ],
+        "related_buildings": [
+          "ancestral-main"
+        ],
+        "runtime_evidence_by_variant": {
+          "ancestral-main_floor": [
+            "building_part_display_or_traversal"
+          ],
+          "ancestral-main_front": [
+            "building_part_display_or_traversal"
+          ],
+          "ancestral-main_rear": [
+            "building_part_display_or_traversal"
+          ],
+          "ancestral-main_left": [
+            "building_part_display_or_traversal"
+          ],
+          "ancestral-main_right": [
+            "building_part_display_or_traversal"
+          ],
+          "ancestral-main_roof": [
+            "building_part_display_or_traversal"
+          ]
+        },
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "主殿候选，不含整院",
+          "variants": {
+            "紧凑": {
+              "width": 4.7,
+              "height_to_ridge": 3.9,
+              "depth": 3.8,
+              "opening_clear_width": 1.38,
+              "opening_clear_height": 1.79
+            },
+            "较宽": {
+              "width": 5.5,
+              "height_to_ridge": 4.6,
+              "depth": 4.45,
+              "opening_clear_width": 1.6,
+              "opening_clear_height": 2.06
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / D 宗祠主殿",
+        "comparison": "宗祠主殿 8.3×4.38×5.75H，门洞 1.92×1.90H，当前阶段有门、窗和室内揭顶。",
+        "pending_design_or_interface": "正式宗祠措形和题字待批。整个院落及堂内席位沿各自接口。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-CUL-001",
+      "name": "宗祠牌匾",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "匾体背板",
+        "边框",
+        "挂点",
+        "待批文字贴图区可分"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-CUL-001 · 宗祠牌匾\r\n\r\n- **阶段与摆放**　第一章 · P0。宗祠入口视觉点，边框厚度和字区留白先行。\r\n- **几何、拆分和活动件**　匾体背板、边框、挂点和待批文字贴图区可分。\r\n- **材料和候选色**　深红棕边框、暗金候选。\r\n- **同一资产参照板**　正字域／侧厚／背悬挂／顶边檐／挂点。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-CUL-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。牌匾净区适配HAL-001，文字与纹样单独审批。\r\n- **提交目录**　`asset_records/models/3D-CUL-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-shr-013\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-PRD-001",
+      "name": "铁匠铺",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "外墙与烟熏面 / WALL",
+        "开放作业开间 / WORK BAY",
+        "可拆屋顶与通风口 / ROOF VENT",
+        "固定炉台与工作底座接口 / FIXED BASE",
+        "地台与工位安全净空 / WORK CLEARANCE"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-PRD-001 · 铁匠铺\r\n\r\n- **阶段与摆放**　第一章 · P0。铁匠作业区，厚檐高开口，炉位在半室内并留低烟道候选。\r\n- **几何、拆分和活动件**　外墙、开间、屋顶、固定作业底座。E交炉具与砧，特效由游戏线。\r\n- **材料和候选色**　烟熏灰砖、深木、灶土褐。\r\n- **同一资产参照板**　正工位／侧风口／背墙／顶通风／固定底座。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　铁匠铺 4.9×3.21×4.65H，门洞 1.46×1.65H；已有剧情接近节点。 门窗轴按登记使用。正式炉具、室内工位联动仍待批，炉座代理有 FUR-005 暂复用。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-prd-001)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。YC-006A/D032 候选（E 铁匠铺，H 高为屋脊高）。棚屋 2.7×2.59×2.2 H，洞宽×高 1.27×1.4 H。依据 YC-006A 建筑比例 v2 / D032 / E 铁匠铺。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-PRD-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　主件与道具组合。依赖 `3D-TOL-004`、`3D-TOL-005`、`3D-TOL-006`。工作面和门口被开启后仍可读，保留交互方位。\r\n- **提交目录**　`asset_records/models/3D-PRD-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-prd-002\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "smith-main_floor",
+          "smith-main_front",
+          "smith-main_rear",
+          "smith-main_left",
+          "smith-main_right",
+          "smith-main_roof"
+        ],
+        "related_buildings": [
+          "smith-main"
+        ],
+        "runtime_evidence_by_variant": {
+          "smith-main_floor": [
+            "area_route_only"
+          ],
+          "smith-main_front": [
+            "area_route_only"
+          ],
+          "smith-main_rear": [
+            "area_route_only"
+          ],
+          "smith-main_left": [
+            "area_route_only"
+          ],
+          "smith-main_right": [
+            "area_route_only"
+          ],
+          "smith-main_roof": [
+            "area_route_only"
+          ]
+        },
+        "previous_planning_values": {
+          "status": "候选",
+          "source": "YC-006A/D032",
+          "unit": "H",
+          "scope": "E 铁匠铺",
+          "variants": {
+            "棚屋": {
+              "width": 2.7,
+              "height_to_ridge": 2.59,
+              "depth": 2.2,
+              "opening_clear_width": 1.27,
+              "opening_clear_height": 1.4
+            }
+          }
+        },
+        "previous_scope": "YC-006A 建筑比例 v2 / D032 / E 铁匠铺",
+        "comparison": "铁匠铺 4.9×3.21×4.65H，门洞 1.46×1.65H；已有剧情接近节点。",
+        "pending_design_or_interface": "门窗轴按登记使用。正式炉具、室内工位联动仍待批，炉座代理有 FUR-005 暂复用。",
+        "interface_freeze_keys": [
+          "building_size_mixing"
+        ]
+      },
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-MIL-001",
+      "name": "乡兵校场",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "场边",
+        "固定入口",
+        "基座"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-MIL-001 · 乡兵校场\r\n\r\n- **阶段与摆放**　第一章 · P1。乡兵操练，视线开阔，边线用少量木柱与短围栏。\r\n- **几何、拆分和活动件**　场边、固定入口、基座。E做靶桩，游戏队列归游戏线。\r\n- **材料和候选色**　夯土、浅木、灰础石。\r\n- **同一资产参照板**　正入口／侧栏／背边／顶队列和安全边／栏脚。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **当前灰模接口**　yard-drill-square 有现有边界与集结用途，校场接近与演练已进入候选流程。 成品栏位、阵列立足区细分和训练器摆位另审。 [逐实例规格与证据](../YC012A_CONTRACT_REVIEW.md#3d-mil-001)\r\n- **R1 比例或通用规划**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-MIL-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　主件与道具组合。依赖 `3D-TOL-008`、`3D-TOL-009`、`3D-TOL-010`。保留灰模队列空间与进出，勿新增城墙。\r\n- **提交目录**　`asset_records/models/3D-MIL-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-mil-002\"></a>\r\n",
+      "registered": {
+        "owner": "Koi7",
+        "team_task_id": "TEAM-ASSET-001-C",
+        "runtime_registration": "current_yc012a_candidate",
+        "replacement_geometry_scope": "per_variant_bounds_and_pivot",
+        "variants": [
+          "yard-drill-square"
+        ],
+        "related_buildings": [],
+        "runtime_evidence_by_variant": {},
+        "previous_planning_values": null,
+        "previous_scope": "MAP-003 v02 / MAP-007 C / D031、D035",
+        "comparison": "yard-drill-square 有现有边界与集结用途，校场接近与演练已进入候选流程。",
+        "pending_design_or_interface": "成品栏位、阵列立足区细分和训练器摆位另审。",
+        "interface_freeze_keys": []
+      },
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-LIF-001",
+      "name": "布幌及店铺招牌",
+      "round": "首轮必做",
+      "stage": "第一章",
+      "parts": [
+        "固定支架",
+        "挂布",
+        "图形贴图分别编号"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-LIF-001 · 布幌及店铺招牌\r\n\r\n- **阶段与摆放**　第一章 · P1。街市店面识别，窄幌、细横杆和可读负空间。\r\n- **几何、拆分和活动件**　固定支架、挂布、图形贴图分别编号。文字待审。\r\n- **材料和候选色**　土白、墨灰或褪蓝。\r\n- **同一资产参照板**　正标识区／侧悬挑／背绑绳／顶支架／挂点。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-LIF-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。挂点在COM-001外侧且不侵入门洞。\r\n- **提交目录**　`asset_records/models/3D-LIF-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-lif-003\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-LIF-003",
+      "name": "水井及井盖",
+      "round": "首轮必做",
+      "stage": "第一章待核",
+      "parts": [
+        "水井圈",
+        "内壁可见部",
+        "盖板",
+        "防护架候选"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-LIF-003 · 水井及井盖\r\n\r\n- **阶段与摆放**　第一章待核 · P1。住区取水点，石圈厚、井盖分离，口径相对井围明确。\r\n- **几何、拆分和活动件**　水井圈、内壁可见部、盖板、防护架候选。轴需按实案。\r\n- **材料和候选色**　青灰石、褐木。\r\n- **同一资产参照板**　正井沿／侧口高／背起水架／顶内径／盖扣。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-LIF-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。镜头下无透底，踏入限制由灰模管理。\r\n- **提交目录**　`asset_records/models/3D-LIF-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-eng-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-STG-001",
+      "name": "未来防线场景组件",
+      "round": "首轮必做",
+      "stage": "序章",
+      "parts": [
+        "可复用墙段外壳",
+        "观景台",
+        "场景微变体"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-STG-001 · 未来防线场景组件\r\n\r\n- **阶段与摆放**　序章 · P1。序章独立未来防线，墙顶、坍口及空间层次强调时差。\r\n- **几何、拆分和活动件**　可复用墙段外壳、观景台、场景微变体。布置归游戏线。\r\n- **材料和候选色**　冷黛、浅雾灰、暗棕。\r\n- **同一资产参照板**　正主镜头／侧垛／背可见层／顶机位／拆分。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-STG-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。仅序章独立空间，不能倒灌1556的地形布局。\r\n- **提交目录**　`asset_records/models/3D-STG-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-stg-004\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-001",
+      "name": "城墙模块",
+      "round": "后续候选",
+      "stage": "1558–1559",
+      "parts": [
+        "直墙段内外面 / STRAIGHT WALL",
+        "内外转角 / CORNER",
+        "墙端收头 / END CAP",
+        "垛口及墙顶步道 / PARAPET WALKWAY",
+        "墙脚坡面与拼接 / FOOT JOINT"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-FRT-001 · 城墙模块\r\n\r\n- **阶段与摆放**　1558–1559 · P2。后期连墙，墙脚、墙面、步道、垛口形成四层。\r\n- **几何、拆分和活动件**　直段、角件、端帽、内外墙面及垛。复用SHR-013。\r\n- **材料和候选色**　青灰石、灰褐灰浆。\r\n- **同一资产参照板**　正内外／侧坡脚／背步道／顶垛距／拼缝。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。并排与转角无凸缝，步道高度留游戏线签。\r\n- **提交目录**　`asset_records/models/3D-FRT-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-002\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-008",
+      "name": "施工脚手架",
+      "round": "后续候选",
+      "stage": "1558",
+      "parts": [
+        "支架",
+        "踏板",
+        "斜撑为可复用件"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-FRT-008 · 施工脚手架\r\n\r\n- **阶段与摆放**　1558 · P2。施工围护外缘，竖杆斜撑与临时踏板读得出。\r\n- **几何、拆分和活动件**　支架、踏板、斜撑为可复用件。转换阶段归游戏线。\r\n- **材料和候选色**　新木浅棕、麻绳灰。\r\n- **同一资产参照板**　正跨距／侧斜撑／背接墙／顶踏步区／绑结。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-008` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。检查支撑落地和阶段收走后的干净接口。\r\n- **提交目录**　`asset_records/models/3D-FRT-008_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-009\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-ENG-001",
+      "name": "未完工墙段",
+      "round": "后续候选",
+      "stage": "1558",
+      "parts": [
+        "底段",
+        "半高段",
+        "墙芯",
+        "端部"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-ENG-001 · 未完工墙段\r\n\r\n- **阶段与摆放**　1558 · P2。施工阶段墙身，高低错位露出墙芯。\r\n- **几何、拆分和活动件**　底段、半高段、墙芯、端部，沿用FRT-001接口。\r\n- **材料和候选色**　石灰、灰青石、夯土褐。\r\n- **同一资产参照板**　正未齐墙／侧墙芯／背进土边／顶接口／断面。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-ENG-001` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。闭合段替换同基点，不提前进入1556。\r\n- **提交目录**　`asset_records/models/3D-ENG-001_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-eng-003\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-PRD-005",
+      "name": "工匠作业棚",
+      "round": "后续候选",
+      "stage": "筑堡",
+      "parts": [
+        "棚梁",
+        "矮边墙",
+        "独立棚顶",
+        "固定工作夹位"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-PRD-005 · 工匠作业棚\r\n\r\n- **阶段与摆放**　筑堡 · P2。木工或修补棚，长台面设在一侧，前后通风。\r\n- **几何、拆分和活动件**　棚梁、矮边墙、独立棚顶、固定工作夹位。活动工具E。\r\n- **材料和候选色**　旧杉木、灰麻、褐土。\r\n- **同一资产参照板**　正长台／侧厚梁／背开放面／顶覆盖区／夹位。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-PRD-005` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。支持摆独立作业道具，无棚布把手部挡住。\r\n- **提交目录**　`asset_records/models/3D-PRD-005_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-mil-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-008",
+      "name": "修缮中建筑组件",
+      "round": "后续候选",
+      "stage": "筑堡",
+      "parts": [
+        "临时板",
+        "支撑",
+        "缺口罩",
+        "标准段"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-008 · 修缮中建筑组件\r\n\r\n- **阶段与摆放**　筑堡 · P2。修整中墙屋，临时封板与缺瓦有层次，自成替换状态。\r\n- **几何、拆分和活动件**　临时板、支撑、缺口罩与标准段。碰撞另交。\r\n- **材料和候选色**　新木、旧墙灰、土褐。\r\n- **同一资产参照板**　正临时板／侧缺口／背支撑／顶替换轮廓／接口。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-008` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。替换基准和原件一致，按阶段审批。\r\n- **提交目录**　`asset_records/models/3D-DET-008_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-det-009\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-002",
+      "name": "陆路城门",
+      "round": "后续候选",
+      "stage": "1559待核",
+      "parts": [
+        "石墙与门洞壳 / GATE SHELL",
+        "门楼候选 / GATEHOUSE",
+        "木门扇和背部横档 / LEAF",
+        "Y轴枢轴及门框 / HINGE",
+        "背闩及暗铁接件 / BOLT",
+        "门内通行和最大开角 / CLEARANCE"
+      ],
+      "boards": 2,
+      "source_production": "### 3D-FRT-002 · 陆路城门\r\n\r\n- **阶段与摆放**　1559待核 · P2。后期陆门，厚门洞与两侧内收，门扇独立。\r\n- **几何、拆分和活动件**　墙体、门楼、门轴、门扇与闩候选。门轴Y。\r\n- **材料和候选色**　灰石、深木、暗铁。\r\n- **同一资产参照板**　正扇闭／侧门洞／背闩／顶通行／最大开度。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。门扫掠和净宽用灰模签，1556禁放。\r\n- **提交目录**　`asset_records/models/3D-FRT-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-003\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-003",
+      "name": "水门",
+      "round": "后续候选",
+      "stage": "1559待核",
+      "parts": [
+        "桥式主体",
+        "墙端",
+        "闸叶候选",
+        "D水位接头"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-FRT-003 · 水门\r\n\r\n- **阶段与摆放**　1559待核 · P2。后期水门，墙接两岸，水口形状留通航净空。\r\n- **几何、拆分和活动件**　桥式主体、墙端、闸叶候选、与D水位接头。轴由审批。\r\n- **材料和候选色**　灰绿石、沉褐木、暗铁。\r\n- **同一资产参照板**　正上游／侧水线／背下游／顶接口／闸位。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。与河岸连续，水面、船宽和闸接口由游戏线签。\r\n- **提交目录**　`asset_records/models/3D-FRT-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-004\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-004",
+      "name": "敌台",
+      "round": "后续候选",
+      "stage": "1559待核",
+      "parts": [
+        "平台",
+        "墙端",
+        "垛口候选",
+        "内坡衔"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-FRT-004 · 敌台\r\n\r\n- **阶段与摆放**　1559待核 · P2。后期墙线突出平台，外凸面与回接处差异清楚。\r\n- **几何、拆分和活动件**　平台、墙端、垛口候选、内坡衔。固定。\r\n- **材料和候选色**　冷灰粗石，内侧略暖。\r\n- **同一资产参照板**　正突出部／侧回接／背站位／顶射界候选／转角。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-004` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。与墙段高度一致，站位和通行按审批。\r\n- **提交目录**　`asset_records/models/3D-FRT-004_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-006\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-006",
+      "name": "独立粮草运输口",
+      "round": "后续候选",
+      "stage": "筑堡",
+      "parts": [
+        "门洞壳",
+        "独立门扇",
+        "接路坪"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-FRT-006 · 独立粮草运输口\r\n\r\n- **阶段与摆放**　筑堡 · P2。后期粮运专用次口，短窄门道与低磨石。\r\n- **几何、拆分和活动件**　门洞壳、独立门扇、接路坪。轴/清宽待核。\r\n- **材料和候选色**　冷灰石、粗木。\r\n- **同一资产参照板**　正小门户／侧道净宽／背仓侧／顶坪缝／轴。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-006` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。搬运体积与走道用灰模验证。\r\n- **提交目录**　`asset_records/models/3D-FRT-006_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-007\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-007",
+      "name": "城墙通行设施",
+      "round": "后续候选",
+      "stage": "筑堡",
+      "parts": [
+        "梯段",
+        "平台",
+        "护边",
+        "墙接口"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-FRT-007 · 城墙通行设施\r\n\r\n- **阶段与摆放**　筑堡 · P2。后期登墙，侧护边与阶面分明，上端接墙步道。\r\n- **几何、拆分和活动件**　梯段、平台、护边、墙接口。固定件。\r\n- **材料和候选色**　灰石阶、暗木护边候选。\r\n- **同一资产参照板**　正台阶／侧坡／背支撑／顶平台／接口剖。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-007` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。上下端无浮空，楼梯碰撞由游戏线处理。\r\n- **提交目录**　`asset_records/models/3D-FRT-007_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-008\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-ENG-003",
+      "name": "起重木架",
+      "round": "后续候选",
+      "stage": "1558待核",
+      "parts": [
+        "架体",
+        "轴候选",
+        "横臂",
+        "挂绳端"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-ENG-003 · 起重木架\r\n\r\n- **阶段与摆放**　1558待核 · P2。营建吊运，三角支撑臂与悬吊口形成轮廓。\r\n- **几何、拆分和活动件**　架体、轴候选、横臂、挂绳端。动作由游戏线。\r\n- **材料和候选色**　黄褐木、麻绳、暗铁少量。\r\n- **同一资产参照板**　正支架／侧臂／背底座／顶占地／悬挂。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-ENG-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。悬吊轴不漂、货物与E尺寸对接。结构为游戏美术。\r\n- **提交目录**　`asset_records/models/3D-ENG-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-eng-004\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-ENG-004",
+      "name": "登城梯与连接设施",
+      "round": "后续候选",
+      "stage": "1559待核",
+      "parts": [
+        "梯架",
+        "落脚平台",
+        "接口底座"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-ENG-004 · 登城梯与连接设施\r\n\r\n- **阶段与摆放**　1559待核 · P2。施工连墙，斜梯与临时踏板区分正式石阶。\r\n- **几何、拆分和活动件**　梯架、落脚平台、接口底座。固定结构，玩法待签。\r\n- **材料和候选色**　旧木褐、灰绑带。\r\n- **同一资产参照板**　正梯／侧坡／背斜撑／顶出入口／接点。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-ENG-004` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。两端接齐施工段，留足游戏灰模通行。\r\n- **提交目录**　`asset_records/models/3D-ENG-004_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-eng-005\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-MIL-002",
+      "name": "临时哨棚",
+      "round": "后续候选",
+      "stage": "后续待核",
+      "parts": [
+        "柱梁",
+        "站台",
+        "独立顶",
+        "可选登高点由灰模签"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-MIL-002 · 临时哨棚\r\n\r\n- **阶段与摆放**　后续待核 · P2。高处临时瞭望，轻木小棚，薄栏留显著观察口。\r\n- **几何、拆分和活动件**　柱梁、站台、独立顶、可选登高点由灰模签。\r\n- **材料和候选色**　木褐、暗灰麻。\r\n- **同一资产参照板**　正视界／侧支撑／背攀口／顶值守空间／站台。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-MIL-002` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。观察洞口保持可读，站台与外路高差有签认。\r\n- **提交目录**　`asset_records/models/3D-MIL-002_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-mil-003\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-MIL-003",
+      "name": "临时营地",
+      "round": "后续候选",
+      "stage": "后续",
+      "parts": [
+        "帐框",
+        "罩布",
+        "固定营地钉位"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-MIL-003 · 临时营地\r\n\r\n- **阶段与摆放**　后续 · P2。临时集结点，低帐、卸装边与中央通道留白。\r\n- **几何、拆分和活动件**　帐框、罩布、固定营地钉位。E交箱/营火，游戏线定走位。\r\n- **材料和候选色**　褪麻、暗橄榄、灰土。\r\n- **同一资产参照板**　正帐口／侧拉索／背收束／顶通道／帘角。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-MIL-003` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。观察角能看见出入空间，帐索不阻灰模走线。\r\n- **提交目录**　`asset_records/models/3D-MIL-003_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-frt-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-ENG-005",
+      "name": "守军休息棚与军需箱",
+      "round": "后续候选",
+      "stage": "守堡",
+      "parts": [
+        "固定小棚",
+        "长凳固定基座"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-ENG-005 · 守军休息棚与军需箱\r\n\r\n- **阶段与摆放**　守堡 · P2。守军休息区，以矮棚和开放正面区分货仓。\r\n- **几何、拆分和活动件**　固定小棚、长凳固定基座。活动军需箱复用E FUR-005。\r\n- **材料和候选色**　褐木、土灰、黯靛布。\r\n- **同一资产参照板**　正开口／侧挑檐／背挡风／顶阴影／箱位。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-ENG-005` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　主件与道具组合。依赖 `3D-FUR-005`。交棚与箱摆放图，复用箱源文件并保留休息通路。\r\n- **提交目录**　`asset_records/models/3D-ENG-005_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-eng-007\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-DET-010",
+      "name": "室内楼梯与梯子",
+      "round": "后续候选",
+      "stage": "后续待核",
+      "parts": [
+        "阶级",
+        "端台",
+        "扶边",
+        "固定梯"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-DET-010 · 室内楼梯与梯子\r\n\r\n- **阶段与摆放**　后续待核 · P2。室内上下层，阶梯或木梯有顶端落点盒。\r\n- **几何、拆分和活动件**　阶级、端台、扶边和固定梯。路线须待签。\r\n- **材料和候选色**　深木、磨灰踏面。\r\n- **同一资产参照板**　正级数示意／侧坡／背背撑／顶出口／顶端接板。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-DET-010` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。上下出口连续，净头高和碰撞由游戏线签。\r\n- **提交目录**　`asset_records/models/3D-DET-010_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-lif-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-FRT-009",
+      "name": "城防破损状态",
+      "round": "后续候选",
+      "stage": "守堡",
+      "parts": [
+        "破损外壳",
+        "可选碎石分组"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-FRT-009 · 城防破损状态\r\n\r\n- **阶段与摆放**　守堡 · P3。后期局部破损，保持同一墙段坐标并露出有厚度断口。\r\n- **几何、拆分和活动件**　破损外壳、可选碎石分组。碰撞阶段由原契约。\r\n- **材料和候选色**　干灰石、暖色裸芯。\r\n- **同一资产参照板**　正裂口／侧厚度／背通路／顶替换轮廓／断口。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-FRT-009` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。与FRT-001同锚点，断口无单面破洞，碰撞单独审。\r\n- **提交目录**　`asset_records/models/3D-FRT-009_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-cul-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-ENG-007",
+      "name": "战场废墟模块",
+      "round": "后续候选",
+      "stage": "守堡",
+      "parts": [
+        "破墙",
+        "半屋面",
+        "断梁",
+        "受限碎件"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-ENG-007 · 战场废墟模块\r\n\r\n- **阶段与摆放**　守堡 · P2。后期残屋，缺角露墙芯、梁头断齐，轮廓可读。\r\n- **几何、拆分和活动件**　破墙、半屋面、断梁、受限碎件。保持原地台锚点。\r\n- **材料和候选色**　冷灰瓦、烟褐木、灰白石。\r\n- **同一资产参照板**　正塌部／侧深／背隐面／顶占地／断面。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-ENG-007` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。与FRT-009区分为房屋残片，绕看无尖刺和漏底。\r\n- **提交目录**　`asset_records/models/3D-ENG-007_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-stg-001\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-STG-004",
+      "name": "记忆碎片空间组件",
+      "round": "后续候选",
+      "stage": "后续",
+      "parts": [
+        "同源墙角",
+        "悬空副块各自锚点"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-STG-004 · 记忆碎片空间组件\r\n\r\n- **阶段与摆放**　后续 · P2。后续记忆场景，碎建筑和留白围绕展示物。\r\n- **几何、拆分和活动件**　同源墙角、悬空副块各自锚点，时空效果交游戏线。\r\n- **材料和候选色**　低饱和蓝灰、灰白。\r\n- **同一资产参照板**　正核心／侧深度／背封面／顶空洞／边缘断层。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-STG-004` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。分开源件和效果遮罩，阶段空间变更由游戏线核实。\r\n- **提交目录**　`asset_records/models/3D-STG-004_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n\r\n<a id=\"3d-stg-005\"></a>\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    },
+    {
+      "asset_id": "3D-STG-005",
+      "name": "现代永昌堡展示设施",
+      "round": "后续候选",
+      "stage": "尾声",
+      "parts": [
+        "牌面空白",
+        "底座",
+        "可替换展物挂位"
+      ],
+      "boards": 1,
+      "source_production": "### 3D-STG-005 · 现代永昌堡展示设施\r\n\r\n- **阶段与摆放**　尾声 · P3。现代尾声展示点，说明牌和底座配墙片候选。\r\n- **几何、拆分和活动件**　牌面空白、底座、可替换展物挂位。实际文字后审。\r\n- **材料和候选色**　中性灰石、墨深结构、米白牌面。\r\n- **同一资产参照板**　正字区／侧薄厚／背支架／顶摆位／底脚。需要时另画轴端、握持或拼接剖面。\r\n- **骨轴与锚点**　建筑刚体无蒙皮。独立门、窗和活动件按局部轴。固定件以建筑基座和拼接锚定位。以任务卡/地图灰模连接锚点为准，数值 TBD。源正面 TBD，轴向上 +Y，运行 +Z（候选，按游戏接口确认）。有交互时交局部锚点，行为由游戏线定义。\r\n- **尺寸与灰模**　W×H×D TBD×TBD×TBD H。依据 MAP-003 v02 / MAP-007 C / D031、D035。正式运行尺寸、碰撞、锚及路径由游戏线和浮风／泠朔确认，用 `3D-STG-005` 关联原灰模。未签字段保留 TBD。\r\n- **交界与专项验收**　模型或源模块。只用于现代展示，文案与展牌复刻授权另核。\r\n- **提交目录**　`asset_records/models/3D-STG-005_vNN/`。批准 PNG、REFERENCE_PROMPT.md、同版可编辑 BBMODEL 和 GLB、外部贴图（如需）、同机位实拍、REPORT.md、授权和 SHA-256。\r\n- **本项结构契约**　门洞 TBD（若有门洞，记录净宽、净高与门槛）。轴点 TBD（活动门窗分件，静止变换和局部轴）。屋顶 有屋顶时可独立显隐。部件名与比对样件 TBD。拼接 相邻模块/路面连接点坐标与容差 TBD。\r\n",
+      "registered": null,
+      "constraints": "No complete approved dimensions are supplied for this board; label numeric sizes TBD and do not infer engineering dimensions from the old house style reference. Use the asset-specific registered variants in the supplied source notes only as interface constraints."
+    }
+  ],
+  "statistics": {
+    "assets": 47,
+    "current_boards": 56,
+    "main_component_panels": 182,
+    "first_round_assets": 27,
+    "first_round_boards": 34,
+    "later_assets": 20,
+    "later_boards": 22,
+    "revision_passes": 20,
+    "team_final_approvals": 0,
+    "new_models_completed_by_reference_generation": 0
+  },
+  "engineering_diagram": "3D-SHR-013/INTERFACE_AXES.svg",
+  "prompt_policy": "每张当前图及历史版本均保留实际发送的提示词；生成工具为内置 image_gen。",
+  "repository_copy_note": "PNG与逐字提示词原样；仅删除本机生成源绝对路径。原工作日志与原图仍保留本机。审图状态未改变。"
+}
