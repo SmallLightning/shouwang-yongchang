@@ -1,0 +1,29 @@
+{
+  "id": "npc009_head_oval",
+  "version": "1",
+  "author": "Octidote",
+  "slot": "head",
+  "layer": 0,
+  "model": "model.bbmodel",
+  "textures": [
+    {
+      "id": "albedo",
+      "file": "albedo.png",
+      "mode": "opaque"
+    }
+  ],
+  "skeleton": "yc-core-1",
+  "covers": [],
+  "retain": [
+    "Neck.neck",
+    "HandL.palm",
+    "HandR.palm",
+    "HandL.thumb",
+    "HandR.thumb"
+  ],
+  "requires": [
+    "body"
+  ],
+  "compatible_body": "yc-boy-1",
+  "replacements": {}
+}

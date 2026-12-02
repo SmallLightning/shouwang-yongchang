@@ -1,0 +1,87 @@
+local D=require("Dora")
+local mat=require("R2Mat")
+local clips=require("ClipEvents")
+local tracks=require("AnchorTrails")
+local Hero={};Hero.__index=Hero
+function Hero.new(c)
+ local n=D.Model3D("motion/GuSuchuan-ACT-R2.glb")
+ if not n then c.log("ACT-R2 failed to load; rigid proxy retained");return end
+ local names={};for i=0,n.animationCount-1 do names[n:getAnimationName(i)]=true end
+ for name in pairs(clips) do if not names[name] then c.log("model missing "..name.."; retaining proxy");return end end
+ local anchor=D.Node3D();c.actorRoot:addChild(anchor);anchor:addChild(n)
+ n.scale=D.Vec3(.413054415,.413054415,.413054415);n.y=.039501042;n.angleY=180
+ local sockets={};for _,name in ipairs({"Head","Jade","FootL","FootR","HandL","HandR"}) do
+  local socket=D.Node3D();if n:attachToNode(name,socket) then sockets[name]=socket end
+ end
+ local blade
+ if sockets.HandR then
+  blade=assert(D.Model3D("props/PLACEHOLDER_hand_blade.glb"));sockets.HandR:addChild(blade);blade.visible=false
+ end
+ c.h.s.hero.root.visible=false;c.log("ACT-R2 registered "..n.animationCount.." native clips; foot scale .413054415")
+ return setmetatable({blade=blade,node=n,anchor=anchor,sockets=sockets,c=c,elapsed=0},Hero)
+end
+function Hero:worldAnchor(name)
+ local arr=tracks[self.clip or "Idle"][name]
+ local t0=self.node.elapsed;local spec=clips[self.clip or "Idle"];if spec.loop=="loop" then t0=t0%spec.seconds end
+ local t=math.min(math.max(0,t0*30),#arr/3-1)
+ local i=math.floor(t)*3+1;local j=math.min(i+3,#arr-2);local f=t-math.floor(t)
+ local function axis(k) return (arr[i+k]+(arr[j+k]-arr[i+k])*f)*.413054415 end
+ local x,y,z=-axis(0),axis(1),-axis(2)
+ local a=self.c.h.s.hero
+ local b=self.c.tactics.b
+ if b then local h=b.hero;a={x=h.x,z=h.z,heading=h.yaw,floorY=self.c.g.map:elevation(h.x,h.z)} end
+ local cs,sn=math.cos(a.heading),math.sin(a.heading)
+ return {a.x+x*cs+z*sn,(a.floorY or 0)+mat.lift(a.x,a.z)+.039501042+y,a.z-x*sn+z*cs}
+end
+function Hero:set(name)
+ if self.clip==name then return end
+ local spec=assert(clips[name],name)
+ self.clip=name;self.elapsed=-.00001;self.age=0
+ assert(self.node:play(name,spec.loop=="loop")>0,name)
+ self:events(-.00001,0)
+end
+function Hero:events(first,last)
+ for _,m in ipairs(clips[self.clip].events) do
+  if m[1]/30>first and m[1]/30<=last then self.c:actorEvent(m[2],self.clip,m[1]) end
+ end
+end
+local acts={fall="Death",breach="Block",wake="Wake",jade="Death",rewind="Rewind",signal="TurnToYard",drill="WangThink",choice="TalkReply",listen="TalkListen",touch="DoorTouch",reveal="Look"}
+function Hero:update(dt)
+ local c=self.c;local g,h=c.g,c.h;local a=h.s.hero;local s=g.story
+ self.anchor.position=D.Vec3(a.x,(a.floorY or 0)+mat.lift(a.x,a.z),a.z);self.anchor.angleY=math.deg(a.heading)
+ self.anchor.visible=s.page~="声明" and not c.tactics.b
+
+ if self.blade then self.blade.visible=c.tactics.b~=nil end
+ local moving=math.sqrt(g.vx*g.vx+g.vz*g.vz);local wanted="Idle"
+ if c.tactics.b then
+  local b=c.tactics.b;local fighter=b.hero
+  self.anchor.visible=true;self.anchor.position=D.Vec3(fighter.x,g.map:elevation(fighter.x,fighter.z)+.03,fighter.z)
+  self.anchor.angleY=math.deg(fighter.yaw)
+  wanted=fighter.hp<=0 and "Down" or fighter.action
+ elseif h.dir.active then
+  local q=h.dir.shot;wanted=acts[q[9]] or "Idle"
+  if q[1]=="07" or q[1]=="08" then wanted="ComaBreath";self.waking=false end
+  if q[1]=="09" then
+   -- Wait for the native breathing loop to cross its authored seam after the boatman approaches.
+   if self.clip=="ComaBreath" and h.dir.elapsed>.6 and (self.node.elapsed+.01<self.elapsed or math.floor(self.node.elapsed/clips.ComaBreath.seconds)>math.floor(self.elapsed/clips.ComaBreath.seconds)) then self.waking=true end
+   wanted=self.waking and "Wake" or "ComaBreath"
+  end
+  if q[1]=="11" then wanted="TalkListen" end
+  if q[1]=="06" then wanted="Rewind" end
+  if q[1]=="22" then wanted=({[3]="Pickup",[4]="TalkReply",[8]="Inspect",[9]="Inspect",[10]="Look"})[s.step] or "TalkListen" end
+ elseif moving<.16 and self.held and self.age<(clips[self.held].seconds) then wanted=self.held
+ elseif s.page=="交谈" then wanted="TalkListen"
+ elseif moving>.16 then
+  if self.clip=="Idle" or self.clip=="Stop" or self.clip=="Start" and self.age<.4 then wanted="Start" elseif moving>2.85 then wanted="Run" else wanted="Walk" end
+ elseif self.clip=="Walk" or self.clip=="Run" or self.clip=="Start" or self.clip=="Stop" and self.age<.5 then wanted="Stop" end
+ if self.held and wanted~=self.held then self.held=nil end
+ self:set(wanted);self.age=self.age+dt
+ self.node.speed=c.tactics.b and 1 or wanted=="Walk" and math.max(.15,moving/2.45) or wanted=="Run" and math.max(.15,moving/3.50) or 1
+ local t=self.node.elapsed;local prev=self.elapsed
+ if t+1e-4<prev and clips[wanted].loop=="loop" then self:events(prev,clips[wanted].seconds);prev=-.00001 end
+ self:events(math.max(prev,0),t)
+ if t+1e-4<self.elapsed and clips[wanted].loop=="loop" then self:events(-.00001,0) end
+ self.elapsed=t
+end
+function Hero:once(name) self.held=name;self:set(name);self.age=0 end
+return Hero

@@ -1,0 +1,36 @@
+{
+ "id": "npc009_shoes",
+ "version": "2",
+ "author": "Octidote",
+ "slot": "shoes",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "covers": [
+  "FootL.foot",
+  "FootR.foot"
+ ],
+ "retain": [
+  "Neck.neck",
+  "HandL.palm",
+  "HandR.palm",
+  "HandL.thumb",
+  "HandR.thumb"
+ ],
+ "requires": [
+  "body",
+  "outfit"
+ ],
+ "compatible_body": "yc-boy-1",
+ "replacements": {
+  "FootL.foot": "Thin outsole L",
+  "FootR.foot": "Thin outsole R"
+ }
+}

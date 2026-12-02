@@ -2,13 +2,35 @@
 
 > 一座城的守望，百年的传承。
 
-《守望·永昌》是以永昌堡及其周边水乡为背景的历史叙事与轻策略游戏。第一章从 1556 年的水乡码头开始。
+《守望·永昌》是以永昌堡及其周边水乡为背景的历史叙事与轻策略游戏，使用 Dora SSR 1.10.2 开发。
 
-## 运行基础版本
+## ⚠️ 团队协作与分支规范（必读）
 
-使用 Dora SSR 1.10.2。将这个仓库克隆到 Dora 工作空间，再在 Web IDE 的工作空间里打开 `init.ts`，选择 **Build** 和 **Run**。仓库附有对应的 `init.lua`，可从项目入口运行。看到菱形地面和橙色占位角色后，可在日志里核对 `[YC-000A] roots=1, children=2, camera=YC-000A`。停止后会输出 `[YC-000A] scene cleaned`。
+- **`main` 为主干基线分支，禁止直接向 `main` 推送修改。**
+- **所有队员及后续任何修改，请先从最新 `main` 拉取并新建独立开发分支**（如 `feat/xxx`、`fix/xxx` 或 `task/YC-XXX-short-name`）：
+  ```bash
+  git fetch origin
+  git switch main
+  git pull --ff-only origin main
+  git switch -c feat/你的修改简述
+  # 开发、自测并提交后推送自己的分支：
+  git push -u origin feat/你的修改简述
+  ```
+- **合并到 `main` 统一由项目负责人 浮风 审核并执行 Pull Request 合并**。详细协作与美术资产提交流程见 [GitHub 工作流](docs/GITHUB_WORKFLOW.md)。
 
-`main` 保存 YC-000A 的最小可运行基础。场景、相机和角色候选的验收进度见[团队交接](handoff/TEAM_STATUS.md)。[YC-000A 原始验收报告](tasks/YC-000A/REPORT.md)
+## 快速启动 V6 完整可玩版
+
+在 Windows PowerShell 下运行（需已安装 Dora SSR 1.10.2）：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File "tasks\YC-CAMERA-001A\chapter_complete\full_campaign_v6\run.ps1" -Mode campaign
+```
+
+常用调试入口：`-Mode chapter1` / `chapter2` / `chapter3` / `chapter4` / `epilogue` / `homestead`。
+
+## 运行基础版本（YC-000A）
+
+将仓库克隆到 Dora 工作空间，再在 Web IDE 中打开 `init.ts` 选择 **Build** 和 **Run**（仓库附带 `init.lua`）。验收进度见[团队交接](handoff/TEAM_STATUS.md)。[YC-000A 原始验收报告](tasks/YC-000A/REPORT.md)
 
 ## 分支与组员任务
 
@@ -20,7 +42,11 @@
 
 ## 项目文档
 
+设计优先级：**游戏总设计案 → 镜头语言与电影化演出规范 → 第一章剧情 → 决策记录**。所有后续场景、剧情、动作、UI、音效、音乐和Codex/Gemini提示词必须遵守镜头规范。
+
 - [游戏总设计](docs/GAME_DESIGN.md)
+- [镜头语言与电影化演出规范（优先级仅次于总设计案）](docs/CAMERA_DIRECTION_AND_CINEMATIC_GUIDE.md)
+- [示意模型动作与音效/音乐制作指导](docs/PLACEHOLDER_ANIMATION_AUDIO_GUIDE.md)
 - [第一章](docs/CHAPTER_01.md)
 - [地图设计](docs/MAP_DESIGN.md)
 - [决策记录](docs/DECISIONS.md)
@@ -34,18 +60,6 @@
 浮风（fufeng）负责最终设计与验收。泠朔协助设计、任务拆解与复核。组员为 Koi7、zzzbhhh、柯、Jasmine、zzzkf。
 
 ## 建模生产与 GitHub 工作流
-
-### 发给组员 Codex 的统一开工提示词
-
-接受仓库邀请后，五位组员把下面这一段复制到自己的 Codex 新聊天即可。Codex 从 GitHub 读取[完整开工指南](docs/TEAM_CODEX_ONBOARDING.md)。
-
-```text
-请按《守望·永昌》的建模流程带我开工。先问我「你是哪个组员？请提供 GitHub 用户名或微信网名（队内显示名）。」等我回答后再操作仓库。如果我已经明确给了身份，就不用再问。核对我实际登录的 GitHub 账号和仓库权限，从私有仓库 https://github.com/SmallLightning/shouwang-yongchang 的最新 modeling-list 分支读取完整的 docs/TEAM_CODEX_ONBOARDING.md，再按最新版身份表确认我唯一对应的任务包，严格执行开工流程。已有本地副本时，先核对 origin、当前分支和工作区，保留已有工作。若无法访问，请提示我先接受邀请或登录正确账号。若读不到文件，说明原因，不要猜测内容。
-```
-
-建模开工先完成[总设计阅读与首次回报](docs/TEAM_CODEX_ONBOARDING.md#3-总设计必读首次回报和个人任务)。
-
-[TEAM-ASSET-001 五人任务入口](tasks/TEAM-ASSET-001/README.md)汇总任务卡、192 项制作说明、P0/P1 优先范围、模型交付和灰模接口。[人物及共享模块档案](docs/character_design/README.md)附有按角色拆分的参照图提示词。
 
 - [3D 资产总目录 v0.2](docs/3D_ASSET_CATALOG.md)
 - [3D 资产生产规范](docs/3D_ASSET_PRODUCTION_STANDARD.md)

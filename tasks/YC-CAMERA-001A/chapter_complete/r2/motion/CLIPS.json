@@ -1,0 +1,714 @@
+[
+  {
+    "id": "ACT-HERO-IDLE",
+    "clip": "Idle",
+    "phase": "P0-A",
+    "fps": 30,
+    "frames": 73,
+    "range": [
+      0,
+      72
+    ],
+    "seconds": 2.4,
+    "loop": "loop",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "Explore / side",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-WALK",
+    "clip": "Walk",
+    "phase": "P0-A",
+    "fps": 30,
+    "frames": 11,
+    "range": [
+      0,
+      10
+    ],
+    "seconds": 0.3333333333333333,
+    "loop": "loop",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "Explore / side",
+    "events": {
+      "0": "FOOT_L_CONTACT",
+      "5": "FOOT_R_CONTACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 120,
+    "reference_speed_H_s": 2.45,
+    "playback_rate": "abs(logical_speed_H_s)/reference_speed_H_s"
+  },
+  {
+    "id": "ACT-HERO-RUN",
+    "clip": "Run",
+    "phase": "P0-A",
+    "fps": 30,
+    "frames": 11,
+    "range": [
+      0,
+      10
+    ],
+    "seconds": 0.3333333333333333,
+    "loop": "loop",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "Explore / side",
+    "events": {
+      "0": "FOOT_L_CONTACT",
+      "5": "FOOT_R_CONTACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 120,
+    "reference_speed_H_s": 3.5,
+    "playback_rate": "abs(logical_speed_H_s)/reference_speed_H_s"
+  },
+  {
+    "id": "ACT-HERO-START",
+    "clip": "Start",
+    "phase": "P0-A",
+    "fps": 30,
+    "frames": 13,
+    "range": [
+      0,
+      12
+    ],
+    "seconds": 0.4,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "Explore / side",
+    "events": {
+      "12": "WALK_SYNC_L"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-STOP",
+    "clip": "Stop",
+    "phase": "P0-A",
+    "fps": 30,
+    "frames": 16,
+    "range": [
+      0,
+      15
+    ],
+    "seconds": 0.5,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "Explore / side",
+    "events": {
+      "6": "BRAKE_CONTACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-TURN",
+    "clip": "Turn",
+    "phase": "P0-A",
+    "fps": 30,
+    "frames": 23,
+    "range": [
+      0,
+      22
+    ],
+    "seconds": 0.7333333333333333,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "Explore / side",
+    "events": {
+      "4": "TURN_BEGIN",
+      "17": "FOOT_L_CONTACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30,
+    "yaw_owner": "Controller only; ease toward movement/script target during planted-foot change. Camera yaw is independent."
+  },
+  {
+    "id": "ACT-HERO-LOOK",
+    "clip": "Look",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 37,
+    "range": [
+      0,
+      36
+    ],
+    "seconds": 1.2,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-TALK-LISTEN",
+    "clip": "TalkListen",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 91,
+    "range": [
+      0,
+      90
+    ],
+    "seconds": 3.0,
+    "loop": "loop",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-TALK-REPLY",
+    "clip": "TalkReply",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 44,
+    "range": [
+      0,
+      43
+    ],
+    "seconds": 1.4333333333333333,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-INTERACT-INSPECT",
+    "clip": "Inspect",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 37,
+    "range": [
+      0,
+      36
+    ],
+    "seconds": 1.2,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "18": "HAND_TOUCH"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-INTERACT-PICKUP",
+    "clip": "Pickup",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 46,
+    "range": [
+      0,
+      45
+    ],
+    "seconds": 1.5,
+    "loop": "hold",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "21": "HAND_TOUCH",
+      "26": "ITEM_PICKUP"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-INTERACT-DOOR",
+    "clip": "DoorTouch",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 40,
+    "range": [
+      0,
+      39
+    ],
+    "seconds": 1.3,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "17": "DOOR_CONTACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-WAKE",
+    "clip": "Wake",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 151,
+    "range": [
+      0,
+      150
+    ],
+    "seconds": 5.0,
+    "loop": "hold",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "8": "FINGER_TWITCH",
+      "24": "BREATH_RETURN",
+      "39": "EYES_OPEN",
+      "56": "LOOK_BOATMAN",
+      "72": "PALM_BRACE",
+      "103": "KNEEL_TRANSFER",
+      "139": "STAND_SETTLED"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-DEATH",
+    "clip": "Death",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 91,
+    "range": [
+      0,
+      90
+    ],
+    "seconds": 3.0,
+    "loop": "hold",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "25": "KNEE_SUPPORT",
+      "43": "BODY_CONTACT",
+      "59": "JADE_GRASP",
+      "68": "GAZE_JADE",
+      "69": "BODY_STILL"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-REWIND",
+    "clip": "Rewind",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 65,
+    "range": [
+      0,
+      64
+    ],
+    "seconds": 2.1333333333333333,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "24": "HAND_NEAR_JADE",
+      "29": "JADE_GLOW_START",
+      "41": "REWIND_RELEASE",
+      "55": "JADE_SETTLE"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-WANG-THINK",
+    "clip": "WangThink",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 53,
+    "range": [
+      0,
+      52
+    ],
+    "seconds": 1.7333333333333334,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-WANG-REPLY",
+    "clip": "WangReply",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 39,
+    "range": [
+      0,
+      38
+    ],
+    "seconds": 1.2666666666666666,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-TURN-YARD",
+    "clip": "TurnToYard",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 39,
+    "range": [
+      0,
+      38
+    ],
+    "seconds": 1.2666666666666666,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {
+      "12": "FACE_YARD"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30,
+    "yaw_owner": "Controller only; ease toward movement/script target during planted-foot change. Camera yaw is independent."
+  },
+  {
+    "id": "ACT-HERO-DRAW",
+    "clip": "Draw",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 34,
+    "range": [
+      0,
+      33
+    ],
+    "seconds": 1.1,
+    "loop": "hold",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "15": "WEAPON_DRAW"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-ATTACK-01",
+    "clip": "Attack01",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 32,
+    "range": [
+      0,
+      31
+    ],
+    "seconds": 1.0333333333333334,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "9": "ANTICIPATE",
+      "14": "SWING",
+      "16": "ATTACK_HIT_WINDOW_OPEN",
+      "20": "ATTACK_HIT_WINDOW_CLOSE"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-BLOCK",
+    "clip": "Block",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 28,
+    "range": [
+      0,
+      27
+    ],
+    "seconds": 0.9,
+    "loop": "hold",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "6": "GUARD_READY"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-DODGE",
+    "clip": "Dodge",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 23,
+    "range": [
+      0,
+      22
+    ],
+    "seconds": 0.7333333333333333,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "4": "DODGE_START",
+      "16": "LAND"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-ROLL",
+    "clip": "Roll",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 34,
+    "range": [
+      0,
+      33
+    ],
+    "seconds": 1.1,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "9": "ROLL_GROUND_CONTACT",
+      "28": "FOOT_RECOVER"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 120
+  },
+  {
+    "id": "ACT-HERO-JUMP",
+    "clip": "Jump",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 31,
+    "range": [
+      0,
+      30
+    ],
+    "seconds": 1.0,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "8": "TAKEOFF",
+      "22": "LAND"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-HIT",
+    "clip": "Hit",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 18,
+    "range": [
+      0,
+      17
+    ],
+    "seconds": 0.5666666666666667,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "4": "HIT_REACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-DOWN",
+    "clip": "Down",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 38,
+    "range": [
+      0,
+      37
+    ],
+    "seconds": 1.2333333333333334,
+    "loop": "hold",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "16": "KNEE_SUPPORT",
+      "32": "BODY_CONTACT"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-GETUP",
+    "clip": "GetUp",
+    "phase": "P1",
+    "fps": 30,
+    "frames": 52,
+    "range": [
+      0,
+      51
+    ],
+    "seconds": 1.7,
+    "loop": "once",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "full body / high angle",
+    "events": {
+      "16": "PALM_BRACE",
+      "38": "FOOT_RECOVER"
+    },
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  },
+  {
+    "id": "ACT-HERO-GRIP",
+    "clip": "Grip",
+    "phase": "reference",
+    "fps": 30,
+    "frames": 28,
+    "range": [
+      0,
+      27
+    ],
+    "seconds": 0.9,
+    "loop": "hold",
+    "root": "stationary",
+    "camera": "hand closeup",
+    "events": {},
+    "note": "Inherited source timing; 30 Hz review grid",
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": null
+  },
+  {
+    "id": "ACT-HERO-COMA-BREATH",
+    "clip": "ComaBreath",
+    "phase": "P0-B",
+    "fps": 30,
+    "frames": 97,
+    "range": [
+      0,
+      96
+    ],
+    "seconds": 3.2,
+    "loop": "loop",
+    "root": "stationary; controller owns world translation and yaw",
+    "camera": "close / over-shoulder",
+    "events": {},
+    "model": "GuSuchuan-ACT-R2",
+    "sha256": "1f6d49dc891518b283116649259a7d4b768789302a4afa16b9c51f95221e3226",
+    "source_sha256": "2123d82e87198604c386139bb94b39aa778b9c3d405c5dd7ad56c772e0c9c52f",
+    "delivery": "PLACEHOLDER / review candidate",
+    "event_timebase": "30 Hz, first frame 0",
+    "bake_hz": 30
+  }
+]

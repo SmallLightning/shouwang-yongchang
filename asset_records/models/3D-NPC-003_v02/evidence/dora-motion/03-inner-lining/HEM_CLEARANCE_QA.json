@@ -1,0 +1,89 @@
+{
+  "parts": [
+    {
+      "tag": "003",
+      "frames": 345,
+      "before_model": "本地 v03 中间编辑源 003/model.bbmodel",
+      "before_glb": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/02-bend-knee/scene/models/003.glb",
+      "before_glb_sha256": "4f65dfc573db8e786fe92758e4c1e85474e0d5e574eb61132b175484a11315e0",
+      "source_sha256": "74f96d35e8e4a77e8570b728d16630bdad6bc9de90b53d7193fbb1cb2e1b897b",
+      "glb_sha256": "8ecc80fade22b950cf875e766ea1dfb3a93ed69ea69434ed4bf57329de3250b4",
+      "parts": [
+        {
+          "part": "Overlapped rear facing",
+          "bone": "Hips",
+          "axis": "Z",
+          "inside_plane": "from",
+          "trim_bb": 0.047,
+          "before_peak_bb": 0.034617790500893086,
+          "minimum_clearance_bb": 0.012382209499106622,
+          "peak_time": 0.8700000047683716,
+          "moved_vertices": 12
+        }
+      ],
+      "same_bend_knee": true,
+      "exact_same_feet": true,
+      "maximum_foot_y": 6.628972798264806e-06,
+      "static_preexisting_contacts": 44,
+      "neighboring_max_added_bb": 0.028502560864978044,
+      "cutaway_visible_triangles": 996
+    },
+    {
+      "tag": "004",
+      "frames": 345,
+      "before_model": "本地 v03 中间编辑源 004/model.bbmodel",
+      "before_glb": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/02-bend-knee/scene/models/004.glb",
+      "before_glb_sha256": "1797390d3dbc29074a9284506910ccf7ddcdc2ac343d408bd35f8bf0e7b69dcb",
+      "source_sha256": "63f4dfb13405eeb159fed08430ad6170fce252afec97017e15c5f06981224455",
+      "glb_sha256": "2b5bc9b8254ed64c70ff61527e9d3cefdffb0ae36b53e72ba8d66b6769b04a66",
+      "parts": [
+        {
+          "part": "Overlapped rear facing",
+          "bone": "Hips",
+          "axis": "Z",
+          "inside_plane": "from",
+          "trim_bb": 0.054,
+          "before_peak_bb": 0.04100813587952512,
+          "minimum_clearance_bb": 0.01299186412047515,
+          "peak_time": 0.8700000047683716,
+          "moved_vertices": 12
+        }
+      ],
+      "same_bend_knee": true,
+      "exact_same_feet": true,
+      "maximum_foot_y": 6.882435578644255e-06,
+      "static_preexisting_contacts": 44,
+      "neighboring_max_added_bb": 0.008356354088517648,
+      "cutaway_visible_triangles": 996
+    },
+    {
+      "tag": "004map",
+      "frames": 345,
+      "before_model": "本地 v03 中间编辑源 004map/model.bbmodel",
+      "before_glb": "asset_records/models/3D-NPC-003_v02/evidence/dora-motion/02-bend-knee/scene/models/004map.glb",
+      "before_glb_sha256": "bb26b4a608a3f2cc75aeaa185af47ffe28546e9cc930820bdd314741170e5a9d",
+      "source_sha256": "734766f03aaf46285c6b46731b7c8798b7cc8ba9f6cdb79ad892e771cdac5664",
+      "glb_sha256": "bf593662342cc91f692dd259b04fd6190a6c2a85c78d128651706c4fd720f0c4",
+      "parts": [
+        {
+          "part": "Overlapped rear facing",
+          "bone": "Hips",
+          "axis": "Z",
+          "inside_plane": "from",
+          "trim_bb": 0.054,
+          "before_peak_bb": 0.04100813587952512,
+          "minimum_clearance_bb": 0.01299186412047515,
+          "peak_time": 0.8700000047683716,
+          "moved_vertices": 12
+        }
+      ],
+      "same_bend_knee": true,
+      "exact_same_feet": true,
+      "maximum_foot_y": 6.882435578644255e-06,
+      "static_preexisting_contacts": 44,
+      "neighboring_max_added_bb": 0.008356354088517648,
+      "cutaway_visible_triangles": 996
+    }
+  ],
+  "space": "BB, simulated using the packed GLB BendKnee transforms"
+}

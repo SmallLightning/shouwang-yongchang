@@ -1,0 +1,28 @@
+{
+ "id": "shr003_tray_hand",
+ "version": "1",
+ "author": "Octidote",
+ "slot": "hand",
+ "layer": 2,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "compatible_body": "yc-boy-1",
+ "covers": [],
+ "retain": [
+  "HandL.palm",
+  "HandL.thumb",
+  "HandR.palm",
+  "HandR.thumb"
+ ],
+ "requires": [
+  "body"
+ ],
+ "replacements": {}
+}

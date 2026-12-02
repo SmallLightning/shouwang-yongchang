@@ -1,0 +1,23 @@
+{
+  "id": "npc010_head_round",
+  "version": "1",
+  "author": "Octidote",
+  "slot": "head",
+  "layer": 0,
+  "model": "model.bbmodel",
+  "textures": [
+    {
+      "id": "albedo",
+      "file": "albedo.png",
+      "mode": "opaque"
+    }
+  ],
+  "skeleton": "yc-core-fit-010-r01",
+  "compatible_body": "yc-npc-010-r01",
+  "covers": [],
+  "replacements": {},
+  "retain": [],
+  "requires": [
+    "body"
+  ]
+}

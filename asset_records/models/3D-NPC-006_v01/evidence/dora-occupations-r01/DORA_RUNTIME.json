@@ -1,0 +1,105 @@
+{
+  "models": {
+    "006": {
+      "heightH": 0.99999997,
+      "solesY": 0.0,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "c53404b568005b4e3f58607ed8e67cae53b7288088309f96e75215a96e807578"
+    },
+    "007": {
+      "heightH": 0.99999997,
+      "solesY": -0.0,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "6c53605d2e2268e114f17738a763c446a166eedb343840098ea666144f705d49"
+    },
+    "008": {
+      "heightH": 0.99999997,
+      "solesY": 0.0,
+      "common_scale": 0.47640316,
+      "yaw": 180,
+      "materialCount": 1,
+      "appVersion": "1.10.2.7",
+      "sha256": "e5c939bb9cd9ad6249596c25effff33b84ba07b03725d8a52c9660763d3c16be"
+    }
+  },
+  "playedLengths": {
+    "006": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.56,
+      "TurnHead": 1.25,
+      "Walk": 1.2
+    },
+    "007": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.56,
+      "TurnHead": 1.25,
+      "Walk": 1.09
+    },
+    "008": {
+      "Idle": 2.72,
+      "Talk": 1.2,
+      "Gesture": 1.56,
+      "TurnHead": 1.25,
+      "BendKnee": 1.48,
+      "Walk": 1.25
+    }
+  },
+  "nativeFrames": 479,
+  "nativeSize": [
+    [
+      1280,
+      717
+    ]
+  ],
+  "uniqueFramesUsed": 476,
+  "outputFrames": 477,
+  "fps": 24,
+  "duration": 19.875,
+  "video_sha256": "e4fd18cfe5edb65aef604b6d4d7e658fa01e5de242bf9c1e2bb2347a647a687d",
+  "scene_init_sha256": "81282b7cbf52b14c0e238c39d42533f133ba4ab7f6d5563affe6e4414a816a1f",
+  "shots": [
+    {
+      "name": "Lineup",
+      "nativeStartSeconds": 0.004935,
+      "frame": 0
+    },
+    {
+      "name": "Farmer",
+      "nativeStartSeconds": 2.530128,
+      "frame": 61
+    },
+    {
+      "name": "Merchant",
+      "nativeStartSeconds": 6.114928,
+      "frame": 147
+    },
+    {
+      "name": "Smith",
+      "nativeStartSeconds": 9.69953,
+      "frame": 233
+    },
+    {
+      "name": "BendCheck",
+      "nativeStartSeconds": 13.282729,
+      "frame": 319
+    },
+    {
+      "name": "WalkCheck",
+      "nativeStartSeconds": 15.083323,
+      "frame": 362
+    },
+    {
+      "name": "Final",
+      "nativeStartSeconds": 18.250211,
+      "frame": 438
+    }
+  ]
+}

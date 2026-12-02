@@ -1,0 +1,43 @@
+# 3D-SHR-002 · 出图提示词与来源 r01
+
+采用 Codex 内置 ImageGen。两张角色表情稿各生成一次，再定向修订最右列的两张警觉脸。每次原始输出均留档。最终版式采用裁切、缩放与文字排版。
+
+正式分板状态为待柯审阅。头脸 UV 和肤底由模型文件读取。两份技术分板使用原 Blockbench r01 证据截图。
+
+## 农户 NPC-006
+
+初稿参考 1 为[已确认的实模截图](%E6%9D%A5%E6%BA%90%E6%88%AA%E5%9B%BE/006_FACE.png)。参考 2 为[已批准的原头脸板](https://github.com/SmallLightning/shouwang-yongchang/blob/39e12ee2853b6ba825983a5c0cdbacdae779e7b9/asset_records/models/3D-NPC-006_v01/REFERENCE_DETAIL_HEAD_HAIR.png)。
+
+[初稿原图](%E5%8E%9F%E5%A7%8B%E5%87%BA%E5%9B%BE/NPC006_Expressions.png)
+
+```text
+Produce an original review contact sheet for the user's own Chinese voxel game 守望·永昌, project asset SHR-002. Reference image 1 is the APPROVED REAL BLOCKBENCH MODEL, the primary identity, geometry, colors, facet sizes and framing reference. Reference image 2 is the previously approved concept for the same character and supplies identity confirmation only. Match the actual model's low-resolution blocky step geometry, sensible real model pixel face placement, eyebrow dimensions, warm muted colors and simplified real 3D silhouette. Treat this as a texture-only facial expression concept on the same existing bust. One subject repeated as an exactly aligned 3-columns by 2-rows contact sheet of SIX head-to-neck portraits, landscape 3:2, no banners, letters, labels, text, writing, illustrations in margins, dividers, frame borders, or visible marks. Each column has equal cell width and each row equal height. Top row is strictly straight front, middle framing from top of bun to clavicle; bottom row is the identical character facing slightly toward viewer's right, at the fixed elevated roughly 39 degree down-angle and 28 degree yaw camera in each cell. The order within BOTH rows from left to right is peaceful, subtle smile, alert. Every head fits completely including bun, ears, jaw and neck without touching any cell edge; tight but clean whitespace. Keep the skull height, headpiece, hair outline, jaw breadth, nose, ear positions, chin and clothing perfectly identical across all six. Only eyebrow, upper eyelid/iris visibility, and mouth pixels change between columns. No added pupils dots, no shine, no large mouth, no realistic skin and no texture dithering. Keep eyes as small cuboid pixels, no glossy effect. Same moderate softly directional light and one clean uniform pale warm-grey background throughout. Reference boards for an original project, not marketing art.
+Role direction: FARMER, restrained weather-beaten adult. Preserve exact wider angular jaw, faint sparse pixel stubble, tan skin, low dark stepped bun, brown ochre headband and olive cross-collar with cream trim. Baseline has thick, almost straight horizontal brows. Peaceful cell has the same flat brow, ordinary eyelids, a very short closed straight mouth. Smile cell has only tiny upturned mouth ends and softened eyelid; no teeth, broad grin, open mouth, or extra cheek deformation. Alert cell slightly raises top eyelids, lowers inner ends of brows by one pixel step and keeps a short closed firmer mouth. Maintain his broad square jaw and tiny stubble identically, matching the actual model.
+```
+
+修订以同一角色初稿为图像输入，修正两张警觉脸的眉与上睑。[修订原图](%E5%8E%9F%E5%A7%8B%E5%87%BA%E5%9B%BE/NPC006_Expressions_r02.png)
+
+```text
+Edit this existing contact sheet of the same farmer with the tan-brown headband and light stubble. Keep the composition, crop, colors, the exact position of all six heads, eyes, ears and hair, the flat uniform beige background and the same two rows. Preserve BOTH left and center columns exactly, including their expressions. Edit ONLY the two rightmost ALERT faces, an attentive person sensing a distant sound. Avoid a scowl: remove the intense downward V in the eyebrows, keep the farmer's nearly horizontal broad eyebrows, raise the brows and top eyelids by just a low-poly pixel step, then expose one narrow extra row of eye sclera above the current eye white. The alert face is quietly attentive, mouth tightly closed in a tiny straight line. No increased brow thickness, grimace, lower-eye widening, head pose change, added teeth or realistic face features. Keep the exact same character model geometry, nose, chin, colors and tiny facet pixel texture. The 3-column 2-row grid and all other pixels should be as close as possible to the input image. No text.
+```
+
+## 商贩 NPC-007
+
+初稿参考 1 为[已确认的实模截图](%E6%9D%A5%E6%BA%90%E6%88%AA%E5%9B%BE/007_FACE.png)。参考 2 为[已批准的原头脸板](https://github.com/SmallLightning/shouwang-yongchang/blob/39e12ee2853b6ba825983a5c0cdbacdae779e7b9/asset_records/models/3D-NPC-007_v01/REFERENCE_DETAIL_HEAD_HAIR.png)。
+
+[初稿原图](%E5%8E%9F%E5%A7%8B%E5%87%BA%E5%9B%BE/NPC007_Expressions.png)
+
+```text
+Produce an original review contact sheet for the user's own Chinese voxel game 守望·永昌, project asset SHR-002. Reference image 1 is the APPROVED REAL BLOCKBENCH MODEL, the primary identity, geometry, colors, facet sizes and framing reference. Reference image 2 is the previously approved concept for the same character and supplies identity confirmation only. Match the actual model's low-resolution blocky step geometry, sensible real model pixel face placement, eyebrow dimensions, warm muted colors and simplified real 3D silhouette. Treat this as a texture-only facial expression concept on the same existing bust. One subject repeated as an exactly aligned 3-columns by 2-rows contact sheet of SIX head-to-neck portraits, landscape 3:2, no banners, letters, labels, text, writing, illustrations in margins, dividers, frame borders, or visible marks. Each column has equal cell width and each row equal height. Top row is strictly straight front, middle framing from top of bun to clavicle; bottom row is the identical character facing slightly toward viewer's right, at the fixed elevated roughly 39 degree down-angle and 28 degree yaw camera in each cell. The order within BOTH rows from left to right is peaceful, subtle smile, alert. Every head fits completely including bun, ears, jaw and neck without touching any cell edge; tight but clean whitespace. Keep the skull height, headpiece, hair outline, jaw breadth, nose, ear positions, chin and clothing perfectly identical across all six. Only eyebrow, upper eyelid/iris visibility, and mouth pixels change between columns. No added pupils dots, no shine, no large mouth, no realistic skin and no texture dithering. Keep eyes as small cuboid pixels, no glossy effect. Same moderate softly directional light and one clean uniform pale warm-grey background throughout. Reference boards for an original project, not marketing art.
+Role direction: MERCHANT, sociable adult. Preserve his rounder block-stepped cheeks, clean chin, dark brown stepped bun, dusky blue cloth headband and slate-blue cross-collar jacket with cream trim. His eyebrow silhouette stays distinct with modest upward angles. Peaceful cell has a relaxed closed mouth or the finest neutral line. Smile cell is a restrained recognizable upturn with a tiny upper cream highlight in the existing mouth steps, no big smile, no broad exposed teeth, no pink tongue. Alert cell uses modestly more visible cream upper eye line, gathered eyebrows and a firm closed short mouth; this is attentive surprise, not anger. Maintain the source ears, cheeks and face width exactly.
+```
+
+修订以同一角色初稿为图像输入，修正两张警觉脸的眉与上睑。[修订原图](%E5%8E%9F%E5%A7%8B%E5%87%BA%E5%9B%BE/NPC007_Expressions_r02.png)
+
+```text
+Edit this existing contact sheet of the same merchant with the blue headband and clean rounded chin. Keep the composition, crop, colors, the exact position of all six heads, eyes, ears and hair, the flat uniform beige background and the same two rows. Preserve BOTH left and center columns exactly, including their expressions. Edit ONLY the two rightmost ALERT faces, an attentive person sensing a distant sound. Avoid a scowl: remove the intense downward V in the eyebrows, keep the merchant's characteristic slightly raised angled eyebrows, raise the brows and top eyelids by just a low-poly pixel step, then expose one narrow extra row of eye sclera above the current eye white. The alert face is quietly attentive, mouth tightly closed in a tiny straight line. No increased brow thickness, grimace, lower-eye widening, head pose change, added teeth or realistic face features. Keep the exact same character model geometry, nose, chin, colors and tiny facet pixel texture. The 3-column 2-row grid and all other pixels should be as close as possible to the input image. No text.
+```
+
+## 依据
+
+[逐项制作要求](https://github.com/SmallLightning/shouwang-yongchang/blob/39e12ee2853b6ba825983a5c0cdbacdae779e7b9/tasks/TEAM-ASSET-001/A/PRODUCTION.md#3d-shr-002) · [模块设计档案](https://github.com/SmallLightning/shouwang-yongchang/blob/39e12ee2853b6ba825983a5c0cdbacdae779e7b9/docs/character_design/modules.md#3d-shr-002)

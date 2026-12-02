@@ -1,0 +1,221 @@
+{
+  "approved_reference_sha256": {
+    "REFERENCE_DETAIL_FEATURES.png": "f0cc7da1af1b37d7c5198dd8d88cfe2024df93e08576b3594e6fdad052eb20dc",
+    "REFERENCE_DETAIL_SKIN.png": "af34f6ff355c275cb5ad47a3cb7325f9f0fb72ced8254345799009881baf0511",
+    "REFERENCE_DETAIL_UV.png": "3f4a6ffd4e28f5373f6a3cfa99d28587b1a323428eaa6e1b29125d705c7a6a9c",
+    "REFERENCE_MAIN.png": "28b365151b5d0f7385d19b0a530e40a91bc7690c7623594a6bf0950720c8e232"
+  },
+  "characters": {
+    "006": {
+      "source_model_sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7",
+      "source_albedo_sha256": "a948b0d4b13f40aa75adb73a2f3ccdba3a6fb2022076111b6a50cf34c01abb2c",
+      "assembly_texture_offset": [
+        2,
+        176
+      ],
+      "features_by_mood": {
+        "calm": {
+          "layers": {
+            "brow": {
+              "owned_texels": 36,
+              "changed_texels": 0,
+              "sha256": "85ebb34d058ff20748b417332f4396e0310807973241b8eb6b709269815a1954"
+            },
+            "eye": {
+              "owned_texels": 140,
+              "changed_texels": 0,
+              "sha256": "3e04f758c0a0dfba8cf9970184ff2b8e19457dd1570ec98138f8f3b6111f5dc8"
+            },
+            "mouth": {
+              "owned_texels": 16,
+              "changed_texels": 3,
+              "sha256": "1751fd61c7da4653ff3eaf107e578a131451fff8c0fe9ae0709008ac232044ae"
+            }
+          },
+          "mouth_corner_uv": [
+            [
+              22,
+              34
+            ],
+            [
+              25,
+              34
+            ]
+          ],
+          "combined_sha256": "04c9b0647a5f90d49dcbb10436f7f8371fd2bd2942a717963e9c30439dcdfa48",
+          "cuboids": 441,
+          "uv_dims": [
+            240,
+            57
+          ],
+          "modified_packed_texels": 3
+        },
+        "smile": {
+          "layers": {
+            "brow": {
+              "owned_texels": 36,
+              "changed_texels": 16,
+              "sha256": "c77e0984810d079dd48517f4235d175313b251292efa7ab4a5c83dd45aa41c3a"
+            },
+            "eye": {
+              "owned_texels": 140,
+              "changed_texels": 26,
+              "sha256": "fccd72551d8356b87c625473317a790e709a9098a7032c97b1f4510824a85a9b"
+            },
+            "mouth": {
+              "owned_texels": 16,
+              "changed_texels": 10,
+              "sha256": "53a45fdd92e0289cdef98f0bbc473033280065c6104b701c916c22223eb71123"
+            }
+          },
+          "mouth_corner_uv": [
+            [
+              22,
+              34
+            ],
+            [
+              25,
+              34
+            ]
+          ],
+          "combined_sha256": "c53ec9950a4dc994c03bb25f285591245f95f3ce58998664c9cf7f2cc8ab950a",
+          "cuboids": 441,
+          "uv_dims": [
+            240,
+            57
+          ],
+          "modified_packed_texels": 52
+        },
+        "alert": {
+          "layers": {
+            "brow": {
+              "owned_texels": 36,
+              "changed_texels": 8,
+              "sha256": "6433a2e3894c90359fb48c353d50980a60064f25e24d1996c8a5414b4fb06f4f"
+            },
+            "eye": {
+              "owned_texels": 140,
+              "changed_texels": 46,
+              "sha256": "1c4d330a4e3fc94ace3f8ecf38cce68b4d77ee9d16a6de6fe20e5c43a8f4939c"
+            },
+            "mouth": {
+              "owned_texels": 16,
+              "changed_texels": 6,
+              "sha256": "a3d3b2eb560a772baadd75e4b7233ad20845c1e1c28d63b5ba130e2d85796404"
+            }
+          },
+          "mouth_corner_uv": [
+            [
+              22,
+              34
+            ],
+            [
+              25,
+              34
+            ]
+          ],
+          "combined_sha256": "9232b22be626235a5f8d4154ad46abc7184d2f7ad998e29904669b537d88fe86",
+          "cuboids": 441,
+          "uv_dims": [
+            240,
+            57
+          ],
+          "modified_packed_texels": 60
+        }
+      },
+      "unchanged": "source geometry, bones, hierarchy, animation, UV layout and all pixels outside owned regions"
+    },
+    "007": {
+      "source_model_sha256": "a77db10edfba49a3b50374269cf6b28b0fa4a2ed8f645c0875ad54e703c032b0",
+      "source_albedo_sha256": "ec15de79821f8e5fcac8b7321edee846ccdd92b144766cc504a531005f4db01a",
+      "assembly_texture_offset": [
+        2,
+        167
+      ],
+      "features_by_mood": {
+        "calm": {
+          "layers": {
+            "brow": {
+              "owned_texels": 36,
+              "changed_texels": 0,
+              "sha256": "e389121240a341badec6f55e5062d42fb5a9ba9271d0b45bbfd9f435b2ddcff5"
+            },
+            "eye": {
+              "owned_texels": 176,
+              "changed_texels": 0,
+              "sha256": "da1317208775d4421567b5619ea2dc25e51c0d1be1ce9d19cedc898bdb0a13e4"
+            },
+            "mouth": {
+              "owned_texels": 66,
+              "changed_texels": 66,
+              "sha256": "29fadb31551c616759b97abc893a56e58b6232202b4b6dd57794fbd10bef2f43"
+            }
+          },
+          "mouth_corner_uv": [],
+          "combined_sha256": "32c6ee7a37ae6e541acd6ac17fe6d4097965eb9dcc626c63eaabf3a511bc594e",
+          "cuboids": 451,
+          "uv_dims": [
+            240,
+            60
+          ],
+          "modified_packed_texels": 66
+        },
+        "smile": {
+          "layers": {
+            "brow": {
+              "owned_texels": 36,
+              "changed_texels": 16,
+              "sha256": "751a3cfca3bcdc1fcabeac4cb40ad4be848f18ba2b1711ce1f8b79ee129bb60c"
+            },
+            "eye": {
+              "owned_texels": 176,
+              "changed_texels": 32,
+              "sha256": "f67966c73bb65c26efc1de284ad11e0a48cb7ee37b551e42bbbc342dfdeda76e"
+            },
+            "mouth": {
+              "owned_texels": 66,
+              "changed_texels": 5,
+              "sha256": "be2d50ac868216f56bcb6140f964ba80c71181e318c3ad64e4946f00acfde15e"
+            }
+          },
+          "mouth_corner_uv": [],
+          "combined_sha256": "fddf693d22ae52548ad5238a02c78527ab50c9788f20d3bcfd1259e57433f871",
+          "cuboids": 451,
+          "uv_dims": [
+            240,
+            60
+          ],
+          "modified_packed_texels": 53
+        },
+        "alert": {
+          "layers": {
+            "brow": {
+              "owned_texels": 36,
+              "changed_texels": 8,
+              "sha256": "379fde0098af16952268af14d68b16932f10e530d2701abbe22bea64c2f55a48"
+            },
+            "eye": {
+              "owned_texels": 176,
+              "changed_texels": 52,
+              "sha256": "202fc9ca864ae1c6693f2d0f99f76521fe5a1193b258304ae5d49e220b95b146"
+            },
+            "mouth": {
+              "owned_texels": 66,
+              "changed_texels": 66,
+              "sha256": "d0e2f1fcb04bff49ed9d6f1c813a710553b8d2f5c3042c546e6c70116682153a"
+            }
+          },
+          "mouth_corner_uv": [],
+          "combined_sha256": "7d59a1de08efd2e5774792e0c98bc17363a8c464ce48291baa3ef928ff3d78c3",
+          "cuboids": 451,
+          "uv_dims": [
+            240,
+            60
+          ],
+          "modified_packed_texels": 126
+        }
+      },
+      "unchanged": "source geometry, bones, hierarchy, animation, UV layout and all pixels outside owned regions"
+    }
+  }
+}

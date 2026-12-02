@@ -1,0 +1,51 @@
+{
+ "id": "npc006_outfit",
+ "version": "1",
+ "author": "Octidote",
+ "slot": "outfit",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-fit-006-r01",
+ "compatible_body": "yc-npc-006-r01",
+ "covers": [
+  "Spine.abdomen",
+  "Chest.shoulder yoke",
+  "UpperArmL.upper sleeve",
+  "ForearmL.lower sleeve",
+  "ThighL.upper leg",
+  "UpperArmR.upper sleeve",
+  "ForearmR.lower sleeve",
+  "ThighR.upper leg"
+ ],
+ "replacements": {
+  "Spine.abdomen": "Inner linen body tier 1 3",
+  "Chest.shoulder yoke": "Inner linen body tier 4 3",
+  "UpperArmL.upper sleeve": "Upper sleeve L 3",
+  "ForearmL.lower sleeve": "Roll sleeve cloth end L 3",
+  "ThighL.upper leg": "Trouser upper thigh L 3",
+  "UpperArmR.upper sleeve": "Upper sleeve R 3",
+  "ForearmR.lower sleeve": "Roll sleeve cloth end R 3",
+  "ThighR.upper leg": "Trouser upper thigh R 3"
+ },
+ "retain": [
+  "Chest.ribs",
+  "HandL.palm",
+  "HandL.thumb",
+  "HandR.palm",
+  "HandR.thumb",
+  "Hips.pelvis",
+  "Neck.neck",
+  "ShinL.calf",
+  "ShinR.calf"
+ ],
+ "requires": [
+  "body"
+ ]
+}

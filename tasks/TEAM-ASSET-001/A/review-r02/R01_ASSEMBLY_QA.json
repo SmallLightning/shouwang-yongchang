@@ -1,0 +1,4866 @@
+[
+  {
+    "asset": "3D-NPC-012",
+    "variant": "bare",
+    "blockbench_file": "asset_records/models/3D-NPC-012_v01/variants/bare/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": {
+          "local_source": "3D-NPC-012_儿童骨点灰模_无包_r01.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+        },
+        "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc012_bare_hair@1",
+      "3dnpc012_bare_head@1",
+      "3dnpc012_bare_outfit@1",
+      "3dnpc012_bare_belt@1",
+      "3dnpc012_bare_shoes@1",
+      "3dnpc012_bare_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc012_bare_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc012_bare_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc012_bare_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Idle.png",
+      "ShortStep.png",
+      "BendKnee.png",
+      "Wave.png"
+    ],
+    "clips": [
+      "ShortStep",
+      "BendKnee",
+      "Idle",
+      "Wave",
+      "TurnHead"
+    ],
+    "glb": "asset_records/models/3D-NPC-012_v01/variants/bare/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc012_bare_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bare_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bare_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bare_body/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bare_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bare_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bare_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bare_head/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bare_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bare_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bare_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bare_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-012",
+    "variant": "bag",
+    "blockbench_file": "asset_records/models/3D-NPC-012_v01/variants/bag/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": {
+          "local_source": "3D-NPC-012_儿童骨点灰模_无包_r01.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+        },
+        "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc012_bag_hair@1",
+      "3dnpc012_bag_head@1",
+      "3dnpc012_bag_outfit@1",
+      "3dnpc012_bag_belt@1",
+      "3dnpc012_bag_shoes@1",
+      "3dnpc012_bag_prop@1",
+      "3dnpc012_bag_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc012_bag_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc012_bag_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc012_bag_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 447,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "ShortStep.png",
+      "BendKnee.png",
+      "Wave.png"
+    ],
+    "clips": [
+      "ShortStep",
+      "BendKnee",
+      "Idle",
+      "Wave",
+      "TurnHead"
+    ],
+    "glb": "asset_records/models/3D-NPC-012_v01/variants/bag/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc012_bag_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bag_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_body/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bag_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bag_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_head/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bag_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bag_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_prop/1/module.json"
+      },
+      {
+        "id": "3dnpc012_bag_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc012_bag_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-004",
+    "variant": "main",
+    "blockbench_file": {
+      "local_source": "r01/3D-NPC-004/variants/main/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "086e0ffa3bdfe21a3749cdd785db2bbb24bf52da3fb610423e45602bf3dc3c94"
+    },
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-003_v01/3D-NPC-003_v01.bbmodel",
+        "sha256": "7e98200c02a9c3aa4a08450af17606619d1c686cc40680330229a51bd3c3bc5a"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc004_main_hair@1",
+      "3dnpc004_main_head@1",
+      "3dnpc004_main_outfit@1",
+      "3dnpc004_main_belt@1",
+      "3dnpc004_main_shoes@1",
+      "3dnpc004_main_prop@1",
+      "3dnpc004_main_hairband@1",
+      "3dnpc004_main_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc004_main_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc004_main_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc004_main_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 403,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Idle.png",
+      "Walk.png",
+      "MapReview.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "TurnHead",
+      "MapReview"
+    ],
+    "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-004_main.glb",
+    "modules": [
+      {
+        "id": "3dnpc004_main_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_body/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_head/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_prop/1/module.json"
+      },
+      {
+        "id": "3dnpc004_main_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_main_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-004",
+    "variant": "spread_map",
+    "blockbench_file": {
+      "local_source": "r01/3D-NPC-004/variants/spread_map/model.bbmodel",
+      "publication": "本次范围外或仅作历史输入",
+      "sha256": "7a8c130045b7ebf8d3be9a4a98638349f1cac0804d4d9c45132d1f0aa201a2be"
+    },
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-003_v01/3D-NPC-003_v01.bbmodel",
+        "sha256": "7e98200c02a9c3aa4a08450af17606619d1c686cc40680330229a51bd3c3bc5a"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc004_spread_map_hair@1",
+      "3dnpc004_spread_map_head@1",
+      "3dnpc004_spread_map_outfit@1",
+      "3dnpc004_spread_map_belt@1",
+      "3dnpc004_spread_map_shoes@1",
+      "3dnpc004_spread_map_hairband@1",
+      "3dnpc004_spread_map_prop@1",
+      "3dnpc004_spread_map_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc004_spread_map_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc004_spread_map_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc004_spread_map_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 389,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "MapHeld.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "TurnHead",
+      "MapReview",
+      "MapHeld"
+    ],
+    "glb": "tasks/TEAM-ASSET-001/A/review-r02/dora/scene/npc-004_spread_map.glb",
+    "modules": [
+      {
+        "id": "3dnpc004_spread_map_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_body/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_head/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_prop/1/module.json"
+      },
+      {
+        "id": "3dnpc004_spread_map_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc004_spread_map_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-015",
+    "variant": "main",
+    "blockbench_file": "asset_records/models/3D-NPC-015_v01/variants/main/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-007_v01/3D-NPC-007_v01.bbmodel",
+        "sha256": "a77db10edfba49a3b50374269cf6b28b0fa4a2ed8f645c0875ad54e703c032b0"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc015_main_hair@1",
+      "3dnpc015_main_head@1",
+      "3dnpc015_main_outfit@1",
+      "3dnpc015_main_shoes@1",
+      "3dnpc015_main_belt@1",
+      "3dnpc015_main_prop@1",
+      "3dnpc015_main_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc015_main_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc015_main_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc015_main_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 431,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "Talk.png",
+      "LookBack.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend",
+      "LookBack"
+    ],
+    "glb": "asset_records/models/3D-NPC-015_v01/variants/main/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc015_main_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc015_main_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_body/1/module.json"
+      },
+      {
+        "id": "3dnpc015_main_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc015_main_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_head/1/module.json"
+      },
+      {
+        "id": "3dnpc015_main_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc015_main_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_prop/1/module.json"
+      },
+      {
+        "id": "3dnpc015_main_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-015-r01",
+        "compatible_body": "yc-fit-015-r01",
+        "path": "modules/3dnpc015_main_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-013",
+    "variant": "adult_low_knot",
+    "blockbench_file": "asset_records/models/3D-NPC-013_v01/variants/adult_low_knot/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc013_adult_low_knot_hair@1",
+      "3dnpc013_adult_low_knot_head@1",
+      "3dnpc013_adult_low_knot_outfit@1",
+      "3dnpc013_adult_low_knot_shoes@1",
+      "3dnpc013_adult_low_knot_belt@1",
+      "3dnpc013_adult_low_knot_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc013_adult_low_knot_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc013_adult_low_knot_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dnpc013_adult_low_knot_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 225,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "TurnHead.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dnpc013_adult_low_knot_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dnpc013_adult_low_knot_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_low_knot_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dnpc013_adult_low_knot_body/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_low_knot_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dnpc013_adult_low_knot_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_low_knot_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dnpc013_adult_low_knot_head/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_low_knot_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dnpc013_adult_low_knot_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_low_knot_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dnpc013_adult_low_knot_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-013",
+    "variant": "adult_wrap",
+    "blockbench_file": "asset_records/models/3D-NPC-013_v01/variants/adult_wrap/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel",
+        "sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc013_adult_wrap_hairband@1",
+      "3dnpc013_adult_wrap_hair@1",
+      "3dnpc013_adult_wrap_head@1",
+      "3dnpc013_adult_wrap_outfit@1",
+      "3dnpc013_adult_wrap_belt@1",
+      "3dnpc013_adult_wrap_shoes@1",
+      "3dnpc013_adult_wrap_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc013_adult_wrap_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc013_adult_wrap_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc013_adult_wrap_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "TurnHead.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dnpc013_adult_wrap_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_wrap_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_body/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_wrap_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_wrap_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_wrap_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_head/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_wrap_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc013_adult_wrap_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc013_adult_wrap_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-013",
+    "variant": "elder_short_gray",
+    "blockbench_file": "asset_records/models/3D-NPC-013_v01/variants/elder_short_gray/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-011_v01/variants/elder_man/3D-NPC-011M_v01.bbmodel",
+        "sha256": "f2573f704d6d51720bb05ddd09191e7ad950d94b1cfc6c5a4733bbbe1bfee5f2"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc013_elder_short_gray_hair@1",
+      "3dnpc013_elder_short_gray_hairband@1",
+      "3dnpc013_elder_short_gray_head@1",
+      "3dnpc013_elder_short_gray_outfit@1",
+      "3dnpc013_elder_short_gray_shoes@1",
+      "3dnpc013_elder_short_gray_belt@1",
+      "3dnpc013_elder_short_gray_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc013_elder_short_gray_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc013_elder_short_gray_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc013_elder_short_gray_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 518,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "TurnHead.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "TurnHead"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dnpc013_elder_short_gray_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_short_gray_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_body/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_short_gray_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_short_gray_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_short_gray_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_head/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_short_gray_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_short_gray_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-011m-r01",
+        "compatible_body": "yc-fit-011m-r01",
+        "path": "modules/3dnpc013_elder_short_gray_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-013",
+    "variant": "elder_kerchief",
+    "blockbench_file": "asset_records/models/3D-NPC-013_v01/variants/elder_kerchief/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-011_v01/variants/elder_woman/3D-NPC-011F_v01.bbmodel",
+        "sha256": "f4ee7bac9e239206d075d864cc0fbc8ab2576ec8ffac3cc7a6d3c132fe499627"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc013_elder_kerchief_hair@1",
+      "3dnpc013_elder_kerchief_head@1",
+      "3dnpc013_elder_kerchief_outfit@1",
+      "3dnpc013_elder_kerchief_shoes@1",
+      "3dnpc013_elder_kerchief_belt@1",
+      "3dnpc013_elder_kerchief_hairband@1",
+      "3dnpc013_elder_kerchief_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc013_elder_kerchief_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc013_elder_kerchief_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc013_elder_kerchief_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 515,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "TurnHead.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "TurnHead"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dnpc013_elder_kerchief_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_kerchief_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_body/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_kerchief_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_kerchief_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_kerchief_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_head/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_kerchief_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc013_elder_kerchief_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-011f-r01",
+        "compatible_body": "yc-fit-011f-r01",
+        "path": "modules/3dnpc013_elder_kerchief_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-013",
+    "variant": "child_twin_buns",
+    "blockbench_file": "asset_records/models/3D-NPC-013_v01/variants/child_twin_buns/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": {
+          "local_source": "3D-NPC-012_儿童骨点灰模_无包_r01.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+        },
+        "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc013_child_twin_buns_hair@1",
+      "3dnpc013_child_twin_buns_hairband@1",
+      "3dnpc013_child_twin_buns_head@1",
+      "3dnpc013_child_twin_buns_outfit@1",
+      "3dnpc013_child_twin_buns_belt@1",
+      "3dnpc013_child_twin_buns_shoes@1",
+      "3dnpc013_child_twin_buns_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc013_child_twin_buns_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc013_child_twin_buns_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc013_child_twin_buns_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "TurnHead.png",
+      "ShortStep.png"
+    ],
+    "clips": [
+      "ShortStep",
+      "BendKnee",
+      "Idle",
+      "Wave",
+      "TurnHead"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dnpc013_child_twin_buns_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_twin_buns_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_body/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_twin_buns_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_twin_buns_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_twin_buns_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_head/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_twin_buns_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_twin_buns_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_twin_buns_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-013",
+    "variant": "child_single_tie",
+    "blockbench_file": "asset_records/models/3D-NPC-013_v01/variants/child_single_tie/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": {
+          "local_source": "3D-NPC-012_儿童骨点灰模_无包_r01.bbmodel",
+          "publication": "本次范围外或仅作历史输入",
+          "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+        },
+        "sha256": "cd706af03d1e30b0bda10657fa7ac40c4e910db0a04775bb21d1036731da33d8"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc013_child_single_tie_hair@1",
+      "3dnpc013_child_single_tie_head@1",
+      "3dnpc013_child_single_tie_outfit@1",
+      "3dnpc013_child_single_tie_belt@1",
+      "3dnpc013_child_single_tie_shoes@1",
+      "3dnpc013_child_single_tie_hairband@1",
+      "3dnpc013_child_single_tie_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc013_child_single_tie_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc013_child_single_tie_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc013_child_single_tie_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 405,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "TurnHead.png",
+      "ShortStep.png"
+    ],
+    "clips": [
+      "ShortStep",
+      "BendKnee",
+      "Idle",
+      "Wave",
+      "TurnHead"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dnpc013_child_single_tie_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_single_tie_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_body/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_single_tie_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_single_tie_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_single_tie_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_head/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_single_tie_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc013_child_single_tie_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-012-r01",
+        "compatible_body": "yc-fit-012-r01",
+        "path": "modules/3dnpc013_child_single_tie_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-006",
+    "variant": "cross_collar",
+    "blockbench_file": "asset_records/models/3D-SHR-006_v01/variants/cross_collar/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr006_cross_collar_hair@1",
+      "3dshr006_cross_collar_head@1",
+      "3dshr006_cross_collar_outfit@1",
+      "3dshr006_cross_collar_shoes@1",
+      "3dshr006_cross_collar_belt@1",
+      "3dshr006_cross_collar_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr006_cross_collar_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr006_cross_collar_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr006_cross_collar_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 225,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "ElbowFit.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4",
+      "ElbowFit"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr006_cross_collar_upper",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "components/3dshr006_cross_collar_upper/1/module.json"
+      },
+      {
+        "id": "3dshr006_cross_collar_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr006_cross_collar_belt/1/module.json"
+      },
+      {
+        "id": "3dshr006_cross_collar_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr006_cross_collar_body/1/module.json"
+      },
+      {
+        "id": "3dshr006_cross_collar_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr006_cross_collar_hair/1/module.json"
+      },
+      {
+        "id": "3dshr006_cross_collar_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr006_cross_collar_head/1/module.json"
+      },
+      {
+        "id": "3dshr006_cross_collar_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr006_cross_collar_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr006_cross_collar_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr006_cross_collar_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-006",
+    "variant": "rolled_sleeve",
+    "blockbench_file": "asset_records/models/3D-SHR-006_v01/variants/rolled_sleeve/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel",
+        "sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7"
+      }
+    ],
+    "r1_choices": [
+      "3dshr006_rolled_sleeve_hair@1",
+      "3dshr006_rolled_sleeve_head@1",
+      "3dshr006_rolled_sleeve_outfit@1",
+      "3dshr006_rolled_sleeve_belt@1",
+      "3dshr006_rolled_sleeve_shoes@1",
+      "3dshr006_rolled_sleeve_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr006_rolled_sleeve_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr006_rolled_sleeve_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr006_rolled_sleeve_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "ElbowFit.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend",
+      "ElbowFit"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr006_rolled_sleeve_upper",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "components/3dshr006_rolled_sleeve_upper/1/module.json"
+      },
+      {
+        "id": "3dshr006_rolled_sleeve_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr006_rolled_sleeve_belt/1/module.json"
+      },
+      {
+        "id": "3dshr006_rolled_sleeve_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr006_rolled_sleeve_body/1/module.json"
+      },
+      {
+        "id": "3dshr006_rolled_sleeve_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr006_rolled_sleeve_hair/1/module.json"
+      },
+      {
+        "id": "3dshr006_rolled_sleeve_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr006_rolled_sleeve_head/1/module.json"
+      },
+      {
+        "id": "3dshr006_rolled_sleeve_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr006_rolled_sleeve_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr006_rolled_sleeve_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr006_rolled_sleeve_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-006",
+    "variant": "short_overjacket",
+    "blockbench_file": "asset_records/models/3D-SHR-006_v01/variants/short_overjacket/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-008_v01/3D-NPC-008_v01.bbmodel",
+        "sha256": "6e35c130ae2e809f10b33a4eba779a17d95e01068a31c773050a27b180be7ad7"
+      }
+    ],
+    "r1_choices": [
+      "3dshr006_short_overjacket_hair@1",
+      "3dshr006_short_overjacket_head@1",
+      "3dshr006_short_overjacket_outfit@1",
+      "3dshr006_short_overjacket_belt@1",
+      "3dshr006_short_overjacket_shoes@1",
+      "3dshr006_short_overjacket_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr006_short_overjacket_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr006_short_overjacket_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr006_short_overjacket_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 431,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "ElbowFit.png",
+      "Walk.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend",
+      "ElbowFit"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr006_short_overjacket_upper",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "components/3dshr006_short_overjacket_upper/1/module.json"
+      },
+      {
+        "id": "3dshr006_short_overjacket_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dshr006_short_overjacket_belt/1/module.json"
+      },
+      {
+        "id": "3dshr006_short_overjacket_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dshr006_short_overjacket_body/1/module.json"
+      },
+      {
+        "id": "3dshr006_short_overjacket_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dshr006_short_overjacket_hair/1/module.json"
+      },
+      {
+        "id": "3dshr006_short_overjacket_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dshr006_short_overjacket_head/1/module.json"
+      },
+      {
+        "id": "3dshr006_short_overjacket_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dshr006_short_overjacket_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr006_short_overjacket_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dshr006_short_overjacket_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-007",
+    "variant": "straight_trousers",
+    "blockbench_file": "asset_records/models/3D-SHR-007_v01/variants/straight_trousers/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr007_straight_trousers_hair@1",
+      "3dshr007_straight_trousers_head@1",
+      "3dshr007_straight_trousers_outfit@1",
+      "3dshr007_straight_trousers_shoes@1",
+      "3dshr007_straight_trousers_belt@1",
+      "3dshr007_straight_trousers_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr007_straight_trousers_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr007_straight_trousers_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr007_straight_trousers_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 225,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr007_straight_trousers_lower",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "components/3dshr007_straight_trousers_lower/1/module.json"
+      },
+      {
+        "id": "3dshr007_straight_trousers_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr007_straight_trousers_belt/1/module.json"
+      },
+      {
+        "id": "3dshr007_straight_trousers_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr007_straight_trousers_body/1/module.json"
+      },
+      {
+        "id": "3dshr007_straight_trousers_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr007_straight_trousers_hair/1/module.json"
+      },
+      {
+        "id": "3dshr007_straight_trousers_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr007_straight_trousers_head/1/module.json"
+      },
+      {
+        "id": "3dshr007_straight_trousers_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr007_straight_trousers_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr007_straight_trousers_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr007_straight_trousers_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-007",
+    "variant": "rolled_trousers",
+    "blockbench_file": "asset_records/models/3D-SHR-007_v01/variants/rolled_trousers/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel",
+        "sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7"
+      }
+    ],
+    "r1_choices": [
+      "3dshr007_rolled_trousers_hair@1",
+      "3dshr007_rolled_trousers_head@1",
+      "3dshr007_rolled_trousers_outfit@1",
+      "3dshr007_rolled_trousers_belt@1",
+      "3dshr007_rolled_trousers_shoes@1",
+      "3dshr007_rolled_trousers_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr007_rolled_trousers_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr007_rolled_trousers_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr007_rolled_trousers_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr007_rolled_trousers_lower",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "components/3dshr007_rolled_trousers_lower/1/module.json"
+      },
+      {
+        "id": "3dshr007_rolled_trousers_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr007_rolled_trousers_belt/1/module.json"
+      },
+      {
+        "id": "3dshr007_rolled_trousers_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr007_rolled_trousers_body/1/module.json"
+      },
+      {
+        "id": "3dshr007_rolled_trousers_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr007_rolled_trousers_hair/1/module.json"
+      },
+      {
+        "id": "3dshr007_rolled_trousers_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr007_rolled_trousers_head/1/module.json"
+      },
+      {
+        "id": "3dshr007_rolled_trousers_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr007_rolled_trousers_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr007_rolled_trousers_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr007_rolled_trousers_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-007",
+    "variant": "short_front",
+    "blockbench_file": "asset_records/models/3D-SHR-007_v01/variants/short_front/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-010_v01/3D-NPC-010_v01.bbmodel",
+        "sha256": "56d09a505bd09f08b0de0c774a02fc824278be503fcf8e53c7fc98b1cce45530"
+      }
+    ],
+    "r1_choices": [
+      "3dshr007_short_front_hair@1",
+      "3dshr007_short_front_head@1",
+      "3dshr007_short_front_outfit@1",
+      "3dshr007_short_front_shoes@1",
+      "3dshr007_short_front_belt@1",
+      "3dshr007_short_front_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr007_short_front_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr007_short_front_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr007_short_front_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 589,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "CrossArms",
+      "DeepBend",
+      "Walk",
+      "BendKnee",
+      "ElbowCheck",
+      "Idle",
+      "Talk",
+      "TurnHead",
+      "RaiseHand"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr007_short_front_lower",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "components/3dshr007_short_front_lower/1/module.json"
+      },
+      {
+        "id": "3dshr007_short_front_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_short_front_belt/1/module.json"
+      },
+      {
+        "id": "3dshr007_short_front_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_short_front_body/1/module.json"
+      },
+      {
+        "id": "3dshr007_short_front_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_short_front_hair/1/module.json"
+      },
+      {
+        "id": "3dshr007_short_front_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_short_front_head/1/module.json"
+      },
+      {
+        "id": "3dshr007_short_front_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_short_front_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr007_short_front_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_short_front_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-007",
+    "variant": "long_split",
+    "blockbench_file": "asset_records/models/3D-SHR-007_v01/variants/long_split/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-010_v01/3D-NPC-010_v01.bbmodel",
+        "sha256": "56d09a505bd09f08b0de0c774a02fc824278be503fcf8e53c7fc98b1cce45530"
+      }
+    ],
+    "r1_choices": [
+      "3dshr007_long_split_hair@1",
+      "3dshr007_long_split_head@1",
+      "3dshr007_long_split_outfit@1",
+      "3dshr007_long_split_shoes@1",
+      "3dshr007_long_split_belt@1",
+      "3dshr007_long_split_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr007_long_split_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr007_long_split_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr007_long_split_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 593,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "CrossArms",
+      "DeepBend",
+      "Walk",
+      "BendKnee",
+      "ElbowCheck",
+      "Idle",
+      "Talk",
+      "TurnHead",
+      "RaiseHand"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr007_long_split_lower",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "components/3dshr007_long_split_lower/1/module.json"
+      },
+      {
+        "id": "3dshr007_long_split_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_long_split_belt/1/module.json"
+      },
+      {
+        "id": "3dshr007_long_split_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_long_split_body/1/module.json"
+      },
+      {
+        "id": "3dshr007_long_split_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_long_split_hair/1/module.json"
+      },
+      {
+        "id": "3dshr007_long_split_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_long_split_head/1/module.json"
+      },
+      {
+        "id": "3dshr007_long_split_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_long_split_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr007_long_split_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-010-r01",
+        "compatible_body": "yc-fit-010-r01",
+        "path": "modules/3dshr007_long_split_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-008",
+    "variant": "low_cloth",
+    "blockbench_file": "asset_records/models/3D-SHR-008_v01/variants/low_cloth/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr008_low_cloth_hair@1",
+      "3dshr008_low_cloth_head@1",
+      "3dshr008_low_cloth_outfit@1",
+      "3dshr008_low_cloth_shoes@1",
+      "3dshr008_low_cloth_belt@1",
+      "3dshr008_low_cloth_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr008_low_cloth_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr008_low_cloth_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr008_low_cloth_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 225,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr008_low_cloth_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_low_cloth_belt/1/module.json"
+      },
+      {
+        "id": "3dshr008_low_cloth_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_low_cloth_body/1/module.json"
+      },
+      {
+        "id": "3dshr008_low_cloth_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_low_cloth_hair/1/module.json"
+      },
+      {
+        "id": "3dshr008_low_cloth_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_low_cloth_head/1/module.json"
+      },
+      {
+        "id": "3dshr008_low_cloth_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_low_cloth_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr008_low_cloth_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_low_cloth_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-008",
+    "variant": "short_boot",
+    "blockbench_file": "asset_records/models/3D-SHR-008_v01/variants/short_boot/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr008_short_boot_hair@1",
+      "3dshr008_short_boot_head@1",
+      "3dshr008_short_boot_outfit@1",
+      "3dshr008_short_boot_shoes@1",
+      "3dshr008_short_boot_belt@1",
+      "3dshr008_short_boot_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr008_short_boot_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr008_short_boot_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr008_short_boot_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 235,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr008_short_boot_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_short_boot_belt/1/module.json"
+      },
+      {
+        "id": "3dshr008_short_boot_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_short_boot_body/1/module.json"
+      },
+      {
+        "id": "3dshr008_short_boot_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_short_boot_hair/1/module.json"
+      },
+      {
+        "id": "3dshr008_short_boot_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_short_boot_head/1/module.json"
+      },
+      {
+        "id": "3dshr008_short_boot_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_short_boot_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr008_short_boot_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_short_boot_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-008",
+    "variant": "straw_bound",
+    "blockbench_file": "asset_records/models/3D-SHR-008_v01/variants/straw_bound/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr008_straw_bound_hair@1",
+      "3dshr008_straw_bound_head@1",
+      "3dshr008_straw_bound_outfit@1",
+      "3dshr008_straw_bound_shoes@1",
+      "3dshr008_straw_bound_belt@1",
+      "3dshr008_straw_bound_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr008_straw_bound_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr008_straw_bound_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr008_straw_bound_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 223,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr008_straw_bound_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_straw_bound_belt/1/module.json"
+      },
+      {
+        "id": "3dshr008_straw_bound_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_straw_bound_body/1/module.json"
+      },
+      {
+        "id": "3dshr008_straw_bound_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_straw_bound_hair/1/module.json"
+      },
+      {
+        "id": "3dshr008_straw_bound_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_straw_bound_head/1/module.json"
+      },
+      {
+        "id": "3dshr008_straw_bound_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_straw_bound_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr008_straw_bound_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr008_straw_bound_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-009",
+    "variant": "plain_wrap",
+    "blockbench_file": "asset_records/models/3D-SHR-009_v01/variants/plain_wrap/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel",
+        "sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7"
+      }
+    ],
+    "r1_choices": [
+      "3dshr009_plain_wrap_hairband@1",
+      "3dshr009_plain_wrap_hair@1",
+      "3dshr009_plain_wrap_head@1",
+      "3dshr009_plain_wrap_outfit@1",
+      "3dshr009_plain_wrap_belt@1",
+      "3dshr009_plain_wrap_shoes@1",
+      "3dshr009_plain_wrap_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr009_plain_wrap_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr009_plain_wrap_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr009_plain_wrap_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "AttachmentReview.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend",
+      "AttachmentReview"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr009_plain_wrap_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_belt/1/module.json"
+      },
+      {
+        "id": "3dshr009_plain_wrap_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_body/1/module.json"
+      },
+      {
+        "id": "3dshr009_plain_wrap_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_hair/1/module.json"
+      },
+      {
+        "id": "3dshr009_plain_wrap_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_hairband/1/module.json"
+      },
+      {
+        "id": "3dshr009_plain_wrap_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_head/1/module.json"
+      },
+      {
+        "id": "3dshr009_plain_wrap_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr009_plain_wrap_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dshr009_plain_wrap_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-009",
+    "variant": "wood_hairpin",
+    "blockbench_file": "asset_records/models/3D-SHR-009_v01/variants/wood_hairpin/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr009_wood_hairpin_hair@1",
+      "3dshr009_wood_hairpin_head@1",
+      "3dshr009_wood_hairpin_outfit@1",
+      "3dshr009_wood_hairpin_shoes@1",
+      "3dshr009_wood_hairpin_belt@1",
+      "3dshr009_wood_hairpin_hairband@1",
+      "3dshr009_wood_hairpin_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr009_wood_hairpin_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr009_wood_hairpin_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr009_wood_hairpin_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 228,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "AttachmentReview.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4",
+      "AttachmentReview"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr009_wood_hairpin_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_belt/1/module.json"
+      },
+      {
+        "id": "3dshr009_wood_hairpin_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_body/1/module.json"
+      },
+      {
+        "id": "3dshr009_wood_hairpin_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_hair/1/module.json"
+      },
+      {
+        "id": "3dshr009_wood_hairpin_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_hairband/1/module.json"
+      },
+      {
+        "id": "3dshr009_wood_hairpin_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_head/1/module.json"
+      },
+      {
+        "id": "3dshr009_wood_hairpin_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr009_wood_hairpin_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_wood_hairpin_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-009",
+    "variant": "sash",
+    "blockbench_file": "asset_records/models/3D-SHR-009_v01/variants/sash/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-009_v08/3D-NPC-009_v08.bbmodel",
+        "sha256": "6bda9df8180d59867174c9f65fa0dfaa834188df706eaa93a96b8588a03e191f"
+      }
+    ],
+    "r1_choices": [
+      "3dshr009_sash_hair@1",
+      "3dshr009_sash_head@1",
+      "3dshr009_sash_outfit@1",
+      "3dshr009_sash_shoes@1",
+      "3dshr009_sash_belt@1",
+      "3dshr009_sash_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "Chest.ribs",
+        "uuid": "8e7c586c-b2ae-5403-9360-c0ee0e549401",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr009_sash_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr009_sash_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Hips.pelvis",
+        "uuid": "cf452235-b5a0-542f-b4ca-34b97dcc4384",
+        "covered_by": "3dshr009_sash_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 225,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "AttachmentReview.png"
+    ],
+    "clips": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend",
+      "Talk",
+      "WalkStart",
+      "WalkStop",
+      "WalkTurnRight90",
+      "WalkUpStairs4",
+      "WalkDownStairs4",
+      "AttachmentReview"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr009_sash_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_sash_belt/1/module.json"
+      },
+      {
+        "id": "3dshr009_sash_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_sash_body/1/module.json"
+      },
+      {
+        "id": "3dshr009_sash_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_sash_hair/1/module.json"
+      },
+      {
+        "id": "3dshr009_sash_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_sash_head/1/module.json"
+      },
+      {
+        "id": "3dshr009_sash_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_sash_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr009_sash_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-009-r01",
+        "compatible_body": "yc-fit-009-r01",
+        "path": "modules/3dshr009_sash_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-SHR-009",
+    "variant": "fabric_pouch",
+    "blockbench_file": "asset_records/models/3D-SHR-009_v01/variants/fabric_pouch/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-007_v01/3D-NPC-007_v01.bbmodel",
+        "sha256": "a77db10edfba49a3b50374269cf6b28b0fa4a2ed8f645c0875ad54e703c032b0"
+      }
+    ],
+    "r1_choices": [
+      "3dshr009_fabric_pouch_hair@1",
+      "3dshr009_fabric_pouch_head@1",
+      "3dshr009_fabric_pouch_outfit@1",
+      "3dshr009_fabric_pouch_prop@1",
+      "3dshr009_fabric_pouch_shoes@1",
+      "3dshr009_fabric_pouch_belt@1",
+      "3dshr009_fabric_pouch_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dshr009_fabric_pouch_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dshr009_fabric_pouch_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dshr009_fabric_pouch_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 451,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "AttachmentReview.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend",
+      "AttachmentReview"
+    ],
+    "glb": null,
+    "modules": [
+      {
+        "id": "3dshr009_fabric_pouch_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_belt/1/module.json"
+      },
+      {
+        "id": "3dshr009_fabric_pouch_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_body/1/module.json"
+      },
+      {
+        "id": "3dshr009_fabric_pouch_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_hair/1/module.json"
+      },
+      {
+        "id": "3dshr009_fabric_pouch_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_head/1/module.json"
+      },
+      {
+        "id": "3dshr009_fabric_pouch_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_outfit/1/module.json"
+      },
+      {
+        "id": "3dshr009_fabric_pouch_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_prop/1/module.json"
+      },
+      {
+        "id": "3dshr009_fabric_pouch_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dshr009_fabric_pouch_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-014",
+    "variant": "field",
+    "blockbench_file": "asset_records/models/3D-NPC-014_v01/variants/field/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-006_v01/3D-NPC-006_v01.bbmodel",
+        "sha256": "5d18bd7ff52700eb64e6dea9996cef977c0d97762120daf51faa6d828555d2d7"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc014_field_hair@1",
+      "3dnpc014_field_head@1",
+      "3dnpc014_field_outfit@1",
+      "3dnpc014_field_belt@1",
+      "3dnpc014_field_shoes@1",
+      "3dnpc014_field_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc014_field_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc014_field_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc014_field_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 441,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "glb": "asset_records/models/3D-NPC-014_v01/variants/field/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc014_field_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc014_field_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc014_field_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc014_field_body/1/module.json"
+      },
+      {
+        "id": "3dnpc014_field_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc014_field_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc014_field_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc014_field_head/1/module.json"
+      },
+      {
+        "id": "3dnpc014_field_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc014_field_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc014_field_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-006-r01",
+        "compatible_body": "yc-fit-006-r01",
+        "path": "modules/3dnpc014_field_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-014",
+    "variant": "merchant",
+    "blockbench_file": "asset_records/models/3D-NPC-014_v01/variants/merchant/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-007_v01/3D-NPC-007_v01.bbmodel",
+        "sha256": "a77db10edfba49a3b50374269cf6b28b0fa4a2ed8f645c0875ad54e703c032b0"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc014_merchant_hair@1",
+      "3dnpc014_merchant_head@1",
+      "3dnpc014_merchant_outfit@1",
+      "3dnpc014_merchant_prop@1",
+      "3dnpc014_merchant_shoes@1",
+      "3dnpc014_merchant_belt@1",
+      "3dnpc014_merchant_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc014_merchant_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc014_merchant_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc014_merchant_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 451,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "glb": "asset_records/models/3D-NPC-014_v01/variants/merchant/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc014_merchant_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc014_merchant_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_body/1/module.json"
+      },
+      {
+        "id": "3dnpc014_merchant_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc014_merchant_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_head/1/module.json"
+      },
+      {
+        "id": "3dnpc014_merchant_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc014_merchant_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_prop/1/module.json"
+      },
+      {
+        "id": "3dnpc014_merchant_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-007-r01",
+        "compatible_body": "yc-fit-007-r01",
+        "path": "modules/3dnpc014_merchant_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-014",
+    "variant": "council",
+    "blockbench_file": "asset_records/models/3D-NPC-014_v01/variants/council/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-003_v01/3D-NPC-003_v01.bbmodel",
+        "sha256": "7e98200c02a9c3aa4a08450af17606619d1c686cc40680330229a51bd3c3bc5a"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc014_council_hair@1",
+      "3dnpc014_council_head@1",
+      "3dnpc014_council_outfit@1",
+      "3dnpc014_council_belt@1",
+      "3dnpc014_council_shoes@1",
+      "3dnpc014_council_prop@1",
+      "3dnpc014_council_hairband@1",
+      "3dnpc014_council_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "ForearmL.lower sleeve",
+        "uuid": "dd82a214-164a-59cf-af6b-c6edec7c4122",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ForearmR.lower sleeve",
+        "uuid": "5cdb0d75-3bfe-5a8a-98e6-1d1e787e3e06",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc014_council_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc014_council_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc014_council_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 403,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "TurnHead",
+      "MapReview",
+      "BendKnee"
+    ],
+    "glb": "asset_records/models/3D-NPC-014_v01/variants/council/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc014_council_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_body/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_hairband",
+        "version": "1",
+        "slot": "hairband",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_hairband/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_head/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_prop",
+        "version": "1",
+        "slot": "prop",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_prop/1/module.json"
+      },
+      {
+        "id": "3dnpc014_council_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-004-r01",
+        "compatible_body": "yc-fit-004-r01",
+        "path": "modules/3dnpc014_council_shoes/1/module.json"
+      }
+    ]
+  },
+  {
+    "asset": "3D-NPC-014",
+    "variant": "smith",
+    "blockbench_file": "asset_records/models/3D-NPC-014_v01/variants/smith/model.bbmodel",
+    "source_sha256": [
+      {
+        "source": "asset_records/models/3D-NPC-008_v01/3D-NPC-008_v01.bbmodel",
+        "sha256": "6e35c130ae2e809f10b33a4eba779a17d95e01068a31c773050a27b180be7ad7"
+      }
+    ],
+    "r1_choices": [
+      "3dnpc014_smith_hair@1",
+      "3dnpc014_smith_head@1",
+      "3dnpc014_smith_outfit@1",
+      "3dnpc014_smith_belt@1",
+      "3dnpc014_smith_shoes@1",
+      "3dnpc014_smith_body@1"
+    ],
+    "retained_tiles_verified": true,
+    "removed_regions": [
+      {
+        "region": "UpperArmL.upper sleeve",
+        "uuid": "a291db72-85df-5dee-8bec-07e26bf04e97",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "UpperArmR.upper sleeve",
+        "uuid": "fa7059aa-2cbc-5aea-8af6-8fc9742ceaea",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Chest.shoulder yoke",
+        "uuid": "6edaca3f-aed7-5577-9eb9-3256ed02ec30",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "Spine.abdomen",
+        "uuid": "1b22120e-9a3e-5919-9bdf-c10503d4079a",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootL.foot",
+        "uuid": "8ba7fb4c-95dc-5bd3-8959-007c5e626c14",
+        "covered_by": "3dnpc014_smith_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinL.calf",
+        "uuid": "2fe39f77-6523-5633-916d-c4cc9195885c",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighL.upper leg",
+        "uuid": "eb4f41fe-f4f9-5740-a784-e19626739274",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "FootR.foot",
+        "uuid": "bafe2c4e-47d1-501e-b1ba-27e3a99c9e88",
+        "covered_by": "3dnpc014_smith_shoes",
+        "triangles": 12
+      },
+      {
+        "region": "ShinR.calf",
+        "uuid": "6d9e43b3-cd19-54dc-90dc-4f3c2023cd87",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      },
+      {
+        "region": "ThighR.upper leg",
+        "uuid": "ce2abc17-b1a0-5baf-8a91-d4a4e9e4e828",
+        "covered_by": "3dnpc014_smith_outfit",
+        "triangles": 12
+      }
+    ],
+    "element_count": 461,
+    "joint_count": 27,
+    "review_images": [
+      "STAND.png",
+      "HIGH_ANGLE.png",
+      "Walk.png",
+      "BendKnee.png"
+    ],
+    "clips": [
+      "Idle",
+      "Walk",
+      "Talk",
+      "Gesture",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "glb": "asset_records/models/3D-NPC-014_v01/variants/smith/character.glb",
+    "modules": [
+      {
+        "id": "3dnpc014_smith_belt",
+        "version": "1",
+        "slot": "belt",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dnpc014_smith_belt/1/module.json"
+      },
+      {
+        "id": "3dnpc014_smith_body",
+        "version": "1",
+        "slot": "body",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dnpc014_smith_body/1/module.json"
+      },
+      {
+        "id": "3dnpc014_smith_hair",
+        "version": "1",
+        "slot": "hair",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dnpc014_smith_hair/1/module.json"
+      },
+      {
+        "id": "3dnpc014_smith_head",
+        "version": "1",
+        "slot": "head",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dnpc014_smith_head/1/module.json"
+      },
+      {
+        "id": "3dnpc014_smith_outfit",
+        "version": "1",
+        "slot": "outfit",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dnpc014_smith_outfit/1/module.json"
+      },
+      {
+        "id": "3dnpc014_smith_shoes",
+        "version": "1",
+        "slot": "shoes",
+        "skeleton": "yc-core-fit-008-r01",
+        "compatible_body": "yc-fit-008-r01",
+        "path": "modules/3dnpc014_smith_shoes/1/module.json"
+      }
+    ]
+  }
+]

@@ -1,0 +1,678 @@
+{
+  "blockbench": "5.2.2",
+  "px_per_BB": 27,
+  "variants": {
+    "AdultMale_Square": {
+      "validation": {
+        "errors": [],
+        "warnings": []
+      },
+      "sha256": "de9c84e3cc3da08c149ba3f175583f6543572fd3c86aa03838e62eac790f2bd5",
+      "captures": {
+        "AdultMale_Square_bare_north.png": "8238e6fa6a76b4835937dca2d41a20adbd32badcbdcc92598e50f1418d0f5d9f",
+        "AdultMale_Square_bare_east.png": "e2649ad99948c023e8cec554b338d9c2573959147d00786b8cbc28dbd8676945",
+        "AdultMale_Square_bare_top.png": "0707293320e3a9306171c03ce8a50228c3e2387f755e4152880ceb9dd7b87471",
+        "AdultMale_Square_hair_north.png": "04c7fad9b2f538debb81f1255058e7d3bebaed889d797cc7f82b9b37a7c488e9",
+        "AdultMale_Square_hair_east.png": "7c80b46238b8d7eabc440bec173fe3e5a4e6548f15f06fd04f08d882fa385369",
+        "AdultMale_Square_hair_south.png": "531d069b5682826f2247d9b7f669fba971c954dc29d09352b0bfe912ebf16870",
+        "AdultMale_Square_hair_iso_ne.png": "b65d34e6d59ca3667e32dd2c197815ca4ea5d2b28d84f516cfed037bca010db7"
+      },
+      "registered_orthographic_views": {
+        "AdultMale_Square_bare_north.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Square_hair_north.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Square_hair_east.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Square_hair_south.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Square_bare_east.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Square_bare_top.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.5625
+          ],
+          "input_anchor_px": [
+            374.5,
+            394.5
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            147
+          ]
+        }
+      },
+      "axis_aligned_new_exposed_coplanar_face_pairs": {
+        "bare": 0,
+        "hair": 0
+      }
+    },
+    "AdultMale_Oval": {
+      "validation": {
+        "errors": [],
+        "warnings": []
+      },
+      "sha256": "410f3e21871823fb0b93727255f7a1610c00eb88974624dbcfc163a0ca9efe98",
+      "captures": {
+        "AdultMale_Oval_bare_north.png": "1bad92658ecd0a07bed9715696efca4f56bc4f4a765a00f4fd51937817c8c911",
+        "AdultMale_Oval_bare_east.png": "09c747004f6ad05ba2eca4159ef6df7ade7370f270072f28eebf2b016f4443a2",
+        "AdultMale_Oval_bare_top.png": "19b6158e2944a6f1c7c2abcfacf2a8ec1216d452b00a92c6d371aa5b4483956b",
+        "AdultMale_Oval_hair_north.png": "64fdb0f1c6295edcc9517c073196c7dbf248956a76cf108768f25dbe14d63580",
+        "AdultMale_Oval_hair_east.png": "0a2e82a0a05b9b6a38be3f1152f7bb910a9ad3a1b61d064e3b5b81123649cb92",
+        "AdultMale_Oval_hair_south.png": "6e465b75d0db356a7ab66c3cff18765e44bf47d748506bf6d1dcc39cec9bf698",
+        "AdultMale_Oval_hair_iso_ne.png": "35ad9447b54cb8a3653387aef4a1302d972b72a311c5a02a4294559210a0699e"
+      },
+      "registered_orthographic_views": {
+        "AdultMale_Oval_bare_north.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Oval_hair_north.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Oval_hair_east.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Oval_hair_south.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Oval_bare_east.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Oval_bare_top.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.5625
+          ],
+          "input_anchor_px": [
+            374.5,
+            394.5
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            147
+          ]
+        }
+      },
+      "axis_aligned_new_exposed_coplanar_face_pairs": {
+        "bare": 0,
+        "hair": 0
+      }
+    },
+    "AdultMale_Round": {
+      "validation": {
+        "errors": [],
+        "warnings": []
+      },
+      "sha256": "0d8b6d5bd6e0f955e272cce4d55df028b19430ee93753f473b3b198acd5667cb",
+      "captures": {
+        "AdultMale_Round_bare_north.png": "8b190d793a3662b93adb80a703af3d2a21bd57a2e6d5978775f79a1f966cf1c0",
+        "AdultMale_Round_bare_east.png": "3753af050a3f2db31ea6b967a8f1d1ffdf32e8ee2023b396bf93aa0beeb41916",
+        "AdultMale_Round_bare_top.png": "9d3bbb8f2a3c7ae4fdb18b415a24f6f717178e86c1ffe0fb38295c3cab19e2c8",
+        "AdultMale_Round_hair_north.png": "7ecdbd6cc86c93703a0de7ae059c4537bb16f8d6c73abef07c8c442c7525adf9",
+        "AdultMale_Round_hair_east.png": "c452bc8b0b87ed8d0a512dedb06cf2c61dc5cee811f86b6d4eb4c3ebbd526507",
+        "AdultMale_Round_hair_south.png": "46868e57df87123aa79eb7d8df5d816cf48527716692c9a6f5ea28ae4a8fce8c",
+        "AdultMale_Round_hair_iso_ne.png": "1cad13726bc0cd9f2ca290a1fdeef3e303951e634fbdea9c2598bca93e5d87e7"
+      },
+      "registered_orthographic_views": {
+        "AdultMale_Round_bare_north.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Round_hair_north.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Round_hair_east.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Round_hair_south.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Round_bare_east.png": {
+          "input_px_per_BB": [
+            41.25,
+            41.25
+          ],
+          "input_anchor_px": [
+            374.5,
+            423.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultMale_Round_bare_top.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.5625
+          ],
+          "input_anchor_px": [
+            374.5,
+            394.5
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            147
+          ]
+        }
+      },
+      "axis_aligned_new_exposed_coplanar_face_pairs": {
+        "bare": 0,
+        "hair": 0
+      }
+    },
+    "AdultFemale_Square": {
+      "validation": {
+        "errors": [],
+        "warnings": []
+      },
+      "sha256": "6b68435750795356a78becea97e37e3b17e23bf036ebb0184eb01c017d2f56c1",
+      "captures": {
+        "AdultFemale_Square_bare_north.png": "b1132ed1d138f6178e8e1aa5f0a77781d04ef8a698cc1922fb79315f6c18589f",
+        "AdultFemale_Square_bare_east.png": "736c96a6c9011ba31b9dde4be80f0955aa13b04f5d28ceed13df22f29df960f7",
+        "AdultFemale_Square_bare_top.png": "7a47509e38471adaab6c385811a2ce35814975b58b2e66423e98bbcb0e271da5",
+        "AdultFemale_Square_hair_north.png": "59fe986767e91c5ac23ee76cc0cf7c280ddb9cc975dc3bb06faaa5ec035f4277",
+        "AdultFemale_Square_hair_east.png": "048bd615b39ae9a3b74769af385f96843bb6f26840f7862a62561a151d28bbcf",
+        "AdultFemale_Square_hair_south.png": "f03ddfe383372edb01996f0de7d7cb3e29d3551ccba4b335dc30ad5ff2826eee",
+        "AdultFemale_Square_hair_iso_ne.png": "4cd27d3e7de8b999fc89ea85c55fd6c1f5b9af267f213675a9f76f95ee65c810"
+      },
+      "registered_orthographic_views": {
+        "AdultFemale_Square_bare_north.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Square_hair_north.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Square_hair_east.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Square_hair_south.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Square_bare_east.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Square_bare_top.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.5625
+          ],
+          "input_anchor_px": [
+            374.5,
+            394.5
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            147
+          ]
+        }
+      },
+      "axis_aligned_new_exposed_coplanar_face_pairs": {
+        "bare": 0,
+        "hair": 0
+      }
+    },
+    "AdultFemale_Oval": {
+      "validation": {
+        "errors": [],
+        "warnings": []
+      },
+      "sha256": "033c5538b0049d22a5633967bb138e13d84abac47f5162f279310f029f814758",
+      "captures": {
+        "AdultFemale_Oval_bare_north.png": "a7503461dfdaf637862d0b8af4308f8904dee12ad3c7aeb116d6888b252757ac",
+        "AdultFemale_Oval_bare_east.png": "7c767ea4681c38e1d24129c97d847836c9941660c7c258c9fc9480dd9dafced4",
+        "AdultFemale_Oval_bare_top.png": "c325a0a2ab7a09aa7cb74a1982fbfca73dd5d8cada625ed8bb510ce125545644",
+        "AdultFemale_Oval_hair_north.png": "4bd341b79251198ffae855f503f38a78020bac2faedd385d0bf15fc2c3ee5fe3",
+        "AdultFemale_Oval_hair_east.png": "5c100862060fc38f090d99e2855e6b00990ecb668dcff76f11c4687744882827",
+        "AdultFemale_Oval_hair_south.png": "1ecb1da27c2ddde86e6ec1a7572acfa039b9983199529f7a79427c6a8e532c2b",
+        "AdultFemale_Oval_hair_iso_ne.png": "642bfd07e8c6dab2c10cf0c6ee9de23ac6d86024b096ef3c94cf0b41f99dbfe4"
+      },
+      "registered_orthographic_views": {
+        "AdultFemale_Oval_bare_north.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Oval_hair_north.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Oval_hair_east.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Oval_hair_south.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Oval_bare_east.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Oval_bare_top.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.5625
+          ],
+          "input_anchor_px": [
+            374.5,
+            394.5
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            147
+          ]
+        }
+      },
+      "axis_aligned_new_exposed_coplanar_face_pairs": {
+        "bare": 0,
+        "hair": 0
+      }
+    },
+    "AdultFemale_Round": {
+      "validation": {
+        "errors": [],
+        "warnings": []
+      },
+      "sha256": "1f8334ae868903b1dc3c235866d7e464adbffb5ad8366e9dcb65c9a21e524129",
+      "captures": {
+        "AdultFemale_Round_bare_north.png": "4dab764313dbb36a4ff31f95f3582dc0af75f7e74a63b24fbba90f929e406d3d",
+        "AdultFemale_Round_bare_east.png": "29128ca0aef9646398dcb423c6012b9d8ecae11599b09afad288b342e11922c5",
+        "AdultFemale_Round_bare_top.png": "f15ea37dfe1d65f4e4f7410f1d1715cb172cc38234a038a7e258b5ec8418539a",
+        "AdultFemale_Round_hair_north.png": "fafe58735ea7d0e7430a75da08ef155781ee028d5db3a113920c872b04e63711",
+        "AdultFemale_Round_hair_east.png": "7eda4783aa058e1d28837c1d4a840ce28969374ac3387e34698651383087a00b",
+        "AdultFemale_Round_hair_south.png": "a99779d0c15b67fca4d188bfc1410c4d64e112b31836f14a710880b69e7c8d89",
+        "AdultFemale_Round_hair_iso_ne.png": "e7cedc3f79d3c1adbad560064879571d7b8a85e085c3faa1ff18b0f78a93b754"
+      },
+      "registered_orthographic_views": {
+        "AdultFemale_Round_bare_north.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Round_hair_north.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Round_hair_east.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Round_hair_south.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Round_bare_east.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.625
+          ],
+          "input_anchor_px": [
+            374.5,
+            444.0
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            247
+          ]
+        },
+        "AdultFemale_Round_bare_top.png": {
+          "input_px_per_BB": [
+            41.625,
+            41.5625
+          ],
+          "input_anchor_px": [
+            374.5,
+            394.5
+          ],
+          "output_px_per_BB": 27,
+          "panel_anchor_px": [
+            157.0,
+            147
+          ]
+        }
+      },
+      "axis_aligned_new_exposed_coplanar_face_pairs": {
+        "bare": 0,
+        "hair": 0
+      }
+    }
+  }
+}

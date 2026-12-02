@@ -1,0 +1,381 @@
+local Type=require("ReadableType")
+-- 《守望·永昌》Dora SSR 1.10.2 全屏满幅扩展功能界面（严格对齐 HTML 原型 1920x1080 比例与大按钮尺寸）
+local D = require("Dora")
+local UI = require("ImGui")
+
+local M = {}
+
+local Story=require("story")
+local inventory=require("BagItems").list
+local MAP_INFO = {
+    { id="dock",    name="内弯码头", tag="开场 · 出生点", desc="舒缓 S 形主河道内弯岸段，泊有渡船与运粮木栈。主角自未来苏醒于此，被老船家所救。" },
+    { id="market",  name="水乡街市", tag="生活区", desc="沿河青石板主街，白墙黛瓦、茶铺米行与铁匠铺鳞次栉比。" },
+    { id="hall",    name="王氏宗祠", tag="议事中枢", desc="英桥王氏聚族议事之所。王沛、王德、王叔杲在此商议乡兵操练与乡土长期防务。" },
+    { id="bridge",  name="主石桥",   tag="咽喉要道", desc="横跨 S 形主河道中段收窄处的单孔石拱桥，亦是上金抗倭时的关键防区。" },
+    { id="granary", name="农田粮仓", tag="粮草要地", desc="聚落东南大片稻田与公仓，设有独立粮草运输口，平时运粮、战时需派乡兵看守。" },
+    { id="drill",   name="乡兵校场", tag="军事训练", desc="王德操练弓箭手、长枪兵、刀盾兵的开阔场地，第一天夜晚将在此进行教学演练。" },
+}
+
+local BINGSHU = {
+    { "兵种", "弓箭手 · 远程压制", "依托河岸高台与石桥栏杆远程倾泻箭雨，箭矢有飞行时间，宜与刀盾或长枪配合。" },
+    { "兵种", "长枪兵 · 阻挡冲锋", "以长柄白蜡杆列阵拒敌，克制敌军正面突击，是守住主石桥口与街巷狭窄咽喉的核心力量。" },
+    { "兵种", "刀盾兵 · 防御护民", "藤牌配腰刀，伤亡率最低、士气稳固，擅长死守粮仓运输口或掩护受伤小队后撤。" },
+    { "战术", "波次间暂停调度（上限 2 条）", "波次间隙可抽调幸存小队与预备队，行军途中不计防区战力，需算准路网耗时。" },
+    { "时空能力", "残时玉 · 局部回溯与险胜改写", "可回溯至战前重新布阵，或以时空能量险胜推进；但不可改变王沛、王德等重大历史结局。" },
+}
+
+local TUJIAN = {
+    { "人物", "王沛 · 王德 · 王叔杲（历史人物）", "嘉靖三十五年（1556）率王氏义师于上金抗倭，其后由王叔果、王叔杲等倡议筑堡。" },
+    { "建筑", "1556 开放聚落与王氏宗祠", "嘉靖三十五年时永昌堡尚未动工，聚落沿 S 形河道自然铺展，以白墙黛瓦、石桥与宗祠为精神中枢。" },
+    { "地方文化", "宁村汤和信俗（独立历史脉络）", "【历史边界说明】汤和并非永昌堡建造者，宁村所城与永昌堡为两条独立历史脉络。第四章将由虚构的宁村来客以体素动画介绍巡游、拼字龙灯、拦街福与百家宴。" },
+    { "历史记录", "嘉靖三十五年上金抗倭", "据《永昌堡十三进士与抗倭纪略》等史料记载，1556 年十月初九王沛、王德率义师于上金迎击倭寇；三波分段为游戏化演绎。" },
+}
+
+function M.new(g, uiState, styledBtn)
+    local st = {
+        help = false,
+        confirm = nil,
+        setTab = "画面",
+        resPending = nil,
+        resCountdown = 0,
+        invCat = "全部",
+        invSel = 1,
+        codexTab = "兵书",
+        codexIdx = 1,
+        toast = "",
+        toastT = 0,
+        cfg = {
+            resIdx = 2, resList = { "1280×720", "1920×1080", "2560×1440" },
+            uiScale=100,
+        }
+    }
+
+    local prefs=require("UISettings").new(g)
+    uiState.settings=prefs;uiState.screen=st
+    g.chapterHost.h.r.sens=prefs.sensitivity/55
+    local function showToast(msg) st.toast = msg; st.toastT = 2.4 end
+
+    local function fullFrame(fn)
+        local sc=D.App.visualSize.height/1080
+        UI.PushStyleVar("WindowPadding", D.Vec2(24*sc,20*sc), function()
+            UI.PushStyleVar("FramePadding", D.Vec2(16*sc,10*sc), function()
+                UI.PushStyleVar("ItemSpacing", D.Vec2(14*sc,14*sc), fn)
+            end)
+        end)
+    end
+
+    local function cycleRow(label, list, idxKey, rowW)
+        Type.text(label)
+        UI.SameLine(rowW - 360)
+        styledBtn("  " .. list[st.cfg[idxKey]] .. "  ▸##" .. idxKey, false, function()
+            st.cfg[idxKey] = (st.cfg[idxKey] % #list) + 1
+        end, 300, 46)
+        UI.Separator()
+    end
+
+    return function(dt)
+        if st.toastT > 0 then st.toastT = st.toastT - (dt or 0.016) end
+        st.resPending=prefs.pending
+        if st.resPending then
+            st.resCountdown=st.resPending.deadline-D.App.totalTime
+            if st.resCountdown<=0 then prefs:finish(false);st.resPending=nil;showToast("已恢复原显示模式") end
+        end
+        uiState.modal=st.confirm or st.resPending
+        local ov = uiState.overlay
+        if not ov then return false end
+
+        local vs = D.App.visualSize
+        local vw, vh = vs.width, vs.height
+        local sx, sy = vw / 1920, vh / 1080
+        local function px(x) return x * sx end
+        local function py(y) return y * sy end
+
+        fullFrame(function()
+            -- 顶部右侧通用返回按钮（暂停除外）
+            if not (st.confirm or st.resPending) then
+            if ov ~= "pause" then
+                UI.SetNextWindowPos(D.Vec2(vw - px(56), py(44)), "Always", D.Vec2(1, 0))
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###ext_top_back", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove" }, function()
+                    styledBtn("  返回 [Esc]  ", false, function()
+                        if ov == "settings" then uiState.overlay = uiState.prevOverlay; uiState.prevOverlay = nil
+                        else uiState.overlay = nil end
+                    end, px(210), py(52))
+                end)
+            end
+
+            if ov == "pause" then
+                -- 中左：无外框悬浮木质菜单列（与 HTML 1:1 一致）
+                UI.SetNextWindowPos(D.Vec2(px(340), py(180)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(622), py(766)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###pause_menu", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    local bw, bh = px(540), py(78)
+                    styledBtn("继续游戏   [Esc]", true, function() uiState.overlay = nil end, bw, bh, true)
+                    styledBtn("保存游戏（写入检查点）", false, function() g:save(); showToast("已保存当前进度至检查点") end, bw, bh, true)
+                    styledBtn("读取最近存档", false, function()
+                        st.confirm = { title = "读取存档？", msg = "未保存的探索进度将被覆盖。", ok = function()
+                            if g:restore() then uiState.overlay = nil; showToast("已恢复最近检查点") else showToast("未找到可用存档") end
+                        end }
+                    end, bw, bh, true)
+                    styledBtn("游戏设置（五分类）", false, function() uiState.prevOverlay = "pause"; uiState.overlay = "settings" end, bw, bh, true)
+                    styledBtn("操作帮助", false, function() st.help = not st.help end, bw, bh, true)
+                    styledBtn("返回主菜单 / 声明页", false, function()
+                        st.confirm = { title = "返回声明页？", msg = "将重新开始本章节，确认继续吗？", ok = function() g.chapterHost:title(); uiState.overlay = nil end }
+                    end, bw, bh, true)
+                    styledBtn("退出游戏", false, function()
+                        st.confirm = { title = "退出《守望·永昌》？", msg = "确认保存并退出程序吗？", ok = function() g:save(); g.chapterHost.exitRequested=true end }
+                    end, bw, bh, true)
+                end)
+
+                -- 右侧：透明内容叠在底层 8px 阶梯切角卡片之上
+                UI.SetNextWindowPos(D.Vec2(px(1002), py(281)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(680), py(523)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###pause_status", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    Type.color(D.Color(0xFFDFBC8B), "当前章节状态")
+                    UI.Separator()
+                    Type.text("章节：第一章《乡土初识·上金烽烟》")
+                    Type.text(("时间：嘉靖三十五年 · 第 %d 日"):format(g.story.day))
+                    Type.text(("主角：%s  ·  行动力 %d / 3"):format(g.story.name ~= "" and g.story.name or "顾溯川", g.story.ap))
+                    Type.text(("粮草：%d  ·  游戏世界已暂停（防输入穿透）"):format(g.story.grain))
+                    UI.Separator()
+                    Type.color(D.Color(0xFFDFBC8B), st.help and "基础键位与操作说明" or "快捷提示（点击左侧「操作帮助」展开）")
+                    if st.help then
+                        Type.text("WASD 移动 · E 交谈 · H 沿路前往 · F/V 开关门窗")
+                        Type.text("右键拖动观察 · 滚轮缩放 · V 战术 / 主角")
+                        Type.text("M 舆图 · B 行囊 · T 兵书 · L 典籍 · Y 战斗回溯")
+                    end
+                end)
+
+            elseif ov == "settings" then
+                -- 左栏：无外框悬浮五分类导航（与 HTML 1:1 一致，左对齐锐利方块按钮）
+                UI.SetNextWindowPos(D.Vec2(px(40), py(144)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(300), py(760)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###set_nav", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    for _, tab in ipairs({ "画面设置", "声音设置", "操作设置", "游戏设置", "辅助功能" }) do
+                        local short = tab:sub(1, 6)
+                        local isOn = (st.setTab == tab or st.setTab == short)
+                        styledBtn(tab, isOn, function() st.setTab = tab end, px(260), py(62), true)
+                    end
+                end)
+
+                -- 右栏：透明内容叠在底层 8px 阶梯切角暖墨大面板上（1490 x 760）
+                local rW = px(1476)
+                UI.SetNextWindowPos(D.Vec2(px(376), py(154)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(rW, py(766)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###set_body", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    if st.setTab == "画面" or st.setTab == "画面设置" then
+                        cycleRow("分辨率（修改后应用将触发 15 秒安全倒计时）", st.cfg.resList, "resIdx", rW)
+                        Type.text("HD / FHD 采用窗口，匹配桌面像素的档位采用桌面全屏。")
+                    elseif st.setTab=="声音设置" then
+                        for _,v in ipairs({{"音乐","music"},{"环境","ambient"},{"音效","effects"}}) do
+                            local changed,n=UI.SliderInt(v[1],math.floor(prefs[v[2]]*100+.5),0,100,"%d%%")
+                            if changed then prefs:volume(v[2],n) end
+                            UI.Separator()
+                        end
+                    elseif st.setTab=="操作设置" then
+                        Type.text("WASD 移动 · Shift 奔跑 · 右拖观察 · 滚轮调距 · E 交谈")
+                        Type.text("战场 V 切换视角 · J 挥击 · K 格挡 · 空格翻滚 · Y 回溯")
+                        local ch,n=UI.SliderInt("镜头灵敏度",prefs.sensitivity,10,100)
+                        if ch then prefs.sensitivity=n;g.chapterHost.h.r.sens=n/55;prefs:save() end
+                    elseif st.setTab=="游戏设置" then
+                        local ch,v=UI.Checkbox("显示当前任务目标",prefs.showQuest)
+                        if ch then prefs.showQuest=v;prefs:save() end
+                    else
+                        local ch,v=UI.Checkbox("减少界面动效",prefs.reduce)
+                        if ch then prefs.reduce=v;prefs:save() end
+                    end
+                end)
+
+                -- 底部无外框操作条（贴合底层细木界线，与 HTML 1:1 一致）
+                UI.SetNextWindowPos(D.Vec2(px(40), py(972)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(1840), py(96)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###set_ftr", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    Type.text(("当前生效分辨率：%s   ·   UI 缩放：%d%%"):format(tostring(D.App.bufferSize.width).."×"..tostring(D.App.bufferSize.height), st.cfg.uiScale))
+                    UI.SameLine(px(1220))
+                    styledBtn("恢复默认", false, function()
+                        st.cfg.resIdx=2;for _,k in ipairs({"music","ambient","effects"}) do prefs:volume(k,1) end;prefs.reduce=false;prefs.sensitivity=55;prefs.showQuest=true;g.chapterHost.h.r.sens=1;prefs:save()
+                        showToast("已恢复默认设置")
+                    end, px(176), py(50))
+                    UI.SameLine()
+                    styledBtn("取消", false, function() uiState.overlay = uiState.prevOverlay; uiState.prevOverlay = nil end, px(140), py(50))
+                    UI.SameLine()
+                    styledBtn("应用设置", true, function()
+                        if st.setTab=="画面" or st.setTab=="画面设置" then
+                            if not prefs:request(st.cfg.resIdx) then showToast("当前显示器无法容纳此档位") end
+                        else prefs:save();showToast("已保存设置") end
+                    end, px(210), py(50))
+                end)
+
+            elseif ov == "inventory" then
+                UI.SetNextWindowPos(D.Vec2(px(40), py(138)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###inv_tabs", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove" }, function()
+                    for _, c in ipairs({ "全部", "装备", "材料", "粮食", "道具", "任务物品" }) do
+                        styledBtn(c, st.invCat == c, function() st.invCat = c; st.invSel = 1 end, px(140), py(48))
+                        UI.SameLine()
+                    end
+                end)
+
+                local list = {}
+                for _, it in ipairs(inventory(g.story)) do
+                    if st.invCat == "全部" or it.cat == st.invCat then list[#list + 1] = it end
+                end
+                local cur = list[st.invSel] or list[1]
+
+                -- 左栏与右栏均透明贴合底层 8px 阶梯切角体素大板
+                UI.SetNextWindowPos(D.Vec2(px(64), py(222)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(1214), py(704)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###inv_grid", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    for i, it in ipairs(list) do
+                        local tag = (it.equipped and "[已装] " or "")
+                        local lbl = ("%s%s\n\n数量：%d##slot_%d"):format(tag, it.name, it.qty, i)
+                        local function slot() styledBtn(lbl, i == st.invSel, function() st.invSel = i end, px(276), py(140)) end
+                        if it.special then UI.PushStyleColor("Border",D.Color(0xff6fa597),slot) else slot() end
+                        if i % 4 ~= 0 and i < #list then UI.SameLine() end
+                    end
+                end)
+
+                UI.SetNextWindowPos(D.Vec2(px(1322), py(222)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(534), py(704)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###inv_detail", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    if cur then
+                        Type.color(D.Color(cur.special and 0xFF6FA597 or 0xFFDFBC8B), cur.name)
+                        Type.text(cur.quality .. "   ·   持有：" .. cur.qty)
+                        UI.Separator()
+                        if cur.special then
+                            Type.color(D.Color(0xFF6FA597), "时空核心信物（全游戏唯一玉青专属）")
+                            Type.color(D.Color(0xFFDDF2EC), "战中每波一次 · 探索时随身携带")
+                            Type.wrap("每波可回溯一次，战后可返回战前布阵。")
+                            UI.Separator()
+                        end
+                        Type.wrap(cur.desc)
+                        UI.Separator()
+                        Type.wrap("获取来源：" .. (cur.source or "永昌聚落"))
+                        UI.Separator()
+                        UI.TextDisabled(cur.special and "核心剧情信物 · 不可丢弃" or "由章节任务管理")
+                    else Type.text("这个分类暂无物品。")
+                    end
+                end)
+
+            elseif ov == "codex" then
+                UI.SetNextWindowPos(D.Vec2(px(56), py(138)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###cdx_tabs", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove" }, function()
+                    for _, t in ipairs({ "兵书", "图鉴", "任务日志", "角色详情" }) do
+                        styledBtn("  " .. t .. "  ", st.codexTab == t, function() st.codexTab = t; st.codexIdx = 1 end, px(190), py(52))
+                        UI.SameLine()
+                    end
+                end)
+
+                UI.SetNextWindowPos(D.Vec2(px(56), py(214)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(1808), py(800)), "Always")
+                UI.SetNextWindowBgAlpha(0)
+                UI.Begin("###cdx_body", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    if st.codexTab == "兵书" then
+                        for _, b in ipairs(BINGSHU) do
+                            Type.color(D.Color(0xFF8A5A3B), "[" .. b[1] .. "]  " .. b[2])
+                            Type.wrap(b[3]); UI.Separator()
+                        end
+                    elseif st.codexTab == "图鉴" then
+                        Type.wrap("历史为依据，虚构为表达。残时玉可回溯局部乡防；王沛、王德殉国与永昌堡筑城结局固定。")
+                        styledBtn("查看人物立绘",false,function() st.codexTab="角色详情" end,px(260),py(50))
+                        for _, tj in ipairs(TUJIAN) do
+                            Type.color(D.Color(0xFF8A5A3B), "[" .. tj[1] .. "]  " .. tj[2])
+                            Type.wrap(tj[1]=="地方文化" and (g.story.optional.folk and "已解锁 · 宁村来客的巡游、拼字龙灯与百家宴。宁村所城与永昌堡各有历史脉络。" or "尚未解锁 · 第四章听宁村来客讲述。汤和并非永昌堡建造者。") or tj[3]); UI.Separator()
+                        end
+                    elseif st.codexTab == "任务日志" then
+                        Type.color(D.Color(0xff8a5a3b), ("当前主线：第 %d 日 · 节点 %d"):format(g.story.day, g.story.step))
+                        Type.text(("粮草：%d  ·  今日行动力：%d / 3"):format(g.story.grain, g.story.ap))
+                        UI.Separator()
+                        styledBtn("  在舆图中定位目标 ▶  ", true, function() local n=Story.nodes[g.story.step];uiState.mapDest=n and n[2] or "dock";uiState.overlay="map" end, px(340), py(58))
+                    else
+                        local names={g.story.name,"王沛","王叔杲"}
+                        local roles={"断环青玉的持有者 · 第一章行旅","王氏宗祠 · 主持乡中考验","义师领袖 · 听取战后回报"}
+                        for i,name in ipairs(names) do
+                            if i>1 then UI.SameLine() end
+                            styledBtn(name, (st.person or 1)==i,function()st.person=i end,px(215),py(50))
+                        end
+                        Type.color(D.Color(0xff8a5a3b),roles[st.person or 1])
+                    end
+                end)
+
+            elseif ov == "map" then
+                if D.Mouse.leftButtonPressed and not uiState.mapMouse then
+                    local m=UI.GetMousePos();local best=26^2
+                    for _,hit in ipairs(uiState.atlasHits or {}) do
+                        local d=(m.x/sx-hit[2])^2+(1080-m.y/sy-hit[3])^2
+                        if d<best then best=d;uiState.mapDest=hit[1] end
+                    end
+                end
+                uiState.mapMouse=D.Mouse.leftButtonPressed
+                -- 右侧满高地点详情栏（440 x 860，与左侧 1344 x 860 舆图严格齐平）
+                UI.SetNextWindowPos(D.Vec2(px(1424), py(134)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(440), py(860)), "Always")
+                UI.Begin("###map_side", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    local p=require("Atlas").point(g,uiState.mapDest);local sel={name=uiState.mapDest,tag="导航标记",desc=p and ("地图坐标 %.1f / %.1f H"):format(p[1],p[2]) or ""};for _,ev in ipairs(require("RoadData")) do if ev[1]==uiState.mapDest then sel.name=ev[2] end end
+                    for _, m in ipairs(MAP_INFO) do if m.id == uiState.mapDest then sel = m end end
+                    Type.color(D.Color(0xFFDFBC8B), sel.name)
+                    Type.text(sel.tag)
+                    UI.Separator()
+                    Type.wrap(sel.desc)
+                    UI.Separator()
+                    Type.color(D.Color(0xFFDFBC8B), "快捷选择聚落地标：")
+                    for i, m in ipairs(MAP_INFO) do
+                        styledBtn(m.name, uiState.mapDest == m.id, function() uiState.mapDest = m.id end, px(188), py(52))
+                        if i % 2 == 1 then UI.SameLine() end
+                    end
+                    UI.Separator()
+                    styledBtn("  沿路前往当前目标 [H]  ", true, function() uiState.nav=uiState.mapDest;local id=require("Atlas").links[uiState.nav] or uiState.nav;if require("registry_data").targets[id] then g:guide(id) end;uiState.overlay=nil end, px(390), py(58))
+                end)
+            end
+
+            end -- Modal dialogs own all page input.
+            -- 二次确认弹窗
+            if st.confirm then
+                UI.SetNextWindowPos(D.Vec2(vw * 0.5, vh * 0.5), "Always", D.Vec2(0.5, 0.5))
+                UI.SetNextWindowSize(D.Vec2(px(560), py(240)), "Always")
+                UI.Begin("###confirm_modal", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    Type.color(D.Color(0xFFDFBC8B), st.confirm.title)
+                    UI.Separator()
+                    Type.wrap(st.confirm.msg)
+                    UI.Separator()
+                    styledBtn("取消", false, function() st.confirm = nil end, px(220), py(52))
+                    UI.SameLine()
+                    styledBtn("确认执行", true, function() local fn = st.confirm.ok; st.confirm = nil; fn() end, px(260), py(52))
+                end)
+            end
+
+            -- 分辨率 15 秒倒计时确认弹窗
+            if st.resPending then
+                UI.SetNextWindowPos(D.Vec2(vw * 0.5, vh * 0.5), "Always", D.Vec2(0.5, 0.5))
+                UI.SetNextWindowSize(D.Vec2(px(620), py(260)), "Always")
+                UI.Begin("###res_modal", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    Type.color(D.Color(0xFFDFBC8B), "确认保留新分辨率：" .. st.cfg.resList[st.cfg.resIdx] .. " ？")
+                    UI.Separator()
+                    Type.wrap(("若画面异常，系统将在 %d 秒后恢复原显示模式。"):format(math.ceil(st.resCountdown)))
+                    UI.Separator()
+                    styledBtn("立即恢复", false, function() prefs:finish(false); st.resPending=nil; showToast("已恢复原显示模式") end, px(240), py(52))
+                    UI.SameLine()
+                    styledBtn("保留更改", true, function() if prefs:finish(true) then st.resPending=nil;showToast("已确认实际游戏画面尺寸") end end, px(280), py(52))
+                end)
+            end
+
+            if st.toastT > 0 and st.toast ~= "" then
+                UI.SetNextWindowPos(D.Vec2(vw * 0.5, py(60)), "Always", D.Vec2(0.5, 0))
+                UI.Begin("###ext_toast", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove", "NoInputs" }, function()
+                    Type.color(D.Color(0xFFF3D9B0), st.toast)
+                end)
+            end
+        end)
+        return true
+    end
+end
+
+return M

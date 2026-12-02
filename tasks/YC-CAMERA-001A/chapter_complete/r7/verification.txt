@@ -1,0 +1,13 @@
+PASS 14 story steps / 5 played waves [36.0, 36.0, 36.0, 38.49, 37.14]
+PASS campaignTest campaignTest-a94a0a32
+PASS continueTest continueTest-b4d273d3
+PASS checks checks-a9519980
+PASS rulesAudit rulesAudit-a65ce681
+PASS HD reviewHD-9fe49269 9 native images
+PASS FHD reviewFHD-aee14970 9 native images
+PASS QHD reviewQHD-93736423 9 native images
+PERF {'view': 'low', 'buffer_width': '1920', 'buffer_height': '1080', 'frames': '300', 'fps': '59.95', 'p50_ms': '16.667', 'p95_ms': '16.667', 'p99_ms': '16.769', 'max_ms': '19.989', 'peak_draw_calls': '152', 'peak_live_enemies': '17', 'peak_available_allies': '22', 'process_peak_private_MiB': '615.2', 'run': 'combatAudit-8ea87414'}
+PERF {'view': 'high', 'buffer_width': '1920', 'buffer_height': '1080', 'frames': '299', 'fps': '59.65', 'p50_ms': '16.667', 'p95_ms': '16.748', 'p99_ms': '19.694', 'max_ms': '22.021', 'peak_draw_calls': '206', 'peak_live_enemies': '17', 'peak_available_allies': '21', 'process_peak_private_MiB': '615.2', 'run': 'combatAudit-8ea87414'}
+PASS audio v0.2.1 59/59 SHA256 and PCM format
+PASS decoded native video and PID-specific WASAPI audio {'run': 'reviewFilm-3511dbcf', 'size': [1280, 720], 'duration_s': 41.375, 'native_samples': 785, 'presentation_fps': 24, 'median_native_interval': 0.05000000000000071, 'audio': 'PID-specific WASAPI process loopback, captured live; stereo PCM encoded to AAC', 'offset_s': 2.5306835174560547, 'peak_pcm16': 15913, 'readback_residual_p95_s': 0.1245625019073486, 'alignment': 'Windows native TGA readback timestamps fit to Dora frame times (10th percentile intercept); audio QPC and precise FILETIME; presented at 24fps holding last native sample'}
+PASS R1-R6 protected 22667

@@ -1,0 +1,143 @@
+{
+  "clipsUnchanged": 11,
+  "seamMaxMatrixError": [
+    1.325314357841778e-07,
+    6.510978378670984e-08
+  ],
+  "testSampleCount": 1393,
+  "risersAndTreadCollision": {
+    "flatWalkOnStairs": {
+      "worst": [
+        -0.36007429253685,
+        2.3274999999999997,
+        "L",
+        4
+      ],
+      "intersectionsWithTolerance": 6480
+    },
+    "stairClip": {
+      "worst": [
+        -0.0007138173304523376,
+        1.9874999999999996,
+        "R",
+        3
+      ],
+      "intersectionsWithTolerance": 0
+    }
+  },
+  "support": {
+    "0": {
+      "side": "L",
+      "tread": 0,
+      "details": {
+        "heel_0": {
+          "maxHeightErrorH": 4.9908159309764854e-05,
+          "maxDriftH": 1.2671534863797906e-05
+        },
+        "flat_0.075": {
+          "maxHeightErrorH": 0.00012032729130914407,
+          "maxDriftH": 5.555492961134556e-05
+        },
+        "toe_0.445": {
+          "maxHeightErrorH": 0.00010768206325445506,
+          "maxDriftH": 0.0001576923119757101
+        }
+      }
+    },
+    "1": {
+      "side": "R",
+      "tread": 1,
+      "details": {
+        "toe_0": {
+          "maxHeightErrorH": 3.187376897535732e-05,
+          "maxDriftH": 2.2395758166426916e-05
+        },
+        "flat_0.087": {
+          "maxHeightErrorH": 0.0007125650817863122,
+          "maxDriftH": 0.00015510442258265256
+        },
+        "toe_0.445": {
+          "maxHeightErrorH": 0.00010767736516978377,
+          "maxDriftH": 0.00015772941109115646
+        }
+      }
+    },
+    "2": {
+      "side": "L",
+      "tread": 2,
+      "details": {
+        "toe_0": {
+          "maxHeightErrorH": 3.1845060161073135e-05,
+          "maxDriftH": 2.240251550578165e-05
+        },
+        "flat_0.087": {
+          "maxHeightErrorH": 0.0007125680801351453,
+          "maxDriftH": 0.00015509402099922465
+        },
+        "toe_0.445": {
+          "maxHeightErrorH": 0.0001076652344694784,
+          "maxDriftH": 0.00015768613769295836
+        }
+      }
+    },
+    "3": {
+      "side": "R",
+      "tread": 3,
+      "details": {
+        "toe_0": {
+          "maxHeightErrorH": 3.1885388867891606e-05,
+          "maxDriftH": 2.2395589247770076e-05
+        },
+        "flat_0.087": {
+          "maxHeightErrorH": 0.0007125878667391117,
+          "maxDriftH": 0.00015505546381988644
+        },
+        "toe_0.445": {
+          "maxHeightErrorH": 0.00010530640579931028,
+          "maxDriftH": 0.00015773123292217583
+        }
+      }
+    },
+    "4": {
+      "side": "L",
+      "tread": 4,
+      "details": {
+        "toe_0": {
+          "maxHeightErrorH": 3.1869666565875754e-05,
+          "maxDriftH": 2.226247577730156e-05
+        },
+        "flat_0.087": {
+          "maxHeightErrorH": 0.0005479775223723449,
+          "maxDriftH": 0.00011878822336441885
+        },
+        "toe_0.445": {
+          "maxHeightErrorH": 5.231126077498427e-05,
+          "maxDriftH": 0.0001640857965901077
+        }
+      }
+    },
+    "5": {
+      "side": "R",
+      "tread": 4,
+      "details": {
+        "heel_0": {
+          "maxHeightErrorH": 4.9106649149421866e-05,
+          "maxDriftH": 1.2585118500441084e-05
+        },
+        "flat_0.075": {
+          "maxHeightErrorH": 2.1076551192267257e-05,
+          "maxDriftH": 6.829428599530729e-06
+        },
+        "toe_0.445": {
+          "maxHeightErrorH": 1.6808203099127894e-05,
+          "maxDriftH": 3.5800545821196295e-06
+        }
+      }
+    },
+    "6": {
+      "side": "L",
+      "tread": 4,
+      "details": {}
+    }
+  }
+}

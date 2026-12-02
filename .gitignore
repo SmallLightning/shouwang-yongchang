@@ -5,6 +5,7 @@
 /handoff/CURRENT_STATUS.md
 /handoff/NEXT_STEPS.md
 /handoff/NEW_CHAT_STARTER.md
+/handoff/NEW_CHAT_STARTER.md.pre-handoff-*
 /asset_records/screenshots/
 .env
 .env.*
@@ -15,8 +16,16 @@ Thumbs.db
 __pycache__/
 *.py[cod]
 
-# 运行与取证产物
+# 运行、取证、打包与引擎二进制（不入库）
 _runtime/
+_qa/
 runs/
+evidence/
+distribution/
+review/*.mp4
+Dora.exe
 *.tga
 *.log
+*.pcm
+*.sav
+*.zip

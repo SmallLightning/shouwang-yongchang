@@ -1,0 +1,44 @@
+[
+  {
+    "tag": "MUS_THEME_WANG_v021",
+    "platform": "Local ACE-Step Studio 3.8.5 / acestep.cpp 9eb75e8",
+    "lm_model": "acestep-5Hz-lm-1.7B-Q8_0.gguf",
+    "dit_model": "acestep-v15-turbo-Q8_0.gguf",
+    "vae_model": "vae-BF16.gguf",
+    "caption": "Pure traditional Chinese chamber instrumental, Ming dynasty Jiangnan ancestral hall, solemn dignified clan heritage, calm wooden courtyard acoustics, solo guqin plucking, warm low cello and bass erhu drone, restrained bamboo xiao, subtle bronze bianqing chimes, spacious meditative restraint, no vocals, no modern synths, no imperial palace pomp",
+    "negative_prompt": "vocals, singing, voice, choir, synth, chiptune, 8-bit, retro game, electronic, EDM, pop drums, electric guitar, modern rock, loud distortion, imperial palace fanfare",
+    "bpm": 68,
+    "keyscale": "A minor",
+    "requested_duration_s": 64.0,
+    "seed": 2026112805,
+    "raw_file": "music/raw_acestep_v02/MUS_THEME_WANG_v021_raw.wav"
+  },
+  {
+    "tag": "MUS_THEME_BATTLE_PREP_v021",
+    "platform": "Local ACE-Step Studio 3.8.5 / acestep.cpp 9eb75e8",
+    "lm_model": "acestep-5Hz-lm-1.7B-Q8_0.gguf",
+    "dit_model": "acestep-v15-turbo-Q8_0.gguf",
+    "vae_model": "vae-BF16.gguf",
+    "caption": "Pure traditional Chinese tactical preparation instrumental, Ming dynasty coastal village before battle, tense restrained anticipation, rhythmic soft woodblock and distant tanggu frame drum pulse, poised pipa tremolos, low bowed strings, focused strategic calm, no vocals, no electronic synths, no Hollywood brass",
+    "negative_prompt": "vocals, singing, voice, choir, synth, chiptune, 8-bit, retro game, electronic, EDM, pop drums, electric guitar, modern rock, loud distortion, imperial palace fanfare",
+    "bpm": 96,
+    "keyscale": "D minor",
+    "requested_duration_s": 52.0,
+    "seed": 2026112806,
+    "raw_file": "music/raw_acestep_v02/MUS_THEME_BATTLE_PREP_v021_raw.wav"
+  },
+  {
+    "tag": "MUS_THEME_BATTLE_HIGH_v021",
+    "platform": "Local ACE-Step Studio 3.8.5 / acestep.cpp 9eb75e8",
+    "lm_model": "acestep-5Hz-lm-1.7B-Q8_0.gguf",
+    "dit_model": "acestep-v15-turbo-Q8_0.gguf",
+    "vae_model": "vae-BF16.gguf",
+    "caption": "Pure traditional Chinese historical defense battle instrumental, Ming dynasty militia defending coastal water-town against raiders, urgent resolute heroism, driving tanggu war drums, crisp percussive pipa, intense bowing erhu and low strings, bamboo dizi accents, clear rhythmic momentum, no vocals, no electronic synths, no metal guitars",
+    "negative_prompt": "vocals, singing, voice, choir, synth, chiptune, 8-bit, retro game, electronic, EDM, pop drums, electric guitar, modern rock, loud distortion, imperial palace fanfare",
+    "bpm": 124,
+    "keyscale": "D minor",
+    "requested_duration_s": 64.0,
+    "seed": 2026112807,
+    "raw_file": "music/raw_acestep_v02/MUS_THEME_BATTLE_HIGH_v021_raw.wav"
+  }
+]
