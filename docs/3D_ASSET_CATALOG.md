@@ -265,7 +265,7 @@ assets/
 | 3D-FUR-006 | 货架 | 立柱、搁板 | P0 | 第一章 | 街市粮仓 | 规划 | 未分配 |
 | 3D-FUR-007 | 柜台 | 台面、储物柜 | P0 | 第一章 | 街市共享 | 规划 | 未分配 |
 | 3D-FUR-008 | 灶台 | 炉体、灶口 | P0 | 第一章 | 民居 | 规划 | 未分配 |
-| 3D-FUR-009 | 晾衣架 | 架体、布料 | P3 | 后续 | 生活道具 | 规划 | 未分配 |
+| 3D-FUR-009 | [晾衣架 v01](../asset_records/models/3D-FUR-009_v01/REPORT.md) | 架体、布料 | P3 | 后续 | 生活道具 | 待复核 | E · zzzkf |
 
 ### 工具
 
@@ -274,12 +274,12 @@ assets/
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
 | 3D-TOL-001 | [锄头 v01](../asset_records/models/3D-TOL-001_v01/REPORT.md) | 柄、头部 | P1 | 第一章 | 农户挂点 | 待复核 | E · zzzkf |
-| 3D-TOL-002 | 镰刀 | 柄、刀部 | P1 | 第一章 | 农户挂点 | 规划 | 未分配 |
+| 3D-TOL-002 | [镰刀 v01](../asset_records/models/3D-TOL-002_v01/REPORT.md) | 柄、刀部 | P1 | 第一章 | 农户挂点 | 待复核 | E · zzzkf |
 | 3D-TOL-003 | [扁担 v01](../asset_records/models/3D-TOL-003_v01/REPORT.md) | 杆、吊绳、筐 | P1 | 第一章 | 搬运动作 | 待复核 | E · zzzkf |
 | 3D-TOL-004 | [铁砧 v01](../asset_records/models/3D-TOL-004_v01/REPORT.md) | 砧体、底座 | P0 | 第一章 | 铁匠铺 | 待复核 | E · zzzkf |
 | 3D-TOL-005 | [铁锤 v01](../asset_records/models/3D-TOL-005_v01/REPORT.md) | 柄、锤头 | P1 | 第一章 | 铁匠挂点 | 待复核 | E · zzzkf |
 | 3D-TOL-006 | [风箱 v01](../asset_records/models/3D-TOL-006_v01/REPORT.md) | 箱体、拉杆 | P0 | 第一章 | 铁匠铺 | 待复核 | E · zzzkf |
-| 3D-TOL-007 | 夹钳 | 钳体、握柄 | P1 | 第一章 | 铁匠挂点 | 规划 | 未分配 |
+| 3D-TOL-007 | [夹钳 v01](../asset_records/models/3D-TOL-007_v01/REPORT.md) | 钳体、握柄 | P1 | 第一章 | 铁匠挂点 | 待复核 | E · zzzkf |
 | 3D-TOL-008 | [训练木桩 v01](../asset_records/models/3D-TOL-008_v01/REPORT.md) | 桩体、支撑 | P1 | 第一章 | 校场 | 待复核 | E · zzzkf |
 | 3D-TOL-009 | [训练靶 v01](../asset_records/models/3D-TOL-009_v01/REPORT.md) | 靶面、支架 | P1 | 第一章 | 校场 | 待复核 | E · zzzkf |
 | 3D-TOL-010 | [兵器架 v01](../asset_records/models/3D-TOL-010_v01/REPORT.md) | 架体、挂点 | P1 | 第一章 | 校场 | 待复核 | E · zzzkf |
@@ -310,13 +310,13 @@ assets/
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
 | 3D-TRN-001 | [小型木船 v01](../asset_records/models/3D-TRN-001_v01/REPORT.md) | 船体、桨、篷候选 | P0 | 第一章 | 水乡 | 待复核 | E · zzzkf |
-| 3D-TRN-002 | 货运木船 | 船体、货舱 | P2 | 后续 | 船体共享 | 规划 | 未分配 |
-| 3D-TRN-003 | 渡船 | 船体、桨 | P3 | 后续 | 船体共享 | 规划 | 未分配 |
-| 3D-TRN-004 | 木筏 | 木排、连接绳 | P3 | 后续 | 待确认 | 规划 | 未分配 |
+| 3D-TRN-002 | [货运木船 v01](../asset_records/models/3D-TRN-002_v01/REPORT.md) | 船体、货舱 | P2 | 后续 | 船体共享 | 待复核 | E · zzzkf |
+| 3D-TRN-003 | [渡船 v01](../asset_records/models/3D-TRN-003_v01/REPORT.md) | 船体、桨 | P3 | 后续 | 船体共享 | 待复核 | E · zzzkf |
+| 3D-TRN-004 | [木筏 v01](../asset_records/models/3D-TRN-004_v01/REPORT.md) | 木排、连接绳 | P3 | 后续 | 待确认 | 待复核 | E · zzzkf |
 | 3D-TRN-005 | [系船柱 v01](../asset_records/models/3D-TRN-005_v01/REPORT.md) | 柱体、底座 | P0 | 第一章 | 码头 | 待复核 | E · zzzkf |
 | 3D-TRN-006 | [缆绳 v01](../asset_records/models/3D-TRN-006_v01/REPORT.md) | 绳体、挂点 | P0 | 第一章 | 码头 | 待复核 | E · zzzkf |
-| 3D-TRN-007 | 手推车 | 车架、轮子、把手 | P2 | 筑堡 | 搬运 | 规划 | 未分配 |
-| 3D-TRN-008 | 木材石料 | 木料束、石块堆 | P2 | 筑堡 | 施工 | 规划 | 未分配 |
+| 3D-TRN-007 | [手推车 v01](../asset_records/models/3D-TRN-007_v01/REPORT.md) | 车架、轮子、把手 | P2 | 筑堡 | 搬运 | 待复核 | E · zzzkf |
+| 3D-TRN-008 | [木材石料 v01](../asset_records/models/3D-TRN-008_v01/REPORT.md) | 木料束、石块堆 | P2 | 筑堡 | 施工 | 待复核 | E · zzzkf |
 | 3D-TRN-009 | [粮草货物 v01](../asset_records/models/3D-TRN-009_v01/REPORT.md) | 粮袋、箱筐组合 | P1 | 第一章 | 运输共享 | 复用组合，待复核 | E · zzzkf |
 
 ### 生活道具
@@ -334,7 +334,7 @@ assets/
 | 3D-DAY-007 | 粮桶 | 桶体、粮面 | P0 | 第一章 | 粮仓 | 规划 | 未分配 |
 | 3D-DAY-008 | 灯笼 | 框架、灯面、挂点 | P0 | 第一章 | 夜景 | 规划 | 未分配 |
 | 3D-DAY-009 | [摊位商品 v01](../asset_records/models/3D-DAY-009_v01/REPORT.md) | 蔬菜、粮食等组合 | P0 | 第一章 | 街市 | 待复核 | E · zzzkf |
-| 3D-DAY-010 | 布匹与杂物 | 布卷、生活物件 | P3 | 后续 | 装饰 | 规划 | 未分配 |
+| 3D-DAY-010 | [布匹与杂物 v01](../asset_records/models/3D-DAY-010_v01/REPORT.md) | 布卷、生活物件 | P3 | 后续 | 装饰 | 待复核 | E · zzzkf |
 
 ### 文化道具
 
@@ -344,10 +344,10 @@ assets/
 |---|---|---|---|---|---|---|---|
 | 3D-CUL-001 | 宗祠牌匾 | 牌体、文字材质待审 | P0 | 第一章 | 宗祠 | 规划 | 未分配 |
 | 3D-CUL-002 | [祭器与香炉 v01](../asset_records/models/3D-CUL-002_v01/REPORT.md) | 器身、底座 | P1 | 第一章待核 | 宗祠 | 待复核 | E · zzzkf |
-| 3D-CUL-003 | 龙灯 | 龙头、龙身分节、龙尾 | P2 | 第四章 | 宁村民俗演出 | 规划 | 未分配 |
-| 3D-CUL-004 | 巡游旗幡 | 旗面、旗杆 | P2 | 第四章 | 宁村民俗演出 | 规划 | 未分配 |
-| 3D-CUL-005 | 拦街福道具 | 仪式陈设候选 | P2 | 第四章待核 | 宁村民俗演出 | 规划 | 未分配 |
-| 3D-CUL-006 | 百家宴陈设 | 桌凳、宴席、餐具 | P2 | 第四章 | 宁村民俗演出 | 规划 | 未分配 |
+| 3D-CUL-003 | [龙灯 v01](../asset_records/models/3D-CUL-003_v01/REPORT.md) | 龙头、龙身分节、龙尾 | P2 | 第四章 | 宁村民俗演出 | 待复核 | E · zzzkf |
+| 3D-CUL-004 | [巡游旗幡 v01](../asset_records/models/3D-CUL-004_v01/REPORT.md) | 旗面、旗杆 | P2 | 第四章 | 宁村民俗演出 | 待复核 | E · zzzkf |
+| 3D-CUL-005 | [拦街福道具 v01](../asset_records/models/3D-CUL-005_v01/REPORT.md) | 仪式陈设候选 | P2 | 第四章待核 | 宁村民俗演出 | 待复核 | E · zzzkf |
+| 3D-CUL-006 | [百家宴陈设 v01](../asset_records/models/3D-CUL-006_v01/REPORT.md) | 桌凳、宴席、餐具 | P2 | 第四章 | 宁村民俗演出 | 待复核 | E · zzzkf |
 
 ### 战场道具
 
@@ -356,11 +356,11 @@ assets/
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
 | 3D-BAT-001 | [防线木栅 v01](../asset_records/models/3D-BAT-001_v01/REPORT.md) | 直段、转角 | P1 | 第一章 | 临时防御 | 待复核 | E · zzzkf |
-| 3D-BAT-002 | 拒马与障碍 | 木制障碍候选 | P2 | 后续待核 | 防线 | 规划 | 未分配 |
+| 3D-BAT-002 | [拒马与障碍 v01](../asset_records/models/3D-BAT-002_v01/REPORT.md) | 木制障碍候选 | P2 | 后续待核 | 防线 | 待复核 | E · zzzkf |
 | 3D-BAT-003 | 军旗与队旗 | 旗面、旗杆、阵营标识 | P1 | 第一章 | 小队识别 | 规划 | 未分配 |
-| 3D-BAT-004 | 营火 | 柴堆、火焰挂点 | P2 | 后续 | 营地 | 规划 | 未分配 |
-| 3D-BAT-005 | 战场碎片 | 碎石、倒塌木料 | P2 | 守堡 | 破损状态 | 规划 | 未分配 |
-| 3D-BAT-006 | 攻城道具 | 梯、撞木等候选 | P3 | 后续待核 | 非首章必需 | 规划 | 未分配 |
+| 3D-BAT-004 | [营火 v01](../asset_records/models/3D-BAT-004_v01/REPORT.md) | 柴堆、火焰挂点 | P2 | 后续 | 营地 | 待复核 | E · zzzkf |
+| 3D-BAT-005 | [战场碎片 v01](../asset_records/models/3D-BAT-005_v01/REPORT.md) | 碎石、倒塌木料 | P2 | 守堡 | 破损状态 | 待复核 | E · zzzkf |
+| 3D-BAT-006 | [攻城道具 v01](../asset_records/models/3D-BAT-006_v01/REPORT.md) | 梯、撞木等候选 | P3 | 后续待核 | 非首章必需 | 待复核 | E · zzzkf |
 | 3D-BAT-007 | 遗留装备 | 盾、刀、箭等复用 | P2 | 守堡 | 非血腥表现 | 规划 | 未分配 |
 
 ### 战斗效果
@@ -602,7 +602,7 @@ assets/
 | 规划编号 | 资产名称 | 部件或制作内容 | 优先级 | 适用阶段 | 复用/备注 | 状态 | 负责人 |
 |---|---|---|---|---|---|---|---|
 | 3D-ENG-001 | 未完工墙段 | 分层墙基、待砌顶部 | P2 | 1558 | 与最终墙段锚点一致 | 规划 | 未分配 |
-| 3D-ENG-002 | 夯筑工具与施工构件 | 夯具、土石堆、运料架候选 | P2 | 1558待核 | 史料与玩法确认 | 规划 | 未分配 |
+| 3D-ENG-002 | [夯筑工具与施工构件 v01](../asset_records/models/3D-ENG-002_v01/REPORT.md) | 夯具、土石堆、运料架候选 | P2 | 1558待核 | 史料与玩法确认 | 待复核 | E · zzzkf |
 | 3D-ENG-003 | 起重木架 | 木架、绳索、滑轮候选 | P2 | 1558待核 | 仅候选 | 规划 | 未分配 |
 | 3D-ENG-004 | 登城梯与连接设施 | 墙内连接、可通行梯段 | P2 | 1559待核 | 复用FORT通行设施 | 规划 | 未分配 |
 | 3D-ENG-005 | 守军休息棚与军需箱 | 棚架、军需容器 | P2 | 守堡 | 家具与棚架复用 | 规划 | 未分配 |
