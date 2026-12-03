@@ -15,22 +15,22 @@
 | `3D-FUR-007` | 柜台 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-FUR-007_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-fur-007) |
 | `3D-FUR-008` | 灶台 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-FUR-008_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-fur-008) |
 | `3D-FUR-009` | 晾衣架 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-fur-009) |
-| `3D-TOL-001` | 锄头 | P1 | [已送审参考](review/batch-03/3D-TOL-001/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-001) |
+| `3D-TOL-001` | 锄头 | P1 | [个人分支模型候选](../../../asset_records/models/3D-TOL-001_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-001) |
 | `3D-TOL-002` | 镰刀 | P1 | 缺专属参考 PNG，待补图送审 · [制作要求](PRODUCTION.md#3d-tol-002) |
-| `3D-TOL-003` | 扁担 | P1 | [已送审参考](review/batch-03/3D-TOL-003/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-003) |
+| `3D-TOL-003` | 扁担 | P1 | [个人分支模型候选](../../../asset_records/models/3D-TOL-003_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-003) |
 | `3D-TOL-004` | 铁砧 | P0 | [个人分支模型候选](../../../asset_records/models/3D-TOL-004_v01/REPORT.md)，待复核 · [制作要求](PRODUCTION.md#3d-tol-004) |
-| `3D-TOL-005` | 铁锤 | P1 | [已送审参考](review/batch-02/3D-TOL-005/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-005) |
-| `3D-TOL-006` | 风箱 | P0 | [已送审参考](review/batch-02/3D-TOL-006/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-006) |
+| `3D-TOL-005` | 铁锤 | P1 | [个人分支模型候选](../../../asset_records/models/3D-TOL-005_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-005) |
+| `3D-TOL-006` | 风箱 | P0 | [个人分支模型候选](../../../asset_records/models/3D-TOL-006_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-006) |
 | `3D-TOL-007` | 夹钳 | P1 | 缺专属参考 PNG，待补图送审 · [制作要求](PRODUCTION.md#3d-tol-007) |
-| `3D-TOL-008` | 训练木桩 | P1 | [已送审参考](review/batch-03/3D-TOL-008/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-008) |
-| `3D-TOL-009` | 训练靶 | P1 | [已送审参考](review/batch-03/3D-TOL-009/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-009) |
-| `3D-TOL-010` | 兵器架 | P1 | [已送审参考](review/batch-03/3D-TOL-010/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-tol-010) |
-| `3D-TRN-001` | 小型木船 | P0 | [已送审参考](review/batch-02/3D-TRN-001/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-trn-001) |
+| `3D-TOL-008` | 训练木桩 | P1 | [个人分支模型候选](../../../asset_records/models/3D-TOL-008_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-008) |
+| `3D-TOL-009` | 训练靶 | P1 | [个人分支模型候选](../../../asset_records/models/3D-TOL-009_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-009) |
+| `3D-TOL-010` | 兵器架 | P1 | [个人分支模型候选](../../../asset_records/models/3D-TOL-010_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-tol-010) |
+| `3D-TRN-001` | 小型木船 | P0 | [个人分支模型候选](../../../asset_records/models/3D-TRN-001_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-trn-001) |
 | `3D-TRN-002` | 货运木船 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-002) |
 | `3D-TRN-003` | 渡船 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-003) |
 | `3D-TRN-004` | 木筏 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-004) |
-| `3D-TRN-005` | 系船柱 | P0 | [已送审参考](review/batch-02/3D-TRN-005/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-trn-005) |
-| `3D-TRN-006` | 缆绳 | P0 | [已送审参考](review/batch-02/3D-TRN-006/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-trn-006) |
+| `3D-TRN-005` | 系船柱 | P0 | [个人分支模型候选](../../../asset_records/models/3D-TRN-005_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-trn-005) |
+| `3D-TRN-006` | 缆绳 | P0 | [个人分支模型候选](../../../asset_records/models/3D-TRN-006_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-trn-006) |
 | `3D-TRN-007` | 手推车 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-007) |
 | `3D-TRN-008` | 木材石料 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-008) |
 | `3D-TRN-009` | 粮草货物 | P1 | [个人分支复用组合候选](../../../asset_records/models/3D-TRN-009_v01/REPORT.md)，待复核 · [制作要求](PRODUCTION.md#3d-trn-009) |
@@ -42,21 +42,21 @@
 | `3D-DAY-006` | 粮袋 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-DAY-006_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-day-006) |
 | `3D-DAY-007` | 粮桶 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-DAY-007_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-day-007) |
 | `3D-DAY-008` | 灯笼 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-DAY-008_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-day-008) |
-| `3D-DAY-009` | 摊位商品 | P0 | [已送审参考](review/batch-02/3D-DAY-009/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-day-009) |
+| `3D-DAY-009` | 摊位商品 | P0 | [个人分支模型候选](../../../asset_records/models/3D-DAY-009_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-day-009) |
 | `3D-DAY-010` | 布匹与杂物 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-day-010) |
-| `3D-CUL-002` | 祭器与香炉 | P1 | [已送审参考](review/batch-03/3D-CUL-002/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-cul-002) |
+| `3D-CUL-002` | 祭器与香炉 | P1 | [个人分支模型候选](../../../asset_records/models/3D-CUL-002_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-cul-002) |
 | `3D-CUL-003` | 龙灯 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-cul-003) |
 | `3D-CUL-004` | 巡游旗幡 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-cul-004) |
 | `3D-CUL-005` | 拦街福道具 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-cul-005) |
 | `3D-CUL-006` | 百家宴陈设 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-cul-006) |
-| `3D-BAT-001` | 防线木栅 | P1 | [已送审参考](review/batch-03/3D-BAT-001/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-bat-001) |
+| `3D-BAT-001` | 防线木栅 | P1 | [个人分支模型候选](../../../asset_records/models/3D-BAT-001_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-bat-001) |
 | `3D-BAT-002` | 拒马与障碍 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-bat-002) |
 | `3D-BAT-004` | 营火 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-bat-004) |
 | `3D-BAT-005` | 战场碎片 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-bat-005) |
 | `3D-BAT-006` | 攻城道具 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-bat-006) |
-| `3D-LIF-002` | 遮阳布与悬挂商品 | P1 | [已送审参考](review/batch-03/3D-LIF-002/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-lif-002) |
-| `3D-LIF-004` | 石磨 | P1 | [已送审参考](review/batch-03/3D-LIF-004/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-lif-004) |
-| `3D-LIF-005` | 簸箕与晒粮架 | P1 | [已送审参考](review/batch-03/3D-LIF-005/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-lif-005) |
-| `3D-CON-005` | 船篷与船舱模块 | P1 | [已送审参考](review/batch-03/3D-CON-005/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-con-005) |
-| `3D-CON-006` | 船桨与竹篙 | P1 | [已送审参考](review/batch-03/3D-CON-006/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-con-006) |
+| `3D-LIF-002` | 遮阳布与悬挂商品 | P1 | [个人分支模型候选](../../../asset_records/models/3D-LIF-002_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-lif-002) |
+| `3D-LIF-004` | 石磨 | P1 | [个人分支模型候选](../../../asset_records/models/3D-LIF-004_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-lif-004) |
+| `3D-LIF-005` | 簸箕与晒粮架 | P1 | [个人分支模型候选](../../../asset_records/models/3D-LIF-005_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-lif-005) |
+| `3D-CON-005` | 船篷与船舱模块 | P1 | [个人分支模型候选](../../../asset_records/models/3D-CON-005_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-con-005) |
+| `3D-CON-006` | 船桨与竹篙 | P1 | [个人分支模型候选](../../../asset_records/models/3D-CON-006_v01/REPORT.md)，待团队复核 · [制作要求](PRODUCTION.md#3d-con-006) |
 | `3D-ENG-002` | 夯筑工具与施工构件 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-eng-002) |
