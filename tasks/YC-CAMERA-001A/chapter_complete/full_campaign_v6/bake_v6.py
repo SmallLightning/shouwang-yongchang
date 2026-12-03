@@ -4,6 +4,9 @@ import sys, math, random
 root=Path(__file__).resolve().parent
 sys.path.insert(0,str(root.parents[2]/'YC-012A/tools'))
 from glb import GLB
+from bake_weather_sky import bake as bake_weather_sky
+from bake_dock_water import bake as bake_dock_water
+from bake_roof_smoke import bake as bake_roof_smoke
 out=root/'v6models'
 out.mkdir(exist_ok=True)
 vertices=[]; colors=[]; indices=[]
@@ -58,9 +61,7 @@ for i in range(9):
     face([(.011,y-w,z),(-.009,y-w,z),(-.009,y-w+.008,z+.097),(.011,y-w+.008,z+.097)],'f5e6c5')
 save('sabre')
 surface([(0,0),(.12,.03),(.15,.15),(.09,.23),(.05,.24)],['916548','ba7945','cf8a4a'],8);box(0,.27,0,.055,.15,.055,'ffad41');save('oil')
-for i in range(7):
-    a=i*.9;box(math.sin(a)*.14,i*.12,math.cos(a)*.12,.22+i*.035,.13,.21+i*.032,['a49c8e','918b84','ada49b'][i%3])
-save('smoke')
+bake_roof_smoke(out)
 for s in [-1,1]:
     face([(0,0,0),(s*.37,.12,-.06),(s*.57,.095,.10),(s*.22,.043,.08)],'435259')
 save('bird')
@@ -81,11 +82,8 @@ for i in range(4):
     box((i%2)*.06,.18*i,0,.14-i*.021,.27-i*.033,.14-i*.022,['d75d3c','e87f43','ffab52','ffcf76'][i])
 save('torch')
 
-for j in range(36):
-    a=math.tau*j/36;b=math.tau*(j+1)/36
-    for y,r,yy,rr,c in [(0,255,13,257,'dde2df'),(13,257,29,265,'e5e9e7'),(29,265,70,275,'f3f5f4')]:
-        face([(r*math.sin(a),y,r*math.cos(a)),(r*math.sin(b),y,r*math.cos(b)),(rr*math.sin(b),yy,rr*math.cos(b)),(rr*math.sin(a),yy,rr*math.cos(a))],c)
-save('haze')
+bake_weather_sky(out)
+bake_dock_water(out)
 
 box(0,.04,0,.38,.08,.38,'6f5143');box(0,.46,0,.064,.84,.064,'82563c')
 surface([(.12,.68),(.22,.76),(.22,1.06),(.12,1.14)],['d69b52','e9c989','b97a49'],8)

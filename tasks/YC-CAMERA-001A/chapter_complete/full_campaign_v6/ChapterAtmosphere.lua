@@ -1,6 +1,15 @@
 local D=require("Dora")
 local V=D.Vec3
 local W={}
+local HALO_NEAR,HALO_FAR=32,64
+
+local function haloStrength(distance2)
+ if distance2<=HALO_NEAR^2 then return 1 end
+ if distance2>=HALO_FAR^2 then return 0 end
+ local t=(math.sqrt(distance2)-HALO_NEAR)/(HALO_FAR-HALO_NEAR)
+ return 1-t*t*(3-2*t)
+end
+
 -- RGB skylight, direct light, intensity, elevation.
 local themes={
  morning={0xbddbd1,0xffeed0,1.55,-42},noon={0xd4ddd8,0xfff4db,1.88,-68},
@@ -21,12 +30,14 @@ function W.install(c)
   n.position=V(x,y,z);n.scale=V(scale,scale,scale);return n
  end
  local veil=mesh("haze",85,-4,56,1);local haze=veil:getMaterial(0)
- c.hazeNode=veil;c.weatherRoot=root
- local river=require("village_data").riverLine
- local water,birds,smoke,lamps,plants={},{},{},{},{}
+ local skyLayer=require("ChapterSky").install(c.h.r,blend)
+ local lighting=require("NaturalLighting").install(c,root)
+ c.sky=skyLayer;c.hazeNode=veil;c.weatherRoot=root
+ local roofSmoke=require("RoofSmoke").install(c,root)
+ local birds,lamps={},{}
  local farWater=mesh("river-far",0,0,0,1);farWater.visible=true
  for i=1,3 do birds[i]=mesh("bird",55,8,64,1.2) end
- local estate=c.estateScene;local market=g:target("merchant").point
+ local estate=c.estateScene
  local function lamp(x,y,z,id,tags)
   local n=mesh(id,x,y,z,1.4);n.visible=false
   local glow=mesh("lamplight",x,y+.05,z+.09,1.3);glow.visible=false
@@ -35,7 +46,7 @@ function W.install(c)
    mount=assert(D.Model3D("PLACEHOLDER_unit.glb"));root:addChild(mount);mount.scale=V(.13,.52,.13)
    mount:getMaterial(0).baseColor=D.Color(0xff74513c)
   end
-  lamps[#lamps+1]={n=n,tags=tags,glow=glow,x=x,z=z,mount=mount}
+  lamps[#lamps+1]={n=n,tags=tags,kind=id,glow=glow,x=x,z=z,mount=mount}
  end
  for j=-2,2 do lamp(estate.x+j*1.28,1.1,estate.z+1.2,"lantern","home") end
  for _,j in ipairs({-2,-1,1,2}) do lamp(estate.x+j*1.38,1.22,estate.z+.39,"casement","home") end
@@ -43,16 +54,19 @@ function W.install(c)
  for _,p in ipairs({{145,26},{34,100},{17,55},{137,24},{130,23}}) do lamp(p[1],2.4,p[2],"torch","wall") end
  c.v6Lamps=lamps
  local point=D.PointLight3D();root:addChild(point);point.color=D.Color3(0xffb95c);point.range=8;point.intensity=0
- for _,p in ipairs({{market[1]+2,2.4,market[2]-2},{g:target("smith").point[1],2.1,g:target("smith").point[2]},{130,7,125},{102,8,135},{46,7,131}}) do
-  smoke[#smoke+1]=mesh("smoke",p[1],p[2],p[3],#smoke>=2 and 6 or 1.2)
- end
  local wash=D.DrawNode();D.Director.ui:addChild(wash,-500)
- local close=c.close;function c:close()wash:removeFromParent();close(self)end
- local shadeRGB,shadeW,shadeH
+ local close=c.close;function c:close()lighting:close();skyLayer:close();wash:removeFromParent();close(self)end
+ local shadeRGB,shadeW,shadeH,wasFuture
  local elapsed,timer=0,1;local previous=c.tick
  function c:tick(dt,i,draw)
   previous(self,dt,i,draw);elapsed=elapsed+dt;timer=timer+dt
-  if timer<.095 then return end;timer=0
+  local dir=self.h.dir
+  local future=dir.active and dir.shot and dir.shot[2]<=2 or false
+  skyLayer:frame(dt,future or g.root.visible)
+  lighting:frame(dt,future)
+  roofSmoke:frame(elapsed,not future and g.root.visible and not self.tactics.b,c.reviewPose or c.h.r.pose)
+  if timer<.095 and future==wasFuture then return end
+  timer=0;wasFuture=future
   local story=g.story;local stage=c.worldStage;local home=story.optional.atHome;local name,other,t="morning",nil,0
   if home then
    local e=require("Estate").state(story);local names={"morning","noon","sunset","night"}
@@ -64,12 +78,11 @@ function W.install(c)
   elseif stage=="fort" then name=(story.step or 0)>=30 and "dawn" or "siege"
   elseif stage=="modern" then name="dawn" end
   self.atmosphere=name
+  if future then skyLayer:apply("future") else skyLayer:apply(name,other,t) end
   local a,b=themes[name],themes[other or name]
   local sky=blend(a[1],b[1],t)
   if self._lastSky~=sky or self._lastAtmos~=name then
    self._lastSky=sky;self._lastAtmos=name
-   local dir=self.h.dir
-   if not (dir.active and dir.shot[2]<=2) then D.Director.clearColor=D.Color(0xff000000|sky) end
    haze.baseColor=D.Color(0xff000000|sky)
    g.daylight.color=D.Color3(blend(a[2],b[2],t));g.daylight.intensity=a[3]+(b[3]-a[3])*t
    g.daylight.angles=V(a[4]+(b[4]-a[4])*t,-32,0)
@@ -77,6 +90,8 @@ function W.install(c)
   local far=c.tactics.b and c.tactics.lod and c.tactics.lod.active or false
   local evening={night=1,sunset=.46,siege=.8}
   local glow=(evening[name] or 0)*(1-t)+(evening[other or name] or 0)*t
+  local night=(name=="night" and 1-t or 0)+(other=="night" and t or 0)
+  lighting:grade(sky,blend(0xbdd3e8,0x9db8df,night),night,glow)
   local shade={night=.55,sunset=.17,siege=.23,dawn=.07}
   local depth=(shade[name] or 0)*(1-t)+(shade[other or name] or 0)*t
   local color=blend(name=="sunset" and 0x8a412c or 0x10233c,other=="sunset" and 0x8a412c or 0x10233c,t)
@@ -87,6 +102,7 @@ function W.install(c)
    wash:drawPolygon({D.Vec2(-w,-h),D.Vec2(w,-h),D.Vec2(w,h),D.Vec2(-w,h)},D.Color(0xff000000|color))
   end
   wash.visible=g.root.visible and depth>.005;wash.opacity=depth
+  local pose=c.reviewPose or c.h.r.pose
   local nearest,d=nil,math.huge
   for _,l in ipairs(lamps) do
    local n=l.n;n.visible=glow>.08 and (l.tags=="home" and home or l.tags=="wall" and not home)
@@ -99,20 +115,27 @@ function W.install(c)
     end
    end
    if l.tags=="wall" then l.mount.visible=l.mounted and not home;if not l.mounted then n.visible=false end end
-   l.glow.visible=n.visible
+   local opacity=0
    if n.visible then
-    local pose=c.reviewPose or c.h.r.pose
-    if pose then l.glow.angleY=math.deg(math.atan(pose[1]-n.x,pose[3]-n.z)) end
-    l.glow.opacity=glow
+    opacity=glow
+    if pose then
+     local dx,dy,dz=pose[1]-n.x,pose[2]-l.glow.y,pose[3]-n.z
+     opacity=opacity*haloStrength(dx*dx+dy*dy+dz*dz)
+     if opacity>0 then l.glow.angleY=math.deg(math.atan(dx,dz)) end
+    end
     local dist=(n.x-g.map.x)^2+(n.z-g.map.y)^2
     if dist<d then nearest,d=n,dist end
    end
+   -- Only the transparent billboard fades. The torch and its light follow their original rules.
+   l.glow.visible=opacity>0
+   if l.glow.visible then l.glow.opacity=opacity end
   end
-  point.visible=nearest~=nil and not far;point.intensity=point.visible and glow*6 or 0;if nearest then point.position=nearest.position end
+  if home then lighting:choose(lamps) end
+  point.visible=nearest~=nil and not home and not far;point.intensity=point.visible and glow*6 or 0
+  if nearest and point.visible then point.position=nearest.position end
   for j,n in ipairs(birds) do local f=(elapsed*.045+j*.035)%1
    n.visible=f<.54;n.position=V(32+f*96,7+j*.55+math.sin(f*11),56+j+f*15);n.angleZ=8*math.sin(elapsed*3+j)
   end
-  for j,n in ipairs(smoke) do n.visible=j<=2 or stage=="alert";n.angleZ=4*math.sin(elapsed*.58+j);n.angleY=elapsed*9+j end
  end
 end
 return W
