@@ -25,7 +25,7 @@
 | `3D-TOL-008` | 训练木桩 | P1 | 待出图与制作 · [制作要求](PRODUCTION.md#3d-tol-008) |
 | `3D-TOL-009` | 训练靶 | P1 | 待出图与制作 · [制作要求](PRODUCTION.md#3d-tol-009) |
 | `3D-TOL-010` | 兵器架 | P1 | 待出图与制作 · [制作要求](PRODUCTION.md#3d-tol-010) |
-| `3D-TRN-001` | 小型木船 | P0 | 待出图与制作 · [制作要求](PRODUCTION.md#3d-trn-001) |
+| `3D-TRN-001` | 小型木船 | P0 | [已送审参考](review/batch-02/3D-TRN-001/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-trn-001) |
 | `3D-TRN-002` | 货运木船 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-002) |
 | `3D-TRN-003` | 渡船 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-003) |
 | `3D-TRN-004` | 木筏 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-trn-004) |
@@ -42,7 +42,7 @@
 | `3D-DAY-006` | 粮袋 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-DAY-006_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-day-006) |
 | `3D-DAY-007` | 粮桶 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-DAY-007_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-day-007) |
 | `3D-DAY-008` | 灯笼 | P0 | [main 已有候选](https://github.com/SmallLightning/shouwang-yongchang/blob/86cc50ee7bdbfc88d638905e3a02420d9775c836/asset_records/models/3D-DAY-008_v01/REPORT.md)，变体和分支同步待复核 · [制作要求](PRODUCTION.md#3d-day-008) |
-| `3D-DAY-009` | 摊位商品 | P0 | 待出图与制作 · [制作要求](PRODUCTION.md#3d-day-009) |
+| `3D-DAY-009` | 摊位商品 | P0 | [已送审参考](review/batch-02/3D-DAY-009/REFERENCE_PROMPT_DRAFT_v01.md)，待审后建模 · [制作要求](PRODUCTION.md#3d-day-009) |
 | `3D-DAY-010` | 布匹与杂物 | P3 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-day-010) |
 | `3D-CUL-002` | 祭器与香炉 | P1 | 待出图与制作 · [制作要求](PRODUCTION.md#3d-cul-002) |
 | `3D-CUL-003` | 龙灯 | P2 | 后续候选，待按阶段出图与制作 · [制作要求](PRODUCTION.md#3d-cul-003) |
