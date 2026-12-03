@@ -1,6 +1,6 @@
 # 3D-TOL-004 铁砧审图候选 v01
 
-状态为待泠朔复核。由当前聊天内置 ImageGen 生成，工具未披露模型细分版本。源图 PNG 的 SHA-256 为 `34495d065b7ddd78dcd1d21f7dc59d5175fcf83b64620841f562128eb340b256`。
+这张参照在本次聊天由 zzzkf 代为确认可以开始建模，GitHub [草稿 PR #16](https://github.com/SmallLightning/shouwang-yongchang/pull/16) 保留团队复核。由当前聊天内置 ImageGen 生成，工具未披露模型细分版本。源图 PNG 的 SHA-256 为 `34495d065b7ddd78dcd1d21f7dc59d5175fcf83b64620841f562128eb340b256`。
 
 风格来源为仓库 `asset_records/images/3D-FUR-005_REF_v02_20261127.png`，基线 `3f205e6ae7930fd399dfbc3047e28085c6c190aa`，已与项目记录核对 SHA-256。砧体与木台单独分件，尺寸、工位碰撞、锤击锚点及与 3D-TOL-005 的对齐待签。图中正侧背为近正视。顶部色阶和工作面的实际平整度以复核结论为准。
 
