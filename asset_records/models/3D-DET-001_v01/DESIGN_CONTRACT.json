@@ -1,0 +1,18 @@
+{
+  "asset": "3D-DET-001",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "Reference panels 01 roof inner planks, 02 eaves underside, 03 independently hideable ceiling are separate groups.",
+    "Roof target derives house outer roof W6.76 D5.36H; ceiling clear footprint5.88x4.48H. These are source modules, not an authorized new map/interface. Runtime ceiling mount remains TBD.",
+    "Presentation offsets X0/8/16H are gallery positions only. Individual modules export with origin at module ground/bottom center.",
+    "Warm timber and authored material atlas reused; reserved intentional UV sharing."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 86,
+    "groups": 3
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "actual_engine": "1.10.2.16",
+  "conversion": "Lossless TGA-to-PNG only; raw TGA retained locally",
+  "captures": [
+    {
+      "native_TGA_sha256": "8ce6c814ae48f005a6f951b8673f3cec4c2819c7882141a45130d90741ca9a73",
+      "PNG": "back.png",
+      "PNG_sha256": "ebe3592655ebcf0bebe4cf81b7ca88829035aa88bb5099f5ab1fc376de286663",
+      "size": [
+        1280,
+        900
+      ],
+      "pixel_equal": true
+    },
+    {
+      "native_TGA_sha256": "1dfea21172fa7434ce357d88026c754984c001c7fc483f0feb3e686a91643afd",
+      "PNG": "front.png",
+      "PNG_sha256": "6e372e6f5f0395d16fb2ed73cff7a2f39091f389cc6cd30a8b4617ba1a3e11af",
+      "size": [
+        1280,
+        900
+      ],
+      "pixel_equal": true
+    }
+  ]
+}

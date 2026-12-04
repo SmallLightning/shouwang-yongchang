@@ -1,0 +1,18 @@
+{
+  "asset": "3D-FRT-001",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "All dimensions of unregistered components are explicitly LOCAL ART SAMPLE sizes in logical H, not approved gameplay dimensions. Mounting, passage, collision, loading and interaction remain TBD.",
+    "Dedicated reference boards determine component roles and silhouette. Component gallery translations are for review only, not map placements.",
+    "Individual six-sided cuboids and authored shared wood/stone/cloth material atlas; no third-party textures, no map/NPC/story/runtime interface changes."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 1350,
+    "groups": 7
+  },
+  "hinge_groups": []
+}

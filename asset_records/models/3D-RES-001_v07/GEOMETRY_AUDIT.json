@@ -1,0 +1,258 @@
+{
+  "cube_count": 780,
+  "changed_cubes": 97,
+  "coplanar_pairs": [],
+  "slot_checks": [
+    {
+      "slot": "south-house-01_front",
+      "observed_H": [
+        [
+          -3.1,
+          0.18,
+          2.24
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ],
+      "frozen_H": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ],
+      "max_error_H": 4.440892098500626e-16,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_rear",
+      "observed_H": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.24
+        ]
+      ],
+      "frozen_H": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ],
+      "max_error_H": 4.440892098500626e-16,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_left",
+      "observed_H": [
+        [
+          -3.1,
+          0.18,
+          -2.24
+        ],
+        [
+          -2.94,
+          2.72,
+          2.24
+        ]
+      ],
+      "frozen_H": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ],
+      "max_error_H": 4.440892098500626e-16,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_right",
+      "observed_H": [
+        [
+          2.94,
+          0.18,
+          -2.24
+        ],
+        [
+          3.1,
+          2.72,
+          2.24
+        ]
+      ],
+      "frozen_H": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ],
+      "max_error_H": 4.440892098500626e-16,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_door",
+      "observed_H": [
+        [
+          0.0,
+          0.0,
+          -0.027499999999999858
+        ],
+        [
+          1.04,
+          1.52,
+          0.027500000000000302
+        ]
+      ],
+      "frozen_H": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.04,
+          1.52,
+          0.0275
+        ]
+      ],
+      "max_error_H": 3.0184188481996443e-16,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_window",
+      "observed_H": [
+        [
+          0.0,
+          0.0,
+          -0.020000000000000018
+        ],
+        [
+          0.6500000000000001,
+          0.6199999999999999,
+          0.020000000000000018
+        ]
+      ],
+      "frozen_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.65,
+          0.62,
+          0.02
+        ]
+      ],
+      "max_error_H": 1.1102230246251565e-16,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_floor",
+      "observed_H": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ],
+      "frozen_H": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ],
+      "max_error_H": 0.0,
+      "frozen_slot_pass": true
+    },
+    {
+      "slot": "south-house-01_roof",
+      "observed_H": [
+        [
+          -3.38,
+          2.72,
+          -2.68
+        ],
+        [
+          3.38,
+          3.72,
+          2.68
+        ]
+      ],
+      "frozen_H": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ],
+      "max_error_H": 4.440892098500626e-16,
+      "frozen_slot_pass": true
+    }
+  ],
+  "door_pivot_H": [
+    -0.52,
+    0.18,
+    2.4
+  ],
+  "window_pivot_H": [
+    -2.232,
+    1.12,
+    2.418
+  ],
+  "roof_socket_H": [
+    0,
+    2.72,
+    0
+  ],
+  "runtime_collision_changed": false,
+  "scope": "Actual saved BBMODEL, all cuboids with rotations",
+  "hidden_cubes": [],
+  "saved_source_matches_final_plan_cubes": 780
+}

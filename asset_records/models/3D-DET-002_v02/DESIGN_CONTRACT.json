@@ -1,0 +1,17 @@
+{
+  "asset": "3D-DET-002",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "Four reference components: hollow-ended long beam, stepped bracket, socket end cap and short tenon.",
+    "Visual sample dimensions are locally chosen for the reference proportions; connection sizes remain candidate/TBD for game integration. No historical structural engineering certification.",
+    "Collars sit0.02H proud of beams; intentional enclosed shoulder/shaft intersections have distinct exterior planes."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 33,
+    "groups": 4
+  }
+}

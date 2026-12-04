@@ -1,0 +1,17 @@
+{
+  "asset": "3D-DET-006",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "Three reference groups: fixed frame, open lattice, real wall-depth aperture sample. All have visible back and inner reveal faces.",
+    "Standalone frame0.85x0.82H derives house window0.65x0.62H plus border; wall sample is visual only, no shared collision/window opening is changed.",
+    "Frame/lattice UV reuse is intentional; body faces do not use a black plate as a substitute for the standalone aperture."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 55,
+    "groups": 3
+  }
+}

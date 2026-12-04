@@ -1,0 +1,198 @@
+{
+  "asset": "3D-DET-007",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "Nine registered single window leaves; Y+90 degrees, hinge at localX0/Y0/Z0. Opaque dark infill and3x3 lattice follow dedicated reference.",
+    "Hinge sections replace their stile segments; latch sits in a front rebate so no signed width/height/thickness is expanded.",
+    "Gallery positions are not map positions. Source floor frame, axes and logical collision contract untouched."
+  ],
+  "variants": [
+    {
+      "variant": "north-court-home-01_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.6,
+          0.55,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "north-court-home-02_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.48,
+          0.47,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        1.1,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "north-house-01_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.65,
+          0.62,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        2.2,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "ancestral-main_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.54,
+          0.66,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        -1.15
+      ]
+    },
+    {
+      "variant": "smith-main_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.5,
+          0.38,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        1.1,
+        0.0,
+        -1.15
+      ]
+    },
+    {
+      "variant": "market-row-01_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.54,
+          0.55,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        2.2,
+        0.0,
+        -1.15
+      ]
+    },
+    {
+      "variant": "market-row-02_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.54,
+          0.55,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        -2.3
+      ]
+    },
+    {
+      "variant": "south-house-01_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.65,
+          0.62,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        1.1,
+        0.0,
+        -2.3
+      ]
+    },
+    {
+      "variant": "granary-main_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.49,
+          0.29,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        2.2,
+        0.0,
+        -2.3
+      ]
+    }
+  ],
+  "counts": {
+    "cubes": 360,
+    "groups": 9
+  }
+}

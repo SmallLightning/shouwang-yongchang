@@ -1,0 +1,22 @@
+{
+  "asset": "3D-RES-002",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "row_bay_1: [1.84, 2.64, 2.05]H; per-variant registered structural bounds, open doorway [0.94, 1.4]H. Gallery translation (-1.84, 0, 0) is not a map edit.",
+    "row_bay_2: [1.84, 2.64, 2.05]H; per-variant registered structural bounds, open doorway [0.94, 1.4]H. Gallery translation (0.0, 0, 0) is not a map edit.",
+    "row_bay_3: [1.84, 2.64, 2.05]H; per-variant registered structural bounds, open doorway [0.94, 1.4]H. Gallery translation (1.84, 0, 0) is not a map edit.",
+    "row_roof: [5.52, 2.64, 2.05]H; per-variant registered structural bounds, open doorway [1.02, 1.48]H. Gallery translation (0, 0, 0) is not a map edit.",
+    "Unsigned local art sample uses repository D032 balanced ROW BAY 1.84x2.64x2.05H; three bays total5.52H. This is not a signed runtime footprint.",
+    "Three independent single-door groups; one shared party wall per junction and one continuous removable roof. No duplicate walls stacked at seams.",
+    "Door .94x1.40H is D032 candidate; unknown placement, collision and interface dimensions remain TBD."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 608,
+    "groups": 17
+  },
+  "origin_policy": "shared_building_origin"
+}

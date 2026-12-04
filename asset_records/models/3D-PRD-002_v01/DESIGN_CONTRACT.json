@@ -1,0 +1,179 @@
+{
+  "asset": "3D-PRD-002",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "granary-main: [5.5, 3.59, 4.65]H; per-variant registered structural bounds, open doorway [1.64, 1.7]H. Gallery translation (0.0, 0, 0) is not a map edit.",
+    "All six structural modules retain common building-origin coordinates; registered active doors/windows retain hinge-local coordinates.",
+    "No E-package goods, forge appliances, sacks, counters or historical inscription invented. Reference roof exaggeration is subordinated to registered envelope.",
+    "Window backing follows current opaque-pane contract. Real doorway remains open when independent door is rotated; no hidden plane seals it."
+  ],
+  "variants": [
+    {
+      "variant": "granary-main_floor",
+      "frozen_bounds_H": [
+        [
+          -2.75,
+          0.0,
+          -2.325
+        ],
+        [
+          2.75,
+          0.35,
+          3.205
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "granary-main_front",
+      "frozen_bounds_H": [
+        [
+          -2.75,
+          0.35,
+          2.165
+        ],
+        [
+          2.75,
+          2.82,
+          2.325
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "granary-main_rear",
+      "frozen_bounds_H": [
+        [
+          -2.75,
+          0.35,
+          -2.325
+        ],
+        [
+          2.75,
+          2.82,
+          -2.165
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "granary-main_left",
+      "frozen_bounds_H": [
+        [
+          -2.75,
+          0.35,
+          -2.165
+        ],
+        [
+          -2.59,
+          2.82,
+          2.165
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "granary-main_right",
+      "frozen_bounds_H": [
+        [
+          2.59,
+          0.35,
+          -2.165
+        ],
+        [
+          2.75,
+          2.82,
+          2.165
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "granary-main_door",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.64,
+          1.7,
+          0.0275
+        ]
+      ],
+      "presentation_offset_H": [
+        -0.82,
+        0.35,
+        2.325
+      ]
+    },
+    {
+      "variant": "granary-main_window",
+      "frozen_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.49,
+          0.29,
+          0.02
+        ]
+      ],
+      "presentation_offset_H": [
+        -1.98,
+        2.07,
+        2.343
+      ]
+    },
+    {
+      "variant": "granary-main_roof",
+      "frozen_bounds_H": [
+        [
+          -3.01,
+          2.82,
+          -2.585
+        ],
+        [
+          3.01,
+          3.59,
+          2.585
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "counts": {
+    "cubes": 593,
+    "groups": 8
+  }
+}

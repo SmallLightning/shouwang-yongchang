@@ -1,0 +1,55 @@
+{
+  "groups": [
+    {
+      "name": "fixed_bracket",
+      "local_bounds_H": [
+        [
+          -0.10000000149011612,
+          0.0,
+          -0.5199999809265137
+        ],
+        [
+          0.10000000149011612,
+          0.6399999856948853,
+          0.5199999809265137
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 384,
+      "triangles": 192
+    },
+    {
+      "name": "blank_hanging_cloth",
+      "local_bounds_H": [
+        [
+          -0.6399999856948853,
+          0.0,
+          -0.054999999701976776
+        ],
+        [
+          0.6399999856948853,
+          0.9900000095367432,
+          0.054999999701976776
+        ]
+      ],
+      "source_pivot_H": [
+        1.6,
+        0.0,
+        0.0
+      ],
+      "vertices": 624,
+      "triangles": 312
+    }
+  ],
+  "source_cubes": 42,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 2,
+  "Dora": "not yet run for this candidate"
+}

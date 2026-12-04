@@ -1,0 +1,121 @@
+{
+  "groups": [
+    {
+      "name": "post_beam_frame",
+      "local_bounds_H": [
+        [
+          -1.5099999904632568,
+          0.0,
+          -1.0099999904632568
+        ],
+        [
+          1.5099999904632568,
+          2.0999999046325684,
+          1.0099999904632568
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 480,
+      "triangles": 240
+    },
+    {
+      "name": "separate_roof",
+      "local_bounds_H": [
+        [
+          -1.600000023841858,
+          2.236831164736941e-08,
+          -1.0770093202590942
+        ],
+        [
+          1.600000023841858,
+          0.8167609572410583,
+          1.0770093202590942
+        ]
+      ],
+      "source_pivot_H": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 2424,
+      "triangles": 1212
+    },
+    {
+      "name": "windbreak_rear",
+      "local_bounds_H": [
+        [
+          -1.399999976158142,
+          0.0,
+          -0.09000000357627869
+        ],
+        [
+          1.399999976158142,
+          1.600000023841858,
+          0.09000000357627869
+        ]
+      ],
+      "source_pivot_H": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "fixed_bench_base",
+      "local_bounds_H": [
+        [
+          -1.2000000476837158,
+          0.0,
+          -0.22499999403953552
+        ],
+        [
+          1.2000000476837158,
+          0.47999998927116394,
+          0.22499999403953552
+        ]
+      ],
+      "source_pivot_H": [
+        18.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 480,
+      "triangles": 240
+    },
+    {
+      "name": "indigo_valance",
+      "local_bounds_H": [
+        [
+          -1.2000000476837158,
+          0.0,
+          -0.014999999664723873
+        ],
+        [
+          1.2000000476837158,
+          0.25,
+          0.014999999664723873
+        ]
+      ],
+      "source_pivot_H": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 24,
+      "triangles": 12
+    }
+  ],
+  "source_cubes": 148,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 5,
+  "Dora": "not yet run for this candidate"
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="context-stroke"/></marker></defs>
+<rect width="1440" height="760" fill="#faf7f0"/>
+<g font-family="Microsoft YaHei,Arial,sans-serif" fill="#302b27"><text x="36" y="47" font-size="27">3D-SHR-013 · south-house-01 精确原点与接口示意</text><text x="36" y="80" font-size="16">依据 YC012A 登记数据绘制；此图独立于生成式 3D 造型板。源 1H = 16 BB，+Y 向上，+Z 正面。</text>
+<text x="42" y="130" font-size="21">正视投影：底面中心原点与屋顶控制锚</text>
+<g stroke="#776858" stroke-width="3" fill="none"><path d="M120 520V275.2H678V520Z"/><path d="M95 275.2V185.2H703V275.2Z"/><rect x="120" y="503.8" width="558" height="16.2" fill="#b3a99b"/><path d="M352.2 503.8V367H445.8V503.8"/></g>
+<path d="M68 520H738" stroke="#aaa095" stroke-width="2"/>
+<circle cx="399" cy="520" r="7" fill="#215cac"/><circle cx="399" cy="275.2" r="7" fill="#bd6817"/>
+<path d="M399 520V165" stroke="#368148" stroke-width="3" marker-end="url(#arr)"/><text x="410" y="173" fill="#368148" font-size="20">+Y</text>
+<path d="M399 520H725" stroke="#ad4438" stroke-width="3" marker-end="url(#arr)"/><text x="699" y="549" fill="#ad4438" font-size="20">+X</text>
+<path d="M399 520L270 595" stroke="#215cac" stroke-width="1.5"/><text x="70" y="626" font-size="18" fill="#215cac">模型原点 O = [0, 0, 0]H</text><text x="70" y="654" font-size="16">在结构占地底面中心，图中为正视投影；不在门槛或左前角。</text>
+<path d="M399 275.2L610 193" stroke="#bd6817" stroke-width="1.5"/><text x="477" y="155" font-size="17" fill="#bd6817">屋顶控制锚 [0, 2.72, 0]H</text><text x="477" y="176" font-size="15">网格原点与显示控制锚分别记录</text>
+<text x="810" y="130" font-size="21">俯视投影：占地中心与门轴位置</text>
+<rect x="840" y="214" width="434" height="336" fill="#e6ded0" stroke="#776858" stroke-width="3"/>
+<path d="M1057 214V550M840 382H1274" stroke="#aaa095" stroke-width="1.5" stroke-dasharray="7 5"/>
+<circle cx="1057" cy="382" r="7" fill="#215cac"/>
+<path d="M1057 382H1340" stroke="#ad4438" stroke-width="3" marker-end="url(#arr)"/><text x="1305" y="368" font-size="20" fill="#ad4438">+X</text>
+<path d="M1057 382V612" stroke="#215cac" stroke-width="3" marker-end="url(#arr)"/><text x="1073" y="608" font-size="20" fill="#215cac">+Z 正面</text>
+<circle cx="1020.6" cy="550" r="6" fill="#87511e"/><path d="M1020.6 550H1093.4" stroke="#87511e" stroke-width="7"/>
+<path d="M1020.6 550V477.2" stroke="#87511e" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M1093.4 550A72.8 72.8 0 0 0 1020.6 477.2" stroke="#87511e" stroke-width="2" fill="none"/>
+<text x="1144" y="579" font-size="15">门宽 1.04H</text><text x="1120" y="640" font-size="16">门轴 [-0.52, 0.18, 2.4]H</text>
+<text x="810" y="681" font-size="16">俯视扫掠：绕 +Y 旋转 +90°，从 +X 指向 -Z；图中虚线为打开状态。</text>
+<text x="36" y="726" font-size="16">注意：造型板的凸出装饰为视觉候选；原冻结包围盒、碰撞及新窗洞授权仍按机读契约和实际验收核对。</text>
+</g></svg>

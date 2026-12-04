@@ -1,0 +1,17 @@
+{
+  "asset": "3D-LIF-003",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "Local review scale: well outer rim1.52H, mouth .88H, rim height .72H; unsigned gameplay radius, underground depth and collision remain TBD.",
+    "Guard frame is optional separate module. Cover is removable, no invented hinge or gameplay animation.",
+    "Square/stepped masonry is a voxel interpretation of the faceted reference; ring underside is enclosed and internal faces exist."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 100,
+    "groups": 3
+  }
+}

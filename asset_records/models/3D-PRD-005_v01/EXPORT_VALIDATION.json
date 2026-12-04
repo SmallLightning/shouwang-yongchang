@@ -1,0 +1,99 @@
+{
+  "groups": [
+    {
+      "name": "post_beam_frame",
+      "local_bounds_H": [
+        [
+          -1.5099999904632568,
+          0.0,
+          -1.0099999904632568
+        ],
+        [
+          1.5099999904632568,
+          2.0999999046325684,
+          1.0099999904632568
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 480,
+      "triangles": 240
+    },
+    {
+      "name": "separate_roof",
+      "local_bounds_H": [
+        [
+          -1.600000023841858,
+          2.236831164736941e-08,
+          -1.0770093202590942
+        ],
+        [
+          1.600000023841858,
+          0.8167609572410583,
+          1.0770093202590942
+        ]
+      ],
+      "source_pivot_H": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 2424,
+      "triangles": 1212
+    },
+    {
+      "name": "low_boundary_wall",
+      "local_bounds_H": [
+        [
+          -1.399999976158142,
+          0.0,
+          -0.10999999940395355
+        ],
+        [
+          1.399999976158142,
+          0.800000011920929,
+          0.10999999940395355
+        ]
+      ],
+      "source_pivot_H": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "fixed_work_clamp",
+      "local_bounds_H": [
+        [
+          -0.9700000286102295,
+          0.0,
+          -0.2750000059604645
+        ],
+        [
+          0.9700000286102295,
+          0.8999999761581421,
+          0.2750000059604645
+        ]
+      ],
+      "source_pivot_H": [
+        18.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 648,
+      "triangles": 324
+    }
+  ],
+  "source_cubes": 154,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 4,
+  "Dora": "not yet run for this candidate"
+}

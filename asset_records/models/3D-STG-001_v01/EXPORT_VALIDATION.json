@@ -1,0 +1,121 @@
+{
+  "groups": [
+    {
+      "name": "reusable_wall_shell",
+      "local_bounds_H": [
+        [
+          -1.399999976158142,
+          0.0,
+          -0.125
+        ],
+        [
+          1.399999976158142,
+          1.7000000476837158,
+          0.125
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "viewing_platform",
+      "local_bounds_H": [
+        [
+          -1.399999976158142,
+          0.0,
+          -1.0
+        ],
+        [
+          1.399999976158142,
+          0.800000011920929,
+          1.0
+        ]
+      ],
+      "source_pivot_H": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 480,
+      "triangles": 240
+    },
+    {
+      "name": "viewing_pavilion_frame",
+      "local_bounds_H": [
+        [
+          -1.3600000143051147,
+          0.0,
+          -1.0099999904632568
+        ],
+        [
+          1.3600000143051147,
+          2.0,
+          1.0099999904632568
+        ]
+      ],
+      "source_pivot_H": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 480,
+      "triangles": 240
+    },
+    {
+      "name": "pavilion_roof",
+      "local_bounds_H": [
+        [
+          -1.5,
+          -6.175279843034787e-09,
+          -1.1249443292617798
+        ],
+        [
+          1.5,
+          0.7724301218986511,
+          1.1249443292617798
+        ]
+      ],
+      "source_pivot_H": [
+        18.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 2424,
+      "triangles": 1212
+    },
+    {
+      "name": "scene_micro_variant",
+      "local_bounds_H": [
+        [
+          -0.8999999761581421,
+          0.0,
+          -0.10999999940395355
+        ],
+        [
+          0.8999999761581421,
+          1.399999976158142,
+          0.10999999940395355
+        ]
+      ],
+      "source_pivot_H": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 144,
+      "triangles": 72
+    }
+  ],
+  "source_cubes": 153,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 5,
+  "Dora": "not yet run for this candidate"
+}

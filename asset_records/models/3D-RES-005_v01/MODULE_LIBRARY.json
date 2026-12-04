@@ -1,0 +1,221 @@
+{
+  "asset": "3D-RES-005",
+  "runtime_doors": 9,
+  "reusable_source_modules": [
+    {
+      "role": "foundation",
+      "file": "library/foundation.glb",
+      "editable_source": "../3D-RES-001_v07/3D-RES-001_v07.bbmodel",
+      "source_group": "south-house-01_floor",
+      "sha256": "4feb7e517314e2882e3b8d39b6abd7664321dc589dd790b493889856e68fd9f9",
+      "scope": "Existing house structural module, not an extra RES-005 runtime slot"
+    },
+    {
+      "role": "front_wall",
+      "file": "library/front_wall.glb",
+      "editable_source": "../3D-RES-001_v07/3D-RES-001_v07.bbmodel",
+      "source_group": "south-house-01_front",
+      "sha256": "70038db3e39d1d2d7b6363c1472bac0033677ab1f013519b637fe177f476c69a",
+      "scope": "Existing house structural module, not an extra RES-005 runtime slot"
+    },
+    {
+      "role": "rear_wall",
+      "file": "library/rear_wall.glb",
+      "editable_source": "../3D-RES-001_v07/3D-RES-001_v07.bbmodel",
+      "source_group": "south-house-01_rear",
+      "sha256": "af7a7dd9ea61e73dd40377050c6969e91f312c3ebd61cacc73a9d706350fb45b",
+      "scope": "Existing house structural module, not an extra RES-005 runtime slot"
+    },
+    {
+      "role": "straight_left_wall",
+      "file": "library/straight_left_wall.glb",
+      "editable_source": "../3D-RES-001_v07/3D-RES-001_v07.bbmodel",
+      "source_group": "south-house-01_left",
+      "sha256": "1e01e613a03560d82f4ea6129ad2cf97f3badf6923cec8a2d991f72ce8003249",
+      "scope": "Existing house structural module, not an extra RES-005 runtime slot"
+    },
+    {
+      "role": "straight_right_wall",
+      "file": "library/straight_right_wall.glb",
+      "editable_source": "../3D-RES-001_v07/3D-RES-001_v07.bbmodel",
+      "source_group": "south-house-01_right",
+      "sha256": "1ab6832b8ec101fd9a2c519e35e7bbaa8a3dfcdf005cad2f3740fb51a6f4cc8c",
+      "scope": "Existing house structural module, not an extra RES-005 runtime slot"
+    },
+    {
+      "role": "removable_roof",
+      "file": "library/removable_roof.glb",
+      "editable_source": "../3D-RES-001_v07/3D-RES-001_v07.bbmodel",
+      "source_group": "south-house-01_roof",
+      "sha256": "99654205e80c51bdc55f4511812b20e68c96dc9d21a8730f3a900244a72e933e",
+      "scope": "Existing house structural module, not an extra RES-005 runtime slot"
+    },
+    {
+      "role": "roof_inner_layer",
+      "file": "library/3D-DET-001_roof_inner_layer.glb",
+      "editable_source": "../3D-DET-001_v01/3D-DET-001_v01.bbmodel",
+      "source_group": "roof_inner_layer",
+      "sha256": "4920e92bca698441d76de5259b84c9fe43a5dc2a5687b4c10ea41587d52296d3",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "eaves_underside",
+      "file": "library/3D-DET-001_eaves_underside.glb",
+      "editable_source": "../3D-DET-001_v01/3D-DET-001_v01.bbmodel",
+      "source_group": "eaves_underside",
+      "sha256": "d1b660c94278285c053ea75c50ac1b15c6c6abc0242e600ae4258a2ed8e80a75",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "independent_ceiling",
+      "file": "library/3D-DET-001_independent_ceiling.glb",
+      "editable_source": "../3D-DET-001_v01/3D-DET-001_v01.bbmodel",
+      "source_group": "independent_ceiling",
+      "sha256": "882112d226ea9920c52a6539e98e11e7d723b3d485d0bccdad79d8224a4141c9",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "mortise_long_beam",
+      "file": "library/3D-DET-002_mortise_long_beam.glb",
+      "editable_source": "../3D-DET-002_v02/3D-DET-002_v02.bbmodel",
+      "source_group": "mortise_long_beam",
+      "sha256": "c90c0b4a7a174698a3e63292db6d13047194b7d77ea1fe3eb85fa1dc67d2d9fb",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "stepped_cowleg_bracket",
+      "file": "library/3D-DET-002_stepped_cowleg_bracket.glb",
+      "editable_source": "../3D-DET-002_v02/3D-DET-002_v02.bbmodel",
+      "source_group": "stepped_cowleg_bracket",
+      "sha256": "8f396b7ba2e465ae5ac7bb97a041b89f1b9043fbf0befa2b37277126abad6cb1",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "socket_end_cap",
+      "file": "library/3D-DET-002_socket_end_cap.glb",
+      "editable_source": "../3D-DET-002_v02/3D-DET-002_v02.bbmodel",
+      "source_group": "socket_end_cap",
+      "sha256": "1f38e446cad70e781db77d67e008a3ee3071be9a1b9f065b3ecb83d7964531af",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "plug_short_piece",
+      "file": "library/3D-DET-002_plug_short_piece.glb",
+      "editable_source": "../3D-DET-002_v02/3D-DET-002_v02.bbmodel",
+      "source_group": "plug_short_piece",
+      "sha256": "ab4ef1b66f10d3b77d7d214934233cabf1ddf23aa97affd1c93c96917620959a",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "door_threshold",
+      "file": "library/3D-DET-003_door_threshold.glb",
+      "editable_source": "../3D-DET-003_v02/3D-DET-003_v02.bbmodel",
+      "source_group": "door_threshold",
+      "sha256": "46e2f4c354b6e5e22aef369c88bd66d433983268c65f51716d8e1a03000d2b41",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "independent_window_sill",
+      "file": "library/3D-DET-003_independent_window_sill.glb",
+      "editable_source": "../3D-DET-003_v02/3D-DET-003_v02.bbmodel",
+      "source_group": "independent_window_sill",
+      "sha256": "12e91b1fbd7cba5de685e1f21263656c6d990b8fc9a5ec263d0565f0059a1c83",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "inside_corner",
+      "file": "library/3D-DET-004_inside_corner.glb",
+      "editable_source": "../3D-DET-004_v02/3D-DET-004_v02.bbmodel",
+      "source_group": "inside_corner",
+      "sha256": "fd087f34b9d597f6157f54b54937af68c6ce1499039230535cb5cffabe403593",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "outside_corner",
+      "file": "library/3D-DET-004_outside_corner.glb",
+      "editable_source": "../3D-DET-004_v02/3D-DET-004_v02.bbmodel",
+      "source_group": "outside_corner",
+      "sha256": "0d66375fc0bc693531ebdd7e5c4b8f6206b9a5a8b5548be5a2b58ebae39d5eb7",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "straight_plinth",
+      "file": "library/3D-DET-004_straight_plinth.glb",
+      "editable_source": "../3D-DET-004_v02/3D-DET-004_v02.bbmodel",
+      "source_group": "straight_plinth",
+      "sha256": "98c879ea76e5155aec39efff266210f0ef62cbe6f56c4bffeff89ed38799f218",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "wall_end_cap",
+      "file": "library/3D-DET-004_wall_end_cap.glb",
+      "editable_source": "../3D-DET-004_v02/3D-DET-004_v02.bbmodel",
+      "source_group": "wall_end_cap",
+      "sha256": "a7994865e14523b24dca8a2ae7298f86caff2f80768ba1fa05335f43b89693ff",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "eaves_end",
+      "file": "library/3D-DET-005_eaves_end.glb",
+      "editable_source": "../3D-DET-005_v01/3D-DET-005_v01.bbmodel",
+      "source_group": "eaves_end",
+      "sha256": "59c9d9c1311fae2fd1c77e7535317dd8f0f34eb8c099dbad50a90ccff9abfb57",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "hollow_ridge_piece",
+      "file": "library/3D-DET-005_hollow_ridge_piece.glb",
+      "editable_source": "../3D-DET-005_v01/3D-DET-005_v01.bbmodel",
+      "source_group": "hollow_ridge_piece",
+      "sha256": "b922ba4164539bb00b19965f25481b96af7b64c3e6b5156bc99e9c78ebc09435",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "corner_piece",
+      "file": "library/3D-DET-005_corner_piece.glb",
+      "editable_source": "../3D-DET-005_v01/3D-DET-005_v01.bbmodel",
+      "source_group": "corner_piece",
+      "sha256": "de4915f4b8892073f8c842ed6e2f353608cf219fca168bb29fe02b88695d705e",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "separate_ridge_endcap",
+      "file": "library/3D-DET-005_separate_ridge_endcap.glb",
+      "editable_source": "../3D-DET-005_v01/3D-DET-005_v01.bbmodel",
+      "source_group": "separate_ridge_endcap",
+      "sha256": "5227f1eb606ba63560fdc3a331b9d18274abb98f35018833e9c8b005f6db0bc4",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "fixed_rebated_frame",
+      "file": "library/3D-DET-006_fixed_rebated_frame.glb",
+      "editable_source": "../3D-DET-006_v01/3D-DET-006_v01.bbmodel",
+      "source_group": "fixed_rebated_frame",
+      "sha256": "11f9a2269ccab608ad99f9047155450625aeef77ac57d51d2b0abd1db804f4ab",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "open_lattice",
+      "file": "library/3D-DET-006_open_lattice.glb",
+      "editable_source": "../3D-DET-006_v01/3D-DET-006_v01.bbmodel",
+      "source_group": "open_lattice",
+      "sha256": "9929c0bda4ac88c8170b6005d3a1aa4726f7202e54ba510e10e197a4d22510bc",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    },
+    {
+      "role": "wall_interior_aperture",
+      "file": "library/3D-DET-006_wall_interior_aperture.glb",
+      "editable_source": "../3D-DET-006_v01/3D-DET-006_v01.bbmodel",
+      "source_group": "wall_interior_aperture",
+      "sha256": "c0593915801d9984afbdb48a544dcda104be37ab5551134d82c745733931ef0c",
+      "scope": "Local visual module, unsigned connection sizes remain TBD"
+    }
+  ],
+  "assembly_source": "assemblies/joint_samples/joint_samples.bbmodel",
+  "assembly_samples": [
+    "straight_pair",
+    "corner_joint",
+    "ridge_endcap_joint"
+  ],
+  "note": "Reuse references do not count as additional asset tasks or authorize shared interface changes."
+}
