@@ -1,0 +1,139 @@
+{
+  "asset": "3D-COM-003",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "dock-landing: source structure [3.3, 2.23, 2.45]H; gallery offset (0.0, 0, 0) only, not map placement",
+    "Cloth/timber supports and tile undersides are physical cuboids. Ties and curtains are candidate visual details, not additional runtime interaction slots.",
+    "Per-instance existing dimensions/axes/variant IDs retained. Ambient curtain candidates are independent extras with unsigned mounting interfaces.",
+    "No movable merchandise, tools or dock/water geometry belonging to other packages."
+  ],
+  "variants": [
+    {
+      "variant": "dock-landing_floor",
+      "frozen_bounds_H": [
+        [
+          -1.65,
+          0.0,
+          -1.225
+        ],
+        [
+          1.65,
+          0.08,
+          1.565
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "dock-landing_front",
+      "frozen_bounds_H": [
+        [
+          1.4999999999999998,
+          0.08,
+          1.075
+        ],
+        [
+          1.64,
+          1.82,
+          1.215
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "dock-landing_rear",
+      "frozen_bounds_H": [
+        [
+          -1.64,
+          0.08,
+          -1.215
+        ],
+        [
+          -1.4999999999999998,
+          1.82,
+          -1.075
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "dock-landing_left",
+      "frozen_bounds_H": [
+        [
+          -1.64,
+          0.08,
+          1.075
+        ],
+        [
+          -1.4999999999999998,
+          1.82,
+          1.215
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "dock-landing_right",
+      "frozen_bounds_H": [
+        [
+          1.4999999999999998,
+          0.08,
+          -1.215
+        ],
+        [
+          1.64,
+          1.82,
+          -1.075
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "dock-landing_roof",
+      "frozen_bounds_H": [
+        [
+          -1.91,
+          1.82,
+          -1.485
+        ],
+        [
+          1.91,
+          2.23,
+          1.485
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "counts": {
+    "cubes": 121,
+    "groups": 6
+  }
+}

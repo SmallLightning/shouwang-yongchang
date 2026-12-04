@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-04",
+  "owner": "Koi7 / duyuxuan922",
+  "base_main": "4c7dfe9fc0aacc8b3d1c4941bf3f0ab86dfc3644",
+  "old_pr": 13,
+  "old_pr_merged": false,
+  "delivery_count": 47,
+  "models_or_component_packages": 46,
+  "interface_resources": 1,
+  "main_identical_reuse": 0,
+  "new_version_due_to_conflict": 5,
+  "assets": [
+    {
+      "asset_id": "3D-RES-001",
+      "name": "普通独栋民居",
+      "source_version": "3D-RES-001_v07",
+      "candidate_version": "3D-RES-001_v07",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-SHR-013",
+      "name": "建筑模块与接口模板",
+      "source_version": "3D-SHR-013_v01",
+      "candidate_version": "3D-SHR-013_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-RES-005",
+      "name": "住宅模块套件",
+      "source_version": "3D-RES-005_v01",
+      "candidate_version": "3D-RES-005_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-001",
+      "name": "屋顶内侧与天花",
+      "source_version": "3D-DET-001_v01",
+      "candidate_version": "3D-DET-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-002",
+      "name": "横梁与榫卯",
+      "source_version": "3D-DET-002_v01",
+      "candidate_version": "3D-DET-002_v02",
+      "action": "另存新候选；main 旧版完整保留",
+      "main_existing": [
+        "3D-DET-002_v01"
+      ],
+      "reuse_main": false,
+      "difference": {
+        "main_model_files": [
+          "beam/beam.bbmodel"
+        ],
+        "local_source_groups": [
+          "mortise_long_beam",
+          "stepped_cowleg_bracket",
+          "socket_end_cap",
+          "plug_short_piece"
+        ],
+        "local_cubes": 33,
+        "same_file_set": false
+      }
+    },
+    {
+      "asset_id": "3D-DET-003",
+      "name": "门槛与窗台",
+      "source_version": "3D-DET-003_v01",
+      "candidate_version": "3D-DET-003_v02",
+      "action": "另存新候选；main 旧版完整保留",
+      "main_existing": [
+        "3D-DET-003_v01"
+      ],
+      "reuse_main": false,
+      "difference": {
+        "main_model_files": [
+          "sill-75x9x21/sill-75x9x21.bbmodel",
+          "threshold-90x10x23/threshold-90x10x23.bbmodel"
+        ],
+        "local_source_groups": [
+          "door_threshold",
+          "independent_window_sill"
+        ],
+        "local_cubes": 22,
+        "same_file_set": false
+      }
+    },
+    {
+      "asset_id": "3D-DET-004",
+      "name": "墙角及墙脚",
+      "source_version": "3D-DET-004_v01",
+      "candidate_version": "3D-DET-004_v02",
+      "action": "另存新候选；main 旧版完整保留",
+      "main_existing": [
+        "3D-DET-004_v01"
+      ],
+      "reuse_main": false,
+      "difference": {
+        "main_model_files": [
+          "end-18x74x18/end-18x74x18.bbmodel",
+          "inner-80x74x80/inner-80x74x80.bbmodel",
+          "outer-80x74x80/outer-80x74x80.bbmodel",
+          "straight-100x74x18/straight-100x74x18.bbmodel"
+        ],
+        "local_source_groups": [
+          "inside_corner",
+          "outside_corner",
+          "straight_plinth",
+          "wall_end_cap"
+        ],
+        "local_cubes": 74,
+        "same_file_set": false
+      }
+    },
+    {
+      "asset_id": "3D-DET-005",
+      "name": "瓦当及屋脊装饰",
+      "source_version": "3D-DET-005_v01",
+      "candidate_version": "3D-DET-005_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-006",
+      "name": "窗框与窗格",
+      "source_version": "3D-DET-006_v01",
+      "candidate_version": "3D-DET-006_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-007",
+      "name": "活动窗扇及开闭状态",
+      "source_version": "3D-DET-007_v01",
+      "candidate_version": "3D-DET-007_v02",
+      "action": "另存新候选；main 旧版完整保留",
+      "main_existing": [
+        "3D-DET-007_v01"
+      ],
+      "reuse_main": false,
+      "difference": {
+        "main_model_files": [
+          "main/model.bbmodel",
+          "window-test-frame/model.bbmodel"
+        ],
+        "local_source_groups": [
+          "north-court-home-01_window",
+          "north-court-home-02_window",
+          "north-house-01_window",
+          "ancestral-main_window",
+          "smith-main_window",
+          "market-row-01_window",
+          "market-row-02_window",
+          "south-house-01_window",
+          "granary-main_window"
+        ],
+        "local_cubes": 360,
+        "same_file_set": false
+      }
+    },
+    {
+      "asset_id": "3D-COM-002",
+      "name": "摊棚",
+      "source_version": "3D-COM-002_v01",
+      "candidate_version": "3D-COM-002_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-COM-003",
+      "name": "装卸棚",
+      "source_version": "3D-COM-003_v01",
+      "candidate_version": "3D-COM-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-PRD-003",
+      "name": "农具棚",
+      "source_version": "3D-PRD-003_v01",
+      "candidate_version": "3D-PRD-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-RES-002",
+      "name": "联排民居",
+      "source_version": "3D-RES-002_v01",
+      "candidate_version": "3D-RES-002_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-RES-004",
+      "name": "住宅背景壳",
+      "source_version": "3D-RES-004_v01",
+      "candidate_version": "3D-RES-004_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-009",
+      "name": "室内屏风与隔断",
+      "source_version": "3D-DET-009_v01",
+      "candidate_version": "3D-DET-009_v02",
+      "action": "另存新候选；main 旧版完整保留",
+      "main_existing": [
+        "3D-DET-009_v01"
+      ],
+      "reuse_main": false,
+      "difference": {
+        "main_model_files": [
+          "screen/screen.bbmodel"
+        ],
+        "local_source_groups": [
+          "screen_panel",
+          "detachable_feet",
+          "fold_hinge_sample"
+        ],
+        "local_cubes": 24,
+        "same_file_set": false
+      }
+    },
+    {
+      "asset_id": "3D-COM-001",
+      "name": "沿街店铺",
+      "source_version": "3D-COM-001_v01",
+      "candidate_version": "3D-COM-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-PRD-002",
+      "name": "粮仓",
+      "source_version": "3D-PRD-002_v01",
+      "candidate_version": "3D-PRD-002_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-RES-003",
+      "name": "院落民居",
+      "source_version": "3D-RES-003_v01",
+      "candidate_version": "3D-RES-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-HAL-002",
+      "name": "宗祠院落",
+      "source_version": "3D-HAL-002_v01",
+      "candidate_version": "3D-HAL-002_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-HAL-001",
+      "name": "王氏宗祠",
+      "source_version": "3D-HAL-001_v01",
+      "candidate_version": "3D-HAL-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-CUL-001",
+      "name": "宗祠牌匾",
+      "source_version": "3D-CUL-001_v01",
+      "candidate_version": "3D-CUL-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-PRD-001",
+      "name": "铁匠铺",
+      "source_version": "3D-PRD-001_v01",
+      "candidate_version": "3D-PRD-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-MIL-001",
+      "name": "乡兵校场",
+      "source_version": "3D-MIL-001_v01",
+      "candidate_version": "3D-MIL-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-LIF-001",
+      "name": "布幌及店铺招牌",
+      "source_version": "3D-LIF-001_v01",
+      "candidate_version": "3D-LIF-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-LIF-003",
+      "name": "水井及井盖",
+      "source_version": "3D-LIF-003_v01",
+      "candidate_version": "3D-LIF-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-STG-001",
+      "name": "未来防线场景组件",
+      "source_version": "3D-STG-001_v01",
+      "candidate_version": "3D-STG-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-001",
+      "name": "城墙模块",
+      "source_version": "3D-FRT-001_v01",
+      "candidate_version": "3D-FRT-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-008",
+      "name": "施工脚手架",
+      "source_version": "3D-FRT-008_v01",
+      "candidate_version": "3D-FRT-008_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-ENG-001",
+      "name": "未完工墙段",
+      "source_version": "3D-ENG-001_v01",
+      "candidate_version": "3D-ENG-001_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-PRD-005",
+      "name": "工匠作业棚",
+      "source_version": "3D-PRD-005_v01",
+      "candidate_version": "3D-PRD-005_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-008",
+      "name": "修缮中建筑组件",
+      "source_version": "3D-DET-008_v01",
+      "candidate_version": "3D-DET-008_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-002",
+      "name": "陆路城门",
+      "source_version": "3D-FRT-002_v01",
+      "candidate_version": "3D-FRT-002_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-003",
+      "name": "水门",
+      "source_version": "3D-FRT-003_v01",
+      "candidate_version": "3D-FRT-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-004",
+      "name": "敌台",
+      "source_version": "3D-FRT-004_v01",
+      "candidate_version": "3D-FRT-004_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-006",
+      "name": "独立粮草运输口",
+      "source_version": "3D-FRT-006_v01",
+      "candidate_version": "3D-FRT-006_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-007",
+      "name": "城墙通行设施",
+      "source_version": "3D-FRT-007_v01",
+      "candidate_version": "3D-FRT-007_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-ENG-003",
+      "name": "起重木架",
+      "source_version": "3D-ENG-003_v01",
+      "candidate_version": "3D-ENG-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-ENG-004",
+      "name": "登城梯与连接设施",
+      "source_version": "3D-ENG-004_v01",
+      "candidate_version": "3D-ENG-004_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-MIL-002",
+      "name": "临时哨棚",
+      "source_version": "3D-MIL-002_v01",
+      "candidate_version": "3D-MIL-002_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-MIL-003",
+      "name": "临时营地",
+      "source_version": "3D-MIL-003_v01",
+      "candidate_version": "3D-MIL-003_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-ENG-005",
+      "name": "守军休息棚与军需箱",
+      "source_version": "3D-ENG-005_v01",
+      "candidate_version": "3D-ENG-005_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-DET-010",
+      "name": "室内楼梯与梯子",
+      "source_version": "3D-DET-010_v01",
+      "candidate_version": "3D-DET-010_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-FRT-009",
+      "name": "城防破损状态",
+      "source_version": "3D-FRT-009_v01",
+      "candidate_version": "3D-FRT-009_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-ENG-007",
+      "name": "战场废墟模块",
+      "source_version": "3D-ENG-007_v01",
+      "candidate_version": "3D-ENG-007_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-STG-004",
+      "name": "记忆碎片空间组件",
+      "source_version": "3D-STG-004_v01",
+      "candidate_version": "3D-STG-004_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    },
+    {
+      "asset_id": "3D-STG-005",
+      "name": "现代永昌堡展示设施",
+      "source_version": "3D-STG-005_v01",
+      "candidate_version": "3D-STG-005_v01",
+      "action": "新增候选（main 无同名版本）",
+      "main_existing": [],
+      "reuse_main": false
+    }
+  ],
+  "backup_verified": {
+    "files": 8737,
+    "bytes": 3065129616,
+    "head": "ab5235a9704719c2f482cc919fc4cf7ca3cd68f6",
+    "branch": "task/TEAM-ASSET-001-C-buildings",
+    "all_file_sha256_matched": true
+  },
+  "runtime_changes": false,
+  "formal_collision_changes": false,
+  "shared_contract_changes": false,
+  "final_accepted": 0
+}

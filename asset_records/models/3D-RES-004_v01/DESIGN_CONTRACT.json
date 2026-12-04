@@ -1,0 +1,20 @@
+{
+  "asset": "3D-RES-004",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "background_shell_1: [3.2, 2.86, 2.57]H; per-variant registered structural bounds, open doorway [1.02, 1.48]H. Gallery translation (0.0, 0, 0) is not a map edit.",
+    "background_shell_2: [2.85, 2.45, 2.18]H; per-variant registered structural bounds, open doorway [1.02, 1.48]H. Gallery translation (4.8, 0, 0) is not a map edit.",
+    "background_shell_3: [3.55, 3.23, 2.93]H; per-variant registered structural bounds, open doorway [1.02, 1.48]H. Gallery translation (9.6, 0, 0) is not a map edit.",
+    "Three unsigned background silhouette samples use repository D032 residential balanced/compact/spacious body proportions only; map integration size TBD.",
+    "Each shell is sealed with a recessed static door; no interactive door or window slot is invented. Full underside, back wall and roof surfaces remain present."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 991,
+    "groups": 18
+  },
+  "origin_policy": "shared_building_origin"
+}

@@ -1,0 +1,3290 @@
+{
+  "asset": "3D-SHR-013",
+  "status": "candidate documentation; not a new shared contract",
+  "source_commit": "3f205e6ae7930fd399dfbc3047e28085c6c190aa",
+  "units": {
+    "authoring_logic": "adult H=1; not metres",
+    "WHD": "W=X、H=Y、D=Z。建筑为本地结构宽×屋脊高×深，独立网格取 AABB。",
+    "world_up": "+Y",
+    "front_local_default": "+Z",
+    "map_to_world": "从图面左上起，平面横轴映射到世界 X，平面纵轴映射到世界 Z。图到世界用 coordinates.sourceToHExact，H 按游戏成人身高。",
+    "yaw": "绕 +Y，以度记；南 0、东 90、西 -90、北 180。",
+    "global_meshes": "地形、道路、两桥等有世界 X/Z 烘入几何的网格，虽节点原点为 [0,0,0]，不能将 bounds 重新居中。"
+  },
+  "source_BB_units_per_H": 16,
+  "building_instances": {
+    "north-court-home-01": {
+      "asset_id": "3D-RES-003",
+      "WHD": [
+        4.6,
+        3.3,
+        3.62
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.2,
+        "stepCount": 3,
+        "entryStand": 0.82,
+        "turnDiameter": 1,
+        "width": 4.6,
+        "depth": 3.62,
+        "plinth": 0.19,
+        "eave": 2.42,
+        "ridge": 3.3,
+        "doorWidth": 1.14,
+        "doorHeight": 1.54,
+        "windowWidth": 0.6,
+        "windowHeight": 0.55
+      },
+      "opening": [
+        1.14,
+        1.54
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.42,
+        0
+      ],
+      "assemblyVariantIds": [
+        "north-court-home-01_floor",
+        "north-court-home-01_front",
+        "north-court-home-01_rear",
+        "north-court-home-01_left",
+        "north-court-home-01_right",
+        "north-court-home-01_roof",
+        "north-court-home-01_door",
+        "north-court-home-01_window"
+      ],
+      "instanceYaw": 0,
+      "access": "story"
+    },
+    "north-court-home-02": {
+      "asset_id": "3D-RES-003",
+      "WHD": [
+        3.15,
+        2.68,
+        2.85
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.22,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.2,
+        "stepCount": 3,
+        "entryStand": 0.82,
+        "turnDiameter": 1,
+        "width": 3.15,
+        "depth": 2.85,
+        "plinth": 0.12,
+        "eave": 2.01,
+        "ridge": 2.68,
+        "doorWidth": 1.06,
+        "doorHeight": 1.48,
+        "windowWidth": 0.48,
+        "windowHeight": 0.47
+      },
+      "opening": [
+        1.06,
+        1.48
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.01,
+        0
+      ],
+      "assemblyVariantIds": [
+        "north-court-home-02_floor",
+        "north-court-home-02_front",
+        "north-court-home-02_rear",
+        "north-court-home-02_left",
+        "north-court-home-02_right",
+        "north-court-home-02_roof",
+        "north-court-home-02_door",
+        "north-court-home-02_window"
+      ],
+      "instanceYaw": 90,
+      "access": "story"
+    },
+    "north-house-01": {
+      "asset_id": "3D-RES-001",
+      "WHD": [
+        6.2,
+        3.72,
+        4.8
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.071,
+        "windowSill": 0.94,
+        "roofThickness": 0.17,
+        "overhang": 0.28,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.21,
+        "stepCount": 3,
+        "entryStand": 0.83,
+        "turnDiameter": 1,
+        "width": 6.2,
+        "depth": 4.8,
+        "plinth": 0.18,
+        "eave": 2.72,
+        "ridge": 3.72,
+        "doorWidth": 1.04,
+        "doorHeight": 1.52,
+        "windowWidth": 0.65,
+        "windowHeight": 0.62
+      },
+      "opening": [
+        1.04,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "north-house-01_floor",
+        "north-house-01_front",
+        "north-house-01_rear",
+        "north-house-01_left",
+        "north-house-01_right",
+        "north-house-01_roof",
+        "north-house-01_door",
+        "north-house-01_window"
+      ],
+      "instanceYaw": 0,
+      "access": "enterable"
+    },
+    "north-house-02": {
+      "asset_id": "3D-RES-001",
+      "WHD": [
+        6.2,
+        3.72,
+        4.8
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.071,
+        "windowSill": 0.94,
+        "roofThickness": 0.17,
+        "overhang": 0.28,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.21,
+        "stepCount": 3,
+        "entryStand": 0.83,
+        "turnDiameter": 1,
+        "width": 6.2,
+        "depth": 4.8,
+        "plinth": 0.18,
+        "eave": 2.72,
+        "ridge": 3.72,
+        "doorWidth": 1.04,
+        "doorHeight": 1.52,
+        "windowWidth": 0.65,
+        "windowHeight": 0.62
+      },
+      "opening": [
+        1.04,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "north-house-02_floor",
+        "north-house-02_front",
+        "north-house-02_rear",
+        "north-house-02_left",
+        "north-house-02_right",
+        "north-house-02_roof"
+      ],
+      "instanceYaw": 0,
+      "access": "ambient"
+    },
+    "north-house-03": {
+      "asset_id": "3D-RES-001",
+      "WHD": [
+        6.2,
+        3.72,
+        4.8
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.071,
+        "windowSill": 0.94,
+        "roofThickness": 0.17,
+        "overhang": 0.28,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.21,
+        "stepCount": 3,
+        "entryStand": 0.83,
+        "turnDiameter": 1,
+        "width": 6.2,
+        "depth": 4.8,
+        "plinth": 0.18,
+        "eave": 2.72,
+        "ridge": 3.72,
+        "doorWidth": 1.04,
+        "doorHeight": 1.52,
+        "windowWidth": 0.65,
+        "windowHeight": 0.62
+      },
+      "opening": [
+        1.04,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "north-house-03_floor",
+        "north-house-03_front",
+        "north-house-03_rear",
+        "north-house-03_left",
+        "north-house-03_right",
+        "north-house-03_roof"
+      ],
+      "instanceYaw": 0,
+      "access": "ambient"
+    },
+    "ancestral-main": {
+      "asset_id": "3D-HAL-001",
+      "WHD": [
+        8.3,
+        4.38,
+        5.75
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.32,
+        "postWidth": 0.19,
+        "beamSize": 0.22,
+        "tread": 0.22,
+        "stepCount": 4,
+        "entryStand": 1.45,
+        "turnDiameter": 1.42,
+        "width": 8.3,
+        "depth": 5.75,
+        "plinth": 0.27,
+        "eave": 2.85,
+        "ridge": 4.38,
+        "doorWidth": 1.92,
+        "doorHeight": 1.9,
+        "windowWidth": 0.54,
+        "windowHeight": 0.66
+      },
+      "opening": [
+        1.92,
+        1.9
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.85,
+        0
+      ],
+      "assemblyVariantIds": [
+        "ancestral-main_floor",
+        "ancestral-main_front",
+        "ancestral-main_rear",
+        "ancestral-main_left",
+        "ancestral-main_right",
+        "ancestral-main_roof",
+        "ancestral-main_door",
+        "ancestral-main_window"
+      ],
+      "instanceYaw": 0,
+      "access": "story"
+    },
+    "yard-tool": {
+      "asset_id": "3D-PRD-003",
+      "WHD": [
+        2.45,
+        2.18,
+        1.85
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.19,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.15,
+        "stepCount": 2,
+        "entryStand": 0.58,
+        "turnDiameter": 1,
+        "width": 2.45,
+        "depth": 1.85,
+        "plinth": 0.055,
+        "eave": 1.72,
+        "ridge": 2.18,
+        "doorWidth": 1.3,
+        "doorHeight": 1.42,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.3,
+        1.42
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "yard-tool_floor",
+        "yard-tool_front",
+        "yard-tool_rear",
+        "yard-tool_left",
+        "yard-tool_right",
+        "yard-tool_roof"
+      ],
+      "instanceYaw": 0,
+      "access": "ambient"
+    },
+    "smith-main": {
+      "asset_id": "3D-PRD-001",
+      "WHD": [
+        4.9,
+        3.21,
+        4.65
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 1.27,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.2,
+        "stepCount": 3,
+        "entryStand": 1.08,
+        "turnDiameter": 1,
+        "width": 4.9,
+        "depth": 4.65,
+        "plinth": 0.12,
+        "eave": 2.5,
+        "ridge": 3.21,
+        "doorWidth": 1.46,
+        "doorHeight": 1.65,
+        "windowWidth": 0.5,
+        "windowHeight": 0.38
+      },
+      "opening": [
+        1.46,
+        1.65
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.5,
+        0
+      ],
+      "assemblyVariantIds": [
+        "smith-main_floor",
+        "smith-main_front",
+        "smith-main_rear",
+        "smith-main_left",
+        "smith-main_right",
+        "smith-main_roof",
+        "smith-main_door",
+        "smith-main_window"
+      ],
+      "instanceYaw": 0,
+      "access": "story"
+    },
+    "dock-landing": {
+      "asset_id": "3D-COM-003",
+      "WHD": [
+        3.3,
+        2.23,
+        2.45
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.17,
+        "stepCount": 2,
+        "entryStand": 0.78,
+        "turnDiameter": 1,
+        "width": 3.3,
+        "depth": 2.45,
+        "plinth": 0.08,
+        "eave": 1.82,
+        "ridge": 2.23,
+        "doorWidth": 1.82,
+        "doorHeight": 1.52,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.82,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.82,
+        0
+      ],
+      "assemblyVariantIds": [
+        "dock-landing_floor",
+        "dock-landing_front",
+        "dock-landing_rear",
+        "dock-landing_left",
+        "dock-landing_right",
+        "dock-landing_roof"
+      ],
+      "instanceYaw": 0,
+      "access": "enterable"
+    },
+    "market-row-01": {
+      "asset_id": "3D-COM-001",
+      "WHD": [
+        3.45,
+        3.25,
+        5.35
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.2,
+        "stepCount": 3,
+        "entryStand": 0.82,
+        "turnDiameter": 1,
+        "width": 3.45,
+        "depth": 5.35,
+        "plinth": 0.14,
+        "eave": 2.42,
+        "ridge": 3.25,
+        "doorWidth": 1.16,
+        "doorHeight": 1.58,
+        "windowWidth": 0.54,
+        "windowHeight": 0.55
+      },
+      "opening": [
+        1.16,
+        1.58
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.42,
+        0
+      ],
+      "assemblyVariantIds": [
+        "market-row-01_floor",
+        "market-row-01_front",
+        "market-row-01_rear",
+        "market-row-01_left",
+        "market-row-01_right",
+        "market-row-01_roof",
+        "market-row-01_door",
+        "market-row-01_window"
+      ],
+      "instanceYaw": 180,
+      "access": "story"
+    },
+    "market-row-02": {
+      "asset_id": "3D-COM-001",
+      "WHD": [
+        3.45,
+        3.25,
+        5.35
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.2,
+        "stepCount": 3,
+        "entryStand": 0.82,
+        "turnDiameter": 1,
+        "width": 3.45,
+        "depth": 5.35,
+        "plinth": 0.14,
+        "eave": 2.42,
+        "ridge": 3.25,
+        "doorWidth": 1.16,
+        "doorHeight": 1.58,
+        "windowWidth": 0.54,
+        "windowHeight": 0.55
+      },
+      "opening": [
+        1.16,
+        1.58
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.42,
+        0
+      ],
+      "assemblyVariantIds": [
+        "market-row-02_floor",
+        "market-row-02_front",
+        "market-row-02_rear",
+        "market-row-02_left",
+        "market-row-02_right",
+        "market-row-02_roof",
+        "market-row-02_door",
+        "market-row-02_window"
+      ],
+      "instanceYaw": 180,
+      "access": "enterable"
+    },
+    "market-row-03": {
+      "asset_id": "3D-COM-001",
+      "WHD": [
+        3.45,
+        3.25,
+        5.35
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.2,
+        "stepCount": 3,
+        "entryStand": 0.82,
+        "turnDiameter": 1,
+        "width": 3.45,
+        "depth": 5.35,
+        "plinth": 0.14,
+        "eave": 2.42,
+        "ridge": 3.25,
+        "doorWidth": 1.16,
+        "doorHeight": 1.58,
+        "windowWidth": 0.54,
+        "windowHeight": 0.55
+      },
+      "opening": [
+        1.16,
+        1.58
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.42,
+        0
+      ],
+      "assemblyVariantIds": [
+        "market-row-03_floor",
+        "market-row-03_front",
+        "market-row-03_rear",
+        "market-row-03_left",
+        "market-row-03_right",
+        "market-row-03_roof"
+      ],
+      "instanceYaw": 180,
+      "access": "ambient"
+    },
+    "market-stall-01": {
+      "asset_id": "3D-COM-002",
+      "WHD": [
+        2.9,
+        2.25,
+        2.15
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.22,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.16,
+        "stepCount": 2,
+        "entryStand": 0.62,
+        "turnDiameter": 1,
+        "width": 2.9,
+        "depth": 2.15,
+        "plinth": 0.06,
+        "eave": 1.83,
+        "ridge": 2.25,
+        "doorWidth": 1.6,
+        "doorHeight": 1.49,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.6,
+        1.49
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.83,
+        0
+      ],
+      "assemblyVariantIds": [
+        "market-stall-01_floor",
+        "market-stall-01_front",
+        "market-stall-01_rear",
+        "market-stall-01_left",
+        "market-stall-01_right",
+        "market-stall-01_roof"
+      ],
+      "instanceYaw": 0,
+      "access": "enterable"
+    },
+    "market-stall-02": {
+      "asset_id": "3D-COM-002",
+      "WHD": [
+        2.9,
+        2.25,
+        2.15
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.22,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.16,
+        "stepCount": 2,
+        "entryStand": 0.62,
+        "turnDiameter": 1,
+        "width": 2.9,
+        "depth": 2.15,
+        "plinth": 0.06,
+        "eave": 1.83,
+        "ridge": 2.25,
+        "doorWidth": 1.6,
+        "doorHeight": 1.49,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.6,
+        1.49
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.83,
+        0
+      ],
+      "assemblyVariantIds": [
+        "market-stall-02_floor",
+        "market-stall-02_front",
+        "market-stall-02_rear",
+        "market-stall-02_left",
+        "market-stall-02_right",
+        "market-stall-02_roof"
+      ],
+      "instanceYaw": 180,
+      "access": "ambient"
+    },
+    "market-stall-03": {
+      "asset_id": "3D-COM-002",
+      "WHD": [
+        2.9,
+        2.25,
+        2.15
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.22,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.16,
+        "stepCount": 2,
+        "entryStand": 0.62,
+        "turnDiameter": 1,
+        "width": 2.9,
+        "depth": 2.15,
+        "plinth": 0.06,
+        "eave": 1.83,
+        "ridge": 2.25,
+        "doorWidth": 1.6,
+        "doorHeight": 1.49,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.6,
+        1.49
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.83,
+        0
+      ],
+      "assemblyVariantIds": [
+        "market-stall-03_floor",
+        "market-stall-03_front",
+        "market-stall-03_rear",
+        "market-stall-03_left",
+        "market-stall-03_right",
+        "market-stall-03_roof"
+      ],
+      "instanceYaw": 180,
+      "access": "ambient"
+    },
+    "south-house-01": {
+      "asset_id": "3D-RES-001",
+      "WHD": [
+        6.2,
+        3.72,
+        4.8
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.071,
+        "windowSill": 0.94,
+        "roofThickness": 0.17,
+        "overhang": 0.28,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.21,
+        "stepCount": 3,
+        "entryStand": 0.83,
+        "turnDiameter": 1,
+        "width": 6.2,
+        "depth": 4.8,
+        "plinth": 0.18,
+        "eave": 2.72,
+        "ridge": 3.72,
+        "doorWidth": 1.04,
+        "doorHeight": 1.52,
+        "windowWidth": 0.65,
+        "windowHeight": 0.62
+      },
+      "opening": [
+        1.04,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "south-house-01_floor",
+        "south-house-01_front",
+        "south-house-01_rear",
+        "south-house-01_left",
+        "south-house-01_right",
+        "south-house-01_roof",
+        "south-house-01_door",
+        "south-house-01_window"
+      ],
+      "instanceYaw": 0,
+      "access": "enterable"
+    },
+    "south-house-02": {
+      "asset_id": "3D-RES-001",
+      "WHD": [
+        6.2,
+        3.72,
+        4.8
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.071,
+        "windowSill": 0.94,
+        "roofThickness": 0.17,
+        "overhang": 0.28,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.21,
+        "stepCount": 3,
+        "entryStand": 0.83,
+        "turnDiameter": 1,
+        "width": 6.2,
+        "depth": 4.8,
+        "plinth": 0.18,
+        "eave": 2.72,
+        "ridge": 3.72,
+        "doorWidth": 1.04,
+        "doorHeight": 1.52,
+        "windowWidth": 0.65,
+        "windowHeight": 0.62
+      },
+      "opening": [
+        1.04,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "south-house-02_floor",
+        "south-house-02_front",
+        "south-house-02_rear",
+        "south-house-02_left",
+        "south-house-02_right",
+        "south-house-02_roof"
+      ],
+      "instanceYaw": 0,
+      "access": "ambient"
+    },
+    "south-house-03": {
+      "asset_id": "3D-RES-001",
+      "WHD": [
+        6.2,
+        3.72,
+        4.8
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.071,
+        "windowSill": 0.94,
+        "roofThickness": 0.17,
+        "overhang": 0.28,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.21,
+        "stepCount": 3,
+        "entryStand": 0.83,
+        "turnDiameter": 1,
+        "width": 6.2,
+        "depth": 4.8,
+        "plinth": 0.18,
+        "eave": 2.72,
+        "ridge": 3.72,
+        "doorWidth": 1.04,
+        "doorHeight": 1.52,
+        "windowWidth": 0.65,
+        "windowHeight": 0.62
+      },
+      "opening": [
+        1.04,
+        1.52
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "south-house-03_floor",
+        "south-house-03_front",
+        "south-house-03_rear",
+        "south-house-03_left",
+        "south-house-03_right",
+        "south-house-03_roof"
+      ],
+      "instanceYaw": 180,
+      "access": "ambient"
+    },
+    "survey-tool": {
+      "asset_id": "3D-PRD-003",
+      "WHD": [
+        2.45,
+        2.18,
+        1.85
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.19,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.15,
+        "stepCount": 2,
+        "entryStand": 0.58,
+        "turnDiameter": 1,
+        "width": 2.45,
+        "depth": 1.85,
+        "plinth": 0.055,
+        "eave": 1.72,
+        "ridge": 2.18,
+        "doorWidth": 1.3,
+        "doorHeight": 1.42,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.3,
+        1.42
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "survey-tool_floor",
+        "survey-tool_front",
+        "survey-tool_rear",
+        "survey-tool_left",
+        "survey-tool_right",
+        "survey-tool_roof"
+      ],
+      "instanceYaw": 90,
+      "access": "ambient"
+    },
+    "granary-main": {
+      "asset_id": "3D-PRD-002",
+      "WHD": [
+        5.5,
+        3.59,
+        4.65
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 1.72,
+        "roofThickness": 0.16,
+        "overhang": 0.26,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.22,
+        "stepCount": 4,
+        "entryStand": 1.38,
+        "turnDiameter": 1,
+        "width": 5.5,
+        "depth": 4.65,
+        "plinth": 0.35,
+        "eave": 2.82,
+        "ridge": 3.59,
+        "doorWidth": 1.64,
+        "doorHeight": 1.7,
+        "windowWidth": 0.49,
+        "windowHeight": 0.29
+      },
+      "opening": [
+        1.64,
+        1.7
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        2.82,
+        0
+      ],
+      "assemblyVariantIds": [
+        "granary-main_floor",
+        "granary-main_front",
+        "granary-main_rear",
+        "granary-main_left",
+        "granary-main_right",
+        "granary-main_roof",
+        "granary-main_door",
+        "granary-main_window"
+      ],
+      "instanceYaw": -90,
+      "access": "story"
+    },
+    "farm-tool": {
+      "asset_id": "3D-PRD-003",
+      "WHD": [
+        2.45,
+        2.18,
+        1.85
+      ],
+      "profile": {
+        "wallThickness": 0.16,
+        "frameWidth": 0.075,
+        "windowSill": 0.94,
+        "roofThickness": 0.16,
+        "overhang": 0.19,
+        "postWidth": 0.12,
+        "beamSize": 0.15,
+        "tread": 0.15,
+        "stepCount": 2,
+        "entryStand": 0.58,
+        "turnDiameter": 1,
+        "width": 2.45,
+        "depth": 1.85,
+        "plinth": 0.055,
+        "eave": 1.72,
+        "ridge": 2.18,
+        "doorWidth": 1.3,
+        "doorHeight": 1.42,
+        "windowWidth": 0.25,
+        "windowHeight": 0.25,
+        "open": true
+      },
+      "opening": [
+        1.3,
+        1.42
+      ],
+      "frontLocal": "+Z",
+      "origin": "center of structural footprint at ground level",
+      "roofSocket": [
+        0,
+        1.72,
+        0
+      ],
+      "assemblyVariantIds": [
+        "farm-tool_floor",
+        "farm-tool_front",
+        "farm-tool_rear",
+        "farm-tool_left",
+        "farm-tool_right",
+        "farm-tool_roof"
+      ],
+      "instanceYaw": -90,
+      "access": "ambient"
+    }
+  },
+  "visual_variants": {
+    "north-court-home-01_floor": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -2.3,
+          0.0,
+          -1.81
+        ],
+        [
+          2.3,
+          0.19,
+          2.41
+        ]
+      ]
+    },
+    "north-court-home-01_front": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -2.3,
+          0.19,
+          1.65
+        ],
+        [
+          2.3,
+          2.42,
+          1.81
+        ]
+      ]
+    },
+    "north-court-home-01_rear": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -2.3,
+          0.19,
+          -1.81
+        ],
+        [
+          2.3,
+          2.42,
+          -1.65
+        ]
+      ]
+    },
+    "north-court-home-01_left": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -2.3,
+          0.19,
+          -1.6500000000000001
+        ],
+        [
+          -2.1399999999999997,
+          2.42,
+          1.6500000000000001
+        ]
+      ]
+    },
+    "north-court-home-01_right": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          2.1399999999999997,
+          0.19,
+          -1.6500000000000001
+        ],
+        [
+          2.3,
+          2.42,
+          1.6500000000000001
+        ]
+      ]
+    },
+    "north-court-home-01_roof": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -2.5599999999999996,
+          2.42,
+          -2.0700000000000003
+        ],
+        [
+          2.5599999999999996,
+          3.3,
+          2.0700000000000003
+        ]
+      ]
+    },
+    "north-court-home-01_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.14,
+          1.54,
+          0.0275
+        ]
+      ]
+    },
+    "north-court-home-01_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.6,
+          0.55,
+          0.02
+        ]
+      ]
+    },
+    "north-court-home-02_floor": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -1.575,
+          0.0,
+          -1.425
+        ],
+        [
+          1.575,
+          0.12,
+          2.025
+        ]
+      ]
+    },
+    "north-court-home-02_front": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -1.5749999999999997,
+          0.12,
+          1.265
+        ],
+        [
+          1.575,
+          2.01,
+          1.425
+        ]
+      ]
+    },
+    "north-court-home-02_rear": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -1.575,
+          0.12,
+          -1.425
+        ],
+        [
+          1.575,
+          2.01,
+          -1.265
+        ]
+      ]
+    },
+    "north-court-home-02_left": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -1.575,
+          0.12,
+          -1.2650000000000001
+        ],
+        [
+          -1.4149999999999998,
+          2.01,
+          1.2650000000000001
+        ]
+      ]
+    },
+    "north-court-home-02_right": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          1.4149999999999998,
+          0.12,
+          -1.2650000000000001
+        ],
+        [
+          1.575,
+          2.01,
+          1.2650000000000001
+        ]
+      ]
+    },
+    "north-court-home-02_roof": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          -1.795,
+          2.01,
+          -1.645
+        ],
+        [
+          1.795,
+          2.68,
+          1.645
+        ]
+      ]
+    },
+    "north-court-home-02_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.06,
+          1.48,
+          0.0275
+        ]
+      ]
+    },
+    "north-court-home-02_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.48,
+          0.47,
+          0.02
+        ]
+      ]
+    },
+    "north-house-01_floor": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ]
+    },
+    "north-house-01_front": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ]
+    },
+    "north-house-01_rear": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-01_left": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-01_right": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-01_roof": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ]
+    },
+    "north-house-01_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.04,
+          1.52,
+          0.0275
+        ]
+      ]
+    },
+    "north-house-01_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.65,
+          0.62,
+          0.02
+        ]
+      ]
+    },
+    "north-house-02_floor": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ]
+    },
+    "north-house-02_front": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ]
+    },
+    "north-house-02_rear": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-02_left": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-02_right": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-02_roof": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ]
+    },
+    "north-house-03_floor": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ]
+    },
+    "north-house-03_front": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ]
+    },
+    "north-house-03_rear": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-03_left": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-03_right": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "north-house-03_roof": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ]
+    },
+    "ancestral-main_floor": {
+      "asset_id": "3D-HAL-001",
+      "bounds": [
+        [
+          -4.15,
+          0.0,
+          -2.875
+        ],
+        [
+          4.15,
+          0.27,
+          3.755
+        ]
+      ]
+    },
+    "ancestral-main_front": {
+      "asset_id": "3D-HAL-001",
+      "bounds": [
+        [
+          -4.15,
+          0.27,
+          2.715
+        ],
+        [
+          4.15,
+          2.85,
+          2.875
+        ]
+      ]
+    },
+    "ancestral-main_rear": {
+      "asset_id": "3D-HAL-001",
+      "bounds": [
+        [
+          -4.15,
+          0.27,
+          -2.875
+        ],
+        [
+          4.15,
+          2.85,
+          -2.715
+        ]
+      ]
+    },
+    "ancestral-main_left": {
+      "asset_id": "3D-HAL-001",
+      "bounds": [
+        [
+          -4.15,
+          0.27,
+          -2.715
+        ],
+        [
+          -3.99,
+          2.85,
+          2.715
+        ]
+      ]
+    },
+    "ancestral-main_right": {
+      "asset_id": "3D-HAL-001",
+      "bounds": [
+        [
+          3.99,
+          0.27,
+          -2.715
+        ],
+        [
+          4.15,
+          2.85,
+          2.715
+        ]
+      ]
+    },
+    "ancestral-main_roof": {
+      "asset_id": "3D-HAL-001",
+      "bounds": [
+        [
+          -4.470000000000001,
+          2.85,
+          -3.195
+        ],
+        [
+          4.470000000000001,
+          4.38,
+          3.195
+        ]
+      ]
+    },
+    "ancestral-main_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.92,
+          1.9,
+          0.0275
+        ]
+      ]
+    },
+    "ancestral-main_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.54,
+          0.66,
+          0.02
+        ]
+      ]
+    },
+    "yard-tool_floor": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.0,
+          -0.925
+        ],
+        [
+          1.225,
+          0.055,
+          1.2249999999999999
+        ]
+      ]
+    },
+    "yard-tool_front": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          0.7650000000000001
+        ],
+        [
+          1.225,
+          1.72,
+          0.925
+        ]
+      ]
+    },
+    "yard-tool_rear": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          -0.925
+        ],
+        [
+          1.225,
+          1.72,
+          -0.7650000000000001
+        ]
+      ]
+    },
+    "yard-tool_left": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          -0.765
+        ],
+        [
+          -1.065,
+          1.72,
+          0.765
+        ]
+      ]
+    },
+    "yard-tool_right": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          1.065,
+          0.055,
+          -0.765
+        ],
+        [
+          1.225,
+          1.72,
+          0.765
+        ]
+      ]
+    },
+    "yard-tool_roof": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.415,
+          1.72,
+          -1.115
+        ],
+        [
+          1.415,
+          2.18,
+          1.115
+        ]
+      ]
+    },
+    "smith-main_floor": {
+      "asset_id": "3D-PRD-001",
+      "bounds": [
+        [
+          -2.45,
+          0.0,
+          -2.325
+        ],
+        [
+          2.45,
+          0.12,
+          2.9250000000000003
+        ]
+      ]
+    },
+    "smith-main_front": {
+      "asset_id": "3D-PRD-001",
+      "bounds": [
+        [
+          -2.45,
+          0.12,
+          2.165
+        ],
+        [
+          2.45,
+          2.5,
+          2.325
+        ]
+      ]
+    },
+    "smith-main_rear": {
+      "asset_id": "3D-PRD-001",
+      "bounds": [
+        [
+          -2.45,
+          0.12,
+          -2.325
+        ],
+        [
+          2.45,
+          2.5,
+          -2.165
+        ]
+      ]
+    },
+    "smith-main_left": {
+      "asset_id": "3D-PRD-001",
+      "bounds": [
+        [
+          -2.45,
+          0.12,
+          -2.165
+        ],
+        [
+          -2.29,
+          2.5,
+          2.165
+        ]
+      ]
+    },
+    "smith-main_right": {
+      "asset_id": "3D-PRD-001",
+      "bounds": [
+        [
+          2.29,
+          0.12,
+          -2.165
+        ],
+        [
+          2.45,
+          2.5,
+          2.165
+        ]
+      ]
+    },
+    "smith-main_roof": {
+      "asset_id": "3D-PRD-001",
+      "bounds": [
+        [
+          -2.71,
+          2.5,
+          -2.585
+        ],
+        [
+          2.71,
+          3.21,
+          2.585
+        ]
+      ]
+    },
+    "smith-main_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.46,
+          1.65,
+          0.0275
+        ]
+      ]
+    },
+    "smith-main_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.5,
+          0.38,
+          0.02
+        ]
+      ]
+    },
+    "dock-landing_floor": {
+      "asset_id": "3D-COM-003",
+      "bounds": [
+        [
+          -1.65,
+          0.0,
+          -1.225
+        ],
+        [
+          1.65,
+          0.08,
+          1.565
+        ]
+      ]
+    },
+    "dock-landing_front": {
+      "asset_id": "3D-COM-003",
+      "bounds": [
+        [
+          1.4999999999999998,
+          0.08,
+          1.075
+        ],
+        [
+          1.64,
+          1.82,
+          1.215
+        ]
+      ]
+    },
+    "dock-landing_rear": {
+      "asset_id": "3D-COM-003",
+      "bounds": [
+        [
+          -1.64,
+          0.08,
+          -1.215
+        ],
+        [
+          -1.4999999999999998,
+          1.82,
+          -1.075
+        ]
+      ]
+    },
+    "dock-landing_left": {
+      "asset_id": "3D-COM-003",
+      "bounds": [
+        [
+          -1.64,
+          0.08,
+          1.075
+        ],
+        [
+          -1.4999999999999998,
+          1.82,
+          1.215
+        ]
+      ]
+    },
+    "dock-landing_right": {
+      "asset_id": "3D-COM-003",
+      "bounds": [
+        [
+          1.4999999999999998,
+          0.08,
+          -1.215
+        ],
+        [
+          1.64,
+          1.82,
+          -1.075
+        ]
+      ]
+    },
+    "dock-landing_roof": {
+      "asset_id": "3D-COM-003",
+      "bounds": [
+        [
+          -1.91,
+          1.82,
+          -1.485
+        ],
+        [
+          1.91,
+          2.23,
+          1.485
+        ]
+      ]
+    },
+    "market-row-01_floor": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.0,
+          -2.675
+        ],
+        [
+          1.725,
+          0.14,
+          3.275
+        ]
+      ]
+    },
+    "market-row-01_front": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          2.5149999999999997
+        ],
+        [
+          1.7249999999999999,
+          2.42,
+          2.675
+        ]
+      ]
+    },
+    "market-row-01_rear": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          -2.675
+        ],
+        [
+          1.725,
+          2.42,
+          -2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-01_left": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          -2.5149999999999997
+        ],
+        [
+          -1.565,
+          2.42,
+          2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-01_right": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          1.565,
+          0.14,
+          -2.5149999999999997
+        ],
+        [
+          1.725,
+          2.42,
+          2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-01_roof": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.985,
+          2.42,
+          -2.9349999999999996
+        ],
+        [
+          1.985,
+          3.25,
+          2.9349999999999996
+        ]
+      ]
+    },
+    "market-row-01_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.16,
+          1.58,
+          0.0275
+        ]
+      ]
+    },
+    "market-row-01_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.54,
+          0.55,
+          0.02
+        ]
+      ]
+    },
+    "market-row-02_floor": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.0,
+          -2.675
+        ],
+        [
+          1.725,
+          0.14,
+          3.275
+        ]
+      ]
+    },
+    "market-row-02_front": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          2.5149999999999997
+        ],
+        [
+          1.7249999999999999,
+          2.42,
+          2.675
+        ]
+      ]
+    },
+    "market-row-02_rear": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          -2.675
+        ],
+        [
+          1.725,
+          2.42,
+          -2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-02_left": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          -2.5149999999999997
+        ],
+        [
+          -1.565,
+          2.42,
+          2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-02_right": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          1.565,
+          0.14,
+          -2.5149999999999997
+        ],
+        [
+          1.725,
+          2.42,
+          2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-02_roof": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.985,
+          2.42,
+          -2.9349999999999996
+        ],
+        [
+          1.985,
+          3.25,
+          2.9349999999999996
+        ]
+      ]
+    },
+    "market-row-02_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.16,
+          1.58,
+          0.0275
+        ]
+      ]
+    },
+    "market-row-02_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.54,
+          0.55,
+          0.02
+        ]
+      ]
+    },
+    "market-row-03_floor": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.0,
+          -2.675
+        ],
+        [
+          1.725,
+          0.14,
+          3.275
+        ]
+      ]
+    },
+    "market-row-03_front": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.7249999999999999,
+          0.14,
+          2.5149999999999997
+        ],
+        [
+          1.7249999999999999,
+          2.42,
+          2.675
+        ]
+      ]
+    },
+    "market-row-03_rear": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          -2.675
+        ],
+        [
+          1.725,
+          2.42,
+          -2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-03_left": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.725,
+          0.14,
+          -2.5149999999999997
+        ],
+        [
+          -1.565,
+          2.42,
+          2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-03_right": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          1.565,
+          0.14,
+          -2.5149999999999997
+        ],
+        [
+          1.725,
+          2.42,
+          2.5149999999999997
+        ]
+      ]
+    },
+    "market-row-03_roof": {
+      "asset_id": "3D-COM-001",
+      "bounds": [
+        [
+          -1.985,
+          2.42,
+          -2.9349999999999996
+        ],
+        [
+          1.985,
+          3.25,
+          2.9349999999999996
+        ]
+      ]
+    },
+    "market-stall-01_floor": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.45,
+          0.0,
+          -1.075
+        ],
+        [
+          1.45,
+          0.06,
+          1.395
+        ]
+      ]
+    },
+    "market-stall-01_front": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          1.2999999999999998,
+          0.06,
+          0.925
+        ],
+        [
+          1.44,
+          1.83,
+          1.065
+        ]
+      ]
+    },
+    "market-stall-01_rear": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.44,
+          0.06,
+          -1.065
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          -0.925
+        ]
+      ]
+    },
+    "market-stall-01_left": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.44,
+          0.06,
+          0.925
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          1.065
+        ]
+      ]
+    },
+    "market-stall-01_right": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          1.2999999999999998,
+          0.06,
+          -1.065
+        ],
+        [
+          1.44,
+          1.83,
+          -0.925
+        ]
+      ]
+    },
+    "market-stall-01_roof": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.67,
+          1.83,
+          -1.295
+        ],
+        [
+          1.67,
+          2.25,
+          1.295
+        ]
+      ]
+    },
+    "market-stall-02_floor": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.45,
+          0.0,
+          -1.075
+        ],
+        [
+          1.45,
+          0.06,
+          1.395
+        ]
+      ]
+    },
+    "market-stall-02_front": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          1.2999999999999998,
+          0.06,
+          0.925
+        ],
+        [
+          1.44,
+          1.83,
+          1.065
+        ]
+      ]
+    },
+    "market-stall-02_rear": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.44,
+          0.06,
+          -1.065
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          -0.925
+        ]
+      ]
+    },
+    "market-stall-02_left": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.44,
+          0.06,
+          0.925
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          1.065
+        ]
+      ]
+    },
+    "market-stall-02_right": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          1.2999999999999998,
+          0.06,
+          -1.065
+        ],
+        [
+          1.44,
+          1.83,
+          -0.925
+        ]
+      ]
+    },
+    "market-stall-02_roof": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.67,
+          1.83,
+          -1.295
+        ],
+        [
+          1.67,
+          2.25,
+          1.295
+        ]
+      ]
+    },
+    "market-stall-03_floor": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.45,
+          0.0,
+          -1.075
+        ],
+        [
+          1.45,
+          0.06,
+          1.395
+        ]
+      ]
+    },
+    "market-stall-03_front": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          1.2999999999999998,
+          0.06,
+          0.925
+        ],
+        [
+          1.44,
+          1.83,
+          1.065
+        ]
+      ]
+    },
+    "market-stall-03_rear": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.44,
+          0.06,
+          -1.065
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          -0.925
+        ]
+      ]
+    },
+    "market-stall-03_left": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.44,
+          0.06,
+          0.925
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          1.065
+        ]
+      ]
+    },
+    "market-stall-03_right": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          1.2999999999999998,
+          0.06,
+          -1.065
+        ],
+        [
+          1.44,
+          1.83,
+          -0.925
+        ]
+      ]
+    },
+    "market-stall-03_roof": {
+      "asset_id": "3D-COM-002",
+      "bounds": [
+        [
+          -1.67,
+          1.83,
+          -1.295
+        ],
+        [
+          1.67,
+          2.25,
+          1.295
+        ]
+      ]
+    },
+    "south-house-01_floor": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ]
+    },
+    "south-house-01_front": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ]
+    },
+    "south-house-01_rear": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-01_left": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-01_right": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-01_roof": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ]
+    },
+    "south-house-01_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.04,
+          1.52,
+          0.0275
+        ]
+      ]
+    },
+    "south-house-01_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.65,
+          0.62,
+          0.02
+        ]
+      ]
+    },
+    "south-house-02_floor": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ]
+    },
+    "south-house-02_front": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ]
+    },
+    "south-house-02_rear": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-02_left": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-02_right": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-02_roof": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ]
+    },
+    "south-house-03_floor": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.0,
+          -2.4
+        ],
+        [
+          3.1,
+          0.18,
+          3.03
+        ]
+      ]
+    },
+    "south-house-03_front": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.4
+        ]
+      ]
+    },
+    "south-house-03_rear": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.4
+        ],
+        [
+          3.1,
+          2.72,
+          -2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-03_left": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.1,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          -2.94,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-03_right": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          2.94,
+          0.18,
+          -2.2399999999999998
+        ],
+        [
+          3.1,
+          2.72,
+          2.2399999999999998
+        ]
+      ]
+    },
+    "south-house-03_roof": {
+      "asset_id": "3D-RES-001",
+      "bounds": [
+        [
+          -3.38,
+          2.72,
+          -2.6799999999999997
+        ],
+        [
+          3.38,
+          3.72,
+          2.6799999999999997
+        ]
+      ]
+    },
+    "survey-tool_floor": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.0,
+          -0.925
+        ],
+        [
+          1.225,
+          0.055,
+          1.2249999999999999
+        ]
+      ]
+    },
+    "survey-tool_front": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          0.7650000000000001
+        ],
+        [
+          1.225,
+          1.72,
+          0.925
+        ]
+      ]
+    },
+    "survey-tool_rear": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          -0.925
+        ],
+        [
+          1.225,
+          1.72,
+          -0.7650000000000001
+        ]
+      ]
+    },
+    "survey-tool_left": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          -0.765
+        ],
+        [
+          -1.065,
+          1.72,
+          0.765
+        ]
+      ]
+    },
+    "survey-tool_right": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          1.065,
+          0.055,
+          -0.765
+        ],
+        [
+          1.225,
+          1.72,
+          0.765
+        ]
+      ]
+    },
+    "survey-tool_roof": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.415,
+          1.72,
+          -1.115
+        ],
+        [
+          1.415,
+          2.18,
+          1.115
+        ]
+      ]
+    },
+    "granary-main_floor": {
+      "asset_id": "3D-PRD-002",
+      "bounds": [
+        [
+          -2.75,
+          0.0,
+          -2.325
+        ],
+        [
+          2.75,
+          0.35,
+          3.205
+        ]
+      ]
+    },
+    "granary-main_front": {
+      "asset_id": "3D-PRD-002",
+      "bounds": [
+        [
+          -2.75,
+          0.35,
+          2.165
+        ],
+        [
+          2.75,
+          2.82,
+          2.325
+        ]
+      ]
+    },
+    "granary-main_rear": {
+      "asset_id": "3D-PRD-002",
+      "bounds": [
+        [
+          -2.75,
+          0.35,
+          -2.325
+        ],
+        [
+          2.75,
+          2.82,
+          -2.165
+        ]
+      ]
+    },
+    "granary-main_left": {
+      "asset_id": "3D-PRD-002",
+      "bounds": [
+        [
+          -2.75,
+          0.35,
+          -2.165
+        ],
+        [
+          -2.59,
+          2.82,
+          2.165
+        ]
+      ]
+    },
+    "granary-main_right": {
+      "asset_id": "3D-PRD-002",
+      "bounds": [
+        [
+          2.59,
+          0.35,
+          -2.165
+        ],
+        [
+          2.75,
+          2.82,
+          2.165
+        ]
+      ]
+    },
+    "granary-main_roof": {
+      "asset_id": "3D-PRD-002",
+      "bounds": [
+        [
+          -3.01,
+          2.82,
+          -2.585
+        ],
+        [
+          3.01,
+          3.59,
+          2.585
+        ]
+      ]
+    },
+    "granary-main_door": {
+      "asset_id": "3D-RES-005",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.0275
+        ],
+        [
+          1.64,
+          1.7,
+          0.0275
+        ]
+      ]
+    },
+    "granary-main_window": {
+      "asset_id": "3D-DET-007",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          -0.02
+        ],
+        [
+          0.49,
+          0.29,
+          0.02
+        ]
+      ]
+    },
+    "farm-tool_floor": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.0,
+          -0.925
+        ],
+        [
+          1.225,
+          0.055,
+          1.2249999999999999
+        ]
+      ]
+    },
+    "farm-tool_front": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          0.7650000000000001
+        ],
+        [
+          1.225,
+          1.72,
+          0.925
+        ]
+      ]
+    },
+    "farm-tool_rear": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          -0.925
+        ],
+        [
+          1.225,
+          1.72,
+          -0.7650000000000001
+        ]
+      ]
+    },
+    "farm-tool_left": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.225,
+          0.055,
+          -0.765
+        ],
+        [
+          -1.065,
+          1.72,
+          0.765
+        ]
+      ]
+    },
+    "farm-tool_right": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          1.065,
+          0.055,
+          -0.765
+        ],
+        [
+          1.225,
+          1.72,
+          0.765
+        ]
+      ]
+    },
+    "farm-tool_roof": {
+      "asset_id": "3D-PRD-003",
+      "bounds": [
+        [
+          -1.415,
+          1.72,
+          -1.115
+        ],
+        [
+          1.415,
+          2.18,
+          1.115
+        ]
+      ]
+    },
+    "north-court-home-boundary": {
+      "asset_id": "3D-RES-003",
+      "bounds": [
+        [
+          42.62254,
+          0.015,
+          27.05388
+        ],
+        [
+          51.52254,
+          0.73,
+          35.55388
+        ]
+      ]
+    }
+  }
+}

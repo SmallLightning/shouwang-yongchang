@@ -1,0 +1,884 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C包47项评审候选</title><style>body{margin:0;font:16px/1.7 system-ui;background:#f2efe8;color:#302a24}header{padding:28px 5%;background:#302b27;color:white}main{max-width:1500px;margin:auto;padding:24px}article{padding:22px;margin:24px 0;background:white;border:1px solid #ddd5c7;border-radius:10px}h1,h2{margin:0}.images{display:grid;grid-template-columns:1fr 1fr;gap:18px}img{width:100%;max-height:500px;object-fit:contain;background:#ece8df}.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.notice{padding:14px;background:#fff3d9;border-left:4px solid #b78035}figure{margin:8px 0}figcaption,small{color:#685c50}a{color:#715437}input{font:inherit;width:min(90%,650px);padding:12px}@media(max-width:700px){.images{grid-template-columns:1fr}}</style><header><h1>守望·永昌 · C包47项评审候选</h1><p>46项模型/部件包＋1项接口资源包｜2026-12-04｜最终验收 0/47｜草稿评审</p></header><main><p class="notice">保留最新main及柯的运行模型和碰撞。5项同名差异另存v02，main的v01保持原样。部件陈列图不是完整装配验收；独立引擎载入不是正式游戏通行/碰撞通过。合并须浮风确认。</p><p><a href="REVIEW_ALL_47.md">47项状态表</a> · <a href="REPORT.md">迁移报告</a> · <a href="CONFLICTS_FOR_FUFENG.md">差异及待确认事项</a> · <a href="MIGRATION_VALIDATION.json">本轮复核</a></p><input id="search" placeholder="按编号、名称筛选"><p id="counter">47 项</p>
+<article data-search="3D-RES-001 普通独栋民居"><h2>3D-RES-001 · 普通独栋民居</h2><small>3D-RES-001_v07 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">已装配：6 处独立测试实例；未正式游戏接入<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-RES-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-001/3D-RES-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-001/3D-RES-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-RES-001_v07/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-RES-001_v07/3D-RES-001_v07.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-RES-001_v07/3D-RES-001_v07.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-RES-001_v07/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-001/3D-RES-001_B02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-001/3D-RES-001_B02.png"></a><figcaption>3D-RES-001_B02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/DETAIL_DOOR.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/DETAIL_DOOR.png"></a><figcaption>DETAIL_DOOR.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/DETAIL_HANDLE.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/DETAIL_HANDLE.png"></a><figcaption>DETAIL_HANDLE.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/DETAIL_ROOF_UNDERSIDE.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/DETAIL_ROOF_UNDERSIDE.png"></a><figcaption>DETAIL_ROOF_UNDERSIDE.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/PREVIEW_BACK_SIDE_BOTTOM.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/PREVIEW_BACK_SIDE_BOTTOM.png"></a><figcaption>PREVIEW_BACK_SIDE_BOTTOM.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/PREVIEW_MAIN.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/PREVIEW_MAIN.png"></a><figcaption>PREVIEW_MAIN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/PREVIEW_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/PREVIEW_OPEN.png"></a><figcaption>PREVIEW_OPEN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_BACK.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_BACK.png"></a><figcaption>DORA_BACK.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_CLOSED.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_CLOSED.png"></a><figcaption>DORA_CLOSED.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_north-house-01.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_north-house-01.png"></a><figcaption>DORA_INSTANCE_north-house-01.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_north-house-02.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_north-house-02.png"></a><figcaption>DORA_INSTANCE_north-house-02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_north-house-03.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_north-house-03.png"></a><figcaption>DORA_INSTANCE_north-house-03.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_south-house-01.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_south-house-01.png"></a><figcaption>DORA_INSTANCE_south-house-01.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_south-house-02.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_south-house-02.png"></a><figcaption>DORA_INSTANCE_south-house-02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_south-house-03.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INSTANCE_south-house-03.png"></a><figcaption>DORA_INSTANCE_south-house-03.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INTERIOR.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_INTERIOR.png"></a><figcaption>DORA_INTERIOR.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-001_v07/dora/DORA_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-001_v07/dora/DORA_OPEN.png"></a><figcaption>DORA_OPEN.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-SHR-013 建筑模块与接口模板"><h2>3D-SHR-013 · 建筑模块与接口模板</h2><small>3D-SHR-013_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">接口资源包：两类接触样点，引用 RES-001 装配证据；非全包接口批准<br>已实测：资源包静态接口样点/复用核对；非独立模型，不计为第47个模型实跑<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-SHR-013/3D-SHR-013_B01_r03.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-SHR-013/3D-SHR-013_B01_r03.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-SHR-013_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-SHR-013_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-SHR-013_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-SHR-013_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-SHR-013/3D-SHR-013_B02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-SHR-013/3D-SHR-013_B02.png"></a><figcaption>3D-SHR-013_B02.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-RES-005 住宅模块套件"><h2>3D-RES-005 · 住宅模块套件</h2><small>3D-RES-005_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部分装配：直拼/转角/屋脊 3 套 Blockbench 样例，未单独 Dora 实测<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-RES-005.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-005/3D-RES-005_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-005/3D-RES-005_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-RES-005_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-RES-005_v01/3D-RES-005_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-RES-005_v01/3D-RES-005_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-RES-005_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_ancestral-main_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_ancestral-main_door.png"></a><figcaption>MODULE_ancestral-main_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_granary-main_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_granary-main_door.png"></a><figcaption>MODULE_granary-main_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_market-row-01_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_market-row-01_door.png"></a><figcaption>MODULE_market-row-01_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_market-row-02_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_market-row-02_door.png"></a><figcaption>MODULE_market-row-02_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_north-court-home-01_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_north-court-home-01_door.png"></a><figcaption>MODULE_north-court-home-01_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_north-court-home-02_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_north-court-home-02_door.png"></a><figcaption>MODULE_north-court-home-02_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_north-house-01_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_north-house-01_door.png"></a><figcaption>MODULE_north-house-01_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_smith-main_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_smith-main_door.png"></a><figcaption>MODULE_smith-main_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/MODULE_south-house-01_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/MODULE_south-house-01_door.png"></a><figcaption>MODULE_south-house-01_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-005_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-005_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-001 屋顶内侧与天花"><h2>3D-DET-001 · 屋顶内侧与天花</h2><small>3D-DET-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-001/3D-DET-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-001/3D-DET-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-001_v01/3D-DET-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-001_v01/3D-DET-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-001_v01/MODULE_eaves_underside.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-001_v01/MODULE_eaves_underside.png"></a><figcaption>MODULE_eaves_underside.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-001_v01/MODULE_independent_ceiling.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-001_v01/MODULE_independent_ceiling.png"></a><figcaption>MODULE_independent_ceiling.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-001_v01/MODULE_roof_inner_layer.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-001_v01/MODULE_roof_inner_layer.png"></a><figcaption>MODULE_roof_inner_layer.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-002 横梁与榫卯"><h2>3D-DET-002 · 横梁与榫卯</h2><small>3D-DET-002_v02 · 第一章 · 未获最终验收</small><p>另存新候选；main 旧版完整保留</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-002/3D-DET-002_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-002/3D-DET-002_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-002_v02/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-002_v02/3D-DET-002_v02.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-002_v02/3D-DET-002_v02.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-002_v02/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+<a href="../../../asset_records/models/3D-DET-002_v01/REPORT.md">main 保留的 3D-DET-002_v01</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/MODULE_mortise_long_beam.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/MODULE_mortise_long_beam.png"></a><figcaption>MODULE_mortise_long_beam.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/MODULE_plug_short_piece.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/MODULE_plug_short_piece.png"></a><figcaption>MODULE_plug_short_piece.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/MODULE_socket_end_cap.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/MODULE_socket_end_cap.png"></a><figcaption>MODULE_socket_end_cap.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/MODULE_stepped_cowleg_bracket.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/MODULE_stepped_cowleg_bracket.png"></a><figcaption>MODULE_stepped_cowleg_bracket.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-002_v02/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-002_v02/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-003 门槛与窗台"><h2>3D-DET-003 · 门槛与窗台</h2><small>3D-DET-003_v02 · 第一章 · 未获最终验收</small><p>另存新候选；main 旧版完整保留</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-003/3D-DET-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-003/3D-DET-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-003_v02/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-003_v02/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-003_v02/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-003_v02/3D-DET-003_v02.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-003_v02/3D-DET-003_v02.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-003_v02/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+<a href="../../../asset_records/models/3D-DET-003_v01/REPORT.md">main 保留的 3D-DET-003_v01</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-003_v02/MODULE_door_threshold.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-003_v02/MODULE_door_threshold.png"></a><figcaption>MODULE_door_threshold.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-003_v02/MODULE_independent_window_sill.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-003_v02/MODULE_independent_window_sill.png"></a><figcaption>MODULE_independent_window_sill.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-003_v02/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-003_v02/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-003_v02/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-003_v02/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-004 墙角及墙脚"><h2>3D-DET-004 · 墙角及墙脚</h2><small>3D-DET-004_v02 · 第一章 · 未获最终验收</small><p>另存新候选；main 旧版完整保留</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-004.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-004/3D-DET-004_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-004/3D-DET-004_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-004_v02/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-004_v02/3D-DET-004_v02.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-004_v02/3D-DET-004_v02.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-004_v02/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+<a href="../../../asset_records/models/3D-DET-004_v01/REPORT.md">main 保留的 3D-DET-004_v01</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/MODULE_inside_corner.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/MODULE_inside_corner.png"></a><figcaption>MODULE_inside_corner.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/MODULE_outside_corner.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/MODULE_outside_corner.png"></a><figcaption>MODULE_outside_corner.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/MODULE_straight_plinth.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/MODULE_straight_plinth.png"></a><figcaption>MODULE_straight_plinth.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/MODULE_wall_end_cap.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/MODULE_wall_end_cap.png"></a><figcaption>MODULE_wall_end_cap.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-004_v02/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-004_v02/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-005 瓦当及屋脊装饰"><h2>3D-DET-005 · 瓦当及屋脊装饰</h2><small>3D-DET-005_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-005.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-005/3D-DET-005_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-005/3D-DET-005_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-005_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-005_v01/3D-DET-005_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-005_v01/3D-DET-005_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-005_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/MODULE_corner_piece.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/MODULE_corner_piece.png"></a><figcaption>MODULE_corner_piece.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/MODULE_eaves_end.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/MODULE_eaves_end.png"></a><figcaption>MODULE_eaves_end.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/MODULE_hollow_ridge_piece.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/MODULE_hollow_ridge_piece.png"></a><figcaption>MODULE_hollow_ridge_piece.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/MODULE_separate_ridge_endcap.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/MODULE_separate_ridge_endcap.png"></a><figcaption>MODULE_separate_ridge_endcap.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-005_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-005_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-006 窗框与窗格"><h2>3D-DET-006 · 窗框与窗格</h2><small>3D-DET-006_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-006.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-006/3D-DET-006_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-006/3D-DET-006_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-006_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-006_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-006_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-006_v01/3D-DET-006_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-006_v01/3D-DET-006_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-006_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-006_v01/MODULE_fixed_rebated_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-006_v01/MODULE_fixed_rebated_frame.png"></a><figcaption>MODULE_fixed_rebated_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-006_v01/MODULE_open_lattice.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-006_v01/MODULE_open_lattice.png"></a><figcaption>MODULE_open_lattice.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-006_v01/MODULE_wall_interior_aperture.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-006_v01/MODULE_wall_interior_aperture.png"></a><figcaption>MODULE_wall_interior_aperture.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-006_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-006_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-006_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-006_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-007 活动窗扇及开闭状态"><h2>3D-DET-007 · 活动窗扇及开闭状态</h2><small>3D-DET-007_v02 · 第一章 · 未获最终验收</small><p>另存新候选；main 旧版完整保留</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-007.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-007/3D-DET-007_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-007/3D-DET-007_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-DET-007_v02/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-007_v02/3D-DET-007_v02.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-007_v02/3D-DET-007_v02.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-007_v02/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+<a href="../../../asset_records/models/3D-DET-007_v01/REPORT.md">main 保留的 3D-DET-007_v01</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_ancestral-main_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_ancestral-main_window.png"></a><figcaption>MODULE_ancestral-main_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_granary-main_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_granary-main_window.png"></a><figcaption>MODULE_granary-main_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_market-row-01_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_market-row-01_window.png"></a><figcaption>MODULE_market-row-01_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_market-row-02_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_market-row-02_window.png"></a><figcaption>MODULE_market-row-02_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_north-court-home-01_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_north-court-home-01_window.png"></a><figcaption>MODULE_north-court-home-01_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_north-court-home-02_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_north-court-home-02_window.png"></a><figcaption>MODULE_north-court-home-02_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_north-house-01_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_north-house-01_window.png"></a><figcaption>MODULE_north-house-01_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_smith-main_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_smith-main_window.png"></a><figcaption>MODULE_smith-main_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/MODULE_south-house-01_window.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/MODULE_south-house-01_window.png"></a><figcaption>MODULE_south-house-01_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/PREVIEW_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/PREVIEW_OPEN.png"></a><figcaption>PREVIEW_OPEN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-007_v02/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-007_v02/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-COM-002 摊棚"><h2>3D-COM-002 · 摊棚</h2><small>3D-COM-002_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-COM-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-002/3D-COM-002_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-002/3D-COM-002_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-COM-002_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-COM-002_v01/3D-COM-002_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-COM-002_v01/3D-COM-002_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-COM-002_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_floor.png"></a><figcaption>MODULE_market-stall-01_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_front.png"></a><figcaption>MODULE_market-stall-01_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_left.png"></a><figcaption>MODULE_market-stall-01_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_rear.png"></a><figcaption>MODULE_market-stall-01_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_right.png"></a><figcaption>MODULE_market-stall-01_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-01_roof.png"></a><figcaption>MODULE_market-stall-01_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_back_curtain_candidate.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_back_curtain_candidate.png"></a><figcaption>MODULE_market-stall-02_back_curtain_candidate.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_floor.png"></a><figcaption>MODULE_market-stall-02_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_front.png"></a><figcaption>MODULE_market-stall-02_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_left.png"></a><figcaption>MODULE_market-stall-02_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_rear.png"></a><figcaption>MODULE_market-stall-02_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_right.png"></a><figcaption>MODULE_market-stall-02_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-02_roof.png"></a><figcaption>MODULE_market-stall-02_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_floor.png"></a><figcaption>MODULE_market-stall-03_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_front.png"></a><figcaption>MODULE_market-stall-03_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_left.png"></a><figcaption>MODULE_market-stall-03_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_rear.png"></a><figcaption>MODULE_market-stall-03_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_right.png"></a><figcaption>MODULE_market-stall-03_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_roof.png"></a><figcaption>MODULE_market-stall-03_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_side_curtain_candidate.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/MODULE_market-stall-03_side_curtain_candidate.png"></a><figcaption>MODULE_market-stall-03_side_curtain_candidate.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-002_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-002_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-COM-003 装卸棚"><h2>3D-COM-003 · 装卸棚</h2><small>3D-COM-003_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-COM-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-003/3D-COM-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-003/3D-COM-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-COM-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-COM-003_v01/3D-COM-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-COM-003_v01/3D-COM-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-COM-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_floor.png"></a><figcaption>MODULE_dock-landing_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_front.png"></a><figcaption>MODULE_dock-landing_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_left.png"></a><figcaption>MODULE_dock-landing_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_rear.png"></a><figcaption>MODULE_dock-landing_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_right.png"></a><figcaption>MODULE_dock-landing_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/MODULE_dock-landing_roof.png"></a><figcaption>MODULE_dock-landing_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-PRD-003 农具棚"><h2>3D-PRD-003 · 农具棚</h2><small>3D-PRD-003_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-PRD-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-003/3D-PRD-003_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-003/3D-PRD-003_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>外观色板、历史形制、参考细节与本件报告待办，仍需负责人逐项复核。</p><p>
+<a href="../../../asset_records/models/3D-PRD-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-PRD-003_v01/3D-PRD-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-PRD-003_v01/3D-PRD-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-PRD-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_floor.png"></a><figcaption>MODULE_farm-tool_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_front.png"></a><figcaption>MODULE_farm-tool_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_left.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_left.png"></a><figcaption>MODULE_farm-tool_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_rear.png"></a><figcaption>MODULE_farm-tool_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_right.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_right.png"></a><figcaption>MODULE_farm-tool_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_farm-tool_roof.png"></a><figcaption>MODULE_farm-tool_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_floor.png"></a><figcaption>MODULE_survey-tool_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_front.png"></a><figcaption>MODULE_survey-tool_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_left.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_left.png"></a><figcaption>MODULE_survey-tool_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_rear.png"></a><figcaption>MODULE_survey-tool_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_right.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_right.png"></a><figcaption>MODULE_survey-tool_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_survey-tool_roof.png"></a><figcaption>MODULE_survey-tool_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_floor.png"></a><figcaption>MODULE_yard-tool_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_front.png"></a><figcaption>MODULE_yard-tool_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_left.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_left.png"></a><figcaption>MODULE_yard-tool_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_rear.png"></a><figcaption>MODULE_yard-tool_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_right.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_right.png"></a><figcaption>MODULE_yard-tool_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/MODULE_yard-tool_roof.png"></a><figcaption>MODULE_yard-tool_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-RES-002 联排民居"><h2>3D-RES-002 · 联排民居</h2><small>3D-RES-002_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-RES-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-002/3D-RES-002_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-002/3D-RES-002_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>三开间共用屋顶和隔墙、独立门与窗格已出；窄开间的门窗比例、门位错落和风格厚重感仍待细化，当前D032尺寸仅为未签视觉样件。</p><p>
+<a href="../../../asset_records/models/3D-RES-002_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-RES-002_v01/3D-RES-002_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-RES-002_v01/3D-RES-002_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-RES-002_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_door.png"></a><figcaption>MODULE_row_bay_1_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_floor.png"></a><figcaption>MODULE_row_bay_1_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_front.png"></a><figcaption>MODULE_row_bay_1_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_left.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_left.png"></a><figcaption>MODULE_row_bay_1_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_rear.png"></a><figcaption>MODULE_row_bay_1_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_1_right.png"></a><figcaption>MODULE_row_bay_1_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_door.png"></a><figcaption>MODULE_row_bay_2_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_floor.png"></a><figcaption>MODULE_row_bay_2_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_front.png"></a><figcaption>MODULE_row_bay_2_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_rear.png"></a><figcaption>MODULE_row_bay_2_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_2_right.png"></a><figcaption>MODULE_row_bay_2_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_door.png"></a><figcaption>MODULE_row_bay_3_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_floor.png"></a><figcaption>MODULE_row_bay_3_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_front.png"></a><figcaption>MODULE_row_bay_3_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_rear.png"></a><figcaption>MODULE_row_bay_3_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_bay_3_right.png"></a><figcaption>MODULE_row_bay_3_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/MODULE_row_roof_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/MODULE_row_roof_roof.png"></a><figcaption>MODULE_row_roof_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-002_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-002_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-RES-004 住宅背景壳"><h2>3D-RES-004 · 住宅背景壳</h2><small>3D-RES-004_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-RES-004.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-004/3D-RES-004_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-004/3D-RES-004_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>三档封闭壳和独立屋顶已出；背景轮廓降细节/性能分级与正式布置待审，不新增交互门窗。</p><p>
+<a href="../../../asset_records/models/3D-RES-004_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-RES-004_v01/3D-RES-004_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-RES-004_v01/3D-RES-004_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-RES-004_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_floor.png"></a><figcaption>MODULE_background_shell_1_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_front.png"></a><figcaption>MODULE_background_shell_1_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_left.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_left.png"></a><figcaption>MODULE_background_shell_1_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_rear.png"></a><figcaption>MODULE_background_shell_1_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_right.png"></a><figcaption>MODULE_background_shell_1_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_1_roof.png"></a><figcaption>MODULE_background_shell_1_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_floor.png"></a><figcaption>MODULE_background_shell_2_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_front.png"></a><figcaption>MODULE_background_shell_2_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_left.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_left.png"></a><figcaption>MODULE_background_shell_2_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_rear.png"></a><figcaption>MODULE_background_shell_2_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_right.png"></a><figcaption>MODULE_background_shell_2_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_2_roof.png"></a><figcaption>MODULE_background_shell_2_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_floor.png"></a><figcaption>MODULE_background_shell_3_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_front.png"></a><figcaption>MODULE_background_shell_3_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_left.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_left.png"></a><figcaption>MODULE_background_shell_3_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_rear.png"></a><figcaption>MODULE_background_shell_3_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_right.png"></a><figcaption>MODULE_background_shell_3_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/MODULE_background_shell_3_roof.png"></a><figcaption>MODULE_background_shell_3_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-004_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-004_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-009 室内屏风与隔断"><h2>3D-DET-009 · 室内屏风与隔断</h2><small>3D-DET-009_v02 · 第一章 · 未获最终验收</small><p>另存新候选；main 旧版完整保留</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-009.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-009/3D-DET-009_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-009/3D-DET-009_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-009_v02/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-009_v02/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>屏风扇、脚座与折接样件已出；回纹造型和完整折叠装配仍需细化。</p><p>
+<a href="../../../asset_records/models/3D-DET-009_v02/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-009_v02/3D-DET-009_v02.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-009_v02/3D-DET-009_v02.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-009_v02/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+<a href="../../../asset_records/models/3D-DET-009_v01/REPORT.md">main 保留的 3D-DET-009_v01</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-009_v02/MODULE_detachable_feet.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-009_v02/MODULE_detachable_feet.png"></a><figcaption>MODULE_detachable_feet.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-009_v02/MODULE_fold_hinge_sample.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-009_v02/MODULE_fold_hinge_sample.png"></a><figcaption>MODULE_fold_hinge_sample.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-009_v02/MODULE_screen_panel.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-009_v02/MODULE_screen_panel.png"></a><figcaption>MODULE_screen_panel.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-009_v02/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-009_v02/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-009_v02/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-009_v02/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-COM-001 沿街店铺"><h2>3D-COM-001 · 沿街店铺</h2><small>3D-COM-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-COM-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-001/3D-COM-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-001/3D-COM-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>三开间及门窗已出；布幌组合、连排装配和铺面识别待补。</p><p>
+<a href="../../../asset_records/models/3D-COM-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-COM-001_v01/3D-COM-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-COM-001_v01/3D-COM-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-COM-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-001/3D-COM-001_B02_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-COM-001/3D-COM-001_B02_r02.png"></a><figcaption>3D-COM-001_B02_r02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_door.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_door.png"></a><figcaption>MODULE_market-row-01_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_floor.png"></a><figcaption>MODULE_market-row-01_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_front.png"></a><figcaption>MODULE_market-row-01_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_left.png"></a><figcaption>MODULE_market-row-01_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_rear.png"></a><figcaption>MODULE_market-row-01_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_right.png"></a><figcaption>MODULE_market-row-01_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_roof.png"></a><figcaption>MODULE_market-row-01_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_window.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-01_window.png"></a><figcaption>MODULE_market-row-01_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_door.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_door.png"></a><figcaption>MODULE_market-row-02_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_floor.png"></a><figcaption>MODULE_market-row-02_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_front.png"></a><figcaption>MODULE_market-row-02_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_left.png"></a><figcaption>MODULE_market-row-02_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_rear.png"></a><figcaption>MODULE_market-row-02_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_right.png"></a><figcaption>MODULE_market-row-02_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_roof.png"></a><figcaption>MODULE_market-row-02_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_window.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-02_window.png"></a><figcaption>MODULE_market-row-02_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_floor.png"></a><figcaption>MODULE_market-row-03_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_front.png"></a><figcaption>MODULE_market-row-03_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_left.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_left.png"></a><figcaption>MODULE_market-row-03_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_rear.png"></a><figcaption>MODULE_market-row-03_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_right.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_right.png"></a><figcaption>MODULE_market-row-03_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/MODULE_market-row-03_roof.png"></a><figcaption>MODULE_market-row-03_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/PREVIEW_ROOF_OFF_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/PREVIEW_ROOF_OFF_OPEN.png"></a><figcaption>PREVIEW_ROOF_OFF_OPEN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-COM-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-COM-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-PRD-002 粮仓"><h2>3D-PRD-002 · 粮仓</h2><small>3D-PRD-002_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-PRD-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-002/3D-PRD-002_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-002/3D-PRD-002_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>架空底座及高窗已出；仓内固定梁架与石木层次待继续细化。</p><p>
+<a href="../../../asset_records/models/3D-PRD-002_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-PRD-002_v01/3D-PRD-002_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-PRD-002_v01/3D-PRD-002_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-PRD-002_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-002/3D-PRD-002_B02_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-002/3D-PRD-002_B02_r02.png"></a><figcaption>3D-PRD-002_B02_r02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_door.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_door.png"></a><figcaption>MODULE_granary-main_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_floor.png"></a><figcaption>MODULE_granary-main_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_front.png"></a><figcaption>MODULE_granary-main_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_left.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_left.png"></a><figcaption>MODULE_granary-main_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_rear.png"></a><figcaption>MODULE_granary-main_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_right.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_right.png"></a><figcaption>MODULE_granary-main_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_roof.png"></a><figcaption>MODULE_granary-main_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_window.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/MODULE_granary-main_window.png"></a><figcaption>MODULE_granary-main_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/PREVIEW_ROOF_OFF_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/PREVIEW_ROOF_OFF_OPEN.png"></a><figcaption>PREVIEW_ROOF_OFF_OPEN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-002_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-002_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-RES-003 院落民居"><h2>3D-RES-003 · 院落民居</h2><small>3D-RES-003_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-RES-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-003/3D-RES-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-003/3D-RES-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>两栋房、登记院围、独立门廊及院门、院坪排水样件已出；院围保留原坐标与入口，门廊/院坪为独立未签样件，整院正式组合与通行仍待核。</p><p>
+<a href="../../../asset_records/models/3D-RES-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-RES-003_v01/3D-RES-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-RES-003_v01/3D-RES-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-RES-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-003/3D-RES-003_B02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-RES-003/3D-RES-003_B02.png"></a><figcaption>3D-RES-003_B02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_door.png"></a><figcaption>MODULE_north-court-home-01_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_floor.png"></a><figcaption>MODULE_north-court-home-01_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_front.png"></a><figcaption>MODULE_north-court-home-01_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_left.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_left.png"></a><figcaption>MODULE_north-court-home-01_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_rear.png"></a><figcaption>MODULE_north-court-home-01_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_right.png"></a><figcaption>MODULE_north-court-home-01_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_roof.png"></a><figcaption>MODULE_north-court-home-01_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_window.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-01_window.png"></a><figcaption>MODULE_north-court-home-01_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_door.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_door.png"></a><figcaption>MODULE_north-court-home-02_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_floor.png"></a><figcaption>MODULE_north-court-home-02_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_front.png"></a><figcaption>MODULE_north-court-home-02_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_left.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_left.png"></a><figcaption>MODULE_north-court-home-02_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_rear.png"></a><figcaption>MODULE_north-court-home-02_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_right.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_right.png"></a><figcaption>MODULE_north-court-home-02_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_roof.png"></a><figcaption>MODULE_north-court-home-02_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_window.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-02_window.png"></a><figcaption>MODULE_north-court-home-02_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-boundary.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_north-court-home-boundary.png"></a><figcaption>MODULE_north-court-home-boundary.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_optional_court_paving_and_drain.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_optional_court_paving_and_drain.png"></a><figcaption>MODULE_optional_court_paving_and_drain.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_optional_courtyard_entrance.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_optional_courtyard_entrance.png"></a><figcaption>MODULE_optional_courtyard_entrance.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/MODULE_optional_entrance_leaf.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/MODULE_optional_entrance_leaf.png"></a><figcaption>MODULE_optional_entrance_leaf.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-RES-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-RES-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-HAL-002 宗祠院落"><h2>3D-HAL-002 · 宗祠院落</h2><small>3D-HAL-002_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-HAL-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-HAL-002/3D-HAL-002_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-HAL-002/3D-HAL-002_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>院铺、转角、门框、门扇和台阶已出；整院组装、与HAL001齐平、正式入口净空待审。</p><p>
+<a href="../../../asset_records/models/3D-HAL-002_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-HAL-002_v01/3D-HAL-002_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-HAL-002_v01/3D-HAL-002_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-HAL-002_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/MODULE_court_wall_corner.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/MODULE_court_wall_corner.png"></a><figcaption>MODULE_court_wall_corner.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/MODULE_courtyard_gate_leaf.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/MODULE_courtyard_gate_leaf.png"></a><figcaption>MODULE_courtyard_gate_leaf.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/MODULE_courtyard_paving.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/MODULE_courtyard_paving.png"></a><figcaption>MODULE_courtyard_paving.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/MODULE_front_gate.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/MODULE_front_gate.png"></a><figcaption>MODULE_front_gate.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/MODULE_three_step_piece.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/MODULE_three_step_piece.png"></a><figcaption>MODULE_three_step_piece.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-002_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-002_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-HAL-001 王氏宗祠"><h2>3D-HAL-001 · 王氏宗祠</h2><small>3D-HAL-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-HAL-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-HAL-001/3D-HAL-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-HAL-001/3D-HAL-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>已保留登记包围盒、揭顶与独立门窗；梁柱厚重感和宗祠层级须继续细化。</p><p>
+<a href="../../../asset_records/models/3D-HAL-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-HAL-001_v01/3D-HAL-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-HAL-001_v01/3D-HAL-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-HAL-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-HAL-001/3D-HAL-001_B02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-HAL-001/3D-HAL-001_B02.png"></a><figcaption>3D-HAL-001_B02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_door.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_door.png"></a><figcaption>MODULE_ancestral-main_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_floor.png"></a><figcaption>MODULE_ancestral-main_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_front.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_front.png"></a><figcaption>MODULE_ancestral-main_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_left.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_left.png"></a><figcaption>MODULE_ancestral-main_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_rear.png"></a><figcaption>MODULE_ancestral-main_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_right.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_right.png"></a><figcaption>MODULE_ancestral-main_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_roof.png"></a><figcaption>MODULE_ancestral-main_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_window.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/MODULE_ancestral-main_window.png"></a><figcaption>MODULE_ancestral-main_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/PREVIEW_ROOF_OFF_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/PREVIEW_ROOF_OFF_OPEN.png"></a><figcaption>PREVIEW_ROOF_OFF_OPEN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-HAL-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-HAL-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-CUL-001 宗祠牌匾"><h2>3D-CUL-001 · 宗祠牌匾</h2><small>3D-CUL-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-CUL-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-CUL-001/3D-CUL-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-CUL-001/3D-CUL-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-CUL-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-CUL-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>空白牌匾、替换板与挂件已出；应补宗祠实际挂装示意，题字待审。</p><p>
+<a href="../../../asset_records/models/3D-CUL-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-CUL-001_v01/3D-CUL-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-CUL-001_v01/3D-CUL-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-CUL-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-CUL-001_v01/MODULE_plaque_assembly.png"><img loading="lazy" src="../../../asset_records/models/3D-CUL-001_v01/MODULE_plaque_assembly.png"></a><figcaption>MODULE_plaque_assembly.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-CUL-001_v01/MODULE_replaceable_insert_sample.png"><img loading="lazy" src="../../../asset_records/models/3D-CUL-001_v01/MODULE_replaceable_insert_sample.png"></a><figcaption>MODULE_replaceable_insert_sample.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-CUL-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-CUL-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-CUL-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-CUL-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-PRD-001 铁匠铺"><h2>3D-PRD-001 · 铁匠铺</h2><small>3D-PRD-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-PRD-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-001/3D-PRD-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-001/3D-PRD-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>门窗及屋顶轴已校验；参考图通风构造须在冻结屋顶范围内继续细化。</p><p>
+<a href="../../../asset_records/models/3D-PRD-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-PRD-001_v01/3D-PRD-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-PRD-001_v01/3D-PRD-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-PRD-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-001/3D-PRD-001_B02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-001/3D-PRD-001_B02.png"></a><figcaption>3D-PRD-001_B02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_door.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_door.png"></a><figcaption>MODULE_smith-main_door.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_floor.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_floor.png"></a><figcaption>MODULE_smith-main_floor.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_front.png"></a><figcaption>MODULE_smith-main_front.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_left.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_left.png"></a><figcaption>MODULE_smith-main_left.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_rear.png"></a><figcaption>MODULE_smith-main_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_right.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_right.png"></a><figcaption>MODULE_smith-main_right.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_roof.png"></a><figcaption>MODULE_smith-main_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_window.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/MODULE_smith-main_window.png"></a><figcaption>MODULE_smith-main_window.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/PREVIEW_ROOF_OFF_OPEN.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/PREVIEW_ROOF_OFF_OPEN.png"></a><figcaption>PREVIEW_ROOF_OFF_OPEN.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-MIL-001 乡兵校场"><h2>3D-MIL-001 · 乡兵校场</h2><small>3D-MIL-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-MIL-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-MIL-001/3D-MIL-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-MIL-001/3D-MIL-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>原零厚度校场地面原样保留；栏、门和基座为独立未签候选，不能直接覆盖原地面或改变列队位置。</p><p>
+<a href="../../../asset_records/models/3D-MIL-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-MIL-001_v01/3D-MIL-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-MIL-001_v01/3D-MIL-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-MIL-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/MODULE_base_sample.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/MODULE_base_sample.png"></a><figcaption>MODULE_base_sample.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/MODULE_field_edge.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/MODULE_field_edge.png"></a><figcaption>MODULE_field_edge.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/MODULE_fixed_open_entrance.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/MODULE_fixed_open_entrance.png"></a><figcaption>MODULE_fixed_open_entrance.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/MODULE_open_edge_rail.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/MODULE_open_edge_rail.png"></a><figcaption>MODULE_open_edge_rail.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-LIF-001 布幌及店铺招牌"><h2>3D-LIF-001 · 布幌及店铺招牌</h2><small>3D-LIF-001_v01 · 第一章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-LIF-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-LIF-001/3D-LIF-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-LIF-001/3D-LIF-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>支架、挂布已出；图形变体与正式安装组合待补，文字待审。</p><p>
+<a href="../../../asset_records/models/3D-LIF-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-LIF-001_v01/3D-LIF-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-LIF-001_v01/3D-LIF-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-LIF-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-LIF-001_v01/MODULE_blank_hanging_cloth.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-001_v01/MODULE_blank_hanging_cloth.png"></a><figcaption>MODULE_blank_hanging_cloth.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-001_v01/MODULE_fixed_bracket.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-001_v01/MODULE_fixed_bracket.png"></a><figcaption>MODULE_fixed_bracket.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-LIF-003 水井及井盖"><h2>3D-LIF-003 · 水井及井盖</h2><small>3D-LIF-003_v01 · 第一章待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-LIF-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-LIF-003/3D-LIF-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-LIF-003/3D-LIF-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>井圈目前方阶轮廓偏方，须向专属参考的多边形井圈靠拢；盖板与防护架已有独立源件。</p><p>
+<a href="../../../asset_records/models/3D-LIF-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-LIF-003_v01/3D-LIF-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-LIF-003_v01/3D-LIF-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-LIF-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-LIF-003_v01/MODULE_optional_guard_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-003_v01/MODULE_optional_guard_frame.png"></a><figcaption>MODULE_optional_guard_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-003_v01/MODULE_separate_wood_cover.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-003_v01/MODULE_separate_wood_cover.png"></a><figcaption>MODULE_separate_wood_cover.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-003_v01/MODULE_well_masonry_and_inner_wall.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-003_v01/MODULE_well_masonry_and_inner_wall.png"></a><figcaption>MODULE_well_masonry_and_inner_wall.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-LIF-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-LIF-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-STG-001 未来防线场景组件"><h2>3D-STG-001 · 未来防线场景组件</h2><small>3D-STG-001_v01 · 序章 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-STG-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-STG-001/3D-STG-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-STG-001/3D-STG-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>序章墙壳、观景平台、柱架、屋顶与变化件已出；平台护栏和完整场景装配待细化，不用于1556地图。</p><p>
+<a href="../../../asset_records/models/3D-STG-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-STG-001_v01/3D-STG-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-STG-001_v01/3D-STG-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-STG-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/MODULE_pavilion_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/MODULE_pavilion_roof.png"></a><figcaption>MODULE_pavilion_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/MODULE_reusable_wall_shell.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/MODULE_reusable_wall_shell.png"></a><figcaption>MODULE_reusable_wall_shell.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/MODULE_scene_micro_variant.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/MODULE_scene_micro_variant.png"></a><figcaption>MODULE_scene_micro_variant.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/MODULE_viewing_pavilion_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/MODULE_viewing_pavilion_frame.png"></a><figcaption>MODULE_viewing_pavilion_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/MODULE_viewing_platform.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/MODULE_viewing_platform.png"></a><figcaption>MODULE_viewing_platform.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-001 城墙模块"><h2>3D-FRT-001 · 城墙模块</h2><small>3D-FRT-001_v01 · 1558–1559 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-001/3D-FRT-001_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-001/3D-FRT-001_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>直墙、实际L形阴阳角、端头、步道、护边和脚部样件已出；墙脚斜坡、射孔与正式拼缝仍需细化。</p><p>
+<a href="../../../asset_records/models/3D-FRT-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-001_v01/3D-FRT-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-001_v01/3D-FRT-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-001/3D-FRT-001_B02_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-001/3D-FRT-001_B02_r02.png"></a><figcaption>3D-FRT-001_B02_r02.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_end_cap.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_end_cap.png"></a><figcaption>MODULE_end_cap.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_foot_joint.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_foot_joint.png"></a><figcaption>MODULE_foot_joint.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_inner_corner_return.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_inner_corner_return.png"></a><figcaption>MODULE_inner_corner_return.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_inner_walkway_guard.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_inner_walkway_guard.png"></a><figcaption>MODULE_inner_walkway_guard.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_outer_corner.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_outer_corner.png"></a><figcaption>MODULE_outer_corner.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_parapet_walkway.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_parapet_walkway.png"></a><figcaption>MODULE_parapet_walkway.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/MODULE_straight_wall.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/MODULE_straight_wall.png"></a><figcaption>MODULE_straight_wall.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-008 施工脚手架"><h2>3D-FRT-008 · 施工脚手架</h2><small>3D-FRT-008_v01 · 1558 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-008.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-008/3D-FRT-008_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-008/3D-FRT-008_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-008_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-008_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>支架、踏板、斜撑与框架绑位已出；完整脚手架装配、斜撑端部绑扎和接墙待审。</p><p>
+<a href="../../../asset_records/models/3D-FRT-008_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-008_v01/3D-FRT-008_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-008_v01/3D-FRT-008_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-008_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-FRT-008_v01/MODULE_reusable_diagonal.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-008_v01/MODULE_reusable_diagonal.png"></a><figcaption>MODULE_reusable_diagonal.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-008_v01/MODULE_support_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-008_v01/MODULE_support_frame.png"></a><figcaption>MODULE_support_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-008_v01/MODULE_walk_boards.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-008_v01/MODULE_walk_boards.png"></a><figcaption>MODULE_walk_boards.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-008_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-008_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-008_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-008_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-ENG-001 未完工墙段"><h2>3D-ENG-001 · 未完工墙段</h2><small>3D-ENG-001_v01 · 1558 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-ENG-001.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-001/3D-ENG-001_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-001/3D-ENG-001_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>底段、半高、露芯与渐变端段已区分；当前裸芯暂用暖色自绘木色材料作候选，夯土材质应专项重绘。</p><p>
+<a href="../../../asset_records/models/3D-ENG-001_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-ENG-001_v01/3D-ENG-001_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-ENG-001_v01/3D-ENG-001_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-ENG-001_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/MODULE_base_course.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/MODULE_base_course.png"></a><figcaption>MODULE_base_course.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/MODULE_half_height.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/MODULE_half_height.png"></a><figcaption>MODULE_half_height.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/MODULE_rammed_core.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/MODULE_rammed_core.png"></a><figcaption>MODULE_rammed_core.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/MODULE_unfinished_end.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/MODULE_unfinished_end.png"></a><figcaption>MODULE_unfinished_end.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-001_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-001_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-PRD-005 工匠作业棚"><h2>3D-PRD-005 · 工匠作业棚</h2><small>3D-PRD-005_v01 · 筑堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-PRD-005.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-005/3D-PRD-005_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-PRD-005/3D-PRD-005_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>柱梁、矮墙、独立屋顶及固定夹位已出；完整棚体装配与夹位历史形制待审。</p><p>
+<a href="../../../asset_records/models/3D-PRD-005_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-PRD-005_v01/3D-PRD-005_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-PRD-005_v01/3D-PRD-005_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-PRD-005_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/MODULE_fixed_work_clamp.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/MODULE_fixed_work_clamp.png"></a><figcaption>MODULE_fixed_work_clamp.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/MODULE_low_boundary_wall.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/MODULE_low_boundary_wall.png"></a><figcaption>MODULE_low_boundary_wall.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/MODULE_post_beam_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/MODULE_post_beam_frame.png"></a><figcaption>MODULE_post_beam_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/MODULE_separate_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/MODULE_separate_roof.png"></a><figcaption>MODULE_separate_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-PRD-005_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-PRD-005_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-008 修缮中建筑组件"><h2>3D-DET-008 · 修缮中建筑组件</h2><small>3D-DET-008_v01 · 筑堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-008.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-008/3D-DET-008_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-008/3D-DET-008_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>封板、斜撑、真实缺口与标准段已出；五金、阶段替换接缝和局部损坏需细化。</p><p>
+<a href="../../../asset_records/models/3D-DET-008_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-008_v01/3D-DET-008_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-008_v01/3D-DET-008_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-008_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/MODULE_diagonal_support.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/MODULE_diagonal_support.png"></a><figcaption>MODULE_diagonal_support.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/MODULE_notched_cover.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/MODULE_notched_cover.png"></a><figcaption>MODULE_notched_cover.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/MODULE_standard_wall_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/MODULE_standard_wall_roof.png"></a><figcaption>MODULE_standard_wall_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/MODULE_temporary_board.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/MODULE_temporary_board.png"></a><figcaption>MODULE_temporary_board.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-008_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-008_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-002 陆路城门"><h2>3D-FRT-002 · 陆路城门</h2><small>3D-FRT-002_v01 · 1559待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-002/3D-FRT-002_B01_r03.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-002/3D-FRT-002_B01_r03.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>通透门壳、独立门扇、背闩及带后侧墙的门楼候选已出；门楼装配、门框与扫掠/锁闩玩法待签。</p><p>
+<a href="../../../asset_records/models/3D-FRT-002_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-002_v01/3D-FRT-002_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-002_v01/3D-FRT-002_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-002_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-002/3D-FRT-002_B02_r03.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-002/3D-FRT-002_B02_r03.png"></a><figcaption>3D-FRT-002_B02_r03.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/MODULE_door_leaf.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/MODULE_door_leaf.png"></a><figcaption>MODULE_door_leaf.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/MODULE_gate_shell.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/MODULE_gate_shell.png"></a><figcaption>MODULE_gate_shell.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/MODULE_gatehouse_candidate.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/MODULE_gatehouse_candidate.png"></a><figcaption>MODULE_gatehouse_candidate.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/MODULE_rear_sliding_bolt.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/MODULE_rear_sliding_bolt.png"></a><figcaption>MODULE_rear_sliding_bolt.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-002_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-002_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-003 水门"><h2>3D-FRT-003 · 水门</h2><small>3D-FRT-003_v01 · 1559待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-003/3D-FRT-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-003/3D-FRT-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>桥体、架、顶、墙端、闸叶与接水位样件已出；桥栏、闸轴工艺、完整装配及通航水位待审。</p><p>
+<a href="../../../asset_records/models/3D-FRT-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-003_v01/3D-FRT-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-003_v01/3D-FRT-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/MODULE_bridge_body.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/MODULE_bridge_body.png"></a><figcaption>MODULE_bridge_body.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/MODULE_bridge_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/MODULE_bridge_roof.png"></a><figcaption>MODULE_bridge_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/MODULE_bridge_upper_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/MODULE_bridge_upper_frame.png"></a><figcaption>MODULE_bridge_upper_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/MODULE_candidate_sluice_leaf.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/MODULE_candidate_sluice_leaf.png"></a><figcaption>MODULE_candidate_sluice_leaf.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/MODULE_wall_end.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/MODULE_wall_end.png"></a><figcaption>MODULE_wall_end.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/MODULE_water_level_joint.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/MODULE_water_level_joint.png"></a><figcaption>MODULE_water_level_joint.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-004 敌台"><h2>3D-FRT-004 · 敌台</h2><small>3D-FRT-004_v01 · 1559待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-004.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-004/3D-FRT-004_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-004/3D-FRT-004_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>平台、墙端、垛口与内坡样件已出；应进一步做不同垛口对照和敌台整体装配。</p><p>
+<a href="../../../asset_records/models/3D-FRT-004_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-004_v01/3D-FRT-004_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-004_v01/3D-FRT-004_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-004_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/MODULE_bastion_platform.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/MODULE_bastion_platform.png"></a><figcaption>MODULE_bastion_platform.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/MODULE_inner_slope_joint.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/MODULE_inner_slope_joint.png"></a><figcaption>MODULE_inner_slope_joint.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/MODULE_merlon_option.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/MODULE_merlon_option.png"></a><figcaption>MODULE_merlon_option.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/MODULE_wall_end.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/MODULE_wall_end.png"></a><figcaption>MODULE_wall_end.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-004_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-004_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-006 独立粮草运输口"><h2>3D-FRT-006 · 独立粮草运输口</h2><small>3D-FRT-006_v01 · 筑堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-006.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-006/3D-FRT-006_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-006/3D-FRT-006_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>门洞壳、独立门扇、背闩及接路坪已出；正式运输净宽和整体装配待签。</p><p>
+<a href="../../../asset_records/models/3D-FRT-006_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-006_v01/3D-FRT-006_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-006_v01/3D-FRT-006_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-006_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/MODULE_approach_pad.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/MODULE_approach_pad.png"></a><figcaption>MODULE_approach_pad.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/MODULE_door_leaf.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/MODULE_door_leaf.png"></a><figcaption>MODULE_door_leaf.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/MODULE_gate_shell.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/MODULE_gate_shell.png"></a><figcaption>MODULE_gate_shell.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/MODULE_rear_sliding_bolt.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/MODULE_rear_sliding_bolt.png"></a><figcaption>MODULE_rear_sliding_bolt.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-006_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-006_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-007 城墙通行设施"><h2>3D-FRT-007 · 城墙通行设施</h2><small>3D-FRT-007_v01 · 筑堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-007.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-007/3D-FRT-007_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-007/3D-FRT-007_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>梯段、平台、护栏与墙端接板已出；楼梯背部受力和接口装配需细化，游戏通行未验。</p><p>
+<a href="../../../asset_records/models/3D-FRT-007_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-007_v01/3D-FRT-007_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-007_v01/3D-FRT-007_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-007_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/MODULE_handrail.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/MODULE_handrail.png"></a><figcaption>MODULE_handrail.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/MODULE_landing_platform.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/MODULE_landing_platform.png"></a><figcaption>MODULE_landing_platform.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/MODULE_stair_flight.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/MODULE_stair_flight.png"></a><figcaption>MODULE_stair_flight.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/MODULE_wall_socket.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/MODULE_wall_socket.png"></a><figcaption>MODULE_wall_socket.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-007_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-007_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-ENG-003 起重木架"><h2>3D-ENG-003 · 起重木架</h2><small>3D-ENG-003_v01 · 1558待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-ENG-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-003/3D-ENG-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-003/3D-ENG-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>架体、轴鼓、横臂、挂绳端已出；轴鼓仍为可编辑方体工艺候选，圆柱/轮缘、绳纹和整体装配需细化。</p><p>
+<a href="../../../asset_records/models/3D-ENG-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-ENG-003_v01/3D-ENG-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-ENG-003_v01/3D-ENG-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-ENG-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/MODULE_axle_sample.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/MODULE_axle_sample.png"></a><figcaption>MODULE_axle_sample.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/MODULE_horizontal_arm.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/MODULE_horizontal_arm.png"></a><figcaption>MODULE_horizontal_arm.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/MODULE_lifting_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/MODULE_lifting_frame.png"></a><figcaption>MODULE_lifting_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/MODULE_rope_end.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/MODULE_rope_end.png"></a><figcaption>MODULE_rope_end.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-ENG-004 登城梯与连接设施"><h2>3D-ENG-004 · 登城梯与连接设施</h2><small>3D-ENG-004_v01 · 1559待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-ENG-004.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-004/3D-ENG-004_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-004/3D-ENG-004_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-004_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-004_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>梯架、平台与底座已出；顶端连接、斜撑和平台护栏需细化，正式坡度未签。</p><p>
+<a href="../../../asset_records/models/3D-ENG-004_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-ENG-004_v01/3D-ENG-004_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-ENG-004_v01/3D-ENG-004_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-ENG-004_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-ENG-004_v01/MODULE_interface_base.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-004_v01/MODULE_interface_base.png"></a><figcaption>MODULE_interface_base.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-004_v01/MODULE_ladder_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-004_v01/MODULE_ladder_frame.png"></a><figcaption>MODULE_ladder_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-004_v01/MODULE_landing_platform.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-004_v01/MODULE_landing_platform.png"></a><figcaption>MODULE_landing_platform.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-004_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-004_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-004_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-004_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-MIL-002 临时哨棚"><h2>3D-MIL-002 · 临时哨棚</h2><small>3D-MIL-002_v01 · 后续待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-MIL-002.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-MIL-002/3D-MIL-002_B01_r03.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-MIL-002/3D-MIL-002_B01_r03.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>柱架、站台、顶、观察护栏及登高样件已出；完整哨棚和布顶形制待审。</p><p>
+<a href="../../../asset_records/models/3D-MIL-002_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-MIL-002_v01/3D-MIL-002_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-MIL-002_v01/3D-MIL-002_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-MIL-002_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/MODULE_observation_rail.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/MODULE_observation_rail.png"></a><figcaption>MODULE_observation_rail.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/MODULE_optional_climb_sample.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/MODULE_optional_climb_sample.png"></a><figcaption>MODULE_optional_climb_sample.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/MODULE_post_beam_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/MODULE_post_beam_frame.png"></a><figcaption>MODULE_post_beam_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/MODULE_separate_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/MODULE_separate_roof.png"></a><figcaption>MODULE_separate_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/MODULE_standing_platform.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/MODULE_standing_platform.png"></a><figcaption>MODULE_standing_platform.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-002_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-002_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-MIL-003 临时营地"><h2>3D-MIL-003 · 临时营地</h2><small>3D-MIL-003_v01 · 后续 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-MIL-003.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-MIL-003/3D-MIL-003_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-MIL-003/3D-MIL-003_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>帐架、罩布、分离门帘和营钉绳端已出；帐口三角裁片、后幅、拉索装配与自然垂坠需继续细化。</p><p>
+<a href="../../../asset_records/models/3D-MIL-003_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-MIL-003_v01/3D-MIL-003_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-MIL-003_v01/3D-MIL-003_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-MIL-003_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/MODULE_canopy_cloth.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/MODULE_canopy_cloth.png"></a><figcaption>MODULE_canopy_cloth.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/MODULE_entrance_flaps.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/MODULE_entrance_flaps.png"></a><figcaption>MODULE_entrance_flaps.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/MODULE_fixed_camp_pegs.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/MODULE_fixed_camp_pegs.png"></a><figcaption>MODULE_fixed_camp_pegs.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/MODULE_tent_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/MODULE_tent_frame.png"></a><figcaption>MODULE_tent_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-MIL-003_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-MIL-003_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-ENG-005 守军休息棚与军需箱"><h2>3D-ENG-005 · 守军休息棚与军需箱</h2><small>3D-ENG-005_v01 · 守堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-ENG-005.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-005/3D-ENG-005_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-005/3D-ENG-005_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>棚梁顶、挡风墙、凳基、靛布与E箱原样复用源已齐；完整棚箱摆放图和休息净区尚待组合复核。</p><p>
+<a href="../../../asset_records/models/3D-ENG-005_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-ENG-005_v01/3D-ENG-005_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-ENG-005_v01/3D-ENG-005_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-ENG-005_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/MODULE_fixed_bench_base.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/MODULE_fixed_bench_base.png"></a><figcaption>MODULE_fixed_bench_base.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/MODULE_indigo_valance.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/MODULE_indigo_valance.png"></a><figcaption>MODULE_indigo_valance.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/MODULE_post_beam_frame.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/MODULE_post_beam_frame.png"></a><figcaption>MODULE_post_beam_frame.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/MODULE_separate_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/MODULE_separate_roof.png"></a><figcaption>MODULE_separate_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/MODULE_windbreak_rear.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/MODULE_windbreak_rear.png"></a><figcaption>MODULE_windbreak_rear.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-005_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-005_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-DET-010 室内楼梯与梯子"><h2>3D-DET-010 · 室内楼梯与梯子</h2><small>3D-DET-010_v01 · 后续待核 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-DET-010.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-010/3D-DET-010_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-DET-010/3D-DET-010_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>踏步、平台、护栏、固定梯已出；踏步比例、背撑与上下出口装配待审。</p><p>
+<a href="../../../asset_records/models/3D-DET-010_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-DET-010_v01/3D-DET-010_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-DET-010_v01/3D-DET-010_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-DET-010_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/MODULE_fixed_ladder.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/MODULE_fixed_ladder.png"></a><figcaption>MODULE_fixed_ladder.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/MODULE_handrail.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/MODULE_handrail.png"></a><figcaption>MODULE_handrail.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/MODULE_landing_platform.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/MODULE_landing_platform.png"></a><figcaption>MODULE_landing_platform.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/MODULE_stair_flight.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/MODULE_stair_flight.png"></a><figcaption>MODULE_stair_flight.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-DET-010_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-DET-010_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-FRT-009 城防破损状态"><h2>3D-FRT-009 · 城防破损状态</h2><small>3D-FRT-009_v01 · 守堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-FRT-009.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-009/3D-FRT-009_B01_r03.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-FRT-009/3D-FRT-009_B01_r03.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-009_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-009_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>真实贯通破口和独立碎石已出；断面轮廓、暖色裸芯材质和碎石组差异仍需细化。</p><p>
+<a href="../../../asset_records/models/3D-FRT-009_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-FRT-009_v01/3D-FRT-009_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-FRT-009_v01/3D-FRT-009_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-FRT-009_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-FRT-009_v01/MODULE_damaged_wall_same_base.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-009_v01/MODULE_damaged_wall_same_base.png"></a><figcaption>MODULE_damaged_wall_same_base.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-009_v01/MODULE_optional_rubble_A.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-009_v01/MODULE_optional_rubble_A.png"></a><figcaption>MODULE_optional_rubble_A.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-009_v01/MODULE_optional_rubble_B.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-009_v01/MODULE_optional_rubble_B.png"></a><figcaption>MODULE_optional_rubble_B.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-009_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-009_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-FRT-009_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-FRT-009_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-ENG-007 战场废墟模块"><h2>3D-ENG-007 · 战场废墟模块</h2><small>3D-ENG-007_v01 · 守堡 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-ENG-007.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-007/3D-ENG-007_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-ENG-007/3D-ENG-007_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>破墙、半屋面、断梁与碎件已出；半屋面的不规则缺瓦、断木纤维和残屋整体装配待细化。</p><p>
+<a href="../../../asset_records/models/3D-ENG-007_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-ENG-007_v01/3D-ENG-007_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-ENG-007_v01/3D-ENG-007_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-ENG-007_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/MODULE_broken_beam.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/MODULE_broken_beam.png"></a><figcaption>MODULE_broken_beam.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/MODULE_broken_house_wall.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/MODULE_broken_house_wall.png"></a><figcaption>MODULE_broken_house_wall.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/MODULE_half_roof.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/MODULE_half_roof.png"></a><figcaption>MODULE_half_roof.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/MODULE_restricted_fragments.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/MODULE_restricted_fragments.png"></a><figcaption>MODULE_restricted_fragments.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-ENG-007_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-ENG-007_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-STG-004 记忆碎片空间组件"><h2>3D-STG-004 · 记忆碎片空间组件</h2><small>3D-STG-004_v01 · 后续 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-STG-004.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-STG-004/3D-STG-004_B01.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-STG-004/3D-STG-004_B01.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-004_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-004_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>冷灰墙角、倒阶悬块和独立锚样件已出；墙角檐顶及悬块色带需细化，时空特效未实现。</p><p>
+<a href="../../../asset_records/models/3D-STG-004_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-STG-004_v01/3D-STG-004_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-STG-004_v01/3D-STG-004_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-STG-004_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-STG-004_v01/MODULE_floating_fragment.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-004_v01/MODULE_floating_fragment.png"></a><figcaption>MODULE_floating_fragment.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-004_v01/MODULE_individual_anchor_sample.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-004_v01/MODULE_individual_anchor_sample.png"></a><figcaption>MODULE_individual_anchor_sample.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-004_v01/MODULE_same_source_corner.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-004_v01/MODULE_same_source_corner.png"></a><figcaption>MODULE_same_source_corner.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-004_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-004_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-004_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-004_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<article data-search="3D-STG-005 现代永昌堡展示设施"><h2>3D-STG-005 · 现代永昌堡展示设施</h2><small>3D-STG-005_v01 · 尾声 · 未获最终验收</small><p>新增候选（main 无同名版本）</p><p class="notice">部件初稿/候选；完整建筑或场景装配未确认<br>已实测：2026-12-04 迁移后独立 Dora 1.10.2.16 实跑通过；见 migration_qa/3D-STG-005.txt<br>待验：正式接入、角色通行、碰撞、门窗扫掠、遮挡及性能。</p><div class="images">
+<figure><a href="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-STG-005/3D-STG-005_B01_r02.png"><img loading="lazy" src="../../../asset_records/images/TEAM-ASSET-001-C_REFERENCES_v01/3D-STG-005/3D-STG-005_B01_r02.png"></a><figcaption>本资产参考图（保留审批状态）</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-005_v01/PREVIEW.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-005_v01/PREVIEW.png"></a><figcaption>实际 Blockbench 候选总览</figcaption></figure>
+</div><p>空白牌、底座、可替换挂件已出；背架、细节与现代展示完整装配待审，未填正式文案。</p><p>
+<a href="../../../asset_records/models/3D-STG-005_v01/REPORT.md">逐项报告</a>　
+<a href="../../../asset_records/models/3D-STG-005_v01/3D-STG-005_v01.bbmodel">BBMODEL源</a>　
+<a href="../../../asset_records/models/3D-STG-005_v01/3D-STG-005_v01.glb">GLB</a>　
+<a href="../../../asset_records/models/3D-STG-005_v01/MIGRATION_PROVENANCE.json">迁移溯源</a>　
+</p><details><summary>展开独立部件、其他图板与历史实机证据</summary><div class="parts">
+<figure><a href="../../../asset_records/models/3D-STG-005_v01/MODULE_blank_display_board.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-005_v01/MODULE_blank_display_board.png"></a><figcaption>MODULE_blank_display_board.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-005_v01/MODULE_display_base.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-005_v01/MODULE_display_base.png"></a><figcaption>MODULE_display_base.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-005_v01/MODULE_replaceable_exhibit_mount.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-005_v01/MODULE_replaceable_exhibit_mount.png"></a><figcaption>MODULE_replaceable_exhibit_mount.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-005_v01/dora/back.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-005_v01/dora/back.png"></a><figcaption>back.png</figcaption></figure>
+<figure><a href="../../../asset_records/models/3D-STG-005_v01/dora/front.png"><img loading="lazy" src="../../../asset_records/models/3D-STG-005_v01/dora/front.png"></a><figcaption>front.png</figcaption></figure>
+</div></details></article>
+<script>document.getElementById("search").addEventListener("input",e=>{let n=0;document.querySelectorAll("article").forEach(a=>{a.hidden=!a.dataset.search.toLowerCase().includes(e.target.value.trim().toLowerCase());if(!a.hidden)n++});document.getElementById("counter").textContent=n+" 项"})</script></main></html>

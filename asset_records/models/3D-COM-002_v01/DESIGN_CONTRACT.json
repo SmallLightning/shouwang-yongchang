@@ -1,0 +1,381 @@
+{
+  "asset": "3D-COM-002",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "market-stall-01: source structure [2.9, 2.25, 2.15]H; gallery offset (0.0, 0, 0) only, not map placement",
+    "market-stall-02: source structure [2.9, 2.25, 2.15]H; gallery offset (4.4, 0, 0) only, not map placement",
+    "market-stall-03: source structure [2.9, 2.25, 2.15]H; gallery offset (8.8, 0, 0) only, not map placement",
+    "Cloth/timber supports and tile undersides are physical cuboids. Ties and curtains are candidate visual details, not additional runtime interaction slots.",
+    "Per-instance existing dimensions/axes/variant IDs retained. Ambient curtain candidates are independent extras with unsigned mounting interfaces.",
+    "No movable merchandise, tools or dock/water geometry belonging to other packages."
+  ],
+  "variants": [
+    {
+      "variant": "market-stall-01_floor",
+      "frozen_bounds_H": [
+        [
+          -1.45,
+          0.0,
+          -1.075
+        ],
+        [
+          1.45,
+          0.06,
+          1.395
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-01_front",
+      "frozen_bounds_H": [
+        [
+          1.2999999999999998,
+          0.06,
+          0.925
+        ],
+        [
+          1.44,
+          1.83,
+          1.065
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-01_rear",
+      "frozen_bounds_H": [
+        [
+          -1.44,
+          0.06,
+          -1.065
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          -0.925
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-01_left",
+      "frozen_bounds_H": [
+        [
+          -1.44,
+          0.06,
+          0.925
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          1.065
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-01_right",
+      "frozen_bounds_H": [
+        [
+          1.2999999999999998,
+          0.06,
+          -1.065
+        ],
+        [
+          1.44,
+          1.83,
+          -0.925
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-01_roof",
+      "frozen_bounds_H": [
+        [
+          -1.67,
+          1.83,
+          -1.295
+        ],
+        [
+          1.67,
+          2.25,
+          1.295
+        ]
+      ],
+      "presentation_offset_H": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-02_floor",
+      "frozen_bounds_H": [
+        [
+          -1.45,
+          0.0,
+          -1.075
+        ],
+        [
+          1.45,
+          0.06,
+          1.395
+        ]
+      ],
+      "presentation_offset_H": [
+        4.4,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-02_front",
+      "frozen_bounds_H": [
+        [
+          1.2999999999999998,
+          0.06,
+          0.925
+        ],
+        [
+          1.44,
+          1.83,
+          1.065
+        ]
+      ],
+      "presentation_offset_H": [
+        4.4,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-02_rear",
+      "frozen_bounds_H": [
+        [
+          -1.44,
+          0.06,
+          -1.065
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          -0.925
+        ]
+      ],
+      "presentation_offset_H": [
+        4.4,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-02_left",
+      "frozen_bounds_H": [
+        [
+          -1.44,
+          0.06,
+          0.925
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          1.065
+        ]
+      ],
+      "presentation_offset_H": [
+        4.4,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-02_right",
+      "frozen_bounds_H": [
+        [
+          1.2999999999999998,
+          0.06,
+          -1.065
+        ],
+        [
+          1.44,
+          1.83,
+          -0.925
+        ]
+      ],
+      "presentation_offset_H": [
+        4.4,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-02_roof",
+      "frozen_bounds_H": [
+        [
+          -1.67,
+          1.83,
+          -1.295
+        ],
+        [
+          1.67,
+          2.25,
+          1.295
+        ]
+      ],
+      "presentation_offset_H": [
+        4.4,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-03_floor",
+      "frozen_bounds_H": [
+        [
+          -1.45,
+          0.0,
+          -1.075
+        ],
+        [
+          1.45,
+          0.06,
+          1.395
+        ]
+      ],
+      "presentation_offset_H": [
+        8.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-03_front",
+      "frozen_bounds_H": [
+        [
+          1.2999999999999998,
+          0.06,
+          0.925
+        ],
+        [
+          1.44,
+          1.83,
+          1.065
+        ]
+      ],
+      "presentation_offset_H": [
+        8.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-03_rear",
+      "frozen_bounds_H": [
+        [
+          -1.44,
+          0.06,
+          -1.065
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          -0.925
+        ]
+      ],
+      "presentation_offset_H": [
+        8.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-03_left",
+      "frozen_bounds_H": [
+        [
+          -1.44,
+          0.06,
+          0.925
+        ],
+        [
+          -1.2999999999999998,
+          1.83,
+          1.065
+        ]
+      ],
+      "presentation_offset_H": [
+        8.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-03_right",
+      "frozen_bounds_H": [
+        [
+          1.2999999999999998,
+          0.06,
+          -1.065
+        ],
+        [
+          1.44,
+          1.83,
+          -0.925
+        ]
+      ],
+      "presentation_offset_H": [
+        8.8,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "market-stall-03_roof",
+      "frozen_bounds_H": [
+        [
+          -1.67,
+          1.83,
+          -1.295
+        ],
+        [
+          1.67,
+          2.25,
+          1.295
+        ]
+      ],
+      "presentation_offset_H": [
+        8.8,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "counts": {
+    "cubes": 351,
+    "groups": 20
+  }
+}

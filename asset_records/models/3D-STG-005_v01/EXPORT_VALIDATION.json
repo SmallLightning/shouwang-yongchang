@@ -1,0 +1,77 @@
+{
+  "groups": [
+    {
+      "name": "blank_display_board",
+      "local_bounds_H": [
+        [
+          -1.0499999523162842,
+          0.0,
+          -0.09000000357627869
+        ],
+        [
+          1.0499999523162842,
+          1.399999976158142,
+          0.09000000357627869
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "display_base",
+      "local_bounds_H": [
+        [
+          -1.2000000476837158,
+          0.0,
+          -0.375
+        ],
+        [
+          1.2000000476837158,
+          0.25,
+          0.375
+        ]
+      ],
+      "source_pivot_H": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 384,
+      "triangles": 192
+    },
+    {
+      "name": "replaceable_exhibit_mount",
+      "local_bounds_H": [
+        [
+          -1.0,
+          7.450580707946131e-10,
+          -0.0925000011920929
+        ],
+        [
+          1.0,
+          0.3999999761581421,
+          0.0925000011920929
+        ]
+      ],
+      "source_pivot_H": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 384,
+      "triangles": 192
+    }
+  ],
+  "source_cubes": 38,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 3,
+  "Dora": "not yet run for this candidate"
+}

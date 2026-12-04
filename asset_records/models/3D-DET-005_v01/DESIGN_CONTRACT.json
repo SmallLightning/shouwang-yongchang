@@ -1,0 +1,17 @@
+{
+  "asset": "3D-DET-005",
+  "source_reference_approval": "Pending final joint review, local modeling expressly authorized by latest user instruction",
+  "unit": "logical H, 16 source units/H",
+  "front": "+Z",
+  "source_reuse": "Authored house v07 material atlas; deliberate role-based UV sharing, not a third-party texture",
+  "assumptions": [
+    "Four reference components: eave end including underside support; hollow ridge; L corner; separate open-bottom end cap.",
+    "Visual sample sizes are local modeling candidates; no new decorative roof envelope or historical motif is added to the game.",
+    "Stepped ridge shoulders meet at horizontal boundaries. Corner is a separate visual hub with arms beginning at its edges."
+  ],
+  "variants": [],
+  "counts": {
+    "cubes": 55,
+    "groups": 4
+  }
+}

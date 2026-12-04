@@ -1,0 +1,203 @@
+{
+  "groups": [
+    {
+      "name": "ancestral-main_floor",
+      "local_bounds_H": [
+        [
+          -4.150000095367432,
+          0.0,
+          -2.875
+        ],
+        [
+          4.150000095367432,
+          0.27000001072883606,
+          3.755000114440918
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 5208,
+      "triangles": 2604,
+      "frozen_error_H": 1.1444091807533141e-07,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_front",
+      "local_bounds_H": [
+        [
+          -4.150000095367432,
+          0.27000001072883606,
+          2.7149999141693115
+        ],
+        [
+          4.150000095367432,
+          2.8499999046325684,
+          2.875
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1584,
+      "triangles": 792,
+      "frozen_error_H": 9.536743172944284e-08,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_rear",
+      "local_bounds_H": [
+        [
+          -4.150000095367432,
+          0.27000001072883606,
+          -2.875
+        ],
+        [
+          4.150000095367432,
+          2.8499999046325684,
+          -2.7149999141693115
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1272,
+      "triangles": 636,
+      "frozen_error_H": 9.536743172944284e-08,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_left",
+      "local_bounds_H": [
+        [
+          -4.150000095367432,
+          0.27000001072883606,
+          -2.7149999141693115
+        ],
+        [
+          -3.990000009536743,
+          2.8499999046325684,
+          2.7149999141693115
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 912,
+      "triangles": 456,
+      "frozen_error_H": 9.536743172944284e-08,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_right",
+      "local_bounds_H": [
+        [
+          3.990000009536743,
+          0.27000001072883606,
+          -2.7149999141693115
+        ],
+        [
+          4.150000095367432,
+          2.8499999046325684,
+          2.7149999141693115
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 912,
+      "triangles": 456,
+      "frozen_error_H": 9.536743172944284e-08,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_door",
+      "local_bounds_H": [
+        [
+          2.1457672971791908e-08,
+          -5.9604645663569045e-09,
+          -0.027500057592988014
+        ],
+        [
+          1.9199999570846558,
+          1.899999976158142,
+          0.027500009164214134
+        ]
+      ],
+      "source_pivot_H": [
+        -0.96,
+        0.27,
+        2.875
+      ],
+      "vertices": 360,
+      "triangles": 180,
+      "frozen_error_H": 5.7592988014082414e-08,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_window",
+      "local_bounds_H": [
+        [
+          0.0,
+          0.0,
+          -0.019999999552965164
+        ],
+        [
+          0.5400000214576721,
+          0.6600000262260437,
+          0.019999999552965164
+        ]
+      ],
+      "source_pivot_H": [
+        -2.988,
+        1.21,
+        2.893
+      ],
+      "vertices": 960,
+      "triangles": 480,
+      "frozen_error_H": 2.622604367008563e-08,
+      "frozen_pass": true
+    },
+    {
+      "name": "ancestral-main_roof",
+      "local_bounds_H": [
+        [
+          -4.46999979019165,
+          2.8499999046325684,
+          -3.194999933242798
+        ],
+        [
+          4.46999979019165,
+          4.380000114440918,
+          3.194999933242798
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 11856,
+      "triangles": 5928,
+      "frozen_error_H": 2.0980835024886346e-07,
+      "frozen_pass": true
+    }
+  ],
+  "source_cubes": 961,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 8,
+  "Dora": "not yet run for this candidate"
+}

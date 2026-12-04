@@ -1,0 +1,77 @@
+{
+  "groups": [
+    {
+      "name": "same_source_corner",
+      "local_bounds_H": [
+        [
+          -1.100000023841858,
+          0.0,
+          -0.612500011920929
+        ],
+        [
+          1.100000023841858,
+          1.7000000476837158,
+          0.612500011920929
+        ]
+      ],
+      "source_pivot_H": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 264,
+      "triangles": 132
+    },
+    {
+      "name": "floating_fragment",
+      "local_bounds_H": [
+        [
+          -0.75,
+          0.0,
+          -0.75
+        ],
+        [
+          0.75,
+          0.6800000071525574,
+          0.75
+        ]
+      ],
+      "source_pivot_H": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 96,
+      "triangles": 48
+    },
+    {
+      "name": "individual_anchor_sample",
+      "local_bounds_H": [
+        [
+          -0.125,
+          0.0,
+          -0.019999999552965164
+        ],
+        [
+          0.125,
+          0.23999999463558197,
+          0.019999999552965164
+        ]
+      ],
+      "source_pivot_H": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 96,
+      "triangles": 48
+    }
+  ],
+  "source_cubes": 19,
+  "GLB_self_contained": true,
+  "embedded_texture_matches_saved_albedo": true,
+  "UV_indices_finite_and_in_range": true,
+  "materials": 1,
+  "module_files": 3,
+  "Dora": "not yet run for this candidate"
+}
