@@ -8,6 +8,23 @@
 
 [资产接入索引](scene-rebuild-asset-index.csv) · [退役路径清单](V6RetiredModels.json)
 
+## 地图 r02 正式模型与地表
+
+后巷布棚、侧墙货架、西院短檐棚、东院矮篱、校场器械架、井院短凳和农具架各有独立 GLB 与 Blender 高低模源。木构保存柱础、斜撑、榫接横枨和板材分件。屋面保留顺坡瓦列或布幅，篱笆保留竹条和箍扎。低模采用独立 UV 岛。法线在 Blender 中分件隔离、从高模投射到低模，再加入同材质的细纹。底色和粗糙度按木、石、瓦、布、竹区分。
+
+全图批次由地表和摆件两套不透明材质组成，涵盖 12 处铺地、两条院巷和三处外围坡脚。浅渠沿原地表标高表达。校场器械架从 X=151.45 H 移至 152.80 H，原 Z、朝向和分件盒尺寸沿用，树干至架体碰撞盒最小横向净距 0.855 H。现有桥面、门轴、任务点和人物配置按原地图运行。
+
+[可编辑 Blender 源目录](authoring/map-r02/finished) · [运行资产](scene_new/layout_r02) · [格局与摆件输入](authoring/map-r02/layout-r02-additions.json) · [Dora 整图复验与同机位对照](evidence/map-r03/整图建模验收.md)
+
+重建使用带 NumPy、Pillow 的 Python 与 Blender 5.2.2。三个步骤分别生成 UV 与材质底稿、做高模法线投射、导出供 Dora 读取的 GLB。
+
+```powershell
+$work = Join-Path $PWD 'evidence/map-r03/work'
+python authoring/map-r02/finish_layout.py prepare --work $work
+blender -b --factory-startup --python-exit-code 2 --python authoring/map-r02/bake_layout_normals.py -- --work $work --output authoring/map-r02/finished
+python authoring/map-r02/finish_layout.py finish --work $work --output scene_new/layout_r02
+```
+
 ## 场景碰撞
 
 新增 108 个场景盒形碰撞单元，涵盖 17 类局部实物和两座桥的栏杆。码头系缆柱、晒网架、竹筐，井沿和井架、轮车、室内屏风、施工脚手架和路障按实心构件分件。一部分箱随勘线期、施工期或现代阶段启停。既有桥面和门洞承担原来的高程与通行。原有人物模型、配置坐标和地图碰撞定义没有改动。
