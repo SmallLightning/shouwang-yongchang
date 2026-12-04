@@ -12,9 +12,9 @@ end
 
 -- RGB skylight, direct light, intensity, elevation.
 local themes={
- morning={0xbddbd1,0xffeed0,1.55,-42},noon={0xd4ddd8,0xfff4db,1.88,-68},
- sunset={0xd18a72,0xffae77,1.16,-21},night={0x34475b,0x91a8c8,.44,-32},
- siege={0x626c79,0xcfbea9,.95,-39},dawn={0xe8c799,0xffdc95,1.45,-28}}
+ morning={0xc2d7c7,0xffeac7,1.38,-38},noon={0xd0d9d1,0xffeed6,1.66,-61},
+ sunset={0xd09a7d,0xffba81,1.12,-21},night={0x34495c,0x9eb4d0,.48,-32},
+ siege={0x68747e,0xd8c7ad,.91,-39},dawn={0xe5c69e,0xffdeab,1.34,-28}}
 local function blend(a,b,t)
  local value=0
  for _,shift in ipairs({16,8,0}) do
@@ -53,7 +53,7 @@ function W.install(c)
  for j=-1,1 do lamp(estate.restaurant[1]+j*.86,1.85,estate.restaurant[2]-.42,"lantern","home") end
  for _,p in ipairs({{145,26},{34,100},{17,55},{137,24},{130,23}}) do lamp(p[1],2.4,p[2],"torch","wall") end
  c.v6Lamps=lamps
- local point=D.PointLight3D();root:addChild(point);point.color=D.Color3(0xffb95c);point.range=8;point.intensity=0
+ local point=D.PointLight3D();root:addChild(point);point.color=D.Color3(0xffae58);point.range=6.5;point.intensity=0
  local wash=D.DrawNode();D.Director.ui:addChild(wash,-500)
  local close=c.close;function c:close()lighting:close();skyLayer:close();wash:removeFromParent();close(self)end
  local shadeRGB,shadeW,shadeH,wasFuture
@@ -92,7 +92,7 @@ function W.install(c)
   local glow=(evening[name] or 0)*(1-t)+(evening[other or name] or 0)*t
   local night=(name=="night" and 1-t or 0)+(other=="night" and t or 0)
   lighting:grade(sky,blend(0xbdd3e8,0x9db8df,night),night,glow)
-  local shade={night=.55,sunset=.17,siege=.23,dawn=.07}
+  local shade={night=.48,sunset=.12,siege=.18,dawn=.055}
   local depth=(shade[name] or 0)*(1-t)+(shade[other or name] or 0)*t
   local color=blend(name=="sunset" and 0x8a412c or 0x10233c,other=="sunset" and 0x8a412c or 0x10233c,t)
   local size=D.View.size
@@ -131,7 +131,7 @@ function W.install(c)
    if l.glow.visible then l.glow.opacity=opacity end
   end
   if home then lighting:choose(lamps) end
-  point.visible=nearest~=nil and not home and not far;point.intensity=point.visible and glow*6 or 0
+  point.visible=nearest~=nil and not home and not far;point.intensity=point.visible and glow*7 or 0
   if nearest and point.visible then point.position=nearest.position end
   for j,n in ipairs(birds) do local f=(elapsed*.045+j*.035)%1
    n.visible=f<.54;n.position=V(32+f*96,7+j*.55+math.sin(f*11),56+j+f*15);n.angleZ=8*math.sin(elapsed*3+j)

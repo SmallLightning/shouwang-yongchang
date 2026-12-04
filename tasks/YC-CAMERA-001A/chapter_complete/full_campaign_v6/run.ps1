@@ -1,16 +1,9 @@
-﻿param([ValidateSet('campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','v6B2','v6B1','v6Static','v6Polish','v6Rules','v6Crowd','v6Wide','v6Probe','v6Water','v6WaterFilm','v6QHD','v6Film','endingReview','siegeBench','entrySmoke','worldChecks','journey','reload','paceTiming','paceFinal','routeHD','filmFinal','inputLive','checks','combatAudit','combatFilm','worldFilm','rulesAudit','entryAudit','cueAudit','reviewContactFHD','reviewContactQHD','reviewHD','reviewFHD','reviewQHD','reviewFilm','settingsAudit','pointerAudit','angleAudit','dayHD','dayFHD','dayQHD','typeHD','typeFHD','typeQHD','soundAudit','campaignTest','continueTest','chapterUITest')][string]$Mode='campaign',[switch]$InputCheck,[ValidateSet('walk','step')][string]$AudioReview='walk',[ValidateSet(1280,1600,1920,2560)][int]$Width=1600)
+param([ValidateSet('campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','v6B2','v6B1','v6Static','v6Polish','v6Rules','v6Crowd','v6Wide','v6Probe','v6Water','v6WaterFilm','v6QHD','v6Film','endingReview','siegeBench','entrySmoke','worldChecks','journey','reload','paceTiming','paceFinal','routeHD','filmFinal','inputLive','checks','combatAudit','combatFilm','worldFilm','rulesAudit','entryAudit','cueAudit','reviewContactFHD','reviewContactQHD','reviewHD','reviewFHD','reviewQHD','reviewFilm','settingsAudit','pointerAudit','angleAudit','dayHD','dayFHD','dayQHD','typeHD','typeFHD','typeQHD','soundAudit','campaignTest','continueTest','chapterUITest')][string]$Mode='campaign',[switch]$InputCheck,[ValidateSet('walk','step')][string]$AudioReview='walk',[ValidateSet(1280,1600,1920,2560)][int]$Width=1600)
 $ErrorActionPreference='Stop'
 $active=@(Get-Process -Name Dora -ErrorAction SilentlyContinue)
 if($active | Where-Object { $_.Path -like ("$PSScriptRoot\_runtime\*") }){throw 'This chapter candidate is already running.'}
 if($active -and $Mode -in 'campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','play'){throw 'Close the current Dora game with F10 before opening the chapter.'}
 $portable=Test-Path -LiteralPath (Join-Path $PSScriptRoot 'playdata/asset-manifest.csv')
-if(!$portable){
-$r1=Split-Path $PSScriptRoot -Parent
-$r2=Join-Path $r1 'r2'
-$parent=Split-Path $r1 -Parent
-$prior=Join-Path (Split-Path $parent -Parent) 'YC-012A'
-$audio=Join-Path (Split-Path $parent -Parent) 'YC-AUDIO-001A'
-}
 $base=$PSScriptRoot
 $engine=if($env:DORA_SSR_HOME){$env:DORA_SSR_HOME}elseif(Test-Path (Join-Path $PSScriptRoot 'DoraSSR/Dora.exe')){Join-Path $PSScriptRoot 'DoraSSR'}else{'C:\Daily_Software\Dora SSR'}
 $engineLua=$engine.Replace('\','/')
@@ -24,43 +17,65 @@ foreach($file in 'Dora.exe','Font/sarasa-mono-sc-regular.ttf','gamecontrollerdb.
   catch { Copy-Item -LiteralPath "$engine/$file" -Destination "$cache/$file" -ErrorAction Stop }
  }
 }
-$drive=@('U:','V:','T:','Y:','X:')|Where-Object {!(Test-Path ($_+'\'))}|Select-Object -First 1
-if(!$drive){throw 'No unused ASCII drive for native captures'}
-subst $drive $base
-if($LASTEXITCODE){throw 'subst failed'}
-try{
- if($portable){$lookup="'$drive/','$drive/playdata/'"}else{
- $lookup="'$drive/',[[$r1/full_campaign_v4]],[[$r1/full_campaign_v3]],[[$r1/full_campaign_v2]],[[$r1/full_campaign]],[[$r1/r8]],[[$r1/r7]],[[$r1/r6]],[[$r1/r5]],[[$r1/r4]],[[$r1/r3]],[[$r2]],[[$audio]],[[$r1]],[[$parent]],[[$prior]],[[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/portraits')]], [[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/icons')]], [[$(Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/ui/illustrations')]]"
- $assetAudio=Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/audio'
- if(Test-Path -LiteralPath $assetAudio){$lookup+=", [[$assetAudio]]"}
- $projectRoot=Split-Path (Split-Path $parent -Parent) -Parent
- $lookup+=", [[$projectRoot]]"
- function Get-CandidateDigest([string]$path){
-  $stream=[IO.File]::OpenRead($path)
-  $algorithm=[Security.Cryptography.SHA256]::Create()
-  try {return [BitConverter]::ToString($algorithm.ComputeHash($stream)).Replace('-','')}
-  finally {$algorithm.Dispose();$stream.Dispose()}
+$baseLua=$base.Replace('\','/')
+$luaOut=$out
+$playModes='play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle'
+if(($InputCheck -or ($Mode -notin $playModes -and $Mode -ne 'entrySmoke')) -and $out -cmatch '[^\x00-\x7f]'){
+ # Dora's native screenshot writer needs an ASCII path on Windows. Reuse
+ # a junction to the evidence directory so screenshots stay in the project.
+ $aliases=Join-Path $env:LOCALAPPDATA 'YongChangV6'
+ $evidence=Join-Path $base 'evidence'
+ $sha=[Security.Cryptography.SHA256]::Create()
+ try{$key=[BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($evidence.ToLowerInvariant()))).Replace('-','')}
+ finally{$sha.Dispose()}
+ $alias=Join-Path $aliases ('evidence-'+$key.Substring(0,16))
+ if($alias -cmatch '[^\x00-\x7f]'){throw 'Dora screenshot path must be ASCII.'}
+ [IO.Directory]::CreateDirectory($aliases)|Out-Null
+ if(!(Test-Path -LiteralPath $alias)){
+  try{New-Item -ItemType Junction -Path $alias -Target $evidence -ErrorAction Stop|Out-Null}
+  catch{if(!(Test-Path -LiteralPath $alias)){throw}}
  }
- $rigFolder=Join-Path (Split-Path (Split-Path $prior -Parent) -Parent) 'assets/characters/gu_suchuan_rig_v2'
- $rigSpec=Join-Path $rigFolder 'manifest.json'
- if(Test-Path -LiteralPath $rigSpec){
-  $spec=Get-Content -LiteralPath $rigSpec -Encoding UTF8 -Raw | ConvertFrom-Json
-  $mesh=Join-Path $rigFolder $spec.model
-  $blade=Join-Path $rigFolder $spec.template
-  if((Test-Path -LiteralPath $mesh) -and (Test-Path -LiteralPath $blade) -and
-    (Get-CandidateDigest $mesh) -eq $spec.sha256 -and (Get-CandidateDigest $blade) -eq $spec.template_sha256){$lookup+=", [[$rigFolder]]"}
- }
- }
- Add-Type -AssemblyName System.Windows.Forms
- $screen=[Windows.Forms.Screen]::FromPoint([Windows.Forms.Cursor]::Position)
- $dm="return {width=$($screen.Bounds.Width),height=$($screen.Bounds.Height),workWidth=$($screen.WorkingArea.Width),workHeight=$($screen.WorkingArea.Height)}"
- [IO.File]::WriteAllText("$cache/Script/DesktopMetrics.lua",$dm)
- [IO.File]::WriteAllText("$cache/Script/LaunchOptions.lua",("return {width=$Width,input="+($InputCheck.IsPresent.ToString().ToLower())+",audioReview='"+$AudioReview+"'}"))
- $boot=@"
+ $link=Get-Item -LiteralPath $alias -Force
+ if($link.LinkType -ne 'Junction' -or $link.Target -ne $evidence){throw "Unexpected Dora screenshot junction: $alias"}
+ $luaOut=Join-Path $alias $runId
+}
+$luaOut=$luaOut.Replace('\','/')
+if($portable){$lookup="[[$baseLua/]], [[$baseLua/playdata/]]"}else{
+$search=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $base 'RuntimePaths.json') | ConvertFrom-Json
+$dirs=@($baseLua)
+foreach($entry in $search){
+ $path=[IO.Path]::GetFullPath((Join-Path $base $entry))
+ if(Test-Path -LiteralPath $path -PathType Container){$dirs+=$path.Replace('\','/')}
+}
+$projectRoot=[IO.Path]::GetFullPath((Join-Path $base '../../../..'))
+$dirs+=$projectRoot.Replace('\','/')
+$lookup=($dirs | ForEach-Object { '[=[' + $_ + ']=]' }) -join ','
+function Get-CandidateDigest([string]$path){
+ $stream=[IO.File]::OpenRead($path)
+ $algorithm=[Security.Cryptography.SHA256]::Create()
+ try {return [BitConverter]::ToString($algorithm.ComputeHash($stream)).Replace('-','')}
+ finally {$algorithm.Dispose();$stream.Dispose()}
+}
+$rigFolder=Join-Path $projectRoot 'assets/characters/gu_suchuan_rig_v2'
+$rigSpec=Join-Path $rigFolder 'manifest.json'
+if(Test-Path -LiteralPath $rigSpec){
+ $spec=Get-Content -LiteralPath $rigSpec -Encoding UTF8 -Raw | ConvertFrom-Json
+ $mesh=Join-Path $rigFolder $spec.model
+ $blade=Join-Path $rigFolder $spec.template
+ if((Test-Path -LiteralPath $mesh) -and (Test-Path -LiteralPath $blade) -and
+   (Get-CandidateDigest $mesh) -eq $spec.sha256 -and (Get-CandidateDigest $blade) -eq $spec.template_sha256){$lookup+=", [[$rigFolder]]"}
+}
+}
+Add-Type -AssemblyName System.Windows.Forms
+$screen=[Windows.Forms.Screen]::FromPoint([Windows.Forms.Cursor]::Position)
+$dm="return {width=$($screen.Bounds.Width),height=$($screen.Bounds.Height),workWidth=$($screen.WorkingArea.Width),workHeight=$($screen.WorkingArea.Height)}"
+[IO.File]::WriteAllText("$cache/Script/DesktopMetrics.lua",$dm)
+[IO.File]::WriteAllText("$cache/Script/LaunchOptions.lua",("return {width=$Width,input="+($InputCheck.IsPresent.ToString().ToLower())+",audioReview='"+$AudioReview+"'}"))
+$boot=@"
 local D=require('Dora')
 D.Content.searchPaths={[[$cache/Script]],$lookup,[[$engineLua/Script/Lib]],[[$engineLua]]}
 D.thread(function()
- local path='$drive/evidence/$runId'
+ local path=[[$luaOut]]
  D.Content:save(path..'/engine-version.txt',tostring(D.App.version))
  local ok,err=xpcall(function()
  local mode='$Mode'
@@ -70,7 +85,7 @@ D.thread(function()
  elseif mode=='angleAudit' then require('AngleAudit')(path)
  elseif mode=='pointerAudit' then require('PointerAudit')(path)
  elseif mode=='settingsAudit' then require('SettingsAudit')(path)
- elseif mode:match('^review') then require('FullReview')(mode,path,'$drive/')
+ elseif mode:match('^review') then require('FullReview')(mode,path,[[$baseLua/]])
  elseif mode=='v6B2' then require('WorldStepTwoReview')(path)
  elseif mode=='v6B1' then require('BattleStepOneReview')(path)
  elseif mode=='v6Static' then require('DenseReview')(path,true,false,true)
@@ -79,7 +94,7 @@ D.thread(function()
  elseif mode=='v6Crowd' then require('DenseReview')(path,true,true)
  elseif mode=='v6Wide' then require('DenseReview')(path,true)
  elseif mode:match('^v6') then require('V6Review')(mode,path)
- elseif mode=='endingReview' then require('EndingReview')(path,'$drive/')
+ elseif mode=='endingReview' then require('EndingReview')(path,[[$baseLua/]])
  elseif mode=='siegeBench' then require('SiegeBenchmark')(path)
  elseif mode=='entrySmoke' then
   local results={}
@@ -89,28 +104,28 @@ D.thread(function()
    D.Content:save(path..'/entry-smoke.log',table.concat(results,'\n'))
   end
  elseif mode=='worldChecks' then require('WorldChecks')(path)
- elseif mode=='journey' or mode=='reload' then require('JourneyTest')(mode,path,'$drive/')
- elseif mode=='cueAudit' then require('CueAudit')(path,'$drive/')
+ elseif mode=='journey' or mode=='reload' then require('JourneyTest')(mode,path,[[$baseLua/]])
+ elseif mode=='cueAudit' then require('CueAudit')(path,[[$baseLua/]])
  elseif mode=='entryAudit' then require('CamCampaignRun')('battle',path,path,{frames=0})
- elseif mode=='rulesAudit' then require('RulesAudit')(path,'$drive/')
- elseif mode=='worldFilm' then require('WorldReel')(path,'$drive/')
- elseif mode=='combatAudit' or mode=='combatFilm' or mode=='soundAudit' then require('CombatAudit')(mode,path,'$drive/')
+ elseif mode=='rulesAudit' then require('RulesAudit')(path,[[$baseLua/]])
+ elseif mode=='worldFilm' then require('WorldReel')(path,[[$baseLua/]])
+ elseif mode=='combatAudit' or mode=='combatFilm' or mode=='soundAudit' then require('CombatAudit')(mode,path,[[$baseLua/]])
  elseif mode=='paceTiming' or mode=='paceFinal' or mode=='routeHD' or mode=='filmFinal' or mode=='inputLive' or mode=='checks' then
-  require('PaceExercise')(mode,path,'$drive/')
+  require('PaceExercise')(mode,path,[[$baseLua/]])
  else
-  require('CamCampaignRun')(mode,path,'$drive/')
+  require('CamCampaignRun')(mode,path,[[$baseLua/]])
  end
 end,debug.traceback)
  D.Content:save(path..'/result.log',tostring(ok)..' '..tostring(err))
  D.App:shutdown()
 end)
 "@
- [IO.File]::WriteAllText("$cache/Script/init.lua",$boot,[Text.UTF8Encoding]::new($false))
- [IO.File]::WriteAllText("$cache/dora-game-id","010011aa010011aa010011aa0100cc16")
- $style=if($Mode -in 'play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','inputLive','pointerAudit'){'Normal'}else{'Hidden'}
- $proc=Start-Process "$cache/Dora.exe" -WorkingDirectory $cache -WindowStyle $style -PassThru -RedirectStandardOutput "$out/engine.log" -RedirectStandardError "$out/stderr.log"
- if($Mode -in 'campaign','chapter','chapter1','chapter2','chapter3','chapter4','epilogue','homestead','battle'){
-  Add-Type -TypeDefinition @"
+[IO.File]::WriteAllText("$cache/Script/init.lua",$boot,[Text.UTF8Encoding]::new($false))
+[IO.File]::WriteAllText("$cache/dora-game-id","010011aa010011aa010011aa0100cc16")
+$style=if($Mode -in 'play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','inputLive','pointerAudit'){'Normal'}else{'Hidden'}
+$proc=Start-Process "$cache/Dora.exe" -WorkingDirectory $cache -WindowStyle $style -PassThru -RedirectStandardOutput "$out/engine.log" -RedirectStandardError "$out/stderr.log"
+if($Mode -in 'campaign','chapter','chapter1','chapter2','chapter3','chapter4','epilogue','homestead','battle'){
+ Add-Type -TypeDefinition @"
 using System;
 using System.Runtime.InteropServices;
 public static class WindowFrameV5 {
@@ -146,40 +161,39 @@ public static class WindowFrameV5 {
  }
 }
 "@
-  for($i=0;$i -lt 120 -and -not $proc.HasExited;$i++){
-   $proc.Refresh()
-   $ownedWindow=[WindowFrameV5]::OwnedWindow($proc.Id)
-   if((Test-Path "$out/window-ready.txt") -and $ownedWindow -ne [IntPtr]::Zero){[WindowFrameV5]::Lock($ownedWindow);break}
-   Start-Sleep -Milliseconds 75
-  }
+ for($i=0;$i -lt 120 -and -not $proc.HasExited;$i++){
+  $proc.Refresh()
+  $ownedWindow=[WindowFrameV5]::OwnedWindow($proc.Id)
+  if((Test-Path "$out/window-ready.txt") -and $ownedWindow -ne [IntPtr]::Zero){[WindowFrameV5]::Lock($ownedWindow);break}
+  Start-Sleep -Milliseconds 75
  }
- if($Mode -eq 'pointerAudit'){
-  $driver=Start-Process python -ArgumentList @(('"' + $r1 + '/r7/pointer_driver.py"'),$proc.Id,('"'+$out+'"')) -WindowStyle Hidden -PassThru -RedirectStandardOutput "$out/pointer-driver.log" -RedirectStandardError "$out/pointer-stderr.log"
+}
+if($Mode -eq 'pointerAudit' -and (Test-Path -LiteralPath "$base/tools/pointer_driver.py")){
+ $driver=Start-Process python -ArgumentList @(('"' + $base + '/tools/pointer_driver.py"'),$proc.Id,('"'+$out+'"')) -WindowStyle Hidden -PassThru -RedirectStandardOutput "$out/pointer-driver.log" -RedirectStandardError "$out/pointer-stderr.log"
+}
+$recorder=$null
+if($Mode -in 'combatFilm','filmFinal','worldFilm','reviewFilm' -and (Test-Path "$base/tools/ProcessAudio.exe")){
+ $recorder=Start-Process "$base/tools/ProcessAudio.exe" -ArgumentList @($proc.Id,('"'+$out+'/loopback.pcm"'),('"'+$out+'/loopback-clock.csv"')) -WindowStyle Hidden -PassThru -RedirectStandardError "$out/loopback-error.log"
+}
+if($Mode -in $playModes){
+ while(!$proc.WaitForExit(750)){
+  $proc.Refresh()
+  $ownedWindow=[WindowFrameV5]::OwnedWindow($proc.Id)
+  if($ownedWindow -ne [IntPtr]::Zero){[WindowFrameV5]::Lock($ownedWindow)}
  }
- $recorder=$null
- if($Mode -in 'combatFilm','filmFinal','worldFilm','reviewFilm' -and (Test-Path "$r1/r3/ProcessAudio.exe")){
-  $recorder=Start-Process "$r1/r3/ProcessAudio.exe" -ArgumentList @($proc.Id,('"'+$out+'/loopback.pcm"'),('"'+$out+'/loopback-clock.csv"')) -WindowStyle Hidden -PassThru -RedirectStandardError "$out/loopback-error.log"
+}else{
+ $sw=[Diagnostics.Stopwatch]::StartNew()
+ $memory=[Collections.Generic.List[string]]::new()
+ $memory.Add('seconds,working_bytes,private_bytes')
+ while(!$proc.WaitForExit(500)){
+  $proc.Refresh()
+  if(!$proc.HasExited){$memory.Add(('{0},{1},{2}' -f $sw.Elapsed.TotalSeconds.ToString('F2',[cultureinfo]::InvariantCulture),$proc.WorkingSet64,$proc.PrivateMemorySize64))}
+  if($sw.Elapsed.TotalSeconds -gt 1250){$proc.Kill();throw 'candidate test timed out'}
  }
- if($Mode -in 'play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle'){
-  while(!$proc.WaitForExit(750)){
-   $proc.Refresh()
-   $ownedWindow=[WindowFrameV5]::OwnedWindow($proc.Id)
-   if($ownedWindow -ne [IntPtr]::Zero){[WindowFrameV5]::Lock($ownedWindow)}
-  }
- }else{
-  $sw=[Diagnostics.Stopwatch]::StartNew()
-  $memory=[Collections.Generic.List[string]]::new()
-  $memory.Add('seconds,working_bytes,private_bytes')
-  while(!$proc.WaitForExit(500)){
-   $proc.Refresh()
-   if(!$proc.HasExited){$memory.Add(('{0},{1},{2}' -f $sw.Elapsed.TotalSeconds.ToString('F2',[cultureinfo]::InvariantCulture),$proc.WorkingSet64,$proc.PrivateMemorySize64))}
-   if($sw.Elapsed.TotalSeconds -gt 1250){$proc.Kill();throw 'candidate test timed out'}
-  }
-  [IO.File]::WriteAllLines("$out/memory.csv",$memory)
- }
- if($recorder){[void]$recorder.WaitForExit(5000)}
- $proc.Refresh()
- $ok=Get-Content "$out/result.log" -Raw
- "$runId $ok"
- if(!$ok.StartsWith('true')){throw 'native run failed'}
-}finally{subst $drive /D}
+ [IO.File]::WriteAllLines("$out/memory.csv",$memory)
+}
+if($recorder){[void]$recorder.WaitForExit(5000)}
+$proc.Refresh()
+$ok=Get-Content "$out/result.log" -Raw
+"$runId $ok"
+if(!$ok.StartsWith('true')){throw 'native run failed'}

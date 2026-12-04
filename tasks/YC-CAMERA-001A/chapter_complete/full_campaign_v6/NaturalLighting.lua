@@ -47,9 +47,7 @@ function Lighting.install(c,root)
  end
  local glints=loadWater("dock-water-glints")
  local reflections=loadWater("dock-water-reflections")
- local structure=assert(D.Model3D("quality_models/dock-bank-realism.glb"))
- structure.visible=false;root:addChild(structure)
- local structureVisible=false
+ local riverside=require("RiversideDetail").install(root)
  local contacts={}
  local function contactPatch()
   local node=assert(D.Model3D("motion/siege-contact.glb"))
@@ -78,7 +76,11 @@ function Lighting.install(c,root)
   if node then node:getMaterial(0).roughness=value end
  end
  local nodes=c.dressing.nodes
- roughness(g.registry.items.river.node,.39)
+ local waterMaterial=g.registry.items.river.node:getMaterial(0)
+ if waterMaterial then
+  waterMaterial.metallic=0
+  waterMaterial.roughness=.34
+ end
  roughness(g.registry.items.bank.node,.90)
  roughness(nodes["dock-landing-front-joinery"],.82)
  roughness(nodes["dock-landing-rear-joinery"],.82)
@@ -109,12 +111,13 @@ function Lighting.install(c,root)
  end
  function lighting:frame(dt,future)
   elapsed=elapsed+dt
-  local pose=c.h.r.pose
+  local pose=c.reviewPose or c.h.r.pose
   local home=g.story.optional.atHome
   local close=pose and (pose[1]-pose[4])^2+(pose[2]-pose[5])^2+(pose[3]-pose[6])^2<22^2
   local atDock=pose and not home and (pose[4]-dock[1])^2+(pose[6]-dock[2])^2<25^2
   local near=g.root.visible and not future and not c.tactics.b and close and (atDock or home) or false
-  local shadow=near and nightWeight<.85
+  local shoreShade=riverside(pose,pose and close and g.root.visible and not future and not home and not c.tactics.b)
+  local shadow=(near or shoreShade) and nightWeight<.85
   local size=future and 2048 or shadow and 1024 or originalSize
   if active~=size then view.shadowMapSize=size;active=size end
   daylight.castShadow=shadow
@@ -122,16 +125,6 @@ function Lighting.install(c,root)
   contact(contacts[1],c.avatar and c.avatar.anchor,near)
   contact(contacts[2],c.dressing.actors.boatman.root,near and atDock)
   local dockVisible=near and atDock
-  local showStructure=false
-  if pose and g.root.visible and not future and not home and not c.tactics.b then
-   local dx,dz=pose[1]-dockWater[1],pose[3]-dockWater[2]
-   local distance=structureVisible and DETAIL_FAR or DETAIL_NEAR
-   showStructure=dx*dx+pose[2]*pose[2]+dz*dz<distance^2
-  end
-  if showStructure~=structureVisible then
-   structureVisible=showStructure
-   structure.visible=showStructure
-  end
   local waterDistance2=math.huge
   if dockVisible then
    local dx,dz=pose[1]-dockWater[1],pose[3]-dockWater[2]
@@ -167,10 +160,10 @@ function Lighting.install(c,root)
  end
  function lighting:grade(color,fillColor,night,glow)
   fill.color=D.Color3(fillColor)
-  fill.intensity=.15+night*.10
+  fill.intensity=.125+night*.10
   homeGlow,nightWeight=glow,night
   waterColor=color
-  glintAlpha,reflectionAlpha=math.floor(223-90*night),math.floor(188-50*night)
+  glintAlpha,reflectionAlpha=math.floor(200-75*night),math.floor(177-53*night)
   tintWater(glints,waterColor,glintAlpha)
   tintWater(reflections,waterColor,reflectionAlpha)
  end

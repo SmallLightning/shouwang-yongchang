@@ -41,22 +41,45 @@ local function hits(poly,x,y,r)
     return true
 end
 
+local cellSize=8
+local empty={}
+
+local function addToCells(cells,item,x0,y0,x1,y1)
+    for ix=math.floor(x0/cellSize),math.floor(x1/cellSize) do
+        local column=cells[ix]
+        if not column then column={};cells[ix]=column end
+        for iy=math.floor(y0/cellSize),math.floor(y1/cellSize) do
+            local cell=column[iy]
+            if not cell then cell={};column[iy]=cell end
+            cell[#cell+1]=item
+        end
+    end
+end
+
 local function indexed(polygons)
-    local index={}
+    local cells={}
     for _,points in ipairs(polygons) do
         local x0,y0,x1,y1=math.huge,math.huge,-math.huge,-math.huge
         for _,p in ipairs(points[1]) do
             x0,y0,x1,y1=math.min(x0,p[1]),math.min(y0,p[2]),math.max(x1,p[1]),math.max(y1,p[2])
         end
-        index[#index+1]={poly=points,x0=x0,y0=y0,x1=x1,y1=y1}
+        addToCells(cells,{poly=points,x0=x0,y0=y0,x1=x1,y1=y1},x0,y0,x1,y1)
     end
-    return index
+    return cells
 end
 
-local function overlaps(index,x,y,r)
-    for _,box in ipairs(index) do
-        if x+r>=box.x0 and x-r<=box.x1 and y+r>=box.y0 and y-r<=box.y1 and hits(box.poly,x,y,r) then
-            return true
+local function overlaps(cells,x,y,r)
+    local x0,y0,x1,y1=x-r,y-r,x+r,y+r
+    for ix=math.floor(x0/cellSize),math.floor(x1/cellSize) do
+        local column=cells[ix]
+        if column then
+            for iy=math.floor(y0/cellSize),math.floor(y1/cellSize) do
+                for _,box in ipairs(column[iy] or empty) do
+                    if x1>=box.x0 and x0<=box.x1 and y1>=box.y0 and y0<=box.y1 and hits(box.poly,x,y,r) then
+                        return true
+                    end
+                end
+            end
         end
     end
     return false
@@ -65,7 +88,7 @@ end
 function Model.new(data,actor)
     local self=setmetatable({
         source=data,x=data.start[1],y=data.start[2],z=0,
-        buildings={},byId={},boundaries={},fixed=indexed(data.solid),stages={},
+        buildings={},buildingCells={},byId={},boundaries={},fixed=indexed(data.solid),stages={},
         state=1556,bridges={},cargoPartner=nil,data={
             actor={radius=actor.radius,height=actor.height,speed=actor.speed,stepHeight=actor.stepHeight},
             bounds={0,0,data.size[1],data.size[2]},trees={},court={bounds={0,0,.2,.2},gateX=.1,gateWidth=.1,alleyWidth=.1},
@@ -84,6 +107,9 @@ function Model.new(data,actor)
             b.joinRight=b.id~="market-row-03"
         end
         if b.family=="house" then b.windowWidth,b.windowHeight=.54,.52 end
+        -- Use a conservative envelope for elevation, headroom, and facade fading.
+        local range=math.max(7,b.width+b.depth,math.max(b.width,b.depth)/2+5)
+        addToCells(self.buildingCells,b,b.x-range,b.y-range,b.x+range,b.y+range)
         self.buildings[#self.buildings+1],self.byId[b.id]=b,b
     end
     for _,bridge in ipairs(data.bridges) do
@@ -133,8 +159,13 @@ function Model:bridgeHeight(x,y)
     return 0
 end
 
+function Model:buildingCandidates(x,y)
+    local column=self.buildingCells[math.floor(x/cellSize)]
+    return column and column[math.floor(y/cellSize)] or empty
+end
+
 function Model:elevation(x,y)
-    for _,b in ipairs(self.buildings) do
+    for _,b in ipairs(self:buildingCandidates(x,y)) do
         if math.abs(x-b.x)<7 and math.abs(y-b.y)<7 then
             local u,v=self:localPoint(b,x,y)
             local z=self:surface(b,u,v)

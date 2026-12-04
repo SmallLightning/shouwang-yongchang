@@ -6,7 +6,8 @@ for line in assert(D.Content:load("APackActors.csv"),"A pack NPC bindings"):gmat
 end
 
 local scale=16/33.52
-local loops={Idle=true,Walk=true,Talk=true,MapHeld=true}
+local loops={Idle=true,Walk=true,Talk=true,MapHeld=true,ApproachWalk=true}
+local gait={Walk=true,WalkStart=true,WalkStop=true,ApproachStart=true,ApproachWalk=true,ApproachStop=true}
 -- Nominal ground speed from each Walk's supporting foot at the runtime scale.
 local walkSpeed={
  pei=.135,de=.155,uncle=.135,shuguo=.138,shuguo_map=.138,boatman=.083,
@@ -20,23 +21,52 @@ function A.play(actor,clip,speed,restart)
  end
 end
 
--- Routes and terrain own the root. The visual Walk follows its actual planar displacement.
-function A.locomotion(actor,dt,action,restart)
+function A.reset(actor,x,z)
+ actor.walkX,actor.walkZ=x,z
+end
+
+-- Sample world movement after terrain has accepted it. An explicit gait also
+-- owns its stationary entry and exit frames, which must finish before Idle.
+function A.locomotion(actor,dt,action,restart,rate)
  local x,z=actor.root.x,actor.root.z
  local dx,dz=x-(actor.walkX or x),z-(actor.walkZ or z)
- actor.walkX,actor.walkZ=x,z
- if action then
-  A.play(actor,action,1,restart)
-  return
- end
+ A.reset(actor,x,z)
  local distance=math.sqrt(dx*dx+dz*dz)
- local pace=dt>0 and distance/dt or 0
- local threshold=actor.clip=="Walk" and .022 or .040
- if pace>=threshold and pace<6 and distance<.55 then
-  A.play(actor,"Walk",math.min(2.1,pace/walkSpeed[actor.id]))
-  return dx,dz
+ if action and gait[action] then
+  A.play(actor,action,rate or 1,restart)
+ elseif dt>0 and distance>.00015 then
+  A.play(actor,"Walk",math.min(2.4,distance/(dt*walkSpeed[actor.id])))
+ else
+  A.play(actor,action or "Idle",1,restart)
  end
- A.play(actor,"Idle")
+ if dt>0 and distance>.00015 then return dx,dz end
+end
+
+function A.offsetYaw(current,target)
+ return math.atan(math.sin(target-current),math.cos(target-current))
+end
+
+-- Turn on the spot before allowing a route to accumulate distance.
+function A.face(actor,target,dt)
+ local from=actor.facing or target
+ local delta=A.offsetYaw(from,target)
+ local cap=dt*7
+ actor.facing=from+math.max(-cap,math.min(cap,delta))
+ actor.root.angleY=math.deg(actor.facing)
+ return math.abs(A.offsetYaw(actor.facing,target))<=math.rad(10)
+end
+
+function A.pace(actor,map,x,z,amplitude,rate,dt,enabled,restYaw,seed)
+ local phase=actor.pacePhase or seed or 0
+ local offset=amplitude*math.sin(phase)
+ local nextPhase=phase+dt*rate
+ local proposed=amplitude*math.sin(nextPhase)
+ if enabled and map:clear(x+proposed,z) then
+  local yaw=proposed>=offset and math.pi/2 or -math.pi/2
+  if A.face(actor,yaw,dt) then phase,offset=nextPhase,proposed end
+ elseif restYaw then A.face(actor,restYaw,dt) end
+ actor.pacePhase=phase
+ return x+offset
 end
 
 function A.use(actor,id)
@@ -44,14 +74,14 @@ function A.use(actor,id)
  if actor.model then actor.model:stop();actor.model.visible=false end
  local model=actor.models[id]
  if not model then
-  local path=assert(A.paths[id],id)
+  local path=id=="boatman" and "motion/npc/boatman.glb" or assert(A.paths[id],id)
   model=assert(D.Model3D(path),path)
   model.scale=D.Vec3(scale,scale,scale);model.angleY=180
   actor.root:addChild(model);actor.models[id]=model
  end
  model.visible=true
  actor.model,actor.clip,actor.id=model,nil,id
- actor.walkX,actor.walkZ=nil,nil
+ A.reset(actor)
  A.play(actor,"Idle")
 end
 

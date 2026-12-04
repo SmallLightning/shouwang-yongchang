@@ -114,6 +114,7 @@ return function(g)
         uiState.hoverPrevious=uiState.hoverNow;uiState.hoverNow=nil
         uiState.consumed=false
         uiState.optHovered=false
+        host.hudDoorId=nil
         uiState.stampTimer=math.max(0,uiState.stampTimer-dt)
         uiState.reduceAnim=uiState.settings.reduce
         local page=host.h.ui.page
@@ -211,6 +212,7 @@ return function(g)
                         input.wheel = 0
                     end
                 end
+                host.hudDoorId=opts[selected] and opts[selected].doorId
                 if #opts>0 then pane("world_actions",1390,581,468,#opts*58+16,function()
                     for j,o in ipairs(opts) do
                         styledBtn((j==selected and "[F]  " or "      ")..o.label,j==selected,function() host.choiceKey=nil;o.perform() end,445*sc,52*sc,true)

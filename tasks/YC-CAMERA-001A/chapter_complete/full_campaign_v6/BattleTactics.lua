@@ -353,7 +353,7 @@ function T:frame(dt,i,draw)
    if not g.story.battle then self.report=true;self.c.log("settled actual step="..g.story.step.." loss="..b.loss) end
   end
  end
- self.lod:update(b,dt);self.field:update(b,self.zone,dt);self.field:labels(h.r.pose)
+ self.lod:update(b,dt);self.field:update(b,self.zone,dt,wallDt);self.field:labels(h.r.pose)
  if self.aidPulse and self.aidPulse>0 then
   self.aidPulse=math.max(0,self.aidPulse-dt);local n=self.field.zones[self.zone].bar
   n.y=4.2+self.aidPulse*.8

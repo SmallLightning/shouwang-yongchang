@@ -19,7 +19,7 @@ function M.input(b,i,dt,map,hit)
   local travel=math.min(art.left,dt*25);local dx,dz=math.sin(h.yaw),math.cos(h.yaw)
   while travel>.0001 do
    local step=math.min(.18,travel);local x,z=h.x+dx*step,h.z+dz*step
-   if not map:clear(x,z) then art.left=0;break end
+   if not map:clear(x,z,h.footY or h.floorY,false,h.x,h.z) then art.left=0;break end
    h.x,h.z=x,z;travel=travel-step;art.left=art.left-step;art.trail=art.trail+step
    for _,e in ipairs(b.enemies) do
     if e.hp>0 and not art.targets[e.id or e] and (e.x-x)^2+(e.z-z)^2<=1.35^2 then

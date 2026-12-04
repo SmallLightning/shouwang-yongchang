@@ -7,13 +7,61 @@ local Story=require("story")
 local Map=require("village_model")
 local Game={};Game.__index=Game
 local function dist(x,z,a,b)return math.sqrt((x-a)^2+(z-b)^2)end
+local facadeRoles={"roof","front","rear","left","right","door","window"}
+local function windowPose(part,opened)
+    part.node.angleY=part.spec.yaw+part.yaw+(opened and 90 or 0)
+end
+
+local function fadeFacade(self,facade,weight,hidden,inside,cx,cz)
+    local fading=false
+    local goalAlpha=inside and .08 or .22
+    for _,record in ipairs(facade.parts) do
+        local role,part=record.role,record.part
+        local near=hidden and (role=="roof" or (role=="front" or role=="door" or role=="window") and cz>0
+            or role=="rear" and cz<0 or role=="left" and cx<0 or role=="right" and cx>0)
+        local goal=near and goalAlpha or 1
+        local a=part.alpha or 1
+        a=a+(goal-a)*weight
+        if math.abs(a-goal)<.005 then a=goal end
+        part.node.visible=true
+        if part.alpha~=a then
+            if record.node~=part.node then
+                record.node=part.node
+                record.material=part.node:getMaterial(0)
+            end
+            record.material.alphaMode=a<.999 and 2 or 0
+            record.material.baseColor=D.Color((math.floor(a*255)<<24)|0xffffff)
+            part.alpha=a
+        end
+        if role=="front" then self.doorwork:fadeFrame(facade.id,a,true) end
+        fading=fading or a<1
+    end
+    self.facadesFading[facade]=fading or nil
+end
+
 function Game.new(log,savePath)
     local self=setmetatable({root=D.Node3D(),log=log,savePath=savePath,story=Story.new(),doors={},windows={},vx=0,vz=0,angle=0,ticks=0,motion={speed=0,intent=false,pivot=false}},Game)
     D.View.nearPlaneDistance=.04;D.View.farPlaneDistance=1100;D.Director.clearColor=D.Color(0xffd9d5bf)
     D.Director.entry:addChild(self.root)
     self.map=Map.new(require("village_data"),{radius=.27,height=1,speed=2.45,stepHeight=.19})
     self.cam=require("camera").new();self.registry=require("CampaignRegistry").new(self.root,log)
-    self.native=require("native_collision").new(self.root,self.registry);log("native static collision bodies="..self.native.count)
+    self.doorwork=require("VillageDoors").new(self)
+    self.facades,self.facadesFading={},{}
+    for _,b in ipairs(self.map.buildings) do
+        local facade={id=b.id,parts={}}
+        self.facades[b.id]=facade
+        for _,role in ipairs(facadeRoles) do
+            local part=self.registry.items[b.id.."_"..role]
+            if part then
+                facade.parts[#facade.parts+1]={role=role,part=part}
+            end
+        end
+    end
+    self.native=require("native_collision").new(self.root,self.registry,function(...)
+        return self.doorwork:hit(...)
+    end)
+    self.doorwork:installJambs(self.native)
+    log("native static collision bodies="..self.native.count)
     self.cam.commandZoom=55
     local light=D.DirectionalLight3D();self.daylight=light;light.angles=V(-55,-32,0);light.intensity=1.6;light.castShadow=false;self.root:addChild(light)
     self.map.waterStride=true
@@ -25,22 +73,17 @@ function Game.new(log,savePath)
             local dx=math.max(x0-u,0,u-x1);local dz=math.max(z0-v,0,v-z1);return dx*dx+dz*dz<.27^2
         end
         if rect(x,z,cargo[1]-.31,cargo[3]-.22,cargo[1]+.31,cargo[3]+.22) then return false end
-        for _,b in ipairs(m.buildings) do
+        for _,b in ipairs(m:buildingCandidates(x,z)) do
             if math.abs(x-b.x)<=b.width+b.depth and math.abs(z-b.y)<=b.width+b.depth then
                 local ground=m:elevation(x,z)
-                if not self.native:headroom(x,ground,z,1) then return false end
+                local scene=m.sceneCollision
+                if scene then
+                    if not scene:baseHeadroom(x,ground,z,1) then return false end
+                elseif not self.native:headroom(x,ground,z,1) then return false end
                 break
             end
         end
-        for _,b in ipairs(m.buildings) do
-            if self.registry.items[b.id.."_door"] and math.abs(x-b.x)<8 and math.abs(z-b.y)<8 then
-                local u,v=m:localPoint(b,x,z);local hw=b.doorWidth/2;local front=b.depth/2
-                if self.doors[b.id] then
-                    if rect(u,v,-hw-.027,front-b.doorWidth,-hw+.027,front) then return false end
-                elseif rect(u,v,-hw,front-.027,hw,front+.027) then return false end
-            end
-        end
-        return true
+        return not self.doorwork:blocks(x,z,m.data.actor.radius)
     end
     self.encounterView=require("encounter_view").new(self.root)
     self.marker=D.Model3D("models/marker.glb");self.root:addChild(self.marker)
@@ -55,15 +98,24 @@ local function openIds(state)
     table.sort(ids);return table.concat(ids,",")
 end
 function Game:setOpenParts(doors,windows)
-    for id in pairs(self.doors) do if not doors[id] then self.native:setDoor(id,false) end end
-    for id in pairs(doors) do self.native:setDoor(id,true) end
+    self.doorwork:reset(doors)
+    if self.chapterHost then self.chapterHost.touchingDoor=nil end
+    for _,b in ipairs(self.map.buildings) do
+        local window=self.registry.items[b.id.."_window"]
+        if window and (not not self.windows[b.id])~=(not not windows[b.id]) then
+            windowPose(window,windows[b.id])
+        end
+    end
     self.doors,self.windows=doors,windows
 end
 function Game:save()
-    if self.story.name=="" or self.story.reviewPending then return end
+    if self.story.name=="" or self.story.reviewPending then return false end
+    local doors=self.doorwork:checkpoint(self.map.x,self.map.y)
+    if not doors then return false end
     if self.savePath:match("campaign%-v5%-slot%d%.sav$") then require("Estate").state(self.story).savedat=os.time() end
-    local txt=self.story:encode(self.map.x,self.map.y).."\nCH1OPEN1|"..openIds(self.doors).."|"..openIds(self.windows)
+    local txt=self.story:encode(self.map.x,self.map.y).."\nCH1OPEN1|"..openIds(doors).."|"..openIds(self.windows)
     assert(D.Content:save(self.savePath,txt),"checkpoint")
+    return true
 end
 function Game:restore()
     if not D.Content:exist(self.savePath) then return false end
@@ -79,14 +131,30 @@ function Game:restore()
     end
     local prevD,prevW=self.doors,self.windows;self:setOpenParts(doors,windows)
     local previous=self.story;self.story=s
-    if not self.map:clear(x,z) then self.story=previous;self:setOpenParts(prevD,prevW);return false end
+    local map=self.map
+    local scene=map.sceneCollision
+    local foot=map:elevation(x,z)
+    local clear=map:clear(x,z,foot,true)
+    if clear and scene then
+        local actor=map.data.actor
+        local phase=map:stageForWalls()
+        if scene:blocker(x,z,foot,actor.radius,actor.height,phase) then
+            local nx,nz=scene:restorePoint(map,x,z,phase)
+            clear=nx~=nil
+            if clear then
+                self.log(("old save scene contact moved %.3f %.3f -> %.3f %.3f"):format(x,z,nx,nz))
+                x,z=nx,nz
+            end
+        end
+    end
+    if not clear then self.story=previous;self:setOpenParts(prevD,prevW);return false end
     self.story=s;self.map.x,self.map.y,self.map.z=x,z,self.map:elevation(x,z);self.route=nil
     self.vx,self.vz=0,0
     return true
 end
 function Game:restart()
-    for id in pairs(self.doors) do self.native:setDoor(id,false) end
-    self.story=Story.new();self.doors={};self.windows={};self.route=nil;self.vx,self.vz=0,0
+    self:setOpenParts({},{})
+    self.story=Story.new();self.route=nil;self.vx,self.vz=0,0
     self.map.x,self.map.y=table.unpack(C.spawn);self.map.z=self.map:elevation(self.map.x,self.map.y)
     self.cam:switch("Explore",self:foot());D.Content:save(self.savePath,"")
 end
@@ -116,16 +184,31 @@ function Game:nearest()
     end
     return key,best
 end
-function Game:operate(feature)
+function Game:doorBuilding()
+    local m=self.map
+    local nearest,closest=nil,2.4
+    for _,b in ipairs(m:buildingCandidates(m.x,m.y)) do
+        if self.doorwork.byId[b.id] then
+            local x,z=m:entry(b)
+            local distance=dist(m.x,m.y,x,z)
+            if distance<=closest then nearest,closest=b,distance end
+        end
+    end
+    return nearest
+end
+function Game:operate(feature,doorId,waitForHand)
+    if feature=="door" then
+        local b=self:doorBuilding()
+        if not b or (doorId and b.id~=doorId) then return false end
+        local opened,waiting=self.doorwork:request(b.id,waitForHand)
+        self.doors[b.id]=opened or nil
+        return true,b.id,waiting
+    end
     local m=self.map;local b=m:closest(m.x,m.y)
     if not b or not self.registry.items[b.id.."_"..feature] then return false end
     local ax,az=m:entry(b);if dist(m.x,m.y,ax,az)>2.4 then return false end
-    local state=feature=="door" and self.doors or self.windows
-    state[b.id]=not state[b.id]
-    if feature=="door" then
-        self.native:setDoor(b.id,state[b.id])
-        if not m:clear(m.x,m.y) then state[b.id]=not state[b.id];self.native:setDoor(b.id,state[b.id]);return false end
-    end
+    self.windows[b.id]=not self.windows[b.id]
+    windowPose(self.registry.items[b.id.."_"..feature],self.windows[b.id])
     return true
 end
 function Game:interact()
@@ -184,6 +267,7 @@ function Game:guide(destination)
 end
 function Game:tick(dt,dx,dz)
     local m,s=self.map,self.story;self.ticks=self.ticks+1
+    self.doorwork:update(dt)
     if dx~=0 or dz~=0 then self.route=nil end
     if self.route then
         local r=self.route;local a=r.points[r.i];local distance=dist(m.x,m.y,a[1],a[2])
@@ -233,36 +317,38 @@ function Game:tick(dt,dx,dz)
     self.marker.visible=target~=nil and s.page=="探索" and not (self.uiState and self.uiState.roadText)
     if target then local a=self:target(target[2]).point;self.marker.position=V(a[1],1.27+.045*math.sin(self.ticks*.05),a[2]) end
     self.inside=nil
-    for _,b in ipairs(m.buildings) do
+    local weight=1-math.exp(-dt*14)
+    for _,b in ipairs(m:buildingCandidates(m.x,m.y)) do
         local u,v=m:localPoint(b,m.x,m.y)
         local inside=math.abs(u)<b.width/2 and math.abs(v)<b.depth/2
         if inside then self.inside=b.id end
-        local cx,cz=m:localPoint(b,cam.node.position.x,cam.node.position.z)
-        -- Follow ray against the projected footprint at several actual body heights.
+        local facade=self.facades[b.id]
+        facade.checked=self.ticks
+        local cx,cz
         local hidden=inside
-        if not hidden and math.abs(u)<b.width/2+5 and math.abs(v)<b.depth/2+5 then
-            for i=1,18 do
-                local ratio=i*.014
-                local px,pz=u+(cx-u)*ratio,v+(cz-v)*ratio
-                local y=p.y+.64+(cam.node.position.y-p.y-.64)*ratio
-                if y<b.ridge and math.abs(px)<b.width/2 and math.abs(pz)<b.depth/2 then hidden=true;break end
-            end
-        end
-        for _,role in ipairs({"roof","front","rear","left","right","door","window"}) do
-            local part=self.registry.items[b.id.."_"..role]
-            if part then
-                local near=role=="roof" or (role=="front" or role=="door" or role=="window") and cz>0 or role=="rear" and cz<0 or role=="left" and cx<0 or role=="right" and cx>0
-                local goal=hidden and near and (inside and .08 or .22) or 1
-                local a=(part.alpha or 1)+(goal-(part.alpha or 1))*(1-math.exp(-dt*14))
-                if math.abs(a-goal)<.005 then a=goal end
-                part.node.visible=true
-                if part.alpha~=a then local mat=part.node:getMaterial(0);mat.alphaMode=a<.999 and 2 or 0;mat.baseColor=D.Color((math.floor(a*255)<<24)|0xffffff);part.alpha=a end
-                if role=="door" or role=="window" then
-                    local opened=(role=="door" and self.doors or self.windows)[b.id]
-                    part.node.angleY=part.spec.yaw+part.yaw+(opened and 90 or 0)
+        if inside or (math.abs(u)<b.width/2+5 and math.abs(v)<b.depth/2+5) then
+            cx,cz=m:localPoint(b,cam.node.position.x,cam.node.position.z)
+            -- Evaluate the actual pitched roof at each footprint sample.
+            if not inside then
+                local across=b.ridgeAxis=="across"
+                local run=(across and b.depth or b.width)/2+b.overhang
+                local slope=(b.ridge-b.eave)/run
+                for i=1,18 do
+                    local ratio=i*.014
+                    local px,pz=u+(cx-u)*ratio,v+(cz-v)*ratio
+                    local y=p.y+.64+(cam.node.position.y-p.y-.64)*ratio
+                    local ridgeDistance=math.abs(across and pz or px)
+                    local roofY=b.ridge-slope*ridgeDistance
+                    if y<roofY and math.abs(px)<b.width/2 and math.abs(pz)<b.depth/2 then hidden=true;break end
                 end
             end
         end
+        if hidden or self.facadesFading[facade] then
+            fadeFacade(self,facade,weight,hidden,inside,cx,cz)
+        end
+    end
+    for facade in pairs(self.facadesFading) do
+        if facade.checked~=self.ticks then fadeFacade(self,facade,weight,false,false) end
     end
     local old=s.page;s:tick(dt);if old=="演练" and s.page~="演练" then self:save() end
 end

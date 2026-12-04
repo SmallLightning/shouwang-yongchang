@@ -35,8 +35,8 @@ function H.install(c)
  local post=require("registry_data").targets.de;local pp=post and post.point or {132,55};h.drill={pp[1]+1.1,pp[2]};mesh(g.root,"MIL-DRILL-POST-01",h.drill[1],h.drill[2])
  local trail=mesh(g.root,"step-trail",x,z);trail.visible=false
  local original=m.clear
- function m:clear(px,pz)
-  if not original(self,px,pz) then return false end
+ function m:clear(px,pz,...)
+  if not original(self,px,pz,...) then return false end
   if not root.visible then return true end
   local a,b=math.abs(px-x),pz-z;local wall=.23
   if math.abs(a-8)<wall and math.abs(b)<7.27 or math.abs(b+7.1)<wall and a<8.17 or math.abs(b-7.1)<wall and a>1.2 and a<8.17 then return false end

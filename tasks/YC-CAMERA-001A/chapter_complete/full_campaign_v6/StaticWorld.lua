@@ -13,7 +13,9 @@ function StaticWorld:originals(enabled)
 end
 
 function StaticWorld:compound(root,name,parts)
- local mesh = D.Model3D("quality_models/rigid-"..name..".glb")
+ local path = "quality_models/rigid-"..name..".glb"
+ if not D.Content:exist(path) then return end
+ local mesh = D.Model3D(path)
  if not mesh then return end
  root:addChild(mesh)
  self.groups[#self.groups+1] = {mesh=mesh,nodes=parts,intact=true}

@@ -2,6 +2,7 @@ local D=require("Dora")
 local specs=require("RoadData")
 local Road={}
 local A=require("APackActors")
+local Rigid=require("RigidLocomotion")
 -- NPC-009 v08 GAIT and TRANSITIONS. Two full cycles join at authored phase zero.
 local steady=.56/1.16
 local startEnd,walkEnd,stopEnd=.78,.78+2*1.16,.78+2*1.16+.92
@@ -71,7 +72,7 @@ function Road:update(dt,inspect)
   local a=self.actors[e[1]];local active=s.day>=e[5] and s.day<=e[6]
   a.root.visible=active
   if not active then
-   a.walkX,a.walkZ=nil,nil
+   A.reset(a);Rigid.reset(a)
   else
    local t=self.clock*(s.day==3 and 1.55 or .90)+j
    local x,z=e[3]+.56,e[4]+.64
@@ -86,12 +87,20 @@ function Road:update(dt,inspect)
     local clock=a.walkClock or 0
     local nextClock=clock+(waiting and 0 or dt)
     local offset,turn,clip=residentTrack(nextClock)
-    if not g.map:clear(x+a.track.dx*offset,z+a.track.dz*offset) then
+    local base=math.atan(a.track.dx,a.track.dz)
+    local previous=residentTrack(clock)
+    local aligned=true
+    if not waiting then
+     local moved=math.abs(offset-previous)>.000001
+     if moved then aligned=A.face(a,base+(offset>previous and 0 or math.pi),dt)
+     elseif clip=="WalkStart" then A.face(a,base+turn,dt) end
+    end
+    if not aligned or not g.map:clear(x+a.track.dx*offset,z+a.track.dz*offset) then
      nextClock=clock;offset,turn,clip=residentTrack(clock);waiting=true
     end
     a.walkClock=nextClock
     x=x+a.track.dx*offset;z=z+a.track.dz*offset
-    yaw=math.atan(a.track.dx,a.track.dz)+turn
+    yaw=base+turn
     if waiting then
      a.trackInterrupted=true
     elseif clip=="Idle" then
@@ -103,24 +112,23 @@ function Road:update(dt,inspect)
     local nextPhase=phase+(waiting and 0 or dt*.77)
     local dx,dz=a.track and a.track.dx or 1,a.track and a.track.dz or 0
     local radius=a.track and .82 or .90
+    local previous=radius*math.sin(phase)
     local offset=radius*math.sin(nextPhase)
-    if not g.map:clear(x+offset*dx,z+offset*dz) then
-     nextPhase=phase;offset=radius*math.sin(phase)
-     if not g.map:clear(x+offset*dx,z+offset*dz) then offset=0 end
+    yaw=math.atan(dx,dz)+(offset<previous and math.pi or 0)
+    if not waiting and (not g.map:clear(x+offset*dx,z+offset*dz) or not A.face(a,yaw,dt)) then
+     nextPhase=phase;offset=previous;waiting=true
     end
     a.walkClock=nextPhase
     x=x+offset*dx;z=z+offset*dz
-    yaw=math.atan(dx,dz)+(math.cos(nextPhase)<0 and math.pi or 0)
    end
    a.root.position=D.Vec3(x,g.map:elevation(x,z),z)
    if e[11]=="evacuate" and a.body then a.body.angleX=8 end
    if near then yaw=math.atan(g.map.x-x,g.map.y-z) end
-   local prev=a.socialYaw or yaw
-   a.socialYaw=math.atan(math.sin(prev),math.cos(prev))+math.atan(math.sin(yaw-prev),math.cos(yaw-prev))*(1-math.exp(-dt*7))
-   a.root.angleY=math.deg(a.socialYaw)
+   if near or not carrying or not waiting and (authored=="Idle" or not a.facing) then A.face(a,yaw,dt) end
    if a.model then
     A.locomotion(a,dt,talking and "Talk" or waiting and "Idle" or authored)
    else
+    Rigid.update(a,a.body,dt,x,z)
     a.right.angleX=e[11]=="drill" and -37-28*math.sin(t*2) or -12-8*math.sin(t)
     a.left.angleX=-7;a.head.angleY=10*math.sin(t*.6)
    end

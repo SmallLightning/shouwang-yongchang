@@ -3,6 +3,7 @@ local Story=require("story")
 local Dialogue=require("DialogueActors")
 local C=require("registry_data")
 local dock=require("DockBerth")
+local dockApproach=require("DockApproach")
 local Campaign={};Campaign.__index=Campaign
 local function pt(x,z,y)return {x,y or 0,z} end
 local function boatDialogueEye(dx,dz,close)
@@ -23,6 +24,7 @@ function Campaign.new(log,savePath)
  require("SiegeDressing").install(h.s)
  h.chapter=true
  local self=setmetatable({h=h,log=log,played={},menu=false},Campaign)
+ local scenery=require("V6Scene")
  local g=require("game").new(log,savePath);self.g=g;g.chapterHost=self
  h.dir.siegeSound=function(id) require("ChapterAudioRouter").dispatch(self,id) end
  -- Remove the legacy camera once. The existing village update reads this adapter.
@@ -41,7 +43,7 @@ function Campaign.new(log,savePath)
  self.actorRoot=D.Node3D();D.Director.entry:addChild(self.actorRoot)
  for _,a in pairs(h.s.actors) do a.root:removeFromParent(false);self.actorRoot:addChild(a.root) end
  h.s.root.visible=false
- self.labWorld=h.s.world;h.r.stage={hero=h.s.hero,blocks={},world=g.native.world}
+ self.labWorld=h.s.world;h.r.stage={hero=h.s.hero,blocks={},world=g.native.world,doors=g.doorwork}
  local names={boatman="boat",pei="pei",de="de",uncle="uncle",vendor="merchant",smith="smith",farmer="farmer",resident="keeper",instructor="de"}
  for key,id in pairs(names) do
   local a=h.s.actors[key];local pos=key=="boatman" and dock.station or C.targets[id].point
@@ -87,18 +89,27 @@ function Campaign.new(log,savePath)
  angles(16,{.72,1.15,2.28},{.64,1.08,2.13},{-.25,.63,-.30})
  angles(17,{-.43,1.01,1.78},{-.40,.97,1.68},{.03,.72,0})
  angles(18,{1.10,1.05,1.65},{1,.97,1.52},{0,.7,0})
+ h.dir.campaign=self
  local advanceShot=h.dir.advance
  function h.dir:advance()
   local strike=self.memory and self.memory.strike
   if self.i==3 and strike and not strike.hit then self.log("prologue spear missed its coat anchor") end
   -- The breathing seam and native playback can outlast the nominal cut.
-  if self.shot[1]=="09" and self.visualHero and not self.visualHero:wakeSettled() then return end
+  if self.shot[1]=="09" and ((self.visualHero and not self.visualHero:wakeSettled()) or not dockApproach.ready(self.campaign)) then return end
   advanceShot(self)
  end
  h.dir.placement=function(dir,q)
   local future=q[2]<=2;D.Director.clearColor=D.Color(future and 0xff8e9ca9 or 0xffd9d5bf);h.s.root.visible=future;g.root.visible=not future
   if not future then
    local a=h.s.hero;a.x,a.z,a.heading=g.map.x,g.map.y,g.angle;a.floorY=g.map.z
+   if q[1]=="07" then dockApproach.reset(self) end
+   if q[1]=="09" then
+    local duration=dockApproach.beginIntro(self)
+    if duration then
+     local shot={table.unpack(q)};shot[5]=duration
+     dir.shot=shot
+    end
+   end
    if q[1]=="10" or q[1]=="11" or q[1]=="12" then
     local b=h.s.actors.boatman
     marks.boatman=pt(b.x,b.z,b.floorY or 0)
@@ -146,7 +157,7 @@ function Campaign.new(log,savePath)
  self.fx=require("EffekManager").new()
  require("V5Site").install(self)
  require("ChapterAtmosphere").install(self)
- require("StoneArch").install(self)
+ scenery.install(self)
  require("VillageBodies").install(self)
  return self
 end
@@ -236,11 +247,9 @@ function Campaign:finishScene()
  self.lastJadeShot=nil;if self.fx then self.fx:clear() end
  D.Director.clearColor=D.Color(0xffd9d5bf)
  h.s.root.visible=false;g.root.visible=true
- local bp=C.targets.boat.point;local boat=h.s.actors.boatman;if h.dir.i==9 then
-  local dx,dz=bp[1]-g.map.x,bp[2]-g.map.y;local d=math.max(.01,math.sqrt(dx*dx+dz*dz))
-  boat.x,boat.z=g.map.x+dx/d*1.03,g.map.y+dz/d*1.03
- end
- h.dir.marks.boatman=pt(boat.x,boat.z);h.s:tickActor(boat,"idle",0)
+ if g.story.page=="序章" then dockApproach.finishIntro(self) end
+ local boat=h.s.actors.boatman
+ h.dir.marks.boatman=pt(boat.x,boat.z,boat.floorY);h.s:tickActor(boat,"idle",0)
  local pei=C.targets.pei.point;local a=h.s.actors.pei;a.x,a.z,a.floorY=pei[1],pei[2],0;h.s:tickActor(a,"idle",0)
  local de=C.targets.de.point;local d=h.s.actors.de;d.x,d.z,d.floorY=de[1],de[2],0;h.s:tickActor(d,"idle",0)
  local callback=self.after;self.after=nil;if callback then callback() end
@@ -260,13 +269,7 @@ function Campaign:tick(dt,i,draw)
  end
  self.lastJadeShot=shotId
  if not h.dir.active and not self.tactics.b then
-  local boat=h.s.actors.boatman;local bp=dock.station
-  if s.page=="探索" and s.step>=1 then
-   local dx,dz=bp[1]-boat.x,bp[2]-boat.z
-   local k=math.min(1,dt*2.35/math.max(.001,math.sqrt(dx*dx+dz*dz)))
-   boat.x,boat.z=boat.x+dx*k,boat.z+dz*k
-   boat.floorY=math.max(g.map:elevation(boat.x,boat.z),dock.deckFloor)
-  end
+  if s.page=="探索" and s.step>=2 then dockApproach.returnHome(self,dt) end
   for actor,id in pairs(self.actorSchedule) do
    if actor~="instructor" and actor~="boatman" then local p=g:target(id).point;local a=h.s.actors[actor];a.x,a.z=p[1],p[2] end
   end
@@ -288,13 +291,18 @@ function Campaign:tick(dt,i,draw)
     if not h.dir.active then
      self:completeDirectedScene("沿岸走，到石桥就是街市。");h.caption.node.visible=false;return
     end
-   else h.dir:update(dt) end
+   else
+    if shotId=="09" then dockApproach.stepIntro(self,dt) end
+    h.dir:update(dt)
+    if h.dir.active and h.dir.shot[1]=="09" then dockApproach.camera(self) end
+   end
   end
   h.caption:update()
   if not h.dir.active then self:completeDirectedScene();h.caption.node.visible=false end
   return
  end
- local world=h.ui:ownsWorld() and not (draw and g.panelHover)
+ local ownsWorld=h.ui:ownsWorld()
+ local world=ownsWorld and not (draw and g.panelHover)
  if s.page=="序章" then
   self:scene(1,9,function()if s.page=="序章" then s:advanceIntro() end end);return
  end
@@ -317,8 +325,11 @@ function Campaign:tick(dt,i,draw)
   if i.window then g:operate("window") end
   if i.aid and s.battle then s.battle:intent(g.sector or 1) end
  end
- if world and i.interact and not g.uiState.roadText then
-  if s.page=="探索" then require("FieldActions").useSelected(self) else g:interact() end
+ if ownsWorld and i.interact and not g.uiState.roadText then
+  local displayedDoor=draw and self.hudDoorId or nil
+  if s.page=="探索" and (world or displayedDoor) then
+   require("FieldActions").useSelected(self,displayedDoor)
+  elseif world and s.page~="探索" then g:interact() end
  end
  h.r:input(dx,dy,w);local x,z=h.r:axis(r,f)
  if not h.ui:ownsWorld() and g.route then self.heldRoute=g.route;g.route=nil
@@ -354,6 +365,7 @@ function Campaign:title()
  self.homeMenu=nil;self.replayEnds=nil;self.returnAfterFilm=nil;self.returnAfterBattle=nil
  self.menu=false;self.heldRoute=nil;local g=self.g
  g:setOpenParts({},{});g.angle=0;g.route=nil;g.vx,g.vz=0,0;g.story=Story.new();g.map.x,g.map.y=table.unpack(C.spawn);g.map.z=g.map:elevation(g.map.x,g.map.y)
+ dockApproach.reset(self)
  self.h.ui:setPage("hud");self.h.ui:flush()
 end
 function Campaign:close()

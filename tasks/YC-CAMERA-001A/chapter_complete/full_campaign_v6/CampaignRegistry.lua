@@ -23,6 +23,12 @@ function M.new(root,log)
    item.node.position=D.Vec3(table.unpack(spec.position));item.node.angleY=spec.yaw
    item.lift,item.yaw=0,0
    registry.count=registry.count+1
+  elseif id=="main_bridge" then
+   -- This registry slot still owns the frozen collision and story identity.
+   -- The visible arch is mounted by V6Scene at its registered axis.
+   local node=D.Node3D();root:addChild(node);node.visible=false
+   item.node,item.lift,item.yaw=node,0,0
+   registry.count=registry.count+1
   else
    local replacement=bindings[spec.asset_id] and bindings[spec.asset_id][spec.variant]
    registry:replace(id,replacement and replacement.path or data.variants[spec.variant].candidate,replacement)

@@ -37,9 +37,9 @@ function Bodies.install(c)
   gather(x,z,self:elevation(x,z))
   return blocked(x,z,Bodies.radius^2)
  end
- function m:clear(x,z)
+ function m:clear(x,z,...)
   if active and blocked(x,z,active,self.x,self.y) then return false end
-  return baseClear(self,x,z)
+  return baseClear(self,x,z,...)
  end
  local function recovery(x,z,limit)
   local nearest,best=nil,limit

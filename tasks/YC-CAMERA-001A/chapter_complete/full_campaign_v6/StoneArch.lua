@@ -22,12 +22,4 @@ function A.support(x,z)
  local s,t=A.localPoint(x,z)
  if math.abs(s)<=A.half and math.abs(t)<=A.width*.5+.02 then return A.deck(s) end
 end
-function A.install(c)
- local D=require("Dora")
- local g=c.g
- local old=g.registry.items.main_bridge.node
- local visual=assert(D.Model3D("quality_models/main-stone-arch-b2.glb"))
- g.root:addChild(visual);old.visible=false;c.dressing.nodes["main_bridge-rail"].visible=false
- c.stoneArch=visual
-end
 return A

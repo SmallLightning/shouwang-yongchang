@@ -25,7 +25,7 @@ function S.use(g,n,write)
  if write and (g.story.name=="" or g.story.battle or g.story.reviewPending) then return false end
  g.savePath=target
  local ok,result=pcall(function()
-  if write then g:save();return D.Content:exist(target) end
+  if write then return g:save() end
   return g:restore()
  end)
  g.savePath=previous

@@ -28,28 +28,30 @@ function Courtyard.install(stage)
  prop("v6models/torch.glb",-3.26,1.23,7.18,.81,180)
 
  local key=stage.keyLight
- key.angles=V(-34,-63,0)
- key.color=D.Color3(0xdde9fc)
- key.intensity=1.18
+ key.angles=V(-31,-56,0)
+ key.color=D.Color3(0xc4d5ec)
+ key.intensity=.99
  key.castShadow=true
- key.shadowBias=.004
- key.shadowNormalBias=.02
- key.shadowSoftness=1.2
+ key.shadowBias=.0032
+ key.shadowNormalBias=.017
+ key.shadowSoftness=1.35
 
  local fill=D.DirectionalLight3D()
  root:addChild(fill)
  fill.angles=V(-63,128,0)
- fill.color=D.Color3(0xd8e2ef)
- fill.intensity=.14
+ fill.color=D.Color3(0xbdcee2)
+ fill.intensity=.17
  fill.castShadow=false
 
- for _,position in ipairs({{-6.85,1.64,6.50},{-3.32,1.68,7.00}}) do
+ -- The inner facade is at z=-1.96. The light stays inside the courtyard.
+ for index,x in ipairs({-2.28,2.28}) do
+  prop("v6models/torch.glb",x,.79,-1.82,.91,index==2 and 180 or 0)
   local light=D.PointLight3D()
   root:addChild(light)
-  light.position=V(table.unpack(position))
-  light.color=D.Color3(0xffa855)
-  light.range=2.05
-  light.intensity=1.85
+  light.position=V(x,1.52,-1.39)
+  light.color=D.Color3(0xffac62)
+  light.range=2.82
+  light.intensity=index==1 and 5.1 or 4.7
  end
 end
 

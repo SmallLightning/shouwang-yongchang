@@ -176,8 +176,10 @@ function Hero:update(dt)
    if pose and not pose.paused and pose.elapsed>0 then pose:pause() end
   end
   if shot=="09" then
-   -- Wait for the native breathing loop to cross its authored seam after the boatman approaches.
-   if self.clip=="ComaBreath" and (not self.wakePose or self.wakePose.paused) and h.dir.elapsed>.6 and
+   -- Keep the native pose seam while the close-up overlaps the approach.
+   local move=c.dockMove
+   local ready=not move or move.edit and move.edit.phase~="depart" or not move.edit and move.remaining<=1
+   if self.clip=="ComaBreath" and (not self.wakePose or self.wakePose.paused) and h.dir.elapsed>.6 and ready and
     (self.node.elapsed+.01<self.elapsed or math.floor(self.node.elapsed/clips.ComaBreath.seconds)>math.floor(self.elapsed/clips.ComaBreath.seconds)) then self.waking=true end
    wanted=self.waking and "Wake" or "ComaBreath"
   end
@@ -201,6 +203,9 @@ function Hero:update(dt)
  if not c.airAge and (g.dashTime or 0)>0 then wanted="Dodge" end
  self:set(wanted);self.age=self.age+dt
  self.node.speed=wanted=="Wake" and wakeSpeed(self.node.elapsed) or wanted=="Jump" and ((c.airAge<.10 or c.airAge>=.72) and (8/30)/.10 or (14/30)/.62) or c.tactics.b and (wanted=="Attack01" and (c.tactics.b.hero.chain==4 and 1.65 or 3.0) or 1) or wanted=="Walk" and math.max(.15,moving*clips.Walk.seconds/(2*.94)) or wanted=="Run" and math.max(.15,moving*clips.Run.seconds/(2*1.36)) or 1
+ if wanted=="ComaBreath" and shot=="09" and c.dockMove and c.dockMove.edit and c.dockMove.edit.phase=="wake" then
+  self.node.speed=1.2
+ end
  if groundGait then
   if stride[wanted] then self.node.speed=math.max(.04,g.motion.speed*self.node.duration/stride[wanted])
   elseif gaitDuration[wanted] then self.node.speed=self.node.duration/gaitDuration[wanted] end

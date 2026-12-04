@@ -1,10 +1,36 @@
 -- Far tactical rendering. Combat, health and target selection keep their individual actors.
 local D=require("Dora")
 local L={};L.__index=L
+local warmTargets={
+ {"5-1",4},{"6-1",4},{"5-2",2},{"6-2",2},
+ {"5-3",1},{"6-3",1},{"5-4",1},{"6-4",1},
+}
+
+local function poolFor(self,key)
+ local pool=self.pools[key]
+ if not pool then pool={used=0};self.pools[key]=pool end
+ return pool
+end
+
+local function addProxy(self,key,pool)
+ local node=assert(D.Model3D("overview/u"..key..".glb"))
+ node.visible=false;self.figures:addChild(node);pool[#pool+1]=node
+ return node
+end
+
+local function warmOne(self)
+ while warmTargets[self.warmIndex] do
+  local target=warmTargets[self.warmIndex]
+  local pool=poolFor(self,target[1])
+  if #pool<target[2] then addProxy(self,target[1],pool);return end
+  self.warmIndex=self.warmIndex+1
+ end
+end
+
 function L.new(c,field)
  -- The detailed world stays resident at every camera distance.
  local figures=D.Node3D();field.root:addChild(figures);figures.visible=false
- return setmetatable({c=c,field=field,figures=figures,pools={},elapsed=1},L)
+ return setmetatable({c=c,field=field,figures=figures,pools={},elapsed=1,bins={},scratch={},warmIndex=1},L)
 end
 function L:set(active)
  if active==self.active then return end
@@ -13,10 +39,14 @@ end
 function L:update(b,dt)
  local pose=self.field.drawPose
  if not pose then return end
+ -- Prepare a small reserve across deployment frames. Live combat still allocates on demand.
+ if self.active and dt>0 and (b.phase=="部署" or b.phase=="间歇") then warmOne(self) end
  self.elapsed=self.elapsed+dt
  if self.elapsed<.10 then return end
  self.elapsed=0
- local bins={}
+ local bins,scratch=self.bins,self.scratch
+ for key in pairs(bins) do bins[key]=nil end
+ local used=0
  local function add(a,skin)
   if not a then return end
   a.farProxy=false
@@ -30,9 +60,17 @@ function L:update(b,dt)
   local y=a.floorY or 0
   local key=skin..":"..math.floor(a.x/4.8)..":"..math.floor(a.z/4.8)..":"..math.floor(y/.75)
   -- A grouped silhouette can cross a parapet even if each source foot is clear.
-  local bin=bins[key];if not bin then bin={skin=skin,members={}};bins[key]=bin end
+  local bin=bins[key]
+  if not bin then
+   used=used+1
+   bin=scratch[used]
+   if not bin then bin={members={}};scratch[used]=bin end
+   bin.skin,bin.count,bin.checkSurface=skin,0,nil
+   bins[key]=bin
+  end
   bin.checkSurface=bin.checkSurface or a.wallAdjacent
-  bin.members[#bin.members+1]=a
+  bin.count=bin.count+1
+  bin.members[bin.count]=a
  end
  for _,u in ipairs(b.units) do
   for i=u.first,u.first+u.roster-1 do add(b.allies[i],b.allies[i].skin or u.skin or u.kind) end
@@ -64,15 +102,14 @@ function L:update(b,dt)
    end
   end
   local key=bin.skin.."-"..count
-  local pool=self.pools[key]
-  if not pool then pool={used=0};self.pools[key]=pool end
+  local pool=poolFor(self,key)
   pool.used=pool.used+1
   local node=pool[pool.used]
-  if not node then node=assert(D.Model3D("overview/u"..key..".glb"));self.figures:addChild(node);pool[pool.used]=node end
+  if not node then node=addProxy(self,key,pool) end
   node.position=D.Vec3(x,y,z);node.angleY=math.deg(yaw);node.visible=true
  end
  for _,bin in pairs(bins) do
-  for first=1,#bin.members,8 do renderGroup(bin,first,math.min(8,#bin.members-first+1)) end
+  for first=1,bin.count,8 do renderGroup(bin,first,math.min(8,bin.count-first+1)) end
  end
  for _,pool in pairs(self.pools) do for i=pool.used+1,#pool do pool[i].visible=false end end
 end

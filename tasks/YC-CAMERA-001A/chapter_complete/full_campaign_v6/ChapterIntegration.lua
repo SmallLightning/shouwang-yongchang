@@ -60,6 +60,9 @@ end
 local function install(c)
  c.h.chapterHost=c;c.cueCounts={};c.emit=emit;c.h.dir.marks.survey={30.2527,0,89.4365}
  c.actorEvent=function(self,event,clip,frame)
+  if event=="DOOR_CONTACT" and c.touchingDoor then
+   c.g.doorwork:contact(c.touchingDoor);c.touchingDoor=nil;return
+  end
   if event=="JADE_SETTLE" and self.h.dir.active and self.h.dir.shot[1]=="06" then router.dispatch(self,"MUS_THEME_JADE_TAIL") end
   local tag=event
   if event=="FOOT_L_CONTACT" or event=="FOOT_R_CONTACT" then
@@ -86,12 +89,25 @@ local function install(c)
  c.road=require("RoadLife").new(c)
  c.avatar=require("HeroActor").new(c)
  c.h.dir.visualHero=c.avatar
+ c.g.doorwork.onCue=function(opened,x,z)
+  c:emit(opened and "WOOD_DOOR_OPEN" or "WOOD_DOOR_CLOSE",nil,{x,z})
+ end
  local operate=c.g.operate
- function c.g:operate(kind)
-  local ok=operate(self,kind);if ok then
-   c:emit(kind=="window" and "WOOD_WINDOW" or (self.doors[self.map:closest(self.map.x,self.map.y).id] and "WOOD_DOOR_OPEN" or "WOOD_DOOR_CLOSE"))
+ function c.g:operate(kind,doorId)
+  local hand=kind=="door" and c.avatar and self.vx^2+self.vz^2<.16^2
+   and (self.dashTime or 0)<=0 and c.avatar.clip~="DoorTouch"
+  local ok,id,waiting=operate(self,kind,doorId,hand)
+  if not ok then return false end
+  if kind=="window" then
+   c:emit("WOOD_WINDOW")
    if c.avatar then c.avatar:once("DoorTouch") end
-  end;return ok
+  elseif waiting then
+   c.touchingDoor=id
+   c.avatar:once("DoorTouch")
+  elseif c.touchingDoor==id then
+   c.touchingDoor=nil
+  end
+  return true,id
  end
  c.calendar=require("R6Presentation").calendar(c)
  local advance=c.tick
@@ -220,6 +236,7 @@ local function install(c)
    self.avatar:update(dt)
    if self.tactics.b and (self.tactics.b.hitStop or 0)>0 then self.avatar.node.speed=0 end
   end
+  if self.touchingDoor and not g.doorwork.byId[self.touchingDoor].wait then self.touchingDoor=nil end
   if h.dir.active and h.dir.i<=6 and h.s.root.visible then
    siegeDressing.sample(h.s,self.avatar)
   end

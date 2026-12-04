@@ -66,22 +66,33 @@ function P.ground(b)
   b.boundUnits=b.units
   for j,u in ipairs(b.units) do u.fortIndex=j;u.fortStage=b.fortStage;require("FortSurface").bind(u,b.surfaceMap) end
  end
- if not b.surfaceMap then return end
+ local map=b.surfaceMap
+ if not map then return end
+ local scene=map.sceneCollision
+ local function againstScene(a,px,pz,foot)
+  if px and scene then
+   a.x,a.z=scene:constrain(px,pz,a.x,a.z,foot,.24,.94)
+  end
+ end
  if (b.fortHeight or 0)<=0 then
   for _,team in ipairs({b.allies,b.enemies}) do
    for _,a in ipairs(team) do
     if a.hp>0 and not a.transit and not a.drop then
+     local foot=a.floorY or map:elevation(a.x,a.z)
+     againstScene(a,a.sceneX,a.sceneZ,foot)
      local height=arch.support(a.x,a.z)
      if height or a.onStoneArch then a.floorY=height or 0 end
      a.onStoneArch=height~=nil
-    end
+     a.sceneX,a.sceneZ=a.x,a.z
+    else a.sceneX,a.sceneZ=nil,nil end
    end
   end
   return
  end
- local map,stage=b.surfaceMap,b.fortStage
+ local stage=b.fortStage
  local function support(a)
-  if a.hp<=0 or a.transit or a.drop then return end
+  if a.hp<=0 or a.transit or a.drop then a.sceneX,a.sceneZ=nil,nil;return end
+  againstScene(a,a.sceneX,a.sceneZ,a.floorY or map:elevation(a.x,a.z))
   local x,z=a.x,a.z
   local px,pz=a.groundX,a.groundZ
   if x==px and z==pz and a.floorY==a.groundY then return end
@@ -106,6 +117,7 @@ function P.ground(b)
   a.floorY=height or (solid and (a.floorY or 0)>=solid-.12 and solid) or map:elevation(x,z)
   a.wallAdjacent=height~=nil or walls.deck(stage,x,z,1.45)~=nil
   a.groundX,a.groundZ,a.groundY=x,z,a.floorY
+  a.sceneX,a.sceneZ=x,z
  end
  for _,a in ipairs(b.allies) do support(a) end
  for _,a in ipairs(b.enemies) do support(a) end
@@ -287,7 +299,12 @@ function P.heroInput(b,i,yaw,dt,map)
  if h.dash>0 then x,z=math.sin(h.yaw),math.cos(h.yaw);speed=10.2 end
  local lunge=h.thrust and h.action=="Attack01" and h.actionAge<.16 and 2.8*dt or 0
  local nx,nz=h.x+x*speed*dt+lunge*math.sin(h.yaw),h.z+z*speed*dt+lunge*math.cos(h.yaw)
- if map:clear(nx,h.z) then h.x=nx end;if map:clear(h.x,nz) then h.z=nz end
+ local scene=map.sceneCollision
+ local foot=h.footY or h.floorY or map:elevation(h.x,h.z)
+ if scene then nx=scene:constrain(h.x,h.z,nx,h.z,foot,.27,1) end
+ if map:clear(nx,h.z,foot,false,h.x,h.z) then h.x=nx end
+ if scene then local _,stop=scene:constrain(h.x,h.z,h.x,nz,foot,.27,1);nz=stop end
+ if map:clear(h.x,nz,foot,false,h.x,h.z) then h.z=nz end
 end
 function P.strike(b)
  local h=b.hero

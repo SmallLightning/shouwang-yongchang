@@ -30,13 +30,13 @@ function S.install(c)
  local close=c.close
  function c:close() veil:removeFromParent();close(self) end
  local previousClear=g.map.clear
- function g.map:clear(x,z)
+ function g.map:clear(x,z,...)
   if root.visible then for j,gate in ipairs(gates) do
    local dx,dz=x-gate.x,z-gate.z
    local state=c.tactics.b and c.tactics.b.gates and c.tactics.b.gates[j]
    if (state and state.hp>0 or not state and gate.fraction<.75) and math.abs(dx*math.cos(gate.angle)-dz*math.sin(gate.angle))<.39 and math.abs(dx*math.sin(gate.angle)+dz*math.cos(gate.angle))<gate.width*.5+.16 then return false end
   end end
-  return previousClear(self,x,z)
+  return previousClear(self,x,z,...)
  end
  local wakes,births={},{};c.waterWakeNodes=wakes;c.waterTapCount=0
  for j=1,4 do local n=assert(D.Model3D("v6models/ripple.glb"));g.root:addChild(n);n.visible=false;wakes[j]=n end
@@ -55,7 +55,11 @@ function S.install(c)
  for _,gate in ipairs(gates) do marker({gate.x,gate.z},1.35,function()return root.visible end) end
  for _,building in ipairs(g.map.buildings) do
   if g.registry.items[building.id.."_door"] then
-   local x,z=g.map:entry(building);marker({x,z},1.06)
+   local doorX,doorZ=g.map:entry(building)
+   local x,z=g.map:entry(building,.58)
+   marker({x,z},g.map:elevation(x,z)+.12,function()
+    return (g.map.x-doorX)^2+(g.map.y-doorZ)^2>2.4^2
+   end)
   end
  end
  for _,event in ipairs(require("RoadData")) do

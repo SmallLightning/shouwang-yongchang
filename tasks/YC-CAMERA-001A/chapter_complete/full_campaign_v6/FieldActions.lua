@@ -23,9 +23,11 @@ function F.options(c)
    return true
   end}
  end
- local b=g.map:closest(g.map.x,g.map.y)
- if b and g.registry.items[b.id.."_door"] then local x,z=g.map:entry(b)
-  if (x-g.map.x)^2+(z-g.map.y)^2<=2.4^2 then options[#options+1]={key="door",label=g.doors[b.id] and "关门" or "开门",perform=function()return g:operate("door") end} end
+ local b=g:doorBuilding()
+ if b then
+  local id=b.id
+  options[#options+1]={key="door:"..id,doorId=id,label=g.doorwork:actionLabel(id),
+   perform=function()return g:operate("door",id) end}
  end
  local who,d=g:nearest();local side=(require("CampaignBook").prep[s.day] or Story.sides)[who]
  if side and d<=1.65 and s.ap>0 and not s.optional[s.day..who] then
@@ -38,8 +40,17 @@ function F.selected(c,options)
  for i,o in ipairs(options) do if o.key==c.choiceKey then return i end end
  return 1
 end
-function F.useSelected(c)
- local opts=F.options(c);local action=opts[F.selected(c,opts)]
+function F.useSelected(c,displayedDoor)
+ local opts=F.options(c)
+ local key=displayedDoor and "door:"..displayedDoor or c.choiceKey
+ if key and key:sub(1,5)=="door:" then
+  c.choiceKey=nil
+  for _,action in ipairs(opts) do
+   if action.key==key then return action.perform() end
+  end
+  return false
+ end
+ local action=opts[F.selected(c,opts)]
  c.choiceKey=nil;return action and action.perform()
 end
 return F

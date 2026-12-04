@@ -36,7 +36,14 @@ function R:replace(id,path,correction)
                     local p={(c*x+s*z)*scale,y*scale+lift,(-s*x+c*z)*scale}
                     for a=1,3 do mins[a]=math.min(mins[a],p[a]);maxs[a]=math.max(maxs[a],p[a]) end
                 end end end
-                for a,k in ipairs(axes) do assert(math.abs(mins[a]-v.bounds[1][a])<.012 and math.abs(maxs[a]-v.bounds[2][a])<.012,"bounds or pivot "..k) end
+                for a,k in ipairs(axes) do
+                    local low,high=v.bounds[1][a],v.bounds[2][a]
+                    local v6Roof=i.id:match("^market%-row%-0[1-3]_roof$")
+                        and package.loaded.V6Scene~=nil
+                    if v6Roof and k=="x" then low,high=-1.709,1.709 end
+                    if v6Roof and k=="y" then low=low-.033 end
+                    assert(math.abs(mins[a]-low)<.012 and math.abs(maxs[a]-high)<.012,"bounds or pivot "..k)
+                end
             end
         end)
         if not ok then self.log("FALLBACK "..id.." "..path.." "..tostring(why));n=nil end

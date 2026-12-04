@@ -1,6 +1,7 @@
 local D=require("Dora")
 local Book=require("CampaignBook")
 local A=require("APackActors")
+local Rigid=require("RigidLocomotion")
 local Dialogue=require("DialogueActors")
 local DialogueUI=require("voxel_ui_layer")
 local Story=require("story")
@@ -99,7 +100,12 @@ function W.install(c)
  g.map.fortDeck=function(_,x,z,padding) return deck(x,z,Book.stage(g.story),padding) end
  local baseHeight=g.map.elevation
  function g.map:elevation(x,z) return deck(x,z,Book.stage(g.story)) or baseHeight(self,x,z) end
- function g.map:clear(x,z)
+ function g.map:clear(x,z,foot,ignoreScene,fromX,fromZ)
+  local scene=self.sceneCollision
+  local actor=self.data.actor
+  if scene and not ignoreScene and scene:blocker(x,z,foot or self:elevation(x,z),actor.radius,actor.height,nil,fromX,fromZ) then
+   return false
+  end
   local id=Book.stage(g.story)
   local h=deck(x,z,id)
   local obstacle=wall.solid(id,x,z)
@@ -122,8 +128,9 @@ function W.install(c)
   local len=(dx*dx+dz*dz)^.5;if len==0 then return end
   local distance=self.data.actor.speed*math.min(.15,dt);local steps=math.max(1,math.ceil(distance/.035))
   local function advance(x,z)
-   if not self:clear(x,z) then return end
-   local y=self:elevation(x,z);local footY=self.z+(c.air or 0)
+   local y=self:elevation(x,z)
+   local footY=self.z+(c.air or 0)
+   if not self:clear(x,z,c.airAge and footY or y,false,self.x,self.y) then return end
    if y-footY>self.data.actor.stepHeight+.000001 then return end
    self.x,self.y,self.z=x,z,y
   end
@@ -151,30 +158,34 @@ function W.install(c)
   end
   if c.stagePending and c.stagePending~=id then c.stagePending=nil end
   if c.stagePending and (c.stageFade or 0)<=.25 then stage(c.stagePending);c.stagePending=nil end
-  if id=="alert" then for j,a in ipairs(patrols) do
-   local f=(math.sin(c.h.t*.45-j*.19)+1)*.5
-   local x,z=91.05+f*4.4-.35*j,52.13-f*3.38-.24*j
-   a.root.position=V(x,g.map:elevation(x,z),z);a.root.angleY=math.cos(c.h.t*.45-j*.19)>0 and 128 or -52
-   a.right.angleX=17*math.sin(c.h.t*4-j)
-  end end
+  for j,a in ipairs(patrols) do
+   if id=="alert" then
+    local t=c.h.t
+    if t~=a.patrolTime then
+     local elapsed=a.patrolTime and t-a.patrolTime or 0
+     local f=(math.sin(t*.45-j*.19)+1)*.5
+     local x,z=91.05+f*4.4-.35*j,52.13-f*3.38-.24*j
+     a.root.position=V(x,g.map:elevation(x,z),z);a.root.angleY=math.cos(t*.45-j*.19)>0 and 128 or -52
+     Rigid.update(a,a.body,elapsed,x,z)
+     a.right.angleX=17*math.sin(t*4-j)
+     a.patrolTime=t
+    end
+   elseif a.patrolTime then a.patrolTime=nil;Rigid.reset(a) end
+  end
   for _,w in ipairs(workers) do
    if w.stage==id then
     local t=c.h.t
     if t~=w.lastTime then
      local elapsed=w.lastTime and t-w.lastTime or 0
-     local phase=t*.72+w.x
-     local x=w.x+math.sin(phase)*1.4
+     local x=A.pace(w.a,g.map,w.x,w.z,1.4,.72,elapsed,true,nil,t*.72+w.x)
      w.a.root.position=V(x,g.map:elevation(x,w.z),w.z)
-     local yaw=math.cos(phase)>=0 and math.pi/2 or -math.pi/2
-     local previous=w.yaw or yaw
-     w.yaw=previous+math.atan(math.sin(yaw-previous),math.cos(yaw-previous))*(1-math.exp(-elapsed*8))
-     w.a.root.angleY=math.deg(w.yaw)
      A.locomotion(w.a,elapsed)
      w.cart.position=V(x+1.58,0,w.z);w.cart.angleY=90
      w.lastTime=t
     end
    else
-    w.lastTime,w.a.walkX,w.a.walkZ=nil,nil,nil
+    w.lastTime,w.a.pacePhase=nil,nil
+    A.reset(w.a)
    end
   end
   local remembering=s.page=="纪事" and s.film=="sacrifice"
@@ -274,6 +285,7 @@ function W.install(c)
     end
     if current==3 then x=feastX+((j-1)%6-2.5)*1.04;z=feastZ+(j>6 and 1.20 or -1.20) end
     a.root.position=V(x,0,z);a.root.angleY=current==3 and (j>6 and 180 or 0) or math.deg(math.atan(math.cos(p)*2.8,-math.sin(p)*1.45))
+    if current==3 and self.filmCue~=3 then A.reset(a,x,z) end
     local dx,dz=A.locomotion(a,dt,current==3 and "Idle" or nil)
     if dx then a.root.angleY=math.deg(math.atan(dx,dz)) end
     lights[j].position=V(x,.16*math.sin(p*2),z);lights[j].angleY=current==2 and -90 or a.root.angleY;lights[j].visible=current<3

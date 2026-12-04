@@ -21,7 +21,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File $game -Mode campaign
 
 ## 把试玩包带到另一台电脑
 
-1. 解压 `distribution/YongChang-V6.zip` 到可写的本地目录，保留 `run.ps1` 和 `playdata` 的相对位置。
+1. 在 V6 源码目录运行 `python -B package_playtest.py` 生成试玩包。解压到可写的本地目录，保留启动器和 `playdata` 的相对位置。
 2. 准备完整的 Windows Dora SSR 1.10.2.10。可在解压目录放入包含 `Dora.exe`、`Font` 与 `Script/Lib` 的 `DoraSSR` 目录，或把 `DORA_SSR_HOME` 指向已有引擎。引擎单独提供。
 3. 在解压目录打开 Windows PowerShell，执行以下命令。试玩不需要 Python、Git、浏览器或联网。
 
@@ -29,7 +29,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File $game -Mode campaign
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 -Mode campaign
 ```
 
-工作空间启动时从历史候选、YC-012A、项目立绘及 YC-AUDIO-001A 中读取公共资源。分发包将实际搜索顺序折叠成独立的 `playdata`。其中的 `asset-manifest.csv` 记录每份资源的原目录与哈希。开发者可在 V6 源码目录用 `python -B package_playtest.py` 重建分发包。
+工作空间的资源路径由 V6 的 RuntimePaths.json 维护，包含 YC-012A、现行立绘、音频和共享场景。分发包按同一顺序选择资源，并把当前角色绑定一并收录到 playdata。
 
 ## 操作
 
@@ -40,15 +40,13 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 -Mode campaign
 - **家园**　在庭院菜畦播种、浇水与收获。在家私铺购鲜鱼、面粉或江蟹，在小馆选菜、备料、控火、上菜。每种不同家具首次摆入庭院或室内计 3 点雅致，同类再摆计 1 点。达到 3 点、9 点分别解锁灯盏糕、江蟹生，9 点开放荷影宫灯。收回家具会改变当前雅致，已经解锁的食谱保留。在庭院交互列表或小馆的「观景」切换时辰。
 - **存档**　暂停页可以选择五个槽位，首次试玩可用空槽。自动档 `campaign-v6-autosave.sav`、手动档 `campaign-v6-slot1.sav` 至 `campaign-v6-slot5.sav` 位于 V6 启动目录。战场演练和家园直入各有自己的试玩档。
 
-## 核验材料
+## 本地回归
 
-`REPORT.md` 记录实际结果与限制。原生画面对照图和带乐宣传片位于 `review/`，FHD 逐帧样本位于 `evidence/`。宣传片采用实机帧与项目原声后期混音。
+运行 entrySmoke 检查试玩入口，运行 journey 后另起 Dora 进程运行 reload 检查回归存档。v6B2 可检查石拱桥和宗祠，v6Static 可检查合批视图。启动器在证据目录重新生成当前轮次的输出。
 
-### 常驻静态合批版
-所有试玩入口使用同一份静态场景。输入 `-Mode chapter4` 可直接检查守城视角。开发自检 `-Mode v6Static` 在独立测试存档中输出 QHD 原始节点与合批帧，并检查缩放穿过 56H 和 49H 两个边界。独立包需要已安装的 Dora SSR 1.10.2.10。
 
-### V6 B2 · 石拱桥与宗祠
+## r02 场景资产
 
-当前独立包为 `distribution/YongChang-V6.zip`，解压到空目录。用本机 Dora SSR 1.10.2.10，`-Mode campaign` 从头游玩，`-Mode chapter2` 从第二章急报进入，`-Mode chapter3` 查看第三章宗祠。主角可在主石桥上用 Shift 疾跑、Space 起跳。从码头到老船家的引路已跟随他的新站位。开发验证可用 `-Mode v6B2`，证据保存到启动目录下的 `evidence`。
+运行时的场景替换沿用原有地图标识与碰撞。新增摆件及静态、战术场景使用 `scene_new`。主桥的可见网格与寻路轮廓分别由 `V6Scene` 和 `StoneArch` 管理。打包脚本根据 `V6RetiredModels.json` 排除退役 GLB，包括其他试景仍在使用的同名共享文件。
 
-V2–V5 的专项验收入口在对应历史版本的启动器中提供。V6 的本地回归入口为 `entrySmoke`、`journey` 和 `reload`。先运行 `journey`，再另起进程运行 `reload` 读取回归存档。
+`static_sources.csv`、`rigid_sources.csv` 和旧的场景烘焙脚本保留为旧版构建记录。它们使用旧版的模型、图集或哈希。现行 r02 的场景编译源、批准的 101 件资产和资产到运行路径的接入索引随本地制作候选归档。正式接入与碰撞验收见 [场景重建 r03](SCENE_REBUILD_R03.md)。

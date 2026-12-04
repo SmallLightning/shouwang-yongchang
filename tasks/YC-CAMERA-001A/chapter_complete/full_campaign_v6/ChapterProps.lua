@@ -1,15 +1,16 @@
+local D=require("Dora")
 -- Surface-mounted props stay within the existing furniture/wall footprint.
 return function(c)
- local s,g=c.h.s,c.g;local wood,metal,straw=0x886442,0x555553,0xb99860
+ local s,g=c.h.s,c.g;local wood=0x886442
  local parts={}
  local function add(x,y,z,w,h,d,col)
   local n=s:part(g.root,x,y,z,w,h,d,col);parts[#parts+1]=n;return n
  end
- -- Anvil on the forge bench, target faces on the yard shed.
- add(124.49,.78,47.99,.42,.12,.27,metal);add(124.49,.91,47.99,.24,.16,.19,metal)
- add(124.44,1.03,47.99,.61,.10,.21,metal)
+ -- Reuse the original shed locations for the two new practice boards.
  for _,x in ipairs({139.52,140.72}) do
-  add(x,.98,42.27,.62,.62,.07,straw);add(x,.98,42.315,.24,.24,.025,0x87523a)
+  local target=assert(D.Model3D("scene_new/55-yard-target.glb"))
+  target.position=D.Vec3(x,.36,42.35);target.scale=D.Vec3(.76,.76,.76)
+  g.root:addChild(target);parts[#parts+1]=target
  end
  for j=1,3 do add(35.0+j*.22,.92,86.99,.036,1.55,.04,wood) end
  -- Light reeds grow in water alongside the berth, outside its deck.

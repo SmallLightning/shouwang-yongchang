@@ -4,6 +4,7 @@ local D=require("Dora")
 local V=D.Vec3
 local arrowMotion=require("SiegeArrows")
 local dressing=require("SiegeDressing")
+local Rigid=require("RigidLocomotion")
 local S={}
 local strikeArrow=42
 -- Keep the defending line clear of the fallen hero and the stonework.
@@ -30,7 +31,7 @@ local function settle(m,fall)
  end
  n.y=.008-low
  for i,shade in ipairs(m.footShadows) do
-  local point=n:convertToWorldSpace(V(i==1 and -.149 or .149,0,.012))
+  local point=m.soleAnchors[i]:convertToWorldSpace(V(0,0,0))
   dressing.placeContact(shade,point,math.max(0,point.y-.008))
  end
  local chest=n:convertToWorldSpace(V(0,.84,.02))
@@ -45,9 +46,8 @@ function S.new(stage)
    local z=side==1 and mark[2] or (pair<=5 and -6.90 or -8.80)
    local kind=side==1 and (pair%3==0 and 2 or 3) or 5
    local dressed=side==1 and stage.siegeDressing~=nil
-   local path=dressed and "motion/siege-guard-"..kind..".glb" or "battle/models/unit"..kind..".glb"
-   local n=assert(D.Model3D(path))
-   self.root:addChild(n);n.scale=V(.63,.63,.63)
+   local n=Rigid.model(self.root,dressed and "siege-guard-"..kind or "unit"..kind)
+   n.scale=V(.63,.63,.63)
    local hilt
    if kind==3 then
     hilt=D.Node3D();n:addChild(hilt);hilt.position=V(.34,.68,.08)
@@ -55,6 +55,11 @@ function S.new(stage)
    end
    local actor={n=n,hilt=hilt,kind=kind,x=x+(side-1)*.36,z=z,side=side,phase=pair*.71+side*1.4,pair=pair}
    if dressed then
+    actor.soleAnchors={}
+    for i,name in ipairs({"LegL","LegR"}) do
+     local mark=D.Node3D();mark.position=V(0,-.445,.012)
+     assert(n:attachToNode(name,mark),name);actor.soleAnchors[i]=mark
+    end
     actor.footShadows={dressing.contact(self.root,.23,.29),dressing.contact(self.root,.23,.29)}
     actor.bodyShadow=dressing.contact(self.root,.39,.48)
    end
@@ -95,7 +100,10 @@ function S.new(stage)
  return self
 end
 function S.place(self,shot,duration,hero)
- if shot==1 then self.strike=nil end
+ if shot==1 then
+  self.strike=nil
+  for _,m in ipairs(self.men) do Rigid.reset(m) end
+ end
  if hero and (shot==2 or shot==3 and not self.strike) then
   local hitAt=self.clock+(shot==2 and duration or 0)+.4
   local contact,direction=hero:prologueStrikeMark()
@@ -123,7 +131,9 @@ function S.sample(self,dt,shot,u,sound)
   local jab=math.max(0,math.sin(beat))^3
   local fall=m.pair%4==0 and m.side==1 and math.min(1,math.max(0,(t-2.4-m.pair*.22)*2)) or 0
   local rootY=m.footShadows and 0 or .06+.065*math.abs(math.sin(beat))-.02*fall
-  m.n.position=V(m.x+.12*math.sin(beat*.65),rootY,m.z+side*(.78-.28*jab+.25*math.cos(.8*t+m.phase)))
+  local x,z=m.x+.12*math.sin(beat*.65),m.z+side*(.78-.28*jab+.25*math.cos(.8*t+m.phase))
+  Rigid.update(m,m.n,dt,x,z,fall>0 and "Fall" or nil,.63)
+  m.n.position=V(x,rootY,z)
   local guard=m.kind==3 and math.max(0,-math.sin(beat)) or 0
   m.n.angleY=(m.side==1 and 180 or 0)+14*math.sin(beat)+26*guard
   m.n.angleX=(m.kind==3 and -9 or -33)*jab+fall*78;m.n.angleZ=6*math.cos(beat)+fall*14
