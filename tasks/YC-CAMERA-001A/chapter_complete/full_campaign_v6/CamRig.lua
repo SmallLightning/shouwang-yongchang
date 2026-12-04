@@ -5,6 +5,47 @@ local function clamp(x,a,b)return math.max(a,math.min(b,x))end
 local function wrap(x)return (x+math.pi)%(2*math.pi)-math.pi end
 local function mix(a,b,k)return a+(b-a)*k end
 local function copy(t)local r={};for k,v in pairs(t) do r[k]=v end;return r end
+local lensRays={{0,0},{.10,0},{-.10,0},{0,.09},{0,-.09}}
+local turnProbeTimes={.08,.16,.25,.34}
+
+local function clearance(self,x,y,z,yaw,pitch,dist,rays,blockers)
+ local sy,cy=math.sin(yaw),math.cos(yaw)
+ local vx,vy,vz=sy*math.cos(pitch),math.sin(pitch),cy*math.cos(pitch)
+ local limit=dist
+ for _,q in ipairs(rays) do
+  local ox,oy,oz=x+q[1]*cy,y+q[2],z-q[1]*sy
+  local ex,ey,ez=ox+vx*dist,oy+vy*dist,oz+vz*dist
+  self.stage.world:raycast(V(ox,oy,oz),V(ex,ey,ez),function(body,p)
+   local hit=(p.x-ox)*vx+(p.y-oy)*vy+(p.z-oz)*vz
+   limit=math.min(limit,math.max(.13,hit-.15))
+   if blockers then blockers[body]=true;self.rayHits=self.rayHits+1 end
+   return true
+  end)
+  local doors=self.stage.doors
+  local hit=doors and doors:trace(ox,oy,oz,ex,ey,ez)
+  if hit then
+   limit=math.min(limit,math.max(.13,hit*dist-.15))
+   if blockers then self.rayHits=self.rayHits+1 end
+  end
+ end
+ return limit
+end
+
+local turnRays={{0,0},{.10,0},{-.10,0}}
+local function easeForTurn(self,dt,x,y,z,yawBefore,dist,hard)
+ if dt<=0 or not self.lastFocusX then return hard end
+ local turn=wrap(self.yaw-yawBefore)/dt
+ local moveX,moveZ=(x-self.lastFocusX)/dt,(z-self.lastFocusZ)/dt
+ if math.abs(turn)<.18 and moveX^2+moveZ^2<.25 then return hard end
+ local shown=self.safeDist or dist
+ local speed=0
+ for _,ahead in ipairs(turnProbeTimes) do
+  local projected=clearance(self,x+clamp(moveX*ahead,-.58,.58),y,z+clamp(moveZ*ahead,-.58,.58),
+   self.yaw+clamp(turn*ahead,-.67,.67),self.pitch,shown,turnRays)
+  speed=math.max(speed,(shown-projected)/(.025+ahead*.66))
+ end
+ return speed>0 and math.min(hard,math.max(.13,shown-speed*dt)) or hard
+end
 function R.new(stage)
  local r=setmetatable({stage=stage,node=D.Camera3D("YC-CAMERA-001A"),mode="explore",
   yaw=.48,pitch=.36,dist=4.3,offset=.64,delay=1.45,inactive=0,auto=true,invert=false,sens=1,
@@ -18,6 +59,7 @@ end
 function R:restore(s)
  self.mode="explore";self.yaw,self.pitch,self.dist,self.offset=s.yaw,s.pitch,s.dist,s.offset
  self.goal=copy(s.goal);self.inactive=0;self.followX=nil;self.followZ=nil;self.safeDist=nil
+ self.lastFocusX,self.lastFocusZ=nil,nil
  self.blendFrom=self.pose;self.blendTime=0
 end
 function R:observe()
@@ -42,6 +84,7 @@ function R:look(p)
 end
 function R:tick(dt,moving,panX,panZ,paused)
  local a=self.stage.hero;local k=1-math.exp(-dt*10)
+ local yawBefore=self.yaw
  if not paused then self.inactive=self.inactive+dt end
  self.yaw=wrap(self.yaw+wrap(self.goal.yaw-self.yaw)*k)
  self.pitch=mix(self.pitch,self.goal.pitch,k);self.dist=mix(self.dist,self.goal.dist,k)
@@ -58,17 +101,11 @@ function R:tick(dt,moving,panX,panZ,paused)
  local limit=self.dist;local blockers={}
  if self.mode=="explore" then
   -- Five parallel rays protect the lens near-plane and catch thin jambs.
-  for _,q in ipairs({{0,0},{.10,0},{-.10,0},{0,.09},{0,-.09}}) do
-   local ox,oy,oz=x+q[1]*math.cos(self.yaw),y+q[2],z-q[1]*math.sin(self.yaw)
-   local ex,ey,ez=ox+vx*self.dist,oy+vy*self.dist,oz+vz*self.dist
-   self.stage.world:raycast(V(ox,oy,oz),V(ex,ey,ez),function(body,p)
-    local d=(p.x-ox)*vx+(p.y-oy)*vy+(p.z-oz)*vz
-    limit=math.min(limit,math.max(.13,d-.15));blockers[body]=true;self.rayHits=self.rayHits+1;return true
-   end)
-   local doors=self.stage.doors
-   local hit=doors and doors:trace(ox,oy,oz,ex,ey,ez)
-   if hit then limit=math.min(limit,math.max(.13,hit*self.dist-.15));self.rayHits=self.rayHits+1 end
-  end
+  limit=clearance(self,x,y,z,self.yaw,self.pitch,self.dist,lensRays,blockers)
+  if not paused and not self.blendFrom then limit=easeForTurn(self,dt,x,y,z,yawBefore,self.dist,limit) end
+  self.lastFocusX,self.lastFocusZ=x,z
+ else
+  self.lastFocusX,self.lastFocusZ=nil,nil
  end
  for _,b in ipairs(self.stage.blocks) do if b.fade then
   b.hold=blockers[b.body] and .16 or math.max(0,b.hold-dt)

@@ -8,14 +8,7 @@ return function(c,pane,button,k)
  if e["active"..edit.id]~=1 then for i=1,6 do if e["active"..i]==1 then edit.id=i;break end end end
  local id=edit.id;local p,sp=M.pool(s);local stats=M.stats(s,id)
  local function btn(text,on,w,f,height,icon)
-  button(text,on,f,w*k,(height or 55)*k)
-  if icon then
-   local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
-   local state=c.g.uiState
-   state.inlineIcons=state.inlineIcons or {}
-   local size=30*k
-   state.inlineIcons[#state.inlineIcons+1]={id=icon,x=a.x+11*k,y=(a.y+b.y-size)/2,size=size}
-  end
+  button(text,on,f,w*k,(height or 55)*k,icon~=nil,false,icon and {icon=icon})
  end
  local unitIcons=require("ArtIcons").units
  local serviceIcons={"unit_reserve","weapon","basket"}
@@ -28,7 +21,7 @@ return function(c,pane,button,k)
   end end
   UI.Separator()
   T.color(D.Color(0xffdfbc8b),"营务管理")
-  btn("＋ 新增乡勇营",false,160,function()local n=M.add(s);if n then select(n);save() else edit.message="最多编设六营" end end,46)
+  btn("新增乡勇营",false,160,function()local n=M.add(s);if n then select(n);save() else edit.message="最多编设六营" end end,46)
   UI.SameLine()
   btn("× 解编本营",false,160,function() if M.remove(s,id) then select(1);save() else edit.message="请保留一支有兵力的乡勇营" end end,46)
   if not edit.buffer then edit.buffer=D.Buffer(64);edit.buffer.text=M.name(e,id) end
@@ -38,10 +31,13 @@ return function(c,pane,button,k)
    UI.PushStyleColor("FrameBg",D.Color(0xff6d5c4c),function()UI.InputText("##camp_name",edit.buffer)end)
   end)
   local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
-  local value=edit.buffer.text
-  local ink=c.g.uiState.buttonInk
-  ink[#ink+1]={id="##camp_name_ink",label=value~="" and value or "输入营名",x=a.x,y=a.y,
-   w=b.x-a.x,h=b.y-a.y,hot=UI.IsItemHovered(),selected=UI.IsItemActive(),left=true}
+  local state=c.g.uiState
+  local field="##camp_name"
+  if UI.IsItemVisible() then
+   state.buttonInk[#state.buttonInk+1]={id=field,label=edit.buffer.text~="" and edit.buffer.text or "输入营名",
+       x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=UI.IsItemHovered(),selected=UI.IsItemActive(),left=true}
+   if state.auditRects then state.auditRects[field]={a.x,a.y,b.x,b.y} end
+  end
   btn("保存营名",true,330,function()if M.rename(s,id,edit.buffer.text) then save() else edit.message="营名可用一至八字" end end,48)
  end)
  pane("camp_grid",525,135,765,770,function()
@@ -69,7 +65,7 @@ return function(c,pane,button,k)
  pane("camp_stats",1320,135,465,790,function()
   T.color(D.Color(0xffdfbc8b),"战团属性")
   local rows={{"总兵力",stats.count,54},{"近战杀伤",stats.melee,300},{"远程压制",stats.ranged,270},
-   {"防线韧性",stats.defense,460},{"行军 H/s",stats.speed,6},{"组织上限 %",100*stats.maxMorale,110},{"精锐加成 %",stats.experience*1.25,25}}
+   {"防线韧性",stats.defense,460},{"行军速度",stats.speed,6},{"组织上限 %",100*stats.maxMorale,110},{"精锐加成 %",stats.experience*1.25,25}}
   for _,row in ipairs(rows) do
    T.text(("%s　%.1f"):format(row[1],row[2]))
    UI.PushStyleColor("PlotHistogram",D.Color(0xffc89b63),function()

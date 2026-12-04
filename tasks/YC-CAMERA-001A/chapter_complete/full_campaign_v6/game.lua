@@ -133,11 +133,17 @@ function Game:restore()
     local previous=self.story;self.story=s
     local map=self.map
     local scene=map.sceneCollision
+    local phase=map.stageForWalls and map:stageForWalls()
+    if map:trimmedAt(x,z) then
+        local nx,nz=require("LayoutRestore").fromTrim(map,x,z,phase)
+        if not nx then self.story=previous;self:setOpenParts(prevD,prevW);return false end
+        self.log(("old save map edge moved %.3f %.3f -> %.3f %.3f"):format(x,z,nx,nz))
+        x,z=nx,nz
+    end
     local foot=map:elevation(x,z)
     local clear=map:clear(x,z,foot,true)
     if clear and scene then
         local actor=map.data.actor
-        local phase=map:stageForWalls()
         if scene:blocker(x,z,foot,actor.radius,actor.height,phase) then
             local nx,nz=scene:restorePoint(map,x,z,phase)
             clear=nx~=nil

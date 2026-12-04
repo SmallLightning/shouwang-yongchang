@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE.parent / "r2/motion/GuSuchuan-ACT-R2.glb"
+SOURCE = HERE / "authoring/GuSuchuan-ACT-R2-source.glb"
 OUTPUT = HERE / "motion/GuSuchuan-ACT-R2.glb"
 SCALE = .413054415
 LIFT = .039501042

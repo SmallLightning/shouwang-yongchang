@@ -1,3 +1,4 @@
+local UIStyle=require("VoxelStyle")
 local D=require("Dora")
 local Book=require("CampaignBook")
 local A=require("APackActors")
@@ -34,7 +35,12 @@ local durations={sacrifice=16,survey=7,closure=8,patrol=8,folk=23,modern=13}
 function W.install(c)
  local g=c.g;local root=group(g.root);local stageRoots={}
  for _,id in ipairs({"alert","works","raised","fort","modern"}) do stageRoots[id]=group(root);stageRoots[id].visible=false end
- for _,id in ipairs({"works","raised","fort"}) do mesh(stageRoots[id],id) end
+ for _,id in ipairs({"works","raised"}) do mesh(stageRoots[id],id) end
+ local fortDetail=mesh(stageRoots.fort,"fort")
+ local fortOverview=assert(D.Model3D("scene_new/fort-overview.glb"))
+ stageRoots.fort:addChild(fortOverview)
+ fortOverview.visible=false
+ local usingOverview=false
  for _,p in ipairs({{77,72},{89,51},{93,53}}) do mesh(stageRoots.alert,"bales",p[1],0,p[2]);mesh(stageRoots.alert,"standard",p[1]+1,0,p[2]) end
  local patrols={}
  for j=1,3 do patrols[j]=person(stageRoots.alert,"instructor",88,52) end
@@ -73,7 +79,7 @@ function W.install(c)
  local label=D.Label("sarasa-mono-sc-regular",29);captionsRoot:addChild(label);label.color=D.Color(0xfff1eee4)
  local plate=D.DrawNode();captionsRoot:addChild(plate);plate.order=-1
  local dialogueRoot=D.Node();D.Director.ui:addChild(dialogueRoot);dialogueRoot.order=160;dialogueRoot.visible=false
- local lastCaption
+ local lastCaption,lastSubtitle
  local function drawCaption(line,story)
   if line[3] then
    captionsRoot.visible=false;dialogueRoot.visible=true
@@ -87,12 +93,19 @@ function W.install(c)
    end
   else
    dialogueRoot.visible=false;captionsRoot.visible=true
-   label.text=line[2]
+   if lastSubtitle~=line then
+    lastSubtitle=line
+    local lines=UIStyle.lines(line[2],29,980)
+    label.text=table.concat(lines,"\n")
+    label.anchor=D.Vec2(.5,.5);label.alignment="Center"
+    local width,height=math.max(300,label.width+48),math.max(56,label.height+28)
+    plate:clear();UIStyle.plate(plate,-width/2,-height/2,width,height,0xe83b2d22,0xffa58355)
+   end
    local scale=math.min(D.View.size.width/1440,D.View.size.height/810)
-   captionsRoot.scaleX,captionsRoot.scaleY=scale,scale;captionsRoot.y=-D.View.size.height*.37
+   captionsRoot.scaleX,captionsRoot.scaleY=scale,scale
+   captionsRoot.y=-D.View.size.height*.5+(label.height*.5+31)*scale
   end
  end
- plate:drawPolygon({D.Vec2(-540,-45),D.Vec2(540,-45),D.Vec2(540,45),D.Vec2(-540,45)},D.Color(0xdd2e2924))
  local oldClear=g.map.clear
  local wall=require("FortWallPhysics")
  local function deck(x,z,stage,padding) return wall.deck(stage,x,z,padding) end
@@ -152,6 +165,11 @@ function W.install(c)
   c.worldStage=id;c.log("world stage "..id)
  end
  local function position()
+  local t=c.tactics
+  local overview=t.b~=nil and t.lod~=nil and t.lod.active==true
+  if overview~=usingOverview then
+   usingOverview=overview;fortOverview.visible=overview;fortDetail.visible=not overview
+  end
   local s=g.story;local id=s.film=="closure" and (c.filmTime or 0)>3 and "fort" or Book.stage(s);if id~=c.worldStage then
    if not c.worldStage then stage(id)
    elseif c.stagePending~=id then c.stagePending=id;c.stageFade=.5 end

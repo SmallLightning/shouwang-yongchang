@@ -53,7 +53,7 @@
 - `docs/AUDIO_EVENT_MAP.md`：全量 53 个事件 ID、声道/循环/优先级/衰减距离与镜头/动作预留绑定表。
 - `docs/ASSET_CATALOG.md`：全量 53 个 WAV 的事件 ID、时长、格式、峰值/RMS、设计摘要、后期链与 SHA-256 总表。
 - `docs/LICENSE_AND_SOURCE.md`：100% 本地原创物理/频谱合成的版权与商用授权说明。
-- `logs/GENERATION_LOG.md`、`logs/AUDITION_LOG.md`、`logs/VERSION_LOG.md`、`logs/SHA256SUMS.txt`、`logs/qa_verification_report.json`。
+- 音频清单位于任务根目录的 ASSET_SHA256SUMS.txt。生成及试听记录可从 Git 历史追溯。
 - `scripts/dsp_core.py`、`scripts/generate_music.py`、`scripts/generate_sfx_p0.py`、`scripts/generate_sfx_p1.py`、`scripts/verify_audio_assets.py`（完全确定性可复现）。
 
 ---

@@ -16,9 +16,7 @@ TASKS = ROOT.parents[2]
 sys.path.insert(0, str(TASKS / "YC-012A/tools"))
 from glb import GLB
 
-SEARCH = [ROOT, *(CHAPTER / f"full_campaign_v{i}" for i in (4, 3, 2)),
-          CHAPTER / "full_campaign", *(CHAPTER / f"r{i}" for i in range(8, 1, -1)),
-          CHAPTER, CHAPTER.parent, TASKS / "YC-012A"]
+SEARCH = [ROOT, CHAPTER, CHAPTER.parent, TASKS / "YC-012A"]
 TERRAIN = Path("quality_models")
 ORIGINAL_PAVING = ("streets", "market-bridge-plaza")
 ATLAS = TERRAIN / "static-terrain.glb"

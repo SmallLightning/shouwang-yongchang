@@ -117,10 +117,13 @@ function Lighting.install(c,root)
   local atDock=pose and not home and (pose[4]-dock[1])^2+(pose[6]-dock[2])^2<25^2
   local near=g.root.visible and not future and not c.tactics.b and close and (atDock or home) or false
   local shoreShade=riverside(pose,pose and close and g.root.visible and not future and not home and not c.tactics.b)
-  local shadow=(near or shoreShade) and nightWeight<.85
-  local size=future and 2048 or shadow and 1024 or originalSize
-  if active~=size then view.shadowMapSize=size;active=size end
-  daylight.castShadow=shadow
+  -- Free exploration uses the existing world and actor contact shadows.
+  -- Keep the full shadow pass on authored shots and avoid reallocating a
+  -- shadow map as the exploration camera crosses a detail-zone boundary.
+  local shadow=(near or shoreShade) and nightWeight<.85 and c.h.dir.active or false
+  local size=future and 2048 or shadow and 1024
+  if size and active~=size then view.shadowMapSize=size;active=size end
+  if daylight.castShadow~=shadow then daylight.castShadow=shadow end
   fill.visible=near
   contact(contacts[1],c.avatar and c.avatar.anchor,near)
   contact(contacts[2],c.dressing.actors.boatman.root,near and atDock)

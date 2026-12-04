@@ -1,6 +1,7 @@
 local Type=require("ReadableType")
 -- 《守望·永昌》Dora SSR 1.10.2 全屏满幅扩展功能界面（严格对齐 HTML 原型 1920x1080 比例与大按钮尺寸）
 local D = require("Dora")
+local Style=require("VoxelStyle")
 local UI = require("ImGui")
 
 local M = {}
@@ -59,7 +60,7 @@ function M.new(g, uiState, styledBtn)
     local function showToast(msg) st.toast = msg; st.toastT = 2.4 end
 
     local function fullFrame(fn)
-        local sc=D.App.visualSize.height/1080
+        local sc=uiState.view.k
         UI.PushStyleVar("WindowPadding", D.Vec2(24*sc,20*sc), function()
             UI.PushStyleVar("FramePadding", D.Vec2(16*sc,10*sc), function()
                 UI.PushStyleVar("ItemSpacing", D.Vec2(14*sc,14*sc), fn)
@@ -72,7 +73,7 @@ function M.new(g, uiState, styledBtn)
         UI.SameLine(rowW - 360)
         styledBtn("  " .. list[st.cfg[idxKey]] .. "  ▸##" .. idxKey, false, function()
             st.cfg[idxKey] = (st.cfg[idxKey] % #list) + 1
-        end, 300, 46)
+        end, 300*uiState.view.k, 46*uiState.view.k)
         UI.Separator()
     end
 
@@ -89,7 +90,8 @@ function M.new(g, uiState, styledBtn)
 
         local vs = D.App.visualSize
         local vw, vh = vs.width, vs.height
-        local sx, sy = vw / 1920, vh / 1080
+        local view=uiState.view
+        local sx, sy = view.k,view.k
         local function px(x) return x * sx end
         local function py(y) return y * sy end
 
@@ -97,7 +99,7 @@ function M.new(g, uiState, styledBtn)
             -- 顶部右侧通用返回按钮（暂停除外）
             if not (st.confirm or st.resPending) then
             if ov ~= "pause" then
-                UI.SetNextWindowPos(D.Vec2(vw - px(56), py(44)), "Always", D.Vec2(1, 0))
+                UI.SetNextWindowPos(Style.pos(view,1864,44), "Always", D.Vec2(1, 0))
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###ext_top_back", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove" }, function()
                     styledBtn("  返回 [Esc]  ", false, function()
@@ -109,8 +111,8 @@ function M.new(g, uiState, styledBtn)
 
             if ov == "pause" then
                 -- 中左：无外框悬浮木质菜单列（与 HTML 1:1 一致）
-                UI.SetNextWindowPos(D.Vec2(px(340), py(180)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(622), py(766)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,340,180), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(622),py(766)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###pause_menu", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
                     local bw, bh = px(540), py(78)
@@ -162,8 +164,8 @@ function M.new(g, uiState, styledBtn)
                 end)
 
                 -- 右侧：透明内容叠在底层 8px 阶梯切角卡片之上
-                UI.SetNextWindowPos(D.Vec2(px(1002), py(281)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(680), py(523)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,1002,281), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(680),py(523)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###pause_status", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
                     Type.color(D.Color(0xFFDFBC8B), "当前章节状态")
@@ -192,8 +194,8 @@ function M.new(g, uiState, styledBtn)
 
             elseif ov == "settings" then
                 -- 左栏：无外框悬浮五分类导航（与 HTML 1:1 一致，左对齐锐利方块按钮）
-                UI.SetNextWindowPos(D.Vec2(px(40), py(144)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(300), py(760)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,40,144), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(300),py(760)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###set_nav", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
                     for _, tab in ipairs({ "画面设置", "声音设置", "操作设置", "游戏设置", "辅助功能" }) do
@@ -205,7 +207,7 @@ function M.new(g, uiState, styledBtn)
 
                 -- 右栏：透明内容叠在底层 8px 阶梯切角暖墨大面板上（1490 x 760）
                 local rW = px(1476)
-                UI.SetNextWindowPos(D.Vec2(px(376), py(154)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowPos(Style.pos(view,376,154), "Always", D.Vec2(0, 0))
                 UI.SetNextWindowSize(D.Vec2(rW, py(766)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###set_body", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
@@ -233,8 +235,8 @@ function M.new(g, uiState, styledBtn)
                 end)
 
                 -- 底部无外框操作条（贴合底层细木界线，与 HTML 1:1 一致）
-                UI.SetNextWindowPos(D.Vec2(px(40), py(972)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(1840), py(96)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,40,972), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(1840),py(96)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###set_ftr", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
                     Type.text(("当前生效分辨率：%s   ·   UI 缩放：%d%%"):format(tostring(D.App.bufferSize.width).."×"..tostring(D.App.bufferSize.height), st.cfg.uiScale))
@@ -254,60 +256,63 @@ function M.new(g, uiState, styledBtn)
                 end)
 
             elseif ov == "inventory" then
-                UI.SetNextWindowPos(D.Vec2(px(40), py(138)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowPos(Style.pos(view,137,153), "Always", D.Vec2(0, 0))
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###inv_tabs", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove" }, function()
-                    for _, c in ipairs({ "全部", "装备", "材料", "粮食", "道具", "任务物品" }) do
-                        styledBtn(c, st.invCat == c, function() st.invCat = c; st.invSel = 1 end, px(140), py(48))
+                    for _,c in ipairs({ "全部", "装备", "材料", "粮食", "道具", "任务物品" }) do
+                        styledBtn(c,st.invCat==c,function()st.invCat=c;st.invSel=1 end,
+                            px(c=="任务物品" and 154 or 112),py(50))
                         UI.SameLine()
                     end
                 end)
-
-                local list = {}
-                for _, it in ipairs(inventory(g.story)) do
-                    if st.invCat == "全部" or it.cat == st.invCat then list[#list + 1] = it end
+                local items={}
+                for _,it in ipairs(inventory(g.story)) do
+                    if st.invCat=="全部" or it.cat==st.invCat then items[#items+1]=it end
                 end
-                local cur = list[st.invSel] or list[1]
-
-                -- 左栏与右栏均透明贴合底层 8px 阶梯切角体素大板
-                UI.SetNextWindowPos(D.Vec2(px(64), py(222)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(1214), py(704)), "Always")
+                st.invSel=math.max(1,math.min(st.invSel,#items))
+                local cur=items[st.invSel]
+                UI.SetNextWindowPos(Style.pos(view,137,248), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(1043),py(672)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###inv_grid", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
-                    for i, it in ipairs(list) do
-                        local tag = (it.equipped and "[已装] " or "")
-                        local lbl = ("%s%s\n\n数量：%d##slot_%d"):format(tag, it.name, it.qty, i)
-                        local function slot() styledBtn(lbl, i == st.invSel, function() st.invSel = i end, px(276), py(140)) end
-                        if it.special then UI.PushStyleColor("Border",D.Color(0xff6fa597),slot) else slot() end
-                        if i % 4 ~= 0 and i < #list then UI.SameLine() end
+                    local slots=math.max(10,math.ceil(#items/5)*5)
+                    for i=1,slots do
+                        local it=items[i]
+                        if it then
+                            local id=("%s##slot_%d"):format(it.name,i)
+                            styledBtn(id,i==st.invSel,function()st.invSel=i end,px(180),py(145),false,false,
+                                {item=true,caption=it.name,quantity=it.qty,equipped=it.equipped,
+                                 icon=require("ArtIcons").items[it.name],jade=it.special})
+                        else
+                            styledBtn("##empty_"..i,false,nil,px(180),py(145),false,false,{item=true,empty=true})
+                        end
+                        if i%5~=0 then UI.SameLine() end
                     end
                 end)
-
-                UI.SetNextWindowPos(D.Vec2(px(1322), py(222)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(534), py(704)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,1213,248), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(539),py(560)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###inv_detail", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
+                    local dark= D.Color(Style.ink)
                     if cur then
-                        Type.color(D.Color(cur.special and 0xFF6FA597 or 0xFFDFBC8B), cur.name)
-                        Type.text(cur.quality .. "   ·   持有：" .. cur.qty)
+                        local art=require("ArtIcons")
+                        if art.items[cur.name] then
+                            Type.icon(art.items[cur.name],px(52));UI.SameLine()
+                        end
+                        Type.color(D.Color(cur.special and 0xff285d50 or Style.ink),cur.name)
+                        Type.wrap(cur.quality.." · 持有 "..cur.qty,dark)
                         UI.Separator()
                         if cur.special then
-                            Type.color(D.Color(0xFF6FA597), "时空核心信物（全游戏唯一玉青专属）")
-                            Type.color(D.Color(0xFFDDF2EC), "战中每波一次 · 探索时随身携带")
-                            Type.wrap("每波可回溯一次，战后可返回战前布阵。")
-                            UI.Separator()
+                            Type.wrap("战中每波可回溯一次，战后可返回战前布阵。",dark)
                         end
-                        Type.wrap(cur.desc)
+                        Type.wrap(cur.desc,dark)
                         UI.Separator()
-                        Type.wrap("获取来源：" .. (cur.source or "永昌聚落"))
-                        UI.Separator()
-                        UI.TextDisabled(cur.special and "核心剧情信物 · 不可丢弃" or "由章节任务管理")
-                    else Type.text("这个分类暂无物品。")
-                    end
+                        Type.wrap("获取来源："..(cur.source or "永昌聚落"),dark)
+                        Type.wrap(cur.special and "核心剧情信物 · 不可丢弃" or "由章节任务管理",dark)
+                    else Type.wrap("这个分类暂无物品。",dark) end
                 end)
-
             elseif ov == "codex" then
-                UI.SetNextWindowPos(D.Vec2(px(56), py(138)), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowPos(Style.pos(view,56,138), "Always", D.Vec2(0, 0))
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###cdx_tabs", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove" }, function()
                     for _, t in ipairs({ "兵书", "图鉴", "任务日志", "角色详情" }) do
@@ -316,8 +321,8 @@ function M.new(g, uiState, styledBtn)
                     end
                 end)
 
-                UI.SetNextWindowPos(D.Vec2(px(56), py(214)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(1808), py(760)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,56,214), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(1808),py(760)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###cdx_body", { "NoDecoration", "NoSavedSettings", "NoMove", "NoScrollbar", "NoScrollWithMouse" }, function()
                     if st.codexTab=="图鉴" then
@@ -337,7 +342,7 @@ function M.new(g, uiState, styledBtn)
                         uiState.bingshuRows = {}
                         for idx, b in ipairs(BINGSHU) do
                             local cp = UI.GetCursorScreenPos()
-                            uiState.bingshuRows[idx] = 1080 - (cp.y / sy) - 24
+                            uiState.bingshuRows[idx] = 1080 - ((cp.y-view.y) / sy) - 24
                             UI.Indent(px(76))
                             Type.color(D.Color(0xFF8A5A3B), "[" .. b[1] .. "]  " .. b[2])
                             Type.wrap(b[3])
@@ -367,33 +372,33 @@ function M.new(g, uiState, styledBtn)
                 if D.Mouse.leftButtonPressed and not uiState.mapMouse then
                     local m=UI.GetMousePos();local best=26^2
                     for _,hit in ipairs(uiState.atlasHits or {}) do
-                        local d=(m.x/sx-hit[2])^2+(1080-m.y/sy-hit[3])^2
+                        local d=((m.x-view.x)/sx-hit[2])^2+(1080-(m.y-view.y)/sy-hit[3])^2
                         if d<best then best=d;uiState.mapDest=hit[1] end
                     end
                 end
                 uiState.mapMouse=D.Mouse.leftButtonPressed
                 -- 右侧满高地点详情栏（440 x 860，与左侧 1344 x 860 舆图严格齐平）
-                UI.SetNextWindowPos(D.Vec2(px(1424), py(134)), "Always", D.Vec2(0, 0))
-                UI.SetNextWindowSize(D.Vec2(px(440), py(860)), "Always")
+                UI.SetNextWindowPos(Style.pos(view,1424,134), "Always", D.Vec2(0, 0))
+                UI.SetNextWindowSize(D.Vec2(px(440),py(860)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###map_side", { "NoDecoration", "NoSavedSettings", "NoMove", "NoScrollbar", "NoScrollWithMouse" }, function()
-                    local p=require("Atlas").point(g,uiState.mapDest);local sel={name=uiState.mapDest,tag="导航标记",desc=p and ("地图坐标 %.1f / %.1f H"):format(p[1],p[2]) or ""};for _,ev in ipairs(require("RoadData")) do if ev[1]==uiState.mapDest then sel.name=ev[2] end end
+                    local sel={name=uiState.mapDest,tag="导航标记"};for _,ev in ipairs(require("RoadData")) do if ev[1]==uiState.mapDest then sel.name=ev[2] end end
                     for _, m in ipairs(MAP_INFO) do if m.id == uiState.mapDest then sel = m end end
                     Type.color(D.Color(0xFFDFBC8B), sel.name)
                     Type.text(sel.tag)
-                    UI.Separator()
-                    Type.wrap(sel.desc)
+                    if sel.desc and sel.desc ~= "" then
+                        UI.Separator()
+                        Type.wrap(sel.desc)
+                    end
                     UI.Separator()
                     Type.color(D.Color(0xFFDFBC8B), "快捷选择聚落地标：")
                     local showHome = (g.story.day == 9 or g.story.optional.atHome)
                     local visIdx = 0
-                    uiState.inlineIcons = uiState.inlineIcons or {}
+
                     for _, m in ipairs(MAP_INFO) do
                         if not m.homeOnly or showHome then
                             visIdx = visIdx + 1
-                            local bp = UI.GetCursorScreenPos()
-                            styledBtn("    " .. m.name, uiState.mapDest == m.id, function() uiState.mapDest = m.id end, px(194), py(40))
-                            uiState.inlineIcons[#uiState.inlineIcons+1] = { id = m.icon, x = bp.x + px(14), y = bp.y + py(8), size = px(24) }
+                            styledBtn(m.name,uiState.mapDest==m.id,function()uiState.mapDest=m.id end,px(194),py(40),true,false,{icon=m.icon})
                             if visIdx % 2 == 1 then UI.SameLine() end
                         end
                     end
@@ -421,7 +426,7 @@ function M.new(g, uiState, styledBtn)
             -- 二次确认弹窗
             if st.confirm and not st.resPending then
                 UI.SetNextWindowPos(D.Vec2(vw * 0.5, vh * 0.5), "Always", D.Vec2(0.5, 0.5))
-                UI.SetNextWindowSize(D.Vec2(px(560), py(240)), "Always")
+                UI.SetNextWindowSize(D.Vec2(px(560),py(240)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###confirm_modal", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
                     uiState.modal="confirm"
@@ -438,7 +443,7 @@ function M.new(g, uiState, styledBtn)
             -- 分辨率 15 秒倒计时确认弹窗
             if st.resPending then
                 UI.SetNextWindowPos(D.Vec2(vw * 0.5, vh * 0.5), "Always", D.Vec2(0.5, 0.5))
-                UI.SetNextWindowSize(D.Vec2(px(620), py(260)), "Always")
+                UI.SetNextWindowSize(D.Vec2(px(620),py(260)), "Always")
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###res_modal", { "NoDecoration", "NoSavedSettings", "NoMove" }, function()
                     uiState.modal="resolution"
@@ -453,7 +458,7 @@ function M.new(g, uiState, styledBtn)
             end
 
             if st.toastT > 0 and st.toast ~= "" then
-                UI.SetNextWindowPos(D.Vec2(vw * 0.5, py(60)), "Always", D.Vec2(0.5, 0))
+                UI.SetNextWindowPos(Style.pos(view,960,60), "Always", D.Vec2(0.5, 0))
                 UI.SetNextWindowBgAlpha(0)
                 UI.Begin("###ext_toast", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove", "NoInputs" }, function()
                     Type.color(D.Color(0xFFF3D9B0), st.toast)

@@ -69,8 +69,9 @@ function P.ground(b)
  local map=b.surfaceMap
  if not map then return end
  local scene=map.sceneCollision
- local function againstScene(a,px,pz,foot)
-  if px and scene then
+ local function againstScene(a,px,pz)
+  if px and scene and (a.x~=px or a.z~=pz) then
+   local foot=a.floorY or map:elevation(a.x,a.z)
    a.x,a.z=scene:constrain(px,pz,a.x,a.z,foot,.24,.94)
   end
  end
@@ -78,8 +79,7 @@ function P.ground(b)
   for _,team in ipairs({b.allies,b.enemies}) do
    for _,a in ipairs(team) do
     if a.hp>0 and not a.transit and not a.drop then
-     local foot=a.floorY or map:elevation(a.x,a.z)
-     againstScene(a,a.sceneX,a.sceneZ,foot)
+     againstScene(a,a.sceneX,a.sceneZ)
      local height=arch.support(a.x,a.z)
      if height or a.onStoneArch then a.floorY=height or 0 end
      a.onStoneArch=height~=nil
@@ -92,7 +92,7 @@ function P.ground(b)
  local stage=b.fortStage
  local function support(a)
   if a.hp<=0 or a.transit or a.drop then a.sceneX,a.sceneZ=nil,nil;return end
-  againstScene(a,a.sceneX,a.sceneZ,a.floorY or map:elevation(a.x,a.z))
+  againstScene(a,a.sceneX,a.sceneZ)
   local x,z=a.x,a.z
   local px,pz=a.groundX,a.groundZ
   if x==px and z==pz and a.floorY==a.groundY then return end

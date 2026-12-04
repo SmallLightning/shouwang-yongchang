@@ -7,7 +7,7 @@ Checks:
 - Loop boundary discontinuity (tail-to-head step delta in dB) for loopable assets
 - SHA-256 checksums for every WAV file
 Outputs:
-- logs/SHA256SUMS.txt
+- ASSET_SHA256SUMS.txt
 - logs/qa_verification_report.json
 """
 
@@ -114,10 +114,11 @@ def main() -> None:
     ]
     archive_raw_wavs = [p for p in all_wavs if p not in active_wavs]
 
+    (BASE_DIR / "logs").mkdir(exist_ok=True)
     records = [inspect_wav(p) for p in active_wavs]
 
     sha_lines = [f"{r['sha256']}  {r['file']}" for r in records]
-    (BASE_DIR / "logs" / "SHA256SUMS.txt").write_text("\n".join(sha_lines) + "\n", encoding="utf-8")
+    (BASE_DIR / "ASSET_SHA256SUMS.txt").write_text("\n".join(sha_lines) + "\n", encoding="utf-8")
     (BASE_DIR / "logs" / "qa_verification_report.json").write_text(
         json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8"
     )

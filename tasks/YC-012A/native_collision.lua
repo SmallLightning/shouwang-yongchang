@@ -1,13 +1,13 @@
 local D=require("Dora")
 local V=D.Vec3
 local N={};N.__index=N
-function N.new(root,registry)
-    local self=setmetatable({world=D.PhysicsWorld3D(),doors={},registry=registry,root=root,count=0},N)
+function N.new(root,registry,doorHit)
+    local self=setmetatable({world=D.PhysicsWorld3D(),doors={},registry=registry,root=root,count=0,doorHit=doorHit},N)
     D.Director.entry:addChild(self.world)
     for _,v in ipairs(require("solids3d")) do self:box(v[2],v[3],v[4],v[5],v[6],v[7],0) end
     local c=registry.items["cargo-crate"].spec.position
     self:box(c[1],.24,c[3],.62,.48,.44,0)
-    for id in pairs(registry.data.buildings) do self:setDoor(id,false) end
+    if not doorHit then for id in pairs(registry.data.buildings) do self:setDoor(id,false) end end
     return self
 end
 function N:box(x,y,z,w,h,d,yaw)
@@ -25,7 +25,7 @@ function N:setDoor(id,opened)
 end
 function N:hit(ax,ay,az,bx,by,bz)
     local hit=false;self.world:raycast(V(ax,ay,az),V(bx,by,bz),function() hit=true;return true end)
-    return hit
+    return hit or (self.doorHit and self.doorHit(ax,ay,az,bx,by,bz)) or false
 end
 function N:headroom(x,y,z,height)
     return not self:hit(x,y+height+.005,z,x,y+.02,z)
