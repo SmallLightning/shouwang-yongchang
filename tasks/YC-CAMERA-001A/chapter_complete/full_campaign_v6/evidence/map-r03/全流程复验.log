@@ -1,0 +1,625 @@
+registry: 224 campaign visuals and anchors
+native static collision bodies=260
+quality village: A pack named actors; instructor and trainees use their existing render meshes
+ACT-R2 registered 29 native clips; foot scale .413054415
+world stage open
+shot 01 城外远景，敌军围攻闭合的城门
+cutscene 1-9 story=1
+cue SFX_ZONE_ENTER_DOCK reserved at 48.02 61.09
+cue SFX_SHOT_01 reserved at 48.02 61.09
+cue SFX_BATTLE_DISTANT reserved at 90.00 -2.00 01
+audio_native MUS_THEME_BATTLE playing
+cue MUS_THEME_BATTLE playing at 48.02 61.09
+director exit chapter skip restored foot and orbit
+calendar enter day=1
+audio_native UI_PAGE_OPEN playing
+cue SFX_UI_PAGE_OPEN playing at 48.02 61.09 命名
+audio_native MUS_THEME_WATER_TOWN_LOOP playing
+cue MUS_THEME_WATER_TOWN_LOOP playing at 48.02 61.09
+audio_native AMB_DOCK_WATER_SOFT playing
+calendar exit day=1 skip=true
+shot 10 双人中景，船家问候
+cutscene 10-12 story=1
+cue SFX_SHOT_10 reserved at 48.02 61.09
+director exit chapter skip restored foot and orbit
+node=1 day=1 stage=open cumulative_waves=0 kills=0 rescued=0
+cue SFX_WALK_SYNC_L reserved at 48.16 61.34 Start F12
+audio_native SFX_EXPLORE_STEP_WOOD playing
+cue SFX_EXPLORE_STEP_WOOD playing at 48.41 61.22 Walk F0
+cue SFX_EXPLORE_STEP_WOOD rate_limited at 48.73 61.52 Walk F5
+audio_native SFX_BAMBOO_BASKET playing
+cue SFX_BASKET playing at 58.70 64.42 road porter
+cue SFX_ZONE_EXIT_DOCK reserved at 56.07 65.04
+cue SFX_ZONE_ENTER_VILLAGE reserved at 56.07 65.04
+audio_native AMB_VILLAGE_FAR playing
+audio_native SFX_EXPLORE_STEP_STONE playing
+cue SFX_EXPLORE_STEP_STONE playing at 56.47 65.03 Walk F0
+cue SFX_EXPLORE_STEP_STONE rate_limited at 56.87 64.99 Walk F5
+cue SFX_ZONE_EXIT_VILLAGE reserved at 67.94 68.98
+cue SFX_ZONE_ENTER_MARKET reserved at 67.94 68.98
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=2
+cue SFX_SHOT_22 reserved at 68.13 69.17
+director exit chapter skip restored foot and orbit
+node=2 day=1 stage=open cumulative_waves=0 kills=0 rescued=0
+cue SFX_WALK_SYNC_L reserved at 68.35 69.49 Start F12
+cue SFX_ZONE_EXIT_MARKET reserved at 68.78 69.35
+cue SFX_ZONE_ENTER_VILLAGE reserved at 68.78 69.35
+cue SFX_ZONE_EXIT_VILLAGE reserved at 70.04 69.68
+cue SFX_ZONE_ENTER_MARKET reserved at 70.04 69.68
+audio_native AMB_BOAT_WOOD playing
+cue SFX_BOAT_TIMBER playing at 77.81 70.69 road ferry
+cue SFX_ZONE_EXIT_MARKET reserved at 74.48 71.34
+cue SFX_GRAIN_BAG playing at 90.16 76.26 road sack
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=3
+cue SFX_SHOT_22 reserved at 94.98 79.00
+director exit chapter skip restored foot and orbit
+node=3 day=1 stage=open cumulative_waves=0 kills=0 rescued=0
+audio_native AMB_REEDS_WIND playing
+cue SFX_REED_WIND playing at 97.46 87.84 road watch
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=4
+director exit chapter skip restored foot and orbit
+node=4 day=1 stage=open cumulative_waves=0 kills=0 rescued=0
+audio_native SFX_EXPLORE_STEP_WATER playing
+cue SFX_WATER_STEP playing at 100.31 79.89
+cue SFX_WATER_STEP rate_limited at 100.36 79.69
+shot 14 建立镜头，交代宗祠入口
+cutscene 14-17 story=5
+cue SFX_SHOT_14 reserved at 111.27 38.87
+audio_native MUS_THEME_WANG playing
+cue MUS_THEME_WANG playing at 111.27 38.87
+director exit chapter skip restored foot and orbit
+cue MUS_THEME_WATER_TOWN_LOOP playing at 111.27 38.87
+node=5 day=1 stage=open cumulative_waves=0 kills=0 rescued=0
+audio_native SFX_EXPLORE_STEP_SOIL playing
+cue SFX_EXPLORE_STEP_SOIL playing at 134.17 42.48 Walk F0
+cue SFX_ZONE_ENTER_TRAINING_GROUND reserved at 133.94 42.51
+cue SFX_EXPLORE_STEP_SOIL rate_limited at 134.55 42.69 Walk F5
+shot 18 近景，王德转身指向校场
+cutscene 18-19 story=6
+cue SFX_SHOT_18 reserved at 142.52 43.99
+audio_native MUS_THEME_WATCH_SIMPLE playing
+cue MUS_THEME_WATCH playing at 142.52 43.99
+director exit chapter skip restored foot and orbit
+cue MUS_THEME_WATER_TOWN_LOOP playing at 142.52 43.99
+rally foot 85.48 60.76 | rear offset 8.96H
+tactical enter wave count=1 original map and encounter retained
+cue SFX_ZONE_EXIT_TRAINING_GROUND reserved at 142.52 43.99
+cue SFX_ZONE_ENTER_BATTLE_REAR reserved at 142.52 43.99
+audio_native MUS_THEME_BATTLE_PREP playing
+cue MUS_THEME_BATTLE_PREP playing at 142.52 43.99
+music_transition 11.6644 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+audio_native UI_PRESS playing
+cue SFX_UI_BATTLE_SQUAD playing at 142.52 43.99 4
+cue SFX_UI_BATTLE_ZONE rate_limited at 142.52 43.99 1
+cue SFX_UI_BATTLE_ISSUED rate_limited at 142.52 43.99
+cue SFX_UI_BATTLE_START rate_limited at 142.52 43.99
+cue SFX_ZONE_EXIT_BATTLE_REAR reserved at 142.52 43.99
+cue SFX_ZONE_ENTER_BATTLE_FRONT reserved at 142.52 43.99
+audio_native MUS_THEME_BATTLE_HIGH playing
+cue MUS_THEME_BATTLE_HIGH playing at 142.52 43.99
+music_transition 11.6644 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+audio_native SFX_SHIELD_HIT playing
+audio_native SFX_ARROW_TARGET playing
+audio_native SFX_METAL_CLASH playing
+audio_native SFX_ARROW_RELEASE playing
+audio_native MUS_THEME_BATTLE_LOW playing
+cue MUS_THEME_BATTLE_LOW playing at 142.52 43.99
+music_transition 12.1083 BATTLE_LOW wave=1 phase=交战 pressure=5.830
+cue MUS_THEME_BATTLE_HIGH playing at 142.52 43.99
+music_transition 12.1083 BATTLE_HIGH wave=1 phase=交战 pressure=9.603
+cue MUS_THEME_BATTLE_LOW playing at 142.52 43.99
+music_transition 12.1083 BATTLE_LOW wave=1 phase=交战 pressure=5.752
+cue MUS_THEME_BATTLE_HIGH playing at 142.52 43.99
+music_transition 12.1083 BATTLE_HIGH wave=1 phase=交战 pressure=14.431
+cue MUS_THEME_BATTLE_LOW playing at 142.52 43.99
+music_transition 12.3140 BATTLE_LOW wave=1 phase=交战 pressure=5.879
+cue MUS_THEME_BATTLE_HIGH playing at 142.52 43.99
+music_transition 12.3140 BATTLE_HIGH wave=1 phase=交战 pressure=11.317
+cue MUS_THEME_BATTLE_LOW playing at 142.52 43.99
+music_transition 12.4916 BATTLE_LOW wave=1 phase=交战 pressure=2.682
+wave_duration 1/1 45.680
+settled actual step=6 loss=20
+cue SFX_ZONE_EXIT_BATTLE_FRONT reserved at 142.52 43.99
+cue SFX_ZONE_ENTER_BATTLE_REAR reserved at 142.52 43.99
+cue SFX_WAVE_END reserved at 142.52 43.99
+cue MUS_THEME_SILENCE silence at 142.52 43.99
+tactical exit to chapter step 6
+report accepted -> chapter day 2
+node=6 day=2 stage=open cumulative_waves=1 kills=62 rescued=2
+calendar enter day=2
+calendar exit day=2 skip=true
+cue SFX_ZONE_EXIT_BATTLE_REAR reserved at 142.60 44.00
+cue SFX_ZONE_ENTER_TRAINING_GROUND reserved at 142.60 44.00
+cue MUS_THEME_WATER_TOWN_LOOP playing at 142.60 44.00
+node=7 day=2 stage=open cumulative_waves=1 kills=62 rescued=2
+node=8 day=2 stage=open cumulative_waves=1 kills=62 rescued=2
+cue SFX_ZONE_EXIT_TRAINING_GROUND reserved at 142.23 44.22
+cue SFX_ZONE_ENTER_SMITHY reserved at 133.30 48.59
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=9
+director exit chapter skip restored foot and orbit
+node=9 day=2 stage=open cumulative_waves=1 kills=62 rescued=2
+cue SFX_ZONE_EXIT_SMITHY reserved at 115.71 52.69
+audio_native SFX_CLOTH_MOVE playing
+cue SFX_CLOTH playing at 95.46 49.62 road crossroad
+audio_native SFX_PAPER_FLIP playing
+cue SFX_PAPER playing at 84.71 61.73 road runner
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=10
+director exit chapter skip restored foot and orbit
+node=10 day=2 stage=open cumulative_waves=1 kills=62 rescued=2
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=11
+director exit chapter skip restored foot and orbit
+node=11 day=2 stage=open cumulative_waves=1 kills=62 rescued=2
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=12
+director exit chapter skip restored foot and orbit
+rally foot 85.48 60.76 | rear offset 8.96H
+tactical enter wave count=1 original map and encounter retained
+cue MUS_THEME_BATTLE_PREP playing at 94.55 49.66
+music_transition 13.2617 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue SFX_UI_BATTLE_SQUAD playing at 94.55 49.66 4
+cue SFX_UI_BATTLE_ZONE rate_limited at 94.55 49.66 1
+cue SFX_UI_BATTLE_ISSUED rate_limited at 94.55 49.66
+cue SFX_UI_BATTLE_START rate_limited at 94.55 49.66
+cue SFX_ZONE_ENTER_BATTLE_FRONT reserved at 94.55 49.66
+cue MUS_THEME_BATTLE_HIGH playing at 94.55 49.66
+music_transition 13.2617 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+cue MUS_THEME_BATTLE_LOW playing at 94.55 49.66
+music_transition 13.4272 BATTLE_LOW wave=1 phase=交战 pressure=5.990
+cue MUS_THEME_BATTLE_HIGH playing at 94.55 49.66
+music_transition 13.4272 BATTLE_HIGH wave=1 phase=交战 pressure=8.908
+cue MUS_THEME_BATTLE_LOW playing at 94.55 49.66
+music_transition 13.4272 BATTLE_LOW wave=1 phase=交战 pressure=5.862
+cue MUS_THEME_BATTLE_HIGH playing at 94.55 49.66
+music_transition 13.4272 BATTLE_HIGH wave=1 phase=交战 pressure=12.426
+cue MUS_THEME_BATTLE_LOW playing at 94.55 49.66
+music_transition 13.6265 BATTLE_LOW wave=1 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 94.55 49.66
+music_transition 13.6265 BATTLE_HIGH wave=1 phase=交战 pressure=9.805
+wave_duration 1/1 42.320
+settled actual step=12 loss=19
+cue SFX_ZONE_EXIT_BATTLE_FRONT reserved at 94.55 49.66
+cue SFX_WAVE_END reserved at 94.55 49.66
+cue MUS_THEME_SILENCE silence at 94.55 49.66
+tactical exit to chapter step 12
+report accepted -> chapter day 3
+node=12 day=3 stage=open cumulative_waves=2 kills=128 rescued=4
+calendar enter day=3
+calendar exit day=3 skip=true
+cue SFX_SFX_PAPER_FLIP reserved at 94.55 49.66
+read dispatch at 13
+cue SFX_CLOTH playing at 95.46 49.62 road crossroad
+cue MUS_THEME_WATER_TOWN_LOOP playing at 94.60 49.61
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=13
+director exit chapter skip restored foot and orbit
+rally foot 85.48 60.76 | rear offset 8.96H
+tactical enter wave count=3 original map and encounter retained
+cue MUS_THEME_BATTLE_PREP playing at 98.75 45.40
+music_transition 13.9767 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 13.9767 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.1540 BATTLE_LOW wave=1 phase=交战 pressure=5.721
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.1540 BATTLE_HIGH wave=1 phase=交战 pressure=8.788
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.1540 BATTLE_LOW wave=1 phase=交战 pressure=5.821
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.1540 BATTLE_HIGH wave=1 phase=交战 pressure=11.828
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.3498 BATTLE_LOW wave=1 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.3498 BATTLE_HIGH wave=1 phase=交战 pressure=8.378
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.3498 BATTLE_LOW wave=1 phase=交战 pressure=5.752
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.3498 BATTLE_HIGH wave=1 phase=交战 pressure=12.838
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.6951 BATTLE_LOW wave=1 phase=交战 pressure=0.258
+wave_duration 1/3 48.760
+cue MUS_THEME_BATTLE_PREP playing at 98.75 45.40
+music_transition 14.6951 BATTLE_PREP wave=2 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.6951 BATTLE_HIGH wave=2 phase=交战 pressure=17.903
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.8828 BATTLE_LOW wave=2 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.8828 BATTLE_HIGH wave=2 phase=交战 pressure=6.408
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 14.8828 BATTLE_LOW wave=2 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 14.8828 BATTLE_HIGH wave=2 phase=交战 pressure=14.708
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 15.0302 BATTLE_LOW wave=2 phase=交战 pressure=4.533
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 15.0302 BATTLE_HIGH wave=2 phase=交战 pressure=11.000
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 15.1772 BATTLE_LOW wave=2 phase=交战 pressure=2.767
+wave_duration 2/3 38.480
+cue MUS_THEME_BATTLE_PREP playing at 98.75 45.40
+music_transition 15.1772 BATTLE_PREP wave=3 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.75 45.40
+music_transition 15.1772 BATTLE_HIGH wave=3 phase=交战 pressure=20.910
+cue MUS_THEME_BATTLE_LOW playing at 98.75 45.40
+music_transition 15.7446 BATTLE_LOW wave=3 phase=交战 pressure=6.000
+wave_duration 3/3 57.160
+settled actual step=13 loss=51
+cue MUS_THEME_SILENCE silence at 98.75 45.40
+tactical exit to chapter step 13
+report accepted -> chapter day 3
+node=13 day=3 stage=open cumulative_waves=5 kills=280 rescued=9
+cue MUS_THEME_WATER_TOWN_LOOP playing at 98.83 45.36
+shot 20 双人收束，拉远至乡路
+cutscene 20-21 story=14
+cue SFX_SHOT_20 reserved at 91.92 51.22
+cue MUS_THEME_WATCH playing at 91.92 51.22
+director exit chapter skip restored foot and orbit
+cue MUS_THEME_WATER_TOWN_LOOP playing at 91.92 51.22
+node=14 day=4 stage=open cumulative_waves=5 kills=280 rescued=9
+calendar enter day=4
+calendar exit day=4 skip=true
+world stage alert
+cue SFX_ZONE_ENTER_DOCK reserved at 52.42 66.63
+cue SFX_ZONE_EXIT_DOCK reserved at 51.03 56.99
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=15
+director exit chapter skip restored foot and orbit
+audio_native SFX_WATER_STEP playing
+node=15 day=4 stage=alert cumulative_waves=5 kills=280 rescued=9
+cue SFX_PAPER playing at 59.16 65.06 road letters
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=16
+director exit chapter skip restored foot and orbit
+node=16 day=4 stage=alert cumulative_waves=5 kills=280 rescued=9
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=17
+director exit chapter skip restored foot and orbit
+rally foot 85.48 60.76 | rear offset 8.96H
+tactical enter wave count=2 original map and encounter retained
+cue MUS_THEME_BATTLE_PREP playing at 142.53 43.98
+music_transition 17.5669 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 17.5669 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 17.5669 BATTLE_LOW wave=1 phase=交战 pressure=5.374
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 17.5669 BATTLE_HIGH wave=1 phase=交战 pressure=6.681
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 17.5669 BATTLE_LOW wave=1 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 17.8622 BATTLE_HIGH wave=1 phase=交战 pressure=7.930
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 17.8622 BATTLE_LOW wave=1 phase=交战 pressure=5.378
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.0891 BATTLE_HIGH wave=1 phase=交战 pressure=7.693
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.0891 BATTLE_LOW wave=1 phase=交战 pressure=5.711
+wave_duration 1/2 35.880
+cue MUS_THEME_BATTLE_PREP playing at 142.53 43.98
+music_transition 18.3094 BATTLE_PREP wave=2 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.3094 BATTLE_HIGH wave=2 phase=交战 pressure=17.294
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.3094 BATTLE_LOW wave=2 phase=交战 pressure=5.911
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.3094 BATTLE_HIGH wave=2 phase=交战 pressure=9.311
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.3094 BATTLE_LOW wave=2 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.3094 BATTLE_HIGH wave=2 phase=交战 pressure=9.000
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.5904 BATTLE_LOW wave=2 phase=交战 pressure=5.848
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.5904 BATTLE_HIGH wave=2 phase=交战 pressure=8.901
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.5904 BATTLE_LOW wave=2 phase=交战 pressure=5.859
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.5904 BATTLE_HIGH wave=2 phase=交战 pressure=8.207
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.7844 BATTLE_LOW wave=2 phase=交战 pressure=5.926
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.7844 BATTLE_HIGH wave=2 phase=交战 pressure=7.170
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.7844 BATTLE_LOW wave=2 phase=交战 pressure=5.969
+wave_duration 2/2 39.320
+settled actual step=17 loss=6
+cue MUS_THEME_SILENCE silence at 142.53 43.98
+tactical exit to chapter step 17
+report accepted -> chapter day 5
+node=17 day=5 stage=alert cumulative_waves=7 kills=463 rescued=15
+calendar enter day=5
+calendar exit day=5 skip=true
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=18
+cue MUS_THEME_WATER_TOWN_LOOP playing at 142.53 43.98
+director exit chapter skip restored foot and orbit
+rally foot 85.48 60.76 | rear offset 8.96H
+tactical enter wave count=3 original map and encounter retained
+cue MUS_THEME_BATTLE_PREP playing at 142.53 43.98
+music_transition 18.9533 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.9533 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.9533 BATTLE_LOW wave=1 phase=交战 pressure=5.301
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 18.9533 BATTLE_HIGH wave=1 phase=交战 pressure=6.303
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 18.9533 BATTLE_LOW wave=1 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 19.2590 BATTLE_HIGH wave=1 phase=交战 pressure=7.023
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 19.2590 BATTLE_LOW wave=1 phase=交战 pressure=5.868
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 19.4579 BATTLE_HIGH wave=1 phase=交战 pressure=7.303
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 19.4579 BATTLE_LOW wave=1 phase=交战 pressure=5.931
+wave_duration 1/3 36.280
+cue MUS_THEME_BATTLE_PREP playing at 142.53 43.98
+music_transition 19.4579 BATTLE_PREP wave=2 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 19.4579 BATTLE_HIGH wave=2 phase=交战 pressure=17.903
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 19.6735 BATTLE_LOW wave=2 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 19.6735 BATTLE_HIGH wave=2 phase=交战 pressure=9.000
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 19.9299 BATTLE_LOW wave=2 phase=交战 pressure=5.996
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 19.9299 BATTLE_HIGH wave=2 phase=交战 pressure=7.986
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 19.9299 BATTLE_LOW wave=2 phase=交战 pressure=5.430
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 19.9299 BATTLE_HIGH wave=2 phase=交战 pressure=9.000
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 19.9299 BATTLE_LOW wave=2 phase=交战 pressure=5.764
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 20.1185 BATTLE_HIGH wave=2 phase=交战 pressure=6.624
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 20.1185 BATTLE_LOW wave=2 phase=交战 pressure=5.845
+wave_duration 2/3 39.360
+cue MUS_THEME_BATTLE_PREP playing at 142.53 43.98
+music_transition 20.2898 BATTLE_PREP wave=3 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 142.53 43.98
+music_transition 20.2898 BATTLE_HIGH wave=3 phase=交战 pressure=20.910
+cue MUS_THEME_BATTLE_LOW playing at 142.53 43.98
+music_transition 20.8732 BATTLE_LOW wave=3 phase=交战 pressure=6.000
+wave_duration 3/3 54.120
+settled actual step=18 loss=32
+cue MUS_THEME_SILENCE silence at 142.53 43.98
+tactical exit to chapter step 18
+report accepted -> chapter day 5
+node=18 day=5 stage=alert cumulative_waves=10 kills=725 rescued=23
+cue MUS_THEME_WATER_TOWN_LOOP playing at 142.61 43.99
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=19
+director exit chapter skip restored foot and orbit
+audio_native MUS_THEME_WATCH playing
+film start sacrifice
+audio_native MUS_THEME_JADE_RELEASE playing
+audio_native SFX_REWIND_START playing
+cue SFX_REWIND_START playing at 112.87 37.85
+audio_native MUS_THEME_WATCH_MOTIF playing
+film finish sacrifice -> 20
+cue SFX_SFX_PAPER_FLIP reserved at 112.87 37.85
+node=19 day=5 stage=alert cumulative_waves=10 kills=725 rescued=23
+read dispatch at 20
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=20
+director exit chapter skip restored foot and orbit
+node=20 day=6 stage=alert cumulative_waves=10 kills=725 rescued=23
+calendar enter day=6
+calendar exit day=6 skip=true
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=21
+director exit chapter skip restored foot and orbit
+world stage works
+film start survey
+film finish survey -> 22
+node=21 day=6 stage=works cumulative_waves=10 kills=725 rescued=23
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=22
+director exit chapter skip restored foot and orbit
+node=22 day=6 stage=works cumulative_waves=10 kills=725 rescued=23
+world stage raised
+cue SFX_ZONE_ENTER_FARMLAND reserved at 104.02 91.11
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=23
+director exit chapter skip restored foot and orbit
+rally foot 150.19 35.26 | rear offset 9.01H
+tactical enter wave count=2 original map and encounter retained
+cue SFX_ZONE_EXIT_FARMLAND reserved at 101.72 95.94
+cue MUS_THEME_BATTLE_PREP playing at 101.72 95.94
+music_transition 22.2736 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 101.72 95.94
+music_transition 22.2736 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+audio_native SFX_SPEAR_SWING playing
+cue MUS_THEME_BATTLE_LOW playing at 101.72 95.94
+music_transition 22.2736 BATTLE_LOW wave=1 phase=交战 pressure=5.966
+cue MUS_THEME_BATTLE_HIGH playing at 101.72 95.94
+music_transition 22.2736 BATTLE_HIGH wave=1 phase=交战 pressure=9.454
+cue MUS_THEME_BATTLE_LOW playing at 101.72 95.94
+music_transition 22.9413 BATTLE_LOW wave=1 phase=交战 pressure=5.848
+cue MUS_THEME_BATTLE_HIGH playing at 101.72 95.94
+music_transition 22.9413 BATTLE_HIGH wave=1 phase=交战 pressure=11.629
+cue MUS_THEME_BATTLE_LOW playing at 101.72 95.94
+music_transition 22.9413 BATTLE_LOW wave=1 phase=交战 pressure=5.780
+cue MUS_THEME_BATTLE_HIGH playing at 101.72 95.94
+music_transition 23.4294 BATTLE_HIGH wave=1 phase=交战 pressure=9.697
+cue MUS_THEME_BATTLE_LOW playing at 101.72 95.94
+music_transition 23.4294 BATTLE_LOW wave=1 phase=交战 pressure=5.909
+wave_duration 1/2 38.200
+cue MUS_THEME_BATTLE_PREP playing at 101.72 95.94
+music_transition 23.8773 BATTLE_PREP wave=2 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 101.72 95.94
+music_transition 23.8773 BATTLE_HIGH wave=2 phase=交战 pressure=17.903
+cue MUS_THEME_BATTLE_LOW playing at 101.72 95.94
+music_transition 25.8953 BATTLE_LOW wave=2 phase=交战 pressure=3.946
+wave_duration 2/2 49.000
+settled actual step=23 loss=34
+cue MUS_THEME_SILENCE silence at 101.72 95.94
+tactical exit to chapter step 23
+report accepted -> chapter day 7
+node=23 day=7 stage=raised cumulative_waves=12 kills=868 rescued=28
+calendar enter day=7
+calendar exit day=7 skip=true
+cue SFX_ZONE_ENTER_FARMLAND reserved at 101.69 95.99
+cue MUS_THEME_WATER_TOWN_LOOP playing at 101.69 95.99
+cue SFX_ZONE_EXIT_FARMLAND reserved at 101.16 95.79
+cue SFX_ROPE_FRICTION reserved at 95.08 48.98 road carter
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=24
+director exit chapter skip restored foot and orbit
+node=24 day=7 stage=raised cumulative_waves=12 kills=868 rescued=28
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=25
+director exit chapter skip restored foot and orbit
+rally foot 150.19 35.26 | rear offset 9.01H
+tactical enter wave count=3 original map and encounter retained
+cue MUS_THEME_BATTLE_PREP playing at 98.87 45.53
+music_transition 26.7547 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 26.7547 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 26.9018 BATTLE_LOW wave=1 phase=交战 pressure=5.748
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 26.9018 BATTLE_HIGH wave=1 phase=交战 pressure=9.454
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 26.9018 BATTLE_LOW wave=1 phase=交战 pressure=5.848
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 26.9018 BATTLE_HIGH wave=1 phase=交战 pressure=11.629
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 27.6713 BATTLE_LOW wave=1 phase=交战 pressure=5.780
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 27.6713 BATTLE_HIGH wave=1 phase=交战 pressure=9.697
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 28.1284 BATTLE_LOW wave=1 phase=交战 pressure=5.909
+wave_duration 1/3 38.200
+cue MUS_THEME_BATTLE_PREP playing at 98.87 45.53
+music_transition 28.1284 BATTLE_PREP wave=2 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 28.1284 BATTLE_HIGH wave=2 phase=交战 pressure=17.903
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 30.7812 BATTLE_LOW wave=2 phase=交战 pressure=3.946
+wave_duration 2/3 49.000
+cue MUS_THEME_BATTLE_PREP playing at 98.87 45.53
+music_transition 30.7812 BATTLE_PREP wave=3 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 30.7812 BATTLE_HIGH wave=3 phase=交战 pressure=20.910
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 31.1159 BATTLE_LOW wave=3 phase=交战 pressure=4.987
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 31.1159 BATTLE_HIGH wave=3 phase=交战 pressure=11.000
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 31.6908 BATTLE_LOW wave=3 phase=交战 pressure=5.263
+cue MUS_THEME_BATTLE_HIGH playing at 98.87 45.53
+music_transition 31.6908 BATTLE_HIGH wave=3 phase=交战 pressure=9.000
+cue MUS_THEME_BATTLE_LOW playing at 98.87 45.53
+music_transition 32.0419 BATTLE_LOW wave=3 phase=交战 pressure=5.326
+wave_duration 3/3 54.120
+settled actual step=25 loss=41
+cue MUS_THEME_SILENCE silence at 98.87 45.53
+tactical exit to chapter step 25
+report accepted -> chapter day 7
+node=25 day=7 stage=raised cumulative_waves=15 kills=1076 rescued=35
+cue MUS_THEME_WATER_TOWN_LOOP playing at 98.91 45.51
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=26
+director exit chapter skip restored foot and orbit
+film start closure
+world stage fort
+film finish closure -> 27
+node=26 day=8 stage=fort cumulative_waves=15 kills=1076 rescued=35
+calendar enter day=8
+calendar exit day=8 skip=true
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=27
+director exit chapter skip restored foot and orbit
+film start patrol
+film finish patrol -> 28
+node=27 day=8 stage=fort cumulative_waves=15 kills=1076 rescued=35
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=28
+director exit chapter skip restored foot and orbit
+node=28 day=8 stage=fort cumulative_waves=15 kills=1076 rescued=35
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=29
+director exit chapter skip restored foot and orbit
+rally foot 150.19 35.26 | rear offset 9.01H
+tactical enter wave count=3 original map and encounter retained
+cue MUS_THEME_BATTLE_PREP playing at 98.91 45.65
+music_transition 33.7684 BATTLE_PREP wave=1 phase=部署 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 33.7684 BATTLE_HIGH wave=1 phase=交战 pressure=14.894
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 34.3126 BATTLE_LOW wave=1 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 34.3126 BATTLE_HIGH wave=1 phase=交战 pressure=14.720
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 34.3126 BATTLE_LOW wave=1 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 35.4079 BATTLE_HIGH wave=1 phase=交战 pressure=7.955
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 35.4079 BATTLE_LOW wave=1 phase=交战 pressure=5.477
+wave_duration 1/3 36.440
+cue MUS_THEME_BATTLE_PREP playing at 98.91 45.65
+music_transition 35.9937 BATTLE_PREP wave=2 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 35.9937 BATTLE_HIGH wave=2 phase=交战 pressure=17.903
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 36.6529 BATTLE_LOW wave=2 phase=交战 pressure=6.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 36.6529 BATTLE_HIGH wave=2 phase=交战 pressure=14.903
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 36.6529 BATTLE_LOW wave=2 phase=交战 pressure=5.922
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 37.3552 BATTLE_HIGH wave=2 phase=交战 pressure=14.708
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 37.3552 BATTLE_LOW wave=2 phase=交战 pressure=5.890
+wave_duration 2/3 40.440
+cue MUS_THEME_BATTLE_PREP playing at 98.91 45.65
+music_transition 37.8534 BATTLE_PREP wave=3 phase=间歇 pressure=0.000
+cue MUS_THEME_BATTLE_HIGH playing at 98.91 45.65
+music_transition 37.8534 BATTLE_HIGH wave=3 phase=交战 pressure=20.910
+cue MUS_THEME_BATTLE_LOW playing at 98.91 45.65
+music_transition 40.8761 BATTLE_LOW wave=3 phase=交战 pressure=5.766
+wave_duration 3/3 54.120
+settled actual step=29 loss=28
+cue MUS_THEME_SILENCE silence at 98.91 45.65
+tactical exit to chapter step 29
+report accepted -> chapter day 9
+node=29 day=9 stage=fort cumulative_waves=18 kills=1363 rescued=44
+calendar enter day=9
+calendar exit day=9 skip=true
+read dispatch at 30
+cue MUS_THEME_WATER_TOWN_LOOP playing at 98.97 45.61
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=30
+director exit chapter skip restored foot and orbit
+node=30 day=9 stage=fort cumulative_waves=18 kills=1363 rescued=44
+cue SFX_BASKET playing at 69.56 71.14 road fair
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=31
+director exit chapter skip restored foot and orbit
+film start folk
+cue SFX_UI_QUEST_COMPLETE reserved at 70.16 70.63
+film finish folk -> 32
+node=31 day=10 stage=fort cumulative_waves=18 kills=1363 rescued=44
+calendar enter day=10
+calendar exit day=10 skip=true
+film start modern
+world stage modern
+film finish modern -> 33
+node=32 day=10 stage=modern cumulative_waves=18 kills=1363 rescued=44
+PASS 32 nodes 18 waves; report acknowledged before each advance
+audio_native SFX_FOOTSTEP_STONE playing
+cue SFX_HERO_FOOTSTEP_STONE playing at 69.91 70.59 Walk F0
+cue MUS_THEME_WATCH playing at 70.12 70.61
+cue MUS_THEME_WATER_TOWN_LOOP playing at 89.80 40.20
+world stage fort
+PASS uninterrupted prologue through final credits into earned homestead on the campaign slot

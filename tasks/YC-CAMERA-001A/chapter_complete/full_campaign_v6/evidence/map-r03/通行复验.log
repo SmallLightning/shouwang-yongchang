@@ -1,0 +1,93 @@
+registry: 224 campaign visuals and anchors
+native static collision bodies=260
+quality village: A pack named actors; instructor and trainees use their existing render meshes
+ACT-R2 registered 29 native clips; foot scale .413054415
+world stage open
+cue SFX_ZONE_ENTER_DOCK reserved at 48.02 61.09
+audio_native MUS_THEME_WATER_TOWN_LOOP playing
+cue MUS_THEME_WATER_TOWN_LOOP playing at 48.02 61.09
+audio_native AMB_DOCK_WATER_SOFT playing
+distant village atlas active in the dock view
+cue SFX_ZONE_EXIT_DOCK reserved at 68.98 70.75
+cue SFX_ZONE_ENTER_MARKET reserved at 68.98 70.75
+audio_native AMB_VILLAGE_FAR playing
+cue SFX_BRAKE_CONTACT reserved at 68.82 70.79 Stop F6
+audio_native AMB_BOAT_WOOD playing
+cue SFX_BOAT_TIMBER playing at 77.81 70.69 road ferry
+cue SFX_ZONE_EXIT_MARKET reserved at 77.25 70.05
+cue SFX_ZONE_ENTER_VILLAGE reserved at 77.25 70.05
+near north houses restored the individual scene parts
+cue SFX_ZONE_EXIT_VILLAGE reserved at 101.21 97.78
+cue SFX_ZONE_ENTER_FARMLAND reserved at 101.21 97.78
+audio_native AMB_REEDS_WIND playing
+cue SFX_BRAKE_CONTACT reserved at 101.06 97.83 Stop F6
+cue SFX_ZONE_EXIT_FARMLAND reserved at 14.00 28.20
+cue SFX_ZONE_ENTER_VILLAGE reserved at 14.00 28.20
+14 visible props with fitted GLB bounds; 39 native collider parts
+yard rack and canopy tree clearance 0.855 H
+main_bridge deck samples 334 forward
+main_bridge deck samples 333 reverse
+second_bridge deck samples 294 forward
+second_bridge deck samples 294 reverse
+lane-north physically walked
+lane-south physically walked
+cue SFX_WALK_SYNC_L reserved at 51.01 67.17 Start F12
+audio_native SFX_EXPLORE_STEP_STONE playing
+cue SFX_EXPLORE_STEP_STONE playing at 51.22 66.98 Walk F0
+cue SFX_EXPLORE_STEP_STONE rate_limited at 51.61 67.18 Walk F5
+audio_native SFX_BAMBOO_BASKET playing
+cue SFX_BASKET playing at 58.49 64.42 road porter
+cue SFX_ZONE_EXIT_VILLAGE reserved at 57.57 68.11
+cue SFX_ZONE_ENTER_MARKET reserved at 57.57 68.11
+dock to market reached 67.98 / 69.87
+cue SFX_ZONE_EXIT_MARKET reserved at 77.25 70.05
+cue SFX_WALK_SYNC_L reserved at 77.52 69.97 Start F12
+audio_native SFX_PAPER_FLIP playing
+cue SFX_PAPER playing at 84.71 61.73 road runner
+shot 22 中景，聚焦当前办事人及门前站位
+cutscene 22-22 story=10
+cue SFX_SHOT_22 reserved at 83.40 62.07
+director exit chapter skip restored foot and orbit
+main bridge south approach to scout dialogue advanced 10 -> 11
+world stage works
+world stage raised
+world stage fort
+fort cargo A reached 123.32 / 105.83
+cue SFX_TURN_BEGIN reserved at 127.44 106.21 Turn F4
+cue SFX_TURN_BEGIN reserved at 127.46 106.20 Turn F4
+cue SFX_ZONE_ENTER_FARMLAND reserved at 141.45 106.70
+audio_native SFX_EXPLORE_STEP_SOIL playing
+cue SFX_EXPLORE_STEP_SOIL playing at 141.71 106.74 Walk F0
+cue SFX_EXPLORE_STEP_SOIL rate_limited at 142.11 106.82 Walk F5
+cue SFX_ZONE_EXIT_FARMLAND reserved at 167.60 106.36
+cargo A to outer fields reached 167.80 / 106.35
+audio_native MUS_THEME_WATCH_SIMPLE playing
+film start modern
+world stage modern
+works, raised, fort and modern phases switched using existing progression
+cue SFX_ZONE_ENTER_DOCK reserved at 48.02 61.09
+world stage open
+old save map edge moved 8.000 8.000 -> 13.777 18.109
+old save day=1 west distance=11.643
+old save map edge moved 119.000 2.800 -> 119.000 6.480
+old save day=1 north distance=3.680
+old save map edge moved 168.100 83.000 -> 163.520 83.000
+old save day=1 east distance=4.580
+old save day=1 valid distance=0.000
+world stage works
+old save map edge moved 8.000 8.000 -> 13.777 18.109
+old save day=6 west distance=11.643
+old save map edge moved 119.000 2.800 -> 119.000 6.480
+old save day=6 north distance=3.680
+old save map edge moved 168.100 83.000 -> 163.520 83.000
+old save day=6 east distance=4.580
+old save day=6 valid distance=0.000
+world stage fort
+old save map edge moved 8.000 8.000 -> 13.777 18.109
+old save day=8 west distance=11.643
+old save map edge moved 119.000 2.800 -> 119.000 6.480
+old save day=8 north distance=3.680
+old save map edge moved 168.100 83.000 -> 163.520 83.000
+old save day=8 east distance=4.580
+old save day=8 valid distance=0.000
+three map cuts block native movement and clear()
