@@ -1,0 +1,289 @@
+{
+  "engine": "Dora SSR 1.10.2.17",
+  "design_ref": "D046",
+  "view_scale": 0.4764031561709096,
+  "positions": "neutral stance with separate viewpoints; no equipment fitted",
+  "background_threshold": 16,
+  "inputs": {
+    "3D-SOL-001": {
+      "asset_relpath": "asset_records/models/3D-SOL-001_v01/assembly/character.glb",
+      "sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266"
+    },
+    "3D-SOL-002": {
+      "asset_relpath": "asset_records/models/3D-SOL-002_v01/assembly/character.glb",
+      "sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3"
+    },
+    "3D-SOL-003": {
+      "asset_relpath": "asset_records/models/3D-SOL-003_v01/assembly/character.glb",
+      "sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a"
+    },
+    "3D-ENM-001": {
+      "asset_relpath": "asset_records/models/3D-ENM-001_v01/assembly/character.glb",
+      "sha256": "f9508979aca6a7a5a64d6e60e80a87c967fb863957133a11ba4f4721fe4cb3e9"
+    }
+  },
+  "ground_sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958",
+  "frames": {
+    "LOW3": {
+      "height_preview_units": 3.0,
+      "pitch_deg": 42.0,
+      "yaw_deg": 18.0,
+      "fov_deg": 48.0,
+      "spacing_preview_units": 0.84,
+      "size_px": [
+        1080,
+        720
+      ],
+      "frame_sha256": "940b7afdf349336acdc2c735b2fb11f0e7fec50d5f66080623b0e54d9671d505",
+      "empty_sha256": "9c38cf3ef4eb5051f175f6abca40787bf17231bffea79c25b51c6c4385a87612",
+      "left_to_right": [
+        "3D-SOL-001",
+        "3D-SOL-002",
+        "3D-SOL-003",
+        "3D-ENM-001"
+      ],
+      "by_asset": {
+        "3D-SOL-001": {
+          "bbox_px": [
+            220,
+            232,
+            319,
+            424
+          ],
+          "width_px": 99,
+          "height_px": 192,
+          "pixels_delta_gte_16": 10808
+        },
+        "3D-SOL-002": {
+          "bbox_px": [
+            410,
+            233,
+            492,
+            424
+          ],
+          "width_px": 82,
+          "height_px": 191,
+          "pixels_delta_gte_16": 10131
+        },
+        "3D-SOL-003": {
+          "bbox_px": [
+            584,
+            229,
+            673,
+            424
+          ],
+          "width_px": 89,
+          "height_px": 195,
+          "pixels_delta_gte_16": 10881
+        },
+        "3D-ENM-001": {
+          "bbox_px": [
+            760,
+            232,
+            852,
+            425
+          ],
+          "width_px": 92,
+          "height_px": 193,
+          "pixels_delta_gte_16": 10909
+        }
+      }
+    },
+    "HIGH8": {
+      "height_preview_units": 8.0,
+      "pitch_deg": 56.0,
+      "yaw_deg": 24.0,
+      "fov_deg": 50.0,
+      "spacing_preview_units": 1.08,
+      "size_px": [
+        1080,
+        720
+      ],
+      "frame_sha256": "b9efdc75648836405a870b8885b8dbeab8c54a9cea9be2d4839f5d81f5e0a895",
+      "empty_sha256": "c05fd291cc62e8e65a32c495b3274a81261ce01ab580248cd9968ecc48e7172d",
+      "left_to_right": [
+        "3D-SOL-001",
+        "3D-SOL-002",
+        "3D-SOL-003",
+        "3D-ENM-001"
+      ],
+      "by_asset": {
+        "3D-SOL-001": {
+          "bbox_px": [
+            385,
+            318,
+            418,
+            383
+          ],
+          "width_px": 33,
+          "height_px": 65,
+          "pixels_delta_gte_16": 1367
+        },
+        "3D-SOL-002": {
+          "bbox_px": [
+            478,
+            319,
+            510,
+            383
+          ],
+          "width_px": 32,
+          "height_px": 64,
+          "pixels_delta_gte_16": 1298
+        },
+        "3D-SOL-003": {
+          "bbox_px": [
+            568,
+            319,
+            604,
+            384
+          ],
+          "width_px": 36,
+          "height_px": 65,
+          "pixels_delta_gte_16": 1453
+        },
+        "3D-ENM-001": {
+          "bbox_px": [
+            660,
+            318,
+            696,
+            384
+          ],
+          "width_px": 36,
+          "height_px": 66,
+          "pixels_delta_gte_16": 1443
+        }
+      }
+    },
+    "FAR15": {
+      "height_preview_units": 15.0,
+      "pitch_deg": 56.0,
+      "yaw_deg": -34.0,
+      "fov_deg": 52.0,
+      "spacing_preview_units": 1.8,
+      "size_px": [
+        1080,
+        720
+      ],
+      "frame_sha256": "98b312f7e30b15969db7297cd88d12a8567cd5067070c0acb7d7334f535fcd69",
+      "empty_sha256": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+      "left_to_right": [
+        "3D-SOL-003",
+        "3D-SOL-001",
+        "3D-ENM-001",
+        "3D-SOL-002"
+      ],
+      "by_asset": {
+        "3D-SOL-003": {
+          "bbox_px": [
+            418,
+            340,
+            435,
+            372
+          ],
+          "width_px": 17,
+          "height_px": 32,
+          "pixels_delta_gte_16": 367
+        },
+        "3D-SOL-001": {
+          "bbox_px": [
+            494,
+            339,
+            510,
+            372
+          ],
+          "width_px": 16,
+          "height_px": 33,
+          "pixels_delta_gte_16": 338
+        },
+        "3D-ENM-001": {
+          "bbox_px": [
+            570,
+            339,
+            586,
+            372
+          ],
+          "width_px": 16,
+          "height_px": 33,
+          "pixels_delta_gte_16": 338
+        },
+        "3D-SOL-002": {
+          "bbox_px": [
+            647,
+            340,
+            662,
+            372
+          ],
+          "width_px": 15,
+          "height_px": 32,
+          "pixels_delta_gte_16": 301
+        }
+      }
+    },
+    "MAX45": {
+      "height_preview_units": 45.0,
+      "pitch_deg": 72.0,
+      "yaw_deg": -34.0,
+      "fov_deg": 56.0,
+      "spacing_preview_units": 3.4,
+      "size_px": [
+        1080,
+        720
+      ],
+      "frame_sha256": "3ad3b12563c86204f814d9960f406dc0299f8b6e74065cd5fd76154fa60f9e84",
+      "empty_sha256": "fd95a1b62c03e2d8bf97e2807fd61f3b566b453cd053b81b3512dbe14397fd6a",
+      "left_to_right": [
+        "3D-SOL-003",
+        "3D-SOL-001",
+        "3D-ENM-001",
+        "3D-SOL-002"
+      ],
+      "by_asset": {
+        "3D-SOL-003": {
+          "bbox_px": [
+            464,
+            355,
+            469,
+            363
+          ],
+          "width_px": 5,
+          "height_px": 8,
+          "pixels_delta_gte_16": 28
+        },
+        "3D-SOL-001": {
+          "bbox_px": [
+            513,
+            355,
+            518,
+            363
+          ],
+          "width_px": 5,
+          "height_px": 8,
+          "pixels_delta_gte_16": 27
+        },
+        "3D-ENM-001": {
+          "bbox_px": [
+            562,
+            355,
+            567,
+            363
+          ],
+          "width_px": 5,
+          "height_px": 8,
+          "pixels_delta_gte_16": 25
+        },
+        "3D-SOL-002": {
+          "bbox_px": [
+            612,
+            355,
+            616,
+            363
+          ],
+          "width_px": 4,
+          "height_px": 8,
+          "pixels_delta_gte_16": 21
+        }
+      }
+    }
+  },
+  "scene_sha256": "20be545d5468dd1cbb0035bc9450ed8912d3ec606de7dceccebfe691c84c967d"
+}
