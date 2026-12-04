@@ -5,12 +5,15 @@ return function(t,parent,d,ov,box,label,rect)
  local ink=0xe62e2924
  local function panel(x,y,w,h) box(d,x,y,w,h,ink,0x88c89b63) end
  if ov=="live" then
-  for _,r in pairs(require("LiveLayout")) do panel(r[1],1080-r[2]-r[4],r[3],r[4]) end
+  local layout=require("LiveLayout")
+  for _,r in ipairs({layout.head,layout.hero,layout.squads}) do
+   panel(r[1],1080-r[2]-r[4],r[3],r[4])
+  end
   local b=t.b
-  label(parent,("第 %d / %d 波 · %s     击退 %d    敌情 · %s"):format(b.wave,b.waves,b.phase=="部署" and "回溯" or "交战",b.kills,b.zones[b:threat()]),28,52,1034,0xfff1eee4)
+  label(parent,("第 %d / %d 波 · %s     击退 %d    敌情 · %s"):format(b.wave,b.waves,b.phase=="部署" and "回溯" or "交战",b.kills,b.zones[b:threat()]),27,51,1032,0xfff1eee4)
   label(parent,("%s · 体力 %d"):format(b.heroMode and t.c.g.story.name or "战术观察",math.ceil(b.hero.hp)),25,50,92,0xffdfbc8b)
-  label(parent,"Shift 闪步 · 空格跳跃 · 按住 Alt 操作界面",19,50,55,0xfff1eee4)
-  label(parent,"Y 残时玉",18,562,55,0xff91bbad)
+  label(parent,"Shift 闪步 · 空格跳跃 · Alt 操作界面",19,50,50,0xfff1eee4)
+  label(parent,"残时玉 [Y]",18,537,50,0xffa5d0b8)
   rect(d,364,94,160,6,0xff64584a);rect(d,364,94,160*math.max(0,t.b.hero.hp)/48,6,0xffa5ae6a)
   return
  end

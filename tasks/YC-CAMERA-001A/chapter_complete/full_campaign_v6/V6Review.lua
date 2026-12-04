@@ -37,18 +37,32 @@ return function(mode,dir)
  local function look(x,y,z,tx,ty,tz)c.reviewPose={x,y,z,tx,ty,tz} end
  local ok,err=xpcall(function()
   if mode=="v6Water" or mode=="v6WaterFilm" then
-   chapter("chapter2");finish();skipCalendar();g.story.page="探索";g.story.optional.spotSkip=true
-   local river=require("village_data").riverLine;local j0=math.floor(#river*.39)
-   local shot=false
-   for i=1,162 do
-    local k=j0+math.floor((i-1)/16);local t=((i-1)%16)/16
-    local p,q=river[k],river[k+1];local x,z=p[1]+t*(q[1]-p[1]),p[2]+t*(q[2]-p[2])
-    place(x,z);look(x+1.75,1.22,z+2.6,x,.32,z);tick()
-    if i%12==0 then note(("%d wet=%s bridge=%.2f pose=%s elapsed=%.3f contacts=%d"):format(i,tostring(map:waterAt(x,z)),map:bridgeHeight(x,z),tostring(c.avatar.swordPose),c.avatar.swordRig.elapsed,c.waterTapCount)) end
+   chapter("chapter2");finish();skipCalendar();g.story.page="探索"
+   local river=require("village_data").riverLine
+   local k=math.floor(#river*.38);local start=river[k]
+   place(start[1],start[2])
+   local shot,contacts,sides=false,0,{}
+   for i=1,300 do
+    local goal=river[k+1]
+    local dx,dz=goal[1]-map.x,goal[2]-map.y
+    local distance=math.sqrt(dx*dx+dz*dz)
+    if distance<.30 then
+     k=k+1;goal=river[k+1];dx,dz=goal[1]-map.x,goal[2]-map.y
+     distance=math.sqrt(dx*dx+dz*dz)
+    end
+    local yaw=c.h.r.yaw;local co,si=math.cos(yaw),math.sin(yaw)
+    input.right,input.forward=(dx*co-dz*si)/distance,(-dx*si-dz*co)/distance
+    look(map.x+1.75,1.22,map.y+2.6,map.x,.32,map.y);tick()
     if film then A:saveScreenshot(("%s/f%05d.tga"):format(dir,i)) end
-    if not shot and i>30 then
+    if c.waterTapCount>contacts then
+     contacts=c.waterTapCount;sides[c.lastWaterTap]=true
+     assert(map:waterAt(map.x,map.y) and map:bridgeHeight(map.x,map.y)<=0)
+     note(("%s speed %.3f"):format(c.lastWaterTap,g.motion.speed))
+    end
+    if not shot and contacts>=3 then
      for _,n in ipairs(c.waterWakeNodes) do if n.visible and n.scaleX>.37 and n.scaleX<.68 then
-      shot=true;D.sleep();A:saveScreenshot(dir.."/water.tga");D.sleep(.12)
+      shot=true
+      D.sleep();A:saveScreenshot(dir.."/water.tga");D.sleep(.12)
       if not film then
        local visible={};for j,w in ipairs(c.waterWakeNodes) do visible[j]=w.visible;w.visible=false end
        D.sleep();D.sleep();A:saveScreenshot(dir.."/water-off.tga");D.sleep()
@@ -57,9 +71,11 @@ return function(mode,dir)
       break
      end end
     end
+    if shot and contacts>=4 then break end
+    assert(k<#river-1,"water reach ended")
    end
-   assert(shot and c.waterTapCount>=3,"insufficient visible clip contacts")
-   note("PASS actual alternating water ring births "..c.waterTapCount)
+   assert(shot and contacts>=4 and sides.WATER_TAP_L and sides.WATER_TAP_R,"insufficient actual water clip contacts")
+   note("PASS continuous input water ring births "..contacts)
    return
   end
   if mode=="v6Probe" then

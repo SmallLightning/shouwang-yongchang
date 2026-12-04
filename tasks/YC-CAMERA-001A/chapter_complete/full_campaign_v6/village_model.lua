@@ -1,6 +1,7 @@
 local Scale=require("Script.Chapter01.BuildingScaleModel")
 local Family=require("Script.Chapter01.BuildingFamilyModelV02")
 local arch=require("StoneArch")
+local layout=require("LayoutR02Data")
 local Model={}
 Model.__index=Model
 setmetatable(Model,{__index=Family})
@@ -95,6 +96,9 @@ function Model.new(data,actor)
             road={x0=0,x1=.2,y=0,width=.1},bank={y=0,water=0,width=.1},hallCourt={0,0,.2,.2}
         }
     },Model)
+    local cuts={}
+    for _,ring in ipairs(layout.cuts) do cuts[#cuts+1]={ring} end
+    self.layoutCuts=indexed(cuts)
     for stage,list in pairs(data.phaseShapes) do self.stages[tonumber(stage)]=indexed(list) end
     for _,site in ipairs(data.buildings) do
         local b={}
@@ -128,9 +132,14 @@ function Model.new(data,actor)
     return self
 end
 
-function Model:reason(x,y,r)
+function Model:trimmedAt(x,z,r)
+    return overlaps(self.layoutCuts,x,z,r or self.data.actor.radius)
+end
+
+function Model:reason(x,y,r,ignoreNewBoundary)
     local b=self.data.bounds
     if x-r<b[1] or y-r<b[2] or x+r>b[3] or y+r>b[4] then return "edge" end
+    if not ignoreNewBoundary and self:trimmedAt(x,y,r) then return "layout-edge" end
     if self.partner and length(x-self.partner[1],y-self.partner[2])<r+.27 then return "adult" end
     if overlaps(self.fixed,x,y,r) then return "building" end
     if not self.waterStride and overlaps(self.stages[1556],x,y,r) then return "water" end

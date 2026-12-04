@@ -1,3 +1,4 @@
+local Style=require("VoxelStyle")
 local D=require("Dora")
 local March=require("march")
 local People=require("CombatPeople")
@@ -70,14 +71,18 @@ function Field.new(parent)
   end
   local hostile={}
   local beacon=assert(D.Model3D("overview/zone-beacon.glb"));n:addChild(beacon)
-   local txt=label(self.overlay);txt.outlineWidth=.24
+  local marker=D.Node();self.overlay:addChild(marker)
+  local face=D.DrawNode();marker:addChild(face)
+  local icons={"unit_shield","unit_spear","unit_archer"}
+  local icon=require("ArtIcons").add(marker,icons[i],23)
+  local txt=label(self.overlay);txt.outlineWidth=.19
   local bar=part(n,0,4.2,0,3.8,.25,.35,enemy)
   if i==1 then
    local ladder=group(self.root)
    self.ladderMarkers={}
    self.ladderWarning=ladder
   end
-  self.zones[i]={node=n,edge=edge,beacon=beacon,marks=marks,glyphs=glyphs,wave=wave,dir=dir,hostile=hostile,enemies={},bar=bar,text=txt}
+  self.zones[i]={node=n,edge=edge,beacon=beacon,marks=marks,glyphs=glyphs,wave=wave,dir=dir,hostile=hostile,enemies={},bar=bar,text=txt,flag=marker,flagFace=face,flagIcon=icon}
  end
  return self
 end
@@ -258,7 +263,18 @@ function Field:update(b,selectedZone,dt,wallDt)
    for _,u in ipairs(b.units) do if u.zone==z and u.eta==0 and u.count>0 then garrison[#garrison+1]=(u.name or "乡勇").." · "..u.count end end
    if #garrison>0 then caption=caption.."\n"..table.concat(garrison,"\n") end
   end
-  if s.caption~=caption then s.text.text=caption;s.caption=caption end
+  local flags=b.phase=="交战"
+  if flags then caption=b.zones[z] end
+  if s.caption~=caption or s.flagLive~=flags then
+   s.text.text=caption;s.caption=caption;s.flagLive=flags
+   if flags then
+    local w=s.text.width+43
+    s.flagWidth=w
+    s.flagFace:clear()
+    Style.plate(s.flagFace,-w*.5,-15,w,30,0xf3402f24,0xffae8655)
+    s.flagIcon.position=D.Vec2(-w*.5+14,0)
+   end
+  end
   for index,e in ipairs(s.enemies) do
    if e.farProxy or (self.remote and not e.boss and not e.transit) or (not e.boss and not e.transit and not inView(e)) then
     if s.hostile[index] then self.gaits[s.hostile[index]]=nil;s.hostile[index].visible=false end
@@ -319,12 +335,12 @@ function Field:labels(pose)
  local face=math.deg(math.atan(-rz,rx))
  for _,zone in ipairs(self.zones) do for _,bar in pairs(zone.health or {}) do if bar.visible then bar.angleY=face end end end
  local size=D.View.size;local scale=size.height*.5/math.tan(math.rad(D.View.fieldOfView)*.5)
- local function place(item,px,pz,height,offset)
+ local function place(item,px,pz,height,offset,zone)
   local ax,ay,az=px-x,height-y,pz-z;local depth=ax*fx+ay*fy+az*fz
   item.inFront=depth>.1;item.text.visible=item.inFront
   if depth>.1 then
    local sx=(ax*rx+az*rz)*scale/depth;local sy=(ax*ux+ay*uy+az*uz)*scale/depth+offset
-   item.text.position=D.Vec2(sx,sy)
+   if not zone then item.text.position=D.Vec2(sx,sy) end
    item.screenX,item.screenY=size.width*.5+sx,size.height*.5-sy
   end
  end
@@ -332,7 +348,33 @@ function Field:labels(pose)
   s.badge.angleY=math.deg(math.atan(x-s.x,z-s.z));local dist=((x-s.x)^2+y^2+(z-s.z)^2)^.5
   local k=math.max(.64,math.min(4.6,dist*.042));s.badge.scale=V(k,k,k) end end
  for i,s in ipairs(self.zones) do
-  local p=self.pads[i];local uiScale=size.height/1080;s.text.scaleX=1.36*uiScale;s.text.scaleY=1.36*uiScale;place(s,p[1],p[2],4.15,34*uiScale)
+  local p=self.pads[i];local uiScale=size.height/1080;local factor=1.36*uiScale
+  place(s,p[1],p[2],4.15,34*uiScale,true)
+  local showFlag=s.inFront and s.flagLive==true and s.screenX~=nil
+  if s.inFront then
+   local edgeX,edgeY=size.width*.5,size.height*.5
+   local sx,sy=s.screenX-edgeX,edgeY-s.screenY
+   if showFlag then
+    local halfW,halfH=s.flagWidth*.5*factor,15*factor
+    showFlag=math.abs(sx)<=edgeX+halfW and math.abs(sy)<=edgeY+halfH
+    if showFlag then
+     local limitX,limitY=edgeX-halfW-10*factor,edgeY-halfH-8*factor
+     sx,sy=math.max(-limitX,math.min(limitX,sx)),math.max(-limitY,math.min(limitY,sy))
+     s.screenX,s.screenY=edgeX+sx,edgeY-sy
+     if sx~=s.flagX or sy~=s.flagY then s.flag.position=D.Vec2(sx,sy);s.flagX,s.flagY=sx,sy end
+    else s.text.visible=false end
+   end
+   if factor~=s.flagScale then
+    s.flag.scaleX,s.flag.scaleY=factor,factor
+    s.text.scaleX,s.text.scaleY=factor,factor
+    s.flagScale=factor
+   end
+   local textX=sx+(showFlag and 11*factor or 0)
+   if textX~=s.labelX or sy~=s.labelY then
+    s.text.position=D.Vec2(textX,sy);s.labelX,s.labelY=textX,sy
+   end
+  end
+  if s.flag.visible~=showFlag then s.flag.visible=showFlag end
   local ax,ay,az=p[1]-x,.28-y,p[2]-z
   local depth=ax*fx+ay*fy+az*fz
   if depth>.1 then

@@ -7,6 +7,30 @@ local H={}
 H.lines={[11]={"老船家","站稳了么？缓口气。沿岸走，到桥头就能望见街市。"},[12]={"hero","多谢。我再去桥头打听。"},[16]={"王沛","桥那边的乡亲，都到了么？"},[17]={"王沛","护乡先要认得乡亲。先随我们去校场看看。"},[18]={"王德","校场就在那头，请。"},[20]={"王叔杲","今日守住了渡口。下一回，再议筑堡。"}}
 H.mapBase=require("Compass").base
 H.markers=require("Compass").update
+-- The measured Walk loop in HeroActor travels .8167 H across the two ClipEvents foot contacts.
+local stepLength = .8167 / 2
+function H.distanceText(distance)
+ local steps = math.floor(distance / stepLength + .5)
+ return steps == 0 and "就在附近" or ("约 %d 步"):format(steps)
+end
+
+local function markerCaption(label)
+ local lastText, lastWidth
+ return function(name, distance, x)
+  local suffix = " · " .. H.distanceText(distance)
+  local text = name .. suffix
+  local width = math.min(440, math.floor((2 * math.min(x, 1920 - x) - 24) / 8) * 8)
+  if text == lastText and width == lastWidth then return end
+  lastText, lastWidth = text, width
+  label.text = text
+  local count = utf8.len(name)
+  while label.width > width and count > 0 do
+   label.text = name:sub(1, utf8.offset(name, count) - 1) .. "…" .. suffix
+   count = count - 1
+  end
+ end
+end
+
 local chat={porter="这担货得趁早送去街市。",ferry="船走内弯，别靠河沿太近。",training="脚跟站稳，再抬枪。",sack="米袋搁这边，别挡了路。",runner="桥北正等着消息。",evacuees="孩子都在，咱们一道走。"}
 local function project(p,x,y,z)
  if not p then return end
@@ -28,7 +52,7 @@ local function panel(root,text,width)
  return wrap,n
 end
 function H.new(canvas,g)
- local root=D.Node();canvas:addChild(root);root.order=35
+ local root=D.Node();canvas:addChild(root,35,"village-hud")
  local function marker(cam,tx,tz)
    local fx,fy,fz=cam[4]-cam[1],cam[5]-cam[2],cam[6]-cam[3];local h=math.max(.001,(fx*fx+fz*fz)^.5);local l=(h*h+fy*fy)^.5
    local dx,dy,dz=tx-cam[1],g.map:elevation(tx,tz)+1.55-cam[2],tz-cam[3]
@@ -38,10 +62,11 @@ function H.new(canvas,g)
    local clip=math.max(1,math.abs(u)/820,math.abs(v)/371)
    return 960+u/clip,540+v/clip,clip>1 or depth<=0
  end
- local sideMark=D.Node();root:addChild(sideMark);local sideIcon=D.DrawNode();sideMark:addChild(sideIcon);sideIcon:drawPolygon({D.Vec2(-5,0),D.Vec2(0,8),D.Vec2(5,0),D.Vec2(0,-8)},D.Color(0xffc89b63));local sideName=D.Label("sarasa-mono-sc-regular",19);sideMark:addChild(sideName);sideName.y=-22;sideName.outlineWidth=.13
- local waypoint=D.Node();root:addChild(waypoint)
+ local sideMark=D.Node();root:addChild(sideMark,0,"side-waypoint");local sideIcon=D.DrawNode();sideMark:addChild(sideIcon);sideIcon:drawPolygon({D.Vec2(-5,0),D.Vec2(0,8),D.Vec2(5,0),D.Vec2(0,-8)},D.Color(0xffc89b63));local sideName=D.Label("sarasa-mono-sc-regular",19);sideMark:addChild(sideName,0,"caption");sideName.y=-22;sideName.outlineWidth=.13
+ local waypoint=D.Node();root:addChild(waypoint,0,"main-waypoint")
  local icon=D.DrawNode();waypoint:addChild(icon);icon:drawPolygon({D.Vec2(-9,0),D.Vec2(0,12),D.Vec2(9,0),D.Vec2(0,-12)},D.Color(0xffb5402f),1.8,D.Color(0xffe7c68e))
- local title=D.Label("sarasa-mono-sc-regular",22);waypoint:addChild(title);title.y=-25;title.outlineWidth=.14
+ local title=D.Label("sarasa-mono-sc-regular",22);waypoint:addChild(title,0,"caption");title.y=-25;title.outlineWidth=.14
+ local setMainCaption, setSideCaption = markerCaption(title), markerCaption(sideName)
  local bubble,words=panel(root,"",380)
  local toast=D.Node();root:addChild(toast)
  local card=D.DrawNode();toast:addChild(card)
@@ -53,8 +78,6 @@ function H.new(canvas,g)
  end
  caption("行囊收录",90,57,17,0xffdfbb8b);local itemName=caption("粮袋 ×1",90,28,30,0xfff1eee4);local displayed
  local dust=D.DrawNode();toast:addChild(dust)
- local charm=D.DrawNode();root:addChild(charm)
- local lastEvent,shine="",0
  local nameWrap=D.Node();canvas:addChild(nameWrap);nameWrap.order=38
  local nameInk=D.DrawNode();nameWrap:addChild(nameInk)
  local nameLabel=D.Label("sarasa-mono-sc-regular",45);nameWrap:addChild(nameLabel);nameLabel.anchor=D.Vec2(0,.5)
@@ -86,11 +109,13 @@ function H.new(canvas,g)
   waypoint.visible=not not (cam and node and not g.story.optional.atHome and not g.chapterHost.homeMenu)
   sideMark.visible=false
   if waypoint.visible then
-   local tgt=g:target(node[2]);local dest=g.uiState.nav and require("Atlas").point(g,g.uiState.nav) or tgt.point
-   local label=g.uiState.nav or tgt.name
+   local tgt=g:target(node[2]);local nav=g.uiState.nav
+   local navPoint=nav and require("Atlas").point(g,nav)
+   local dest=navPoint or tgt.point
+   local label=navPoint and (g.uiState.navName or nav) or tgt.name
    local sx,sy,edge=marker(cam,dest[1],dest[2])
    waypoint.position=D.Vec2(sx,sy)
-   title.text=("%s · %.0f H"):format(label,((g.map.x-dest[1])^2+(g.map.y-dest[2])^2)^.5)
+   setMainCaption(label,((g.map.x-dest[1])^2+(g.map.y-dest[2])^2)^.5,sx)
    g.waypointAudit={x=sx,y=sy,edge=edge}
    local near,key;local S=require("story")
    if not g.story.optional.atHome and g.story.ap>0 then
@@ -102,7 +127,7 @@ function H.new(canvas,g)
    end
    sideMark.visible=key~=nil
    if key then local ux,uy=marker(cam,key[1][1],key[1][2]);if math.abs(ux-sx)<160 and math.abs(uy-sy)<55 then uy=uy+(uy>540 and -58 or 58) end
-    sideMark.position=D.Vec2(ux,uy);sideName.text=("%s · %.0f H"):format(key[2],math.sqrt(near))
+    sideMark.position=D.Vec2(ux,uy);setSideCaption(key[2],math.sqrt(near),ux)
    end
   end
   if g.toastItem and displayed~=g.toastItem then
@@ -110,18 +135,10 @@ function H.new(canvas,g)
    item.position=D.Vec2(49,40);itemName.text=displayed.name.." ×"..displayed.qty
   end
   toast.visible=(g.itemToast or 0)>0;toast.opacity=math.min(1,(g.itemToast or 0)/.45)
-  local remaining=g.itemToast or 0;local t=D.App.runningTime
+  local remaining=g.itemToast or 0
   toast.position=D.Vec2(1550+110*(math.max(0,remaining-2.45)/.35)^2,735)
   dust:clear();if remaining>0 and remaining<.65 then for j=1,7 do local age=1-remaining/.65
    quad(dust,270+j*3+age*19,16+j*5+age*14,3,3,0xffc89b63) end end
-  local nx=68+math.min(8,utf8.len(g.story.name or ""))*48
-  charm:clear();local pulse=.5+.5*math.sin(t*2)
-  charm:drawDot(D.Vec2(nx+7,79),12+pulse*3,D.Color((math.floor(12+19*pulse)<<24)|0x6fa597))
-  for j=0,1 do local v=(t*.34+j*.53)%1;if v<.62 then quad(charm,nx+4+j*9,88+v*28,2,2,(math.floor(112*math.sin(v/.62*math.pi))<<24)|0x6fa597) end end
-  local key=table.concat({g.story.step,g.story.grain,tostring(g.story.carrying),require("R6Presentation").place(g)},"/")
-  if lastEvent~=key then lastEvent=key;shine=.60 end
-  if shine>0 then shine=math.max(0,shine-dt);local u=1-shine/.6;local w=nx-68
-   if w>0 then quad(charm,52+(w-5)*u,66,4,38,(math.floor(94*math.sin(u*math.pi))<<24)|0xffdfaa) end end
   local best,sx,sy,id,txt=8^2
   local function offer(key,line,x,y,z)
    local dist=(g.map.x-x)^2+(g.map.y-z)^2

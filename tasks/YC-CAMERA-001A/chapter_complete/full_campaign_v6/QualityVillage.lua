@@ -50,22 +50,25 @@ function Q.new(c)
   end
  end
  self.staticWorld=require("StaticWorld").new(self)
+ self.distant=require("DistantVillage").new(self)
  c.log("quality village: A pack named actors; instructor and trainees use their existing render meshes")
  return self
 end
 function Q:battleMode(enable)
  local c=self.c;local b=require("V6BattleScene")
  if enable then
-  self.saved={};self.batched=D.Node3D();c.g.root:addChild(self.batched)
+  if self.batched then return end
+  self.distant:update(nil,c.g.map)
+  if not self.tacticalModel then self.tacticalModel=assert(D.Model3D(b.path),b.path) end
+  self.batched=self.tacticalModel;c.g.root:addChild(self.batched)
+  self.saved={}
   local function hide(n) self.saved[#self.saved+1]={n,n.visible};n.visible=false end
   for _,id in ipairs(b.registry) do hide(c.g.registry.items[id].node) end
   for _,id in ipairs(b.decor) do hide(self.nodes[id]) end
   for _,n in ipairs(self.extras) do hide(n.root) end
   hide(c.actorRoot)
-  local mesh=assert(D.Model3D(b.path),b.path)
-  self.batched:addChild(mesh)
  elseif self.batched then
-  self.batched:removeFromParent();self.batched=nil
+  self.batched:removeFromParent(false);self.batched=nil
   for _,p in ipairs(self.saved) do p[1].visible=p[2] end
   self.saved=nil
  end
@@ -169,5 +172,8 @@ function Q:tick(dt)
   end
  end
  if self.ember then self.ember.scale=V(1,.92+.12*math.sin(t*7),1) end
+ local page=c.g.story.page
+ local roam=(page=="探索" or page=="声明") and not d.active and c.g.root.visible
+ self.distant:update(roam and c.h.r.pose or nil,c.g.map)
 end
 return Q

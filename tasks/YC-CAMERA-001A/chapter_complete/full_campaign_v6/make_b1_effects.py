@@ -1,4 +1,5 @@
 """Author V6 B1 emitters in the established Effekseer editor and SKFE 1710 pipeline."""
+import os
 import ast
 import math
 import struct
@@ -8,12 +9,11 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 here=Path(__file__).resolve().parent
-base=here.parent/'full_campaign_v4'
 root=here/'effects'
 studio=Path.home()/'Documents/ChatGPT/AI百度游戏/work/tools/Effekseer-1.80.8/Effekseer1.80.8Win/Tool/bin/Effekseer.exe'
-compat=base/'_runtime/compat/Tool/Effekseer.exe'
+compat=Path(os.environ['EFFEKSEER_COMPAT_EXE'])
 # Reuse the verified 1.30 project XML schema without running the V4 batch driver.
-source=ast.parse((base/'make_effects.py').read_text(encoding='utf8'))
+source=ast.parse((here/'authoring/effek_schema.py').read_text(encoding='utf8'))
 helpers=[n for n in source.body if isinstance(n,ast.FunctionDef) and n.name in ('layer','text','random_range')]
 exec(compile(ast.Module(body=helpers,type_ignores=[]),'effek-schema','exec'))
 

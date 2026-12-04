@@ -10,8 +10,7 @@ tasks = chapter.parents[1]
 sys.path.insert(0, str(tasks / 'YC-012A/tools'))
 from glb import GLB
 
-search = [root, *(chapter / f'full_campaign_v{i}' for i in (4,3,2)), chapter/'full_campaign',
-          *(chapter/f'r{i}' for i in range(8,1,-1)), chapter, chapter.parent, tasks/'YC-012A']
+search = [root, chapter, chapter.parent, tasks/'YC-012A']
 dest = root/'quality_models'
 dest.mkdir(exist_ok=True)
 records = list(csv.DictReader((root/'static_sources.csv').open()))

@@ -76,14 +76,14 @@ class ScenicMesh:
     def xy(self,points,z0,z1,color,label=None,edge_colors=None):
         self.solid([(x,y,z0) for x,y in points],[(x,y,z1) for x,y in points],color,label,edge_colors)
 
-    def write(self,path):
+    def write(self,path, *, generator="YC V6 future fort", node_name="FutureFort"):
         glb=GLB()
-        glb.d["asset"]["generator"]="YC V6 future fort"
+        glb.d["asset"]["generator"]=generator
         palette=Image.new("RGB",(len(PALETTE),1))
         palette.putdata([tuple(bytes.fromhex(c)) for c in PALETTE])
         glb.texture(palette)
         glb.d["samplers"][0].update(magFilter=9728,minFilter=9728,wrapS=33071,wrapT=33071)
-        glb.d["nodes"]=[{"mesh":0,"name":"FutureFort"}]
+        glb.d["nodes"]=[{"mesh":0,"name":node_name}]
         glb.d["meshes"]=[{"primitives":[{
             "attributes":{
                 "POSITION":glb.acc(self.positions,"VEC3"),

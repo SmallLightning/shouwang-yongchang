@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import math,copy,subprocess,struct
@@ -30,7 +31,7 @@ for i in range(24):
 project=folder/'jade_converge.efkproj'
 doc.write(project,'utf-8',xml_declaration=True)
 modern=Path.home()/'Documents/ChatGPT/AI百度游戏/work/tools/Effekseer-1.80.8/Effekseer1.80.8Win/Tool/bin/Effekseer.exe'
-compat=root.parent/'full_campaign_v4/_runtime/compat/Tool/Effekseer.exe'
+compat=Path(os.environ['EFFEKSEER_COMPAT_EXE'])
 for exe,args in [(modern,['-o',str(project.with_suffix('.efkefc'))]),(compat,['-e',str(project.with_suffix('.efk'))])]:
     subprocess.run([str(exe),'-cui','-in',str(project),*args],cwd=exe.parent,check=True,timeout=45)
 assert struct.unpack('<4si',project.with_suffix('.efk').read_bytes()[:8])==(b'SKFE',1710)

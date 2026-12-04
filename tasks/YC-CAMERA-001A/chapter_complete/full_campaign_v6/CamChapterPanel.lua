@@ -1,4 +1,5 @@
 local Type=require("ReadableType")
+local Style=require("VoxelStyle")
 -- 《守望·永昌》Dora SSR 1.10.2 完整实机 UI 面板（探索 HUD + 升级 1 精修对话 60fps 动效 + 暂停/五分类设置/舆图/行囊/典籍）
 local D = require("Dora")
 local UI = require("ImGui")
@@ -27,63 +28,51 @@ return function(g)
         if origClose then origClose(self) end
     end
 
-    local function styledBtn(text, isPrimary, f, w, h, leftAlign)
-        local bg = isPrimary and D.Color(0xFFB5402F) or D.Color(0xC8342E28)
-        local glow=math.floor(8*(1+math.sin(D.App.totalTime*3)))
-        local hov=D.Color((isPrimary and 0xffbc4d3a or 0xe84b4137)+glow*0x010100)
-        local act = D.Color(0xFF8E2B1E)
-        local brd = isPrimary and D.Color(0xFF7A251A) or D.Color(0x88C89B63)
+    local function styledBtn(text, isPrimary, f, w, h, leftAlign, quick, meta)
+        local label=text:match("^(.-)##") or text
+        local view=uiState.view
         if not (w and h) then
-            local sc=math.min(D.App.visualSize.width/1920,D.App.visualSize.height/1080)
-            local width=18
-            for _,cp in utf8.codes(text:match("^(.-)##") or text) do width=width+(cp<128 and 14 or 24) end
-            w=math.min(width*sc,UI.GetContentRegionAvail().x);h=42*sc
+            w=math.min((Style.width(label,24)+30)*view.k,UI.GetContentRegionAvail().x)
+            h=45*view.k
         end
-        local canvasText=true
-        local face=canvasText and ("##paint_"..text) or text
-        if canvasText then bg=D.Color(0);hov=bg;act=bg;brd=bg end
-        local clicked = false
-        UI.PushStyleVar("FrameRounding", 0, function()
-            UI.PushStyleVar("FrameBorderSize", 1, function()
-                UI.PushStyleVar("ButtonTextAlign", D.Vec2(leftAlign and 0.06 or 0.5, 0.5), function()
-                    UI.PushStyleColor("Border", text:find("残时玉") and D.Color(0xff6fa597) or brd, function()
-                        UI.PushStyleColor("Button", bg, function()
-                            UI.PushStyleColor("ButtonHovered", hov, function()
-                                UI.PushStyleColor("ButtonActive", act, function()
-                                    UI.PushStyleColor("Text", D.Color(0xFFF1EEE4), function()
-                                        local hit = false
-                                        if w and h then hit = UI.Button(face, D.Vec2(w, h))
-                                        else hit = UI.Button(text) end
-                                        if uiState.backgroundPointer then hit=require("BackgroundPointer").hit(uiState,text,false) or hit end
-                                        if canvasText then
-                                            local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
-                                            local list=uiState.buttonInk
-                                            list[#list+1]={id=text,label=text:match("^(.-)##") or text,x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=UI.IsItemHovered(),selected=isPrimary,left=leftAlign}
-                                        end
-                                        if uiState.auditRects or text:find("壹") or text:find("贰") then
-                                            local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
-                                            if uiState.auditRects then uiState.auditRects[text]={a.x,a.y,b.x,b.y} end
-                                            if uiState.auditActions then uiState.auditActions[text]=f end
-                                            if (text:find("壹") or text:find("贰")) and UI.IsItemHovered() then
-                                                local k=D.App.visualSize.height/1080
-                                                uiState.optRect={a.x/k,1080-b.y/k,(b.x-a.x)/k,(b.y-a.y)/k}
-                                                uiState.optHovered=true
-                                            end
-                                        end
-                                        if UI.IsItemHovered() then
-                                            uiState.hoverNow=text
-                                            if uiState.hoverPrevious~=text then require("ChapterAudioRouter").dispatch(g.chapterHost,"UI_HOVER") end
-                                        end
-                                        if hit then clicked=true;uiState.consumed=true;require("ChapterAudioRouter").dispatch(g.chapterHost,"UI_PRESS"); f() end
-                                    end)
-                                end)
-                            end)
-                        end)
+        local hit,hot,pressed
+        UI.PushStyleColor("Button",D.Color(0),function()
+            UI.PushStyleColor("ButtonHovered",D.Color(0),function()
+                UI.PushStyleColor("ButtonActive",D.Color(0),function()
+                    UI.PushStyleColor("Border",D.Color(0),function()
+                        if meta and meta.empty then UI.Dummy(D.Vec2(w,h))
+                        else
+                            hit=UI.Button("##paint_"..text,D.Vec2(w,h))
+                            if uiState.backgroundPointer then
+                                hit=require("BackgroundPointer").hit(uiState,text,false) or hit
+                            end
+                        end
+                        hot,pressed=UI.IsItemHovered(),UI.IsItemActive()
                     end)
                 end)
             end)
         end)
-        return clicked
+        local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
+        local pos,size=UI.GetWindowPos(),UI.GetWindowSize()
+        local visible=UI.IsItemVisible() and a.x>=pos.x-1 and a.y>=pos.y-1
+           and b.x<=pos.x+size.x+1 and b.y<=pos.y+size.y+1
+        if visible then
+            local list=uiState.buttonInk
+            list[#list+1]={id=text,label=label,x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=hot,
+                selected=isPrimary,left=leftAlign,quick=quick,pressed=pressed,meta=meta}
+            if uiState.auditRects then uiState.auditRects[text]={a.x,a.y,b.x,b.y} end
+            if uiState.auditActions then uiState.auditActions[text]=f end
+        end
+        if hot and not (meta and meta.empty) then
+            uiState.hoverNow=text
+            if uiState.hoverPrevious~=text then require("ChapterAudioRouter").dispatch(g.chapterHost,"UI_HOVER") end
+        end
+        if hit and visible and f then
+            uiState.consumed=true
+            require("ChapterAudioRouter").dispatch(g.chapterHost,"UI_PRESS")
+            f();return true
+        end
+        return false
     end
 
     local drawScreens = Screens.new(g, uiState, styledBtn)
@@ -108,7 +97,8 @@ return function(g)
     return function(dt,input)
         dt=dt or D.App.deltaTime;input=input or {}
         local vs=D.App.visualSize
-        local sc=vs.height/1080
+        local view=Style.viewport(vs);uiState.view=view
+        local sc=view.k
         local size=math.max(12,math.floor(38*math.max(.75,sc)+.5))
         if font~=size then UI.SetDefaultFont("sarasa-mono-sc-regular",size);font=size end
         uiState.hoverPrevious=uiState.hoverNow;uiState.hoverNow=nil
@@ -128,7 +118,7 @@ return function(g)
         -- (s.page=="声明" and not overlay) or overlay=="settings" or overlay=="inventory" or overlay=="codex" or (host.tactics.b and host.tactics.b.phase=="交战" and not overlay)
         local t=host.tactics
         local function pane(id,x,y,w,h,f)
-            UI.SetNextWindowPos(D.Vec2(x*sc,y*sc),"Always",D.Vec2(0,0))
+            UI.SetNextWindowPos(Style.pos(view,x,y),"Always",D.Vec2(0,0))
             UI.SetNextWindowSize(D.Vec2(w*sc,h*sc),"Always")
             UI.SetNextWindowBgAlpha(0)
             local flags={"NoDecoration","NoMove","NoSavedSettings"}
@@ -179,7 +169,7 @@ return function(g)
                 decor="hidden"
             elseif s.page=="交谈" or uiState.roadText or host.h.dir.waiting then
                 UI.PushStyleVar("WindowPadding",D.Vec2(0,0),function()
-                    pane("talk_opt",1508,802,340,146,function()
+                    pane("talk_opt",Style.dialogue.optionX,Style.dialogue.optionY,Style.dialogue.optionW,115,function()
                         local function advance(reply)
                             uiState.stampTimer=.28
                             if uiState.roadText then uiState.roadText=nil;uiState.roadDialogue=nil
@@ -189,10 +179,10 @@ return function(g)
                         if host.h.dir.active and not host.h.dir.waiting then return end
                         styledBtn(host.h.dir.waiting and "  壹   问去街市的路" or "  壹   继续对话  [E]",true,function()
                             advance(host.h.dir.waiting and "沿岸走，到石桥就是街市。" or nil)
-                        end,320*sc,58*sc,true)
+                        end,Style.dialogue.optionW*sc,50*sc,true)
                         -- Particle bounds are read from the actual ImGui item.
                         if host.h.dir.waiting then
-                            styledBtn("  贰   谢过船家",false,function() advance("船家点了点头，把船缆系紧。") end,320*sc,58*sc,true)
+                            styledBtn("  贰   谢过船家",false,function() advance("船家点了点头，把船缆系紧。") end,Style.dialogue.optionW*sc,50*sc,true)
                         end
                         if uiState.roadText then
                             if input.interact or input.back then advance() end
@@ -218,15 +208,29 @@ return function(g)
                         styledBtn((j==selected and "[F]  " or "      ")..o.label,j==selected,function() host.choiceKey=nil;o.perform() end,445*sc,52*sc,true)
                     end
                 end) end
-                pane("military_desk",1252,967,257,84,function()styledBtn("军务 · 编队",false,function()host:openEstate("formation") end,218*sc,54*sc)end)
-                pane("hud_action",693,961,540,115,function()
-                    for j,link in ipairs({{"舆图 M","map"},{"行囊 B","inventory"},{"典籍 T","codex"},{"暂停 Esc","pause"},{"引路 H","guide"}}) do
-                        if j>1 then UI.SameLine() end
-                        styledBtn(link[1],false,function()
-                            if link[2]=="guide" then if g.route then g.route=nil else g:guide() end
-                            else uiState.overlay=link[2] end
-                        end,92*sc,92*sc)
+                UI.PushStyleVar("WindowPadding", D.Vec2(0,0), function()
+                    local q=Style.quest
+                    local target=Story.nodes[s.step]
+                    if target and host.mix.showQuest and not s.optional.atHome then
+                        pane("hud_guide",q.x+15,q.guideY,q.w-30,46,function()
+                            styledBtn(g.route and "停止引路 [H]" or "引路 [H]",not not g.route,function()
+                                if g.route then g.route=nil else g:guide() end
+                            end,(q.w-30)*sc,43*sc,true,false,{icon="guide"})
+                        end)
                     end
+                    local width, wide, gap, height=94,138,10,91
+                    local total=4*width+wide+4*gap
+                    pane("hud_action",(1920-total)/2,965,total,height,function()
+                        for j,link in ipairs({{"舆图 M","map","舆图","M"},{"行囊 B","inventory","行囊","B"},
+                                             {"典籍 T","codex","典籍","T"},{"暂停 Esc","pause","暂停","Esc"}}) do
+                            if j>1 then UI.SameLine(0,gap*sc) end
+                            styledBtn(link[1],false,function()uiState.overlay=link[2] end,
+                                width*sc,height*sc,nil,true,{caption=link[3],key=link[4]})
+                        end
+                        UI.SameLine(0,gap*sc)
+                        styledBtn("军务 · 编队",false,function()host:openEstate("formation") end,
+                            wide*sc,height*sc,nil,true,{caption="军务 · 编队",icon="unit_shield"})
+                    end)
                 end)
             elseif s.page=="命名" then
                 decor="naming"

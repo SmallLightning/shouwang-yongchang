@@ -48,6 +48,8 @@ local function add(self,id,zone,x,y,z,w,h,d,yaw)
  local item={id=id,zone=zone,x=x,y=y,z=z,w=w,h=h,d=d,yaw=yaw,c=c,s=s,a=a,b=b,
   low=y-h*.5,high=y+h*.5}
  local xExtent,zExtent=a*math.abs(c)+b*math.abs(s),a*math.abs(s)+b*math.abs(c)
+ item.minX,item.maxX=x-xExtent,x+xExtent
+ item.minZ,item.maxZ=z-zExtent,z+zExtent
  local cells=self.cells
  for ix=cell(x-xExtent),cell(x+xExtent) do
   local row=cells[ix] or {};cells[ix]=row
@@ -70,7 +72,7 @@ function Collision.new(game,placements)
   local s=spec.scale
   local angle=math.rad(spec.yaw)
   local cs,sn=math.cos(angle),math.sin(angle)
-  for _,b in ipairs(parts[spec.id] or empty) do
+  for _,b in ipairs(spec.boxes or parts[spec.reuse or spec.id] or empty) do
    add(self,spec.id,spec.zone,x+s*(b[1]*cs+b[3]*sn),y+s*b[2],z+s*(-b[1]*sn+b[3]*cs),
     b[4]*s,b[5]*s,b[6]*s,spec.yaw)
   end
@@ -151,8 +153,11 @@ function Collision:blocker(x,z,foot,radius,height,phase,fromX,fromZ)
   if row then for iz=cell(z-radius),cell(z+radius) do
    for _,b in ipairs(row[iz] or empty) do
     if inZone(b.zone,activePhase,folk) and foot<b.high-.005 and foot+height>b.low+.005 then
-     local d=distance(b,x,z)
-     if d<radius and (not fromX or d<=distance(b,fromX,fromZ)+.00001) then return b end
+     local dx,dz=x-b.x,z-b.z
+     local du=math.max(0,math.abs(dx*b.c-dz*b.s)-b.a)
+     local dv=math.max(0,math.abs(dx*b.s+dz*b.c)-b.b)
+     if du*du+dv*dv<radius*radius
+      and (not fromX or distance(b,x,z)<=distance(b,fromX,fromZ)+.00001) then return b end
     end
    end
   end end
@@ -163,6 +168,29 @@ function Collision:constrain(ax,az,bx,bz,foot,radius,height,phase)
  local dx,dz=bx-ax,bz-az
  if dx==0 and dz==0 then return bx,bz end
  local n=math.max(1,math.ceil(math.sqrt(dx*dx+dz*dz)/.055))
+ if n>1 then
+  -- The existing steps are needed only when their swept footprint meets a
+  -- box at this height. Keep the exact contact and escape tests below.
+  local x0,x1=math.min(ax,bx)-radius,math.max(ax,bx)+radius
+  local z0,z1=math.min(az,bz)-radius,math.max(az,bz)+radius
+  local possible=false
+  local activePhase=phase or self.phase
+  local folk=not phase and self.folk
+  for ix=cell(x0),cell(x1) do
+   local row=self.cells[ix]
+   if row then for iz=cell(z0),cell(z1) do
+    for _,b in ipairs(row[iz] or empty) do
+     if b.minX<=x1 and b.maxX>=x0 and b.minZ<=z1 and b.maxZ>=z0
+      and foot<b.high-.005 and foot+height>b.low+.005 and inZone(b.zone,activePhase,folk) then
+      possible=true;break
+     end
+    end
+    if possible then break end
+   end end
+   if possible then break end
+  end
+  if not possible then return bx,bz end
+ end
  local x,z=ax,az
  for i=1,n do
   local px,pz=ax+i*dx/n,az+i*dz/n
