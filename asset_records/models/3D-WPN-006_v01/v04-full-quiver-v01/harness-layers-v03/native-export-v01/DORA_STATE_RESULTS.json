@@ -1,0 +1,272 @@
+{
+  "engine": "1.10.2.17",
+  "states": {
+    "old": {
+      "material_slots": 1,
+      "arrows": "",
+      "bow": false,
+      "bag": false
+    },
+    "full": {
+      "material_slots": 121,
+      "arrows": "12345",
+      "bow": true,
+      "bag": true
+    },
+    "one": {
+      "material_slots": 120,
+      "arrows": "1245",
+      "bow": true,
+      "bag": true
+    },
+    "empty": {
+      "material_slots": 116,
+      "arrows": "",
+      "bow": true,
+      "bag": true
+    },
+    "worn": {
+      "material_slots": 118,
+      "arrows": "12345",
+      "bow": false,
+      "bag": true
+    },
+    "wornempty": {
+      "material_slots": 113,
+      "arrows": "",
+      "bow": false,
+      "bag": true
+    }
+  },
+  "poses": {
+    "FULL_REAR": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "full"
+    },
+    "ONE_REAR": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "one"
+    },
+    "EMPTY_REAR": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "empty"
+    },
+    "RESTORE_REAR": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "full"
+    },
+    "FULL_HIGH": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "full"
+    },
+    "EMPTY_HIGH": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "empty"
+    },
+    "RESTORE_HIGH": {
+      "clip": "Idle",
+      "elapsed": 0.277364701,
+      "state": "full"
+    },
+    "FULL_WALK": {
+      "clip": "Walk",
+      "elapsed": 0.500001073,
+      "state": "full"
+    },
+    "ONE_WALK": {
+      "clip": "Walk",
+      "elapsed": 0.500001073,
+      "state": "one"
+    },
+    "EMPTY_WALK": {
+      "clip": "Walk",
+      "elapsed": 0.500001073,
+      "state": "empty"
+    },
+    "CROSS_OLD": {
+      "clip": "CrossArms",
+      "elapsed": 0.233333752,
+      "state": "old"
+    },
+    "WORN_CROSS": {
+      "clip": "CrossArms",
+      "elapsed": 0.233333752,
+      "state": "worn"
+    },
+    "WORN_EMPTY_CROSS": {
+      "clip": "CrossArms",
+      "elapsed": 0.233333752,
+      "state": "wornempty"
+    },
+    "WORN_RAISE": {
+      "clip": "RaiseHand",
+      "elapsed": 0.516676664,
+      "state": "worn"
+    },
+    "WORN_TURN": {
+      "clip": "TurnHead",
+      "elapsed": 0.500001073,
+      "state": "worn"
+    }
+  },
+  "frames": {
+    "FULL_REAR": {
+      "clock": 0.4448543,
+      "sha256": "42c3d850a441a24b442033ac0b4f09171c3fb268e19f906e7b6629210c45db02"
+    },
+    "ONE_REAR": {
+      "clock": 0.6113572,
+      "sha256": "920bfc0b3380009c9a66475ba359b4a061ba31e42c5d3206676c5ab6bd4fe0ed"
+    },
+    "EMPTY_REAR": {
+      "clock": 0.7780417,
+      "sha256": "cd24bf76fa8b31d0cddb81b174cbea6ebcad36942f8c5a4bfe4d4089c44713ee"
+    },
+    "RESTORE_REAR": {
+      "clock": 0.9447638,
+      "sha256": "42c3d850a441a24b442033ac0b4f09171c3fb268e19f906e7b6629210c45db02"
+    },
+    "FULL_HIGH": {
+      "clock": 1.1115231,
+      "sha256": "509ddc8399b8e53eebe352cc546d0313b088fca45291ffeb22d7c0ef0f2582e1"
+    },
+    "EMPTY_HIGH": {
+      "clock": 1.2779974,
+      "sha256": "3fc317eaa72e416138f1b5b95cf2cc6aea46329bdd1679f694d432437648149c"
+    },
+    "RESTORE_HIGH": {
+      "clock": 1.4446478,
+      "sha256": "509ddc8399b8e53eebe352cc546d0313b088fca45291ffeb22d7c0ef0f2582e1"
+    },
+    "FULL_WALK": {
+      "clock": 2.1113803,
+      "sha256": "6fc140363f86423bd93a731b26b32b1b848a8441e30e2ff93a7c6c762e5908fc"
+    },
+    "ONE_WALK": {
+      "clock": 2.2613962,
+      "sha256": "b3834344bda2443b5dcff76af0b51a8402a270825218a67093cdb233c85f3003"
+    },
+    "EMPTY_WALK": {
+      "clock": 2.4280112,
+      "sha256": "6252c4fb4c85637790d9e8fe8d58be3f70a6c63e4e22a15bf2dd7d060fb7285f"
+    },
+    "CROSS_OLD": {
+      "clock": 2.8108646,
+      "sha256": "404ad924806bc9d27909f91c97a2cd8555102975061806279fd86b61f41249aa"
+    },
+    "WORN_CROSS": {
+      "clock": 2.9779571,
+      "sha256": "5614a575ce9d34d98be923de51e277afcd412f069c6cea539e483b9f5c7aaf84"
+    },
+    "WORN_EMPTY_CROSS": {
+      "clock": 3.144677,
+      "sha256": "01a0cb5f6aea185dacf94ea5f6a80f885825c7fcf6fe743f0960b556cf41cad1"
+    },
+    "WORN_RAISE": {
+      "clock": 3.8280854,
+      "sha256": "7ef7d09f6aef1e887bf21d9dab089e21f18004546955e77868f2ed6c5f908591"
+    },
+    "WORN_TURN": {
+      "clock": 4.4779948,
+      "sha256": "5834c3624dabefccea1a1aa1c97d670392bc6bc9416e3be3cd1bc70a22a16bd5"
+    }
+  },
+  "same_pose_pixels": {
+    "FULL_REAR → ONE_REAR": {
+      "pixels": 61,
+      "bounds_xyxy": [
+        588,
+        229,
+        615,
+        259
+      ],
+      "peak_rgb_channel": 206
+    },
+    "FULL_REAR → EMPTY_REAR": {
+      "pixels": 1555,
+      "bounds_xyxy": [
+        574,
+        220,
+        627,
+        269
+      ],
+      "peak_rgb_channel": 206
+    },
+    "ONE_REAR → EMPTY_REAR": {
+      "pixels": 1497,
+      "bounds_xyxy": [
+        574,
+        220,
+        627,
+        269
+      ],
+      "peak_rgb_channel": 206
+    },
+    "FULL_REAR → RESTORE_REAR": {
+      "pixels": 0,
+      "bounds_xyxy": [],
+      "peak_rgb_channel": 0
+    },
+    "FULL_HIGH → EMPTY_HIGH": {
+      "pixels": 1963,
+      "bounds_xyxy": [
+        565,
+        282,
+        628,
+        339
+      ],
+      "peak_rgb_channel": 217
+    },
+    "FULL_HIGH → RESTORE_HIGH": {
+      "pixels": 0,
+      "bounds_xyxy": [],
+      "peak_rgb_channel": 0
+    },
+    "FULL_WALK → ONE_WALK": {
+      "pixels": 159,
+      "bounds_xyxy": [
+        679,
+        230,
+        704,
+        257
+      ],
+      "peak_rgb_channel": 193
+    },
+    "FULL_WALK → EMPTY_WALK": {
+      "pixels": 1005,
+      "bounds_xyxy": [
+        669,
+        230,
+        716,
+        264
+      ],
+      "peak_rgb_channel": 199
+    },
+    "CROSS_OLD → WORN_CROSS": {
+      "pixels": 11393,
+      "bounds_xyxy": [
+        512,
+        0,
+        799,
+        491
+      ],
+      "peak_rgb_channel": 19
+    },
+    "WORN_CROSS → WORN_EMPTY_CROSS": {
+      "pixels": 224,
+      "bounds_xyxy": [
+        584,
+        192,
+        598,
+        209
+      ],
+      "peak_rgb_channel": 186
+    }
+  }
+}

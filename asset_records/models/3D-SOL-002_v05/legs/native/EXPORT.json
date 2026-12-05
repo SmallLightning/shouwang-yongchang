@@ -1,0 +1,57 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol002-grounding-new-shoes-v05/legs/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 172,
+  "meshes": 0,
+  "groups": 62,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 420204,
+  "source_sha256": "e9ddffcf1371eda54171bb72e02c715ef5ceccf9e9bd4776a5ba93c33c0000ba",
+  "glb_sha256": "3954d8a21b3067912f7feacc4ff3571cbc3a1f216785b97d60b0f6fd8ccae3de"
+}

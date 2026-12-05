@@ -1,0 +1,71 @@
+{
+  "samples_per_clip_or_spacing": 481,
+  "full_wear_sha256": "f94b971f99203d056a992027eeb5dcaceb97baf145104099b949c5bb4016a658",
+  "actor_sha256": "a1f5e72d9afd3f5c2723e58f30ea1cc30d3a9a9bfe90148ccf8f359ea6ae4c56",
+  "bow_sha256": "ac2466aedb166e501cb748d07f958cdc3aa6688949d6d4ac75165610cf20c519",
+  "bow_C4_yxz": [
+    -63,
+    -45,
+    60
+  ],
+  "quiver_yxz": [
+    0,
+    -4,
+    28
+  ],
+  "tested": {
+    "0.25": {
+      "offset": [
+        0.065,
+        -0.035,
+        0.25
+      ],
+      "solo": {
+        "Idle": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        },
+        "Walk": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        },
+        "RaiseHand": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        },
+        "CrossArms": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        },
+        "TurnHead": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        }
+      },
+      "squad": {
+        "same": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        },
+        "staggered": {
+          "problem_samples": 0,
+          "phases": [],
+          "samples_by_pair": {},
+          "peaks": {}
+        }
+      }
+    }
+  }
+}

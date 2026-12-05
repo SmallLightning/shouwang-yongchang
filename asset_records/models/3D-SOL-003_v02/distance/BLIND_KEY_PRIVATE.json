@@ -1,0 +1,46 @@
+{
+  "seed": "14906730264184274553",
+  "key": {
+    "A": {
+      "condition": "NEW",
+      "view": "FAR15",
+      "order": [
+        "3D-SOL-001",
+        "3D-SOL-002",
+        "3D-ENM-001",
+        "3D-SOL-003"
+      ]
+    },
+    "B": {
+      "condition": "BASE",
+      "view": "FAR15_REAR",
+      "order": [
+        "3D-SOL-002",
+        "3D-SOL-001",
+        "3D-SOL-003",
+        "3D-ENM-001"
+      ]
+    },
+    "C": {
+      "condition": "BASE",
+      "view": "FAR15",
+      "order": [
+        "3D-SOL-001",
+        "3D-ENM-001",
+        "3D-SOL-003",
+        "3D-SOL-002"
+      ]
+    },
+    "D": {
+      "condition": "NEW",
+      "view": "FAR15_REAR",
+      "order": [
+        "3D-SOL-002",
+        "3D-SOL-003",
+        "3D-ENM-001",
+        "3D-SOL-001"
+      ]
+    }
+  },
+  "board_sha256": "393aa14a5449b9c53151bf7ebe370d077a1a816a557e7382d4c68e8856690dc9"
+}

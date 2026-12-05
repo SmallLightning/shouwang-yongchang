@@ -1,0 +1,3901 @@
+{
+ "packed_sha256": "e3e3e6914d26861b27b3459344f406be287047cd9e25ab30a5fe759ab54cb26f",
+ "native_sha256": "edb265171fcc69d92d7403de24338c4b7c66ea2d3e589ab5b6d92470932c1117",
+ "sample_count": 3,
+ "checked_pairs_per_sample": 936,
+ "possible_classes": {
+  "same_bone_coat_support": 936
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/temple hair L",
+  "HairRoot/ear side edge L",
+  "HairRoot/tidy side lock L",
+  "HairRoot/temple hair R",
+  "HairRoot/ear side edge R",
+  "HairRoot/tidy side lock R",
+  "HairRoot/inner hair cap",
+  "HairRoot/rear crown mass",
+  "HairRoot/rear crown facet",
+  "HairRoot/upper hair tier",
+  "HairRoot/left raised hair run",
+  "HairRoot/right raised hair run",
+  "HairRoot/single crest tier",
+  "HairRoot/cloth band across brow",
+  "HairRoot/cloth band across nape",
+  "HairRoot/side band left",
+  "HairRoot/side band right",
+  "HairRoot/rear cloth knot",
+  "HairRoot/rear left ribbon",
+  "HairRoot/rear right ribbon",
+  "HairRoot/short top hair knot",
+  "HairRoot/hair knot upper tier",
+  "HairRoot/knot root",
+  "HairRoot/lower nape",
+  "HairRoot/secondary short temple lock R",
+  "HairRoot/secondary short temple lock L",
+  "HairRoot/ear cap facet R",
+  "HairRoot/ear cap facet L",
+  "HairRoot/nape flank facet R",
+  "HairRoot/nape flank facet L",
+  "HairRoot/nape middle facet R",
+  "HairRoot/nape middle facet L",
+  "HairRoot/crown outer sweep R",
+  "HairRoot/crown outer sweep L",
+  "HairRoot/crown mid sweep R",
+  "HairRoot/crown mid sweep L",
+  "HairRoot/crown inner sweep R",
+  "HairRoot/crown inner sweep L",
+  "HairRoot/front hairline foundation",
+  "HairRoot/front hairline sweep R",
+  "HairRoot/front hairline sweep L",
+  "HairRoot/fringe root over temples R",
+  "HairRoot/fringe root over temples L",
+  "HairRoot/nape tapered bottom R",
+  "HairRoot/nape tapered bottom L",
+  "HairRoot/nape back corner R",
+  "HairRoot/nape back corner L",
+  "HairRoot/temple crown join R",
+  "HairRoot/temple crown join L",
+  "HairRoot/rear side crown join R",
+  "HairRoot/rear side crown join L",
+  "HairRoot/nape central low lock",
+  "HairRoot/central swept fringe",
+  "HairRoot/crown central sweep",
+  "HairRoot/knot side coil R",
+  "HairRoot/knot side coil L",
+  "HairRoot/knot rear fold R",
+  "HairRoot/knot rear fold L",
+  "HairRoot/knot rear crest",
+  "HairRoot/knot narrow fastening",
+  "HairRoot/band front wrap bevel R",
+  "HairRoot/band front wrap bevel L",
+  "HairRoot/band rear wrap bevel R",
+  "HairRoot/band rear wrap bevel L",
+  "HairRoot/left ribbon turn",
+  "HairRoot/right ribbon turn",
+  "Head/sculpted face",
+  "Head/lower cheek",
+  "Head/chin block",
+  "Head/crown under hair",
+  "Head/ear left",
+  "Head/ear right",
+  "Head/nose",
+  "Head/mouth",
+  "Head/eye light L",
+  "Head/iris L",
+  "Head/brow L",
+  "Head/eye light R",
+  "Head/iris R",
+  "Head/brow R",
+  "Head/upper temple plane L",
+  "Head/upper temple plane R",
+  "Head/forehead under band",
+  "Head/midface",
+  "Head/cheekbone plane L",
+  "Head/cheekbone plane R",
+  "Head/jaw front plane",
+  "Head/sloping jaw side L",
+  "Head/sloping jaw side R",
+  "Head/chin plane",
+  "Head/under chin",
+  "Head/ear outer helix L",
+  "Head/ear outer helix R",
+  "Head/ear dark inner bowl L",
+  "Head/ear dark inner bowl R",
+  "Head/ear forward rim L",
+  "Head/ear forward rim R",
+  "Head/ear lobe L",
+  "Head/ear lobe R",
+  "Head/nose tip ridge",
+  "Head/nose wing L",
+  "Head/nose wing R",
+  "Head/mouth edge L",
+  "Head/mouth edge R",
+  "Head/lower lip",
+  "Head/iris lower crescent L",
+  "Head/iris lower crescent R",
+  "Head/iris dark pupil L",
+  "Head/iris dark pupil R",
+  "Head/iris glint L",
+  "Head/iris glint R",
+  "Head/upper lid inner L",
+  "Head/upper lid inner R",
+  "Head/upper lid outer L",
+  "Head/upper lid outer R",
+  "Head/lower lid edge L",
+  "Head/lower lid edge R",
+  "Head/brow outer slope L",
+  "Head/brow outer slope R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/forearm volume L",
+  "ForearmL/brown wrist layer L",
+  "ForearmL/protective brown sleeve flap L",
+  "ForearmL/linen wrap two L",
+  "ForearmL/linen wrap upper L",
+  "ForearmL/linen wrap upper L :: front twist 1",
+  "ForearmL/linen wrap upper L :: front twist 2",
+  "ForearmL/linen wrap upper L :: front twist 3",
+  "ForearmL/linen wrap upper L :: front twist 4",
+  "ForearmL/linen wrap upper L :: front twist 5",
+  "ForearmL/linen wrap upper L :: rear twist 1",
+  "ForearmL/linen wrap upper L :: rear twist 2",
+  "ForearmL/linen wrap upper L :: rear twist 3",
+  "ForearmL/linen wrap upper L :: rear twist 4",
+  "ForearmL/linen wrap upper L :: rear twist 5",
+  "ForearmL/linen wrap two L :: front twist 1",
+  "ForearmL/linen wrap two L :: front twist 2",
+  "ForearmL/linen wrap two L :: front twist 3",
+  "ForearmL/linen wrap two L :: front twist 4",
+  "ForearmL/linen wrap two L :: front twist 5",
+  "ForearmL/linen wrap two L :: rear twist 1",
+  "ForearmL/linen wrap two L :: rear twist 2",
+  "ForearmL/linen wrap two L :: rear twist 3",
+  "ForearmL/linen wrap two L :: rear twist 4",
+  "ForearmL/linen wrap two L :: rear twist 5",
+  "UpperArmL/upper short sleeve L",
+  "UpperArmL/sleeve side fold L",
+  "UpperArmL/sleeve folded edge L",
+  "UpperArmL/sleeve shoulder cap L",
+  "UpperArmL/sleeve outer hem L",
+  "UpperArmL/sleeve hem front L",
+  "UpperArmL/sleeve hem rear L",
+  "UpperArmL/sleeve underfold L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/forearm volume R",
+  "ForearmR/brown wrist layer R",
+  "ForearmR/protective brown sleeve flap R",
+  "ForearmR/linen wrap two R",
+  "ForearmR/linen wrap upper R",
+  "ForearmR/linen wrap upper R :: front twist 1",
+  "ForearmR/linen wrap upper R :: front twist 2",
+  "ForearmR/linen wrap upper R :: front twist 3",
+  "ForearmR/linen wrap upper R :: front twist 4",
+  "ForearmR/linen wrap upper R :: front twist 5",
+  "ForearmR/linen wrap upper R :: rear twist 1",
+  "ForearmR/linen wrap upper R :: rear twist 2",
+  "ForearmR/linen wrap upper R :: rear twist 3",
+  "ForearmR/linen wrap upper R :: rear twist 4",
+  "ForearmR/linen wrap upper R :: rear twist 5",
+  "ForearmR/linen wrap two R :: front twist 1",
+  "ForearmR/linen wrap two R :: front twist 2",
+  "ForearmR/linen wrap two R :: front twist 3",
+  "ForearmR/linen wrap two R :: front twist 4",
+  "ForearmR/linen wrap two R :: front twist 5",
+  "ForearmR/linen wrap two R :: rear twist 1",
+  "ForearmR/linen wrap two R :: rear twist 2",
+  "ForearmR/linen wrap two R :: rear twist 3",
+  "ForearmR/linen wrap two R :: rear twist 4",
+  "ForearmR/linen wrap two R :: rear twist 5",
+  "UpperArmR/upper short sleeve R",
+  "UpperArmR/sleeve side fold R",
+  "UpperArmR/sleeve folded edge R",
+  "UpperArmR/sleeve shoulder cap R",
+  "UpperArmR/sleeve outer hem R",
+  "UpperArmR/sleeve hem front R",
+  "UpperArmR/sleeve hem rear R",
+  "UpperArmR/sleeve underfold R",
+  "Chest/main chest wrap",
+  "Chest/upper shoulder drape",
+  "Chest/shoulder join left",
+  "Chest/shoulder join right",
+  "Chest/inner collar inset",
+  "Chest/short grey collar",
+  "Chest/front crossover collar",
+  "Chest/rear shoulder break",
+  "Chest/diagonal lapel folded edge",
+  "Chest/chest upper folded cloth L",
+  "Chest/chest upper folded cloth R",
+  "Chest/chest side panel course 1 L",
+  "Chest/chest side panel course 2 L",
+  "Chest/chest side panel course 3 L",
+  "Chest/chest side panel course 1 R",
+  "Chest/chest side panel course 2 R",
+  "Chest/chest side panel course 3 R",
+  "Chest/outer edge of crossover coat L",
+  "Chest/outer edge of crossover coat R",
+  "Chest/rear shoulder curved panel L",
+  "Chest/rear shoulder curved panel R",
+  "Chest/rear seam wide fold L",
+  "Chest/rear seam wide fold R",
+  "Chest/rear tapered jacket hem L",
+  "Chest/rear tapered jacket hem R",
+  "Spine/waist coat base",
+  "Spine/rear cloth rise",
+  "Spine/front low cladding",
+  "Spine/lower chest cuff L",
+  "Spine/lower chest cuff R",
+  "Spine/short jacket seam at waist L",
+  "Spine/short jacket seam at waist R",
+  "Spine/back waist wrinkle L",
+  "Spine/back waist wrinkle R",
+  "FootL/thick rough sole L",
+  "FootL/boot vamp L",
+  "FootL/toe expansion L",
+  "FootL/toe band L",
+  "FootL/stepped block heel L",
+  "FootL/toe sole step L",
+  "FootL/instep sole step L",
+  "FootL/heel sole step L",
+  "FootL/toe end L",
+  "FootL/toe crown L",
+  "FootL/instep side welt L",
+  "ShinL/tapered shin L",
+  "ShinL/shin front rolled cloth L",
+  "ShinL/ankle band L",
+  "ShinL/knee wrap ridge L",
+  "ThighL/dark wide thigh L",
+  "ThighL/trouser side crease L",
+  "ThighL/worn hem cuff L",
+  "ThighL/trouser front fold L",
+  "ThighL/trouser seat fold L",
+  "ThighL/trouser outer gather L",
+  "ThighL/trouser gather facing L",
+  "ThighL/trouser gather rear L",
+  "ThighL/trouser inner pleat L",
+  "ThighL/trouser inner upper gore L",
+  "ThighL/trouser outer front roll L",
+  "ThighL/trouser inseam facing L",
+  "ThighL/dark wide thigh L fitted segment 2",
+  "ThighL/dark wide thigh L fitted segment 3",
+  "ThighL/dark wide thigh L fitted segment 4",
+  "SkirtL/front short coat panel L",
+  "SkirtL/front lower piping L",
+  "SkirtL/rear short coat panel L",
+  "SkirtL/front coat lower course L",
+  "SkirtL/front coat outer fold L",
+  "SkirtL/front linen corner L",
+  "SkirtL/rear coat lower course L",
+  "SkirtL/rear coat outer fold L",
+  "SkirtL/rear linen margin L",
+  "SkirtL/rear linen corner L",
+  "SkirtL/coat lateral gore L",
+  "SkirtL/coat linen side L",
+  "SkirtL/front coat middle drape L",
+  "SkirtL/linen middle drape L",
+  "SkirtL/lap skirt front seam L",
+  "SkirtL/lap skirt outer seam L",
+  "SkirtL/coat inner side gusset L",
+  "SkirtL/coat outer hem return L",
+  "SkirtL/coat rear hem return L",
+  "SkirtL/sash long tag",
+  "SkirtL/sash lower fall",
+  "SkirtL/sash folded tip",
+  "SkirtL/sash short tag",
+  "SkirtL/front short coat panel L fitted segment 2",
+  "SkirtL/front short coat panel L fitted segment 3",
+  "SkirtL/front short coat panel L fitted segment 4",
+  "SkirtL/front short coat panel L fitted segment 5",
+  "SkirtL/front short coat panel L fitted segment 6",
+  "FootR/thick rough sole R",
+  "FootR/boot vamp R",
+  "FootR/toe expansion R",
+  "FootR/toe band R",
+  "FootR/stepped block heel R",
+  "FootR/toe sole step R",
+  "FootR/instep sole step R",
+  "FootR/heel sole step R",
+  "FootR/toe end R",
+  "FootR/toe crown R",
+  "FootR/instep side welt R",
+  "ShinR/tapered shin R",
+  "ShinR/shin front rolled cloth R",
+  "ShinR/ankle band R",
+  "ShinR/knee wrap ridge R",
+  "ThighR/dark wide thigh R",
+  "ThighR/trouser side crease R",
+  "ThighR/worn hem cuff R",
+  "ThighR/trouser front fold R",
+  "ThighR/trouser seat fold R",
+  "ThighR/trouser outer gather R",
+  "ThighR/trouser gather facing R",
+  "ThighR/trouser gather rear R",
+  "ThighR/trouser inner pleat R",
+  "ThighR/trouser inner upper gore R",
+  "ThighR/trouser outer front roll R",
+  "ThighR/trouser inseam facing R",
+  "ThighR/dark wide thigh R fitted segment 2",
+  "ThighR/dark wide thigh R fitted segment 3",
+  "ThighR/dark wide thigh R fitted segment 4",
+  "SkirtR/front short coat panel R",
+  "SkirtR/front lower piping R",
+  "SkirtR/rear short coat panel R",
+  "SkirtR/front coat lower course R",
+  "SkirtR/front coat outer fold R",
+  "SkirtR/front linen corner R",
+  "SkirtR/rear coat lower course R",
+  "SkirtR/rear coat outer fold R",
+  "SkirtR/rear linen margin R",
+  "SkirtR/rear linen corner R",
+  "SkirtR/coat lateral gore R",
+  "SkirtR/coat linen side R",
+  "SkirtR/front coat middle drape R",
+  "SkirtR/linen middle drape R",
+  "SkirtR/lap skirt front seam R",
+  "SkirtR/lap skirt outer seam R",
+  "SkirtR/coat inner side gusset R",
+  "SkirtR/coat outer hem return R",
+  "SkirtR/coat rear hem return R",
+  "SkirtR/sash tucked anchor",
+  "SkirtR/sash tucked tab",
+  "SkirtR/front short coat panel R fitted segment 2",
+  "SkirtR/front short coat panel R fitted segment 3",
+  "SkirtR/front short coat panel R fitted segment 4",
+  "SkirtR/front short coat panel R fitted segment 5",
+  "SkirtR/front short coat panel R fitted segment 6",
+  "Hips/dark hip lining",
+  "Hips/main waist belt",
+  "Hips/belt face pipe",
+  "Hips/rear belt line",
+  "Hips/linen square knot",
+  "Hips/trouser crotch rise",
+  "Hips/trouser crotch tip",
+  "Hips/sash knot turn",
+  "Hips/sash tie fold",
+  "Hips/main waist belt fitted segment 2",
+  "Hips/main waist belt fitted segment 3",
+  "Hips/main waist belt fitted segment 4",
+  "Hips/belt face pipe fitted segment 2",
+  "Hips/belt face pipe fitted segment 3",
+  "Hips/belt face pipe fitted segment 4"
+ ],
+ "actions": {
+  "Idle": {
+   "ForearmL/brown wrist layer L | ForearmL/forearm volume L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 2.04,
+    "max_at": 0
+   },
+   "ForearmL/forearm volume L | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 2.08,
+    "max_at": 0
+   },
+   "ForearmL/forearm volume L | ForearmL/linen wrap two L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 2.12,
+    "max_at": 1
+   },
+   "ForearmL/forearm volume L | ForearmL/linen wrap upper L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 1.24,
+    "max_at": 1
+   },
+   "ForearmL/brown wrist layer L | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.68,
+    "max_at": 1
+   },
+   "ForearmL/brown wrist layer L | ForearmL/linen wrap two L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.86,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.81,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L :: front twist 1 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L :: front twist 2 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L :: front twist 3 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L :: front twist 4 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L :: front twist 5 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L :: rear twist 1 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L :: rear twist 2 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L :: rear twist 3 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L :: rear twist 4 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L :: rear twist 5 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L :: front twist 1 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L :: front twist 2 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L :: front twist 3 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L :: front twist 4 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L :: front twist 5 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L :: rear twist 1 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L :: rear twist 2 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L :: rear twist 3 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L :: rear twist 4 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L :: rear twist 5 | ForearmL/protective brown sleeve flap L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: front twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: front twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: front twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: front twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: front twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: rear twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: rear twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: rear twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: rear twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap two L | ForearmL/linen wrap two L :: rear twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: front twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: front twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: front twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: front twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: front twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: rear twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: rear twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: rear twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: rear twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmL/linen wrap upper L | ForearmL/linen wrap upper L :: rear twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmR/brown wrist layer R | ForearmR/forearm volume R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 2.04,
+    "max_at": 0
+   },
+   "ForearmR/forearm volume R | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 2.08,
+    "max_at": 0
+   },
+   "ForearmR/forearm volume R | ForearmR/linen wrap two R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 2.12,
+    "max_at": 1
+   },
+   "ForearmR/forearm volume R | ForearmR/linen wrap upper R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 1.24,
+    "max_at": 1
+   },
+   "ForearmR/brown wrist layer R | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.68,
+    "max_at": 1
+   },
+   "ForearmR/brown wrist layer R | ForearmR/linen wrap two R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.86,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.81,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R :: front twist 1 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R :: front twist 2 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R :: front twist 3 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R :: front twist 4 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R :: front twist 5 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.101,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R :: rear twist 1 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R :: rear twist 2 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R :: rear twist 3 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R :: rear twist 4 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R :: rear twist 5 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.042,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R :: front twist 1 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R :: front twist 2 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R :: front twist 3 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R :: front twist 4 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R :: front twist 5 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.071,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R :: rear twist 1 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R :: rear twist 2 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R :: rear twist 3 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R :: rear twist 4 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R :: rear twist 5 | ForearmR/protective brown sleeve flap R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.082,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: front twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: front twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: front twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: front twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: front twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: rear twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: rear twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: rear twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: rear twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap two R | ForearmR/linen wrap two R :: rear twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: front twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: front twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: front twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: front twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: front twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: rear twist 1": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: rear twist 2": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: rear twist 3": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: rear twist 4": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 0
+   },
+   "ForearmR/linen wrap upper R | ForearmR/linen wrap upper R :: rear twist 5": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.054,
+    "max_at": 1
+   },
+   "Chest/main chest wrap | Chest/upper shoulder drape": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 1
+   },
+   "Chest/main chest wrap | Chest/shoulder join left": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/shoulder join right": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.47,
+    "max_at": 0
+   },
+   "Chest/inner collar inset | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.175,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/short grey collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.142343,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.144353,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/rear shoulder break": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Chest/chest upper folded cloth L | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/chest upper folded cloth R | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 1 L | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.32,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 2 L | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.32,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 3 L | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.32,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 1 R | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.32,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 2 R | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.32,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 3 R | Chest/main chest wrap": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.32,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/outer edge of crossover coat L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 1
+   },
+   "Chest/main chest wrap | Chest/outer edge of crossover coat R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 1
+   },
+   "Chest/main chest wrap | Chest/rear shoulder curved panel L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.07,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/rear shoulder curved panel R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.07,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/rear seam wide fold L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/rear seam wide fold R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/rear tapered jacket hem L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "Chest/main chest wrap | Chest/rear tapered jacket hem R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "Chest/shoulder join left | Chest/upper shoulder drape": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 1
+   },
+   "Chest/shoulder join right | Chest/upper shoulder drape": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 1
+   },
+   "Chest/chest upper folded cloth L | Chest/upper shoulder drape": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 1
+   },
+   "Chest/chest upper folded cloth R | Chest/upper shoulder drape": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 1
+   },
+   "Chest/inner collar inset | Chest/short grey collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.243733,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.208273,
+    "max_at": 0
+   },
+   "Chest/inner collar inset | Chest/outer edge of crossover coat L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.195979,
+    "max_at": 1
+   },
+   "Chest/inner collar inset | Chest/outer edge of crossover coat R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.233349,
+    "max_at": 1
+   },
+   "Chest/diagonal lapel folded edge | Chest/short grey collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.014185,
+    "max_at": 1
+   },
+   "Chest/outer edge of crossover coat L | Chest/short grey collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.15953,
+    "max_at": 0
+   },
+   "Chest/outer edge of crossover coat R | Chest/short grey collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.181398,
+    "max_at": 0
+   },
+   "Chest/diagonal lapel folded edge | Chest/front crossover collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.03568,
+    "max_at": 1
+   },
+   "Chest/chest upper folded cloth L | Chest/front crossover collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.102989,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 1 R | Chest/front crossover collar": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.15925,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/outer edge of crossover coat L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.1759,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/outer edge of crossover coat R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.184656,
+    "max_at": 0
+   },
+   "Chest/rear shoulder break | Chest/rear shoulder curved panel L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/rear shoulder break | Chest/rear shoulder curved panel R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 3 L | Chest/chest upper folded cloth L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.05346,
+    "max_at": 1
+   },
+   "Chest/chest upper folded cloth L | Chest/outer edge of crossover coat L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.187859,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 3 R | Chest/chest upper folded cloth R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.05346,
+    "max_at": 1
+   },
+   "Chest/chest upper folded cloth R | Chest/outer edge of crossover coat R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.187859,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 1 L | Chest/chest side panel course 2 L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.004,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 2 L | Chest/chest side panel course 3 L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.005,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 3 L | Chest/outer edge of crossover coat L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.112695,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 1 R | Chest/chest side panel course 2 R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.004,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 2 R | Chest/chest side panel course 3 R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.005,
+    "max_at": 0
+   },
+   "Chest/chest side panel course 3 R | Chest/outer edge of crossover coat R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.112695,
+    "max_at": 0
+   },
+   "Chest/outer edge of crossover coat L | Chest/outer edge of crossover coat R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.235,
+    "max_at": 0
+   },
+   "Chest/rear seam wide fold L | Chest/rear shoulder curved panel L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.081083,
+    "max_at": 1
+   },
+   "Chest/rear seam wide fold R | Chest/rear shoulder curved panel R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.081083,
+    "max_at": 1
+   },
+   "Chest/rear seam wide fold L | Chest/rear tapered jacket hem L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.02743,
+    "max_at": 0
+   },
+   "Chest/rear seam wide fold R | Chest/rear tapered jacket hem R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.02743,
+    "max_at": 0
+   },
+   "Spine/rear cloth rise | Spine/waist coat base": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.11,
+    "max_at": 0
+   },
+   "Spine/front low cladding | Spine/waist coat base": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Spine/lower chest cuff L | Spine/waist coat base": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "Spine/lower chest cuff R | Spine/waist coat base": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "Spine/short jacket seam at waist L | Spine/waist coat base": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.11,
+    "max_at": 0
+   },
+   "Spine/short jacket seam at waist R | Spine/waist coat base": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.11,
+    "max_at": 0
+   },
+   "Spine/back waist wrinkle L | Spine/rear cloth rise": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Spine/back waist wrinkle R | Spine/rear cloth rise": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Spine/front low cladding | Spine/lower chest cuff L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Spine/front low cladding | Spine/lower chest cuff R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Spine/front low cladding | Spine/short jacket seam at waist L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063243,
+    "max_at": 0
+   },
+   "Spine/front low cladding | Spine/short jacket seam at waist R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.063243,
+    "max_at": 0
+   },
+   "Spine/lower chest cuff L | Spine/short jacket seam at waist L": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Spine/lower chest cuff R | Spine/short jacket seam at waist R": {
+    "category": "same_bone_coat_support",
+    "contact": [
+     [
+      0,
+      2
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      2
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  }
+ },
+ "metrics": {
+  "Idle": {
+   "duration_s": 1.0,
+   "samples": 3,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      2
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      2
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      2
+     ]
+    ]
+   }
+  }
+ }
+}

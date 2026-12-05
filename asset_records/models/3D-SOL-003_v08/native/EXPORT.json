@@ -1,0 +1,65 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol003-coat-v08/coat-flat/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 353,
+  "meshes": 0,
+  "groups": 60,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    },
+    {
+      "name": "StanceDraft",
+      "length": 1
+    },
+    {
+      "name": "ModerateIdleDraft",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 718304,
+  "source_sha256": "5caad32f59591aad5a0f263946f7542631437b6607fe0cc19032f503bb9ec6a6",
+  "glb_sha256": "edb265171fcc69d92d7403de24338c4b7c66ea2d3e589ab5b6d92470932c1117"
+}

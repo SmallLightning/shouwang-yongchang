@@ -1,0 +1,394 @@
+{
+  "same_pose": {
+    "BEND_APPROACH": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.300000578,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "BEND_FRONT": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.50000596,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "BEND_R": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "DEEP_FRONT": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 6602,
+      "box": [
+        519,
+        318,
+        754,
+        383
+      ]
+    },
+    "DEEP_HIGH": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 8133,
+      "box": [
+        503,
+        368,
+        731,
+        452
+      ]
+    },
+    "DEEP_L": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 4622,
+      "box": [
+        629,
+        322,
+        764,
+        393
+      ]
+    },
+    "DEEP_R": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 6451,
+      "box": [
+        519,
+        335,
+        654,
+        407
+      ]
+    },
+    "DEEP_RETURN": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.750001729,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 6747,
+      "box": [
+        510,
+        347,
+        654,
+        425
+      ]
+    },
+    "IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.272873878,
+        "variant": "new"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "WALK_BACK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.500001073,
+        "variant": "new"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "WALK_FORWARD": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "new"
+      },
+      "changed_pixels": 0,
+      "box": []
+    }
+  },
+  "native_frames": {
+    "IDLE_OLD": {
+      "clock": 0.3402346,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "f80f7ab86244b2d4e68ed441b09fdebf87be66daeac44b3261c612801cf8fb0e"
+    },
+    "IDLE_NEW": {
+      "clock": 0.5068324,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "f80f7ab86244b2d4e68ed441b09fdebf87be66daeac44b3261c612801cf8fb0e"
+    },
+    "WALK_FORWARD_OLD": {
+      "clock": 0.7235066,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d09bada8c4dc1ebef3bbce22eb541f2006b937306c825f21139ab27f5275b9f2"
+    },
+    "WALK_FORWARD_NEW": {
+      "clock": 0.8901562,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d09bada8c4dc1ebef3bbce22eb541f2006b937306c825f21139ab27f5275b9f2"
+    },
+    "WALK_BACK_OLD": {
+      "clock": 1.5568273,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "089b691f90a7023b38cca815b3e22bd612c9d577cf66dd764b92ca3a8f2b8faa"
+    },
+    "WALK_BACK_NEW": {
+      "clock": 1.7235867,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "089b691f90a7023b38cca815b3e22bd612c9d577cf66dd764b92ca3a8f2b8faa"
+    },
+    "BEND_APPROACH_OLD": {
+      "clock": 2.2067848,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "f513440f0310ab4e6b5aa7f31635884bbd830b4bfcb0c8d242d65ee5683b8b9e"
+    },
+    "BEND_APPROACH_NEW": {
+      "clock": 2.3734543,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "f513440f0310ab4e6b5aa7f31635884bbd830b4bfcb0c8d242d65ee5683b8b9e"
+    },
+    "BEND_R_OLD": {
+      "clock": 3.0568259,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d90384d26887d21a6a8594e6e67267c9b9b7c1ccb1178b9615c7d937225efbb1"
+    },
+    "BEND_R_NEW": {
+      "clock": 3.240457,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d90384d26887d21a6a8594e6e67267c9b9b7c1ccb1178b9615c7d937225efbb1"
+    },
+    "BEND_FRONT_OLD": {
+      "clock": 3.9235716,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e6724c890f12a7b9277e5110cd4b871ab5cbdd65775d0f0bd594bb8cca85453a"
+    },
+    "BEND_FRONT_NEW": {
+      "clock": 4.0902494,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e6724c890f12a7b9277e5110cd4b871ab5cbdd65775d0f0bd594bb8cca85453a"
+    },
+    "DEEP_R_OLD": {
+      "clock": 4.7568237,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "2e96225414868deb02519b0ac0562118cd7e6ce81d099951b6398c529a71ea88"
+    },
+    "DEEP_R_NEW": {
+      "clock": 4.923501,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "1df8fd27adb213aa1b22db727e80eb4a98482464d94da987a32a35821fbd6af8"
+    },
+    "DEEP_L_OLD": {
+      "clock": 5.5901709,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "aac82fcafae2dc7c9a416c67c5cdfeda3087a1f2b992cc7b1f3cb84ab8f0cdf3"
+    },
+    "DEEP_L_NEW": {
+      "clock": 5.7570716,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "23691ae98c22e5d7245c597bf53317d107df10c1b79643f887db462f8ead1297"
+    },
+    "DEEP_FRONT_OLD": {
+      "clock": 6.4235375,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "705e73f258d5fc5de81e04f3ffa4392fe55ae04314e25b6d8abf2eab422196c6"
+    },
+    "DEEP_FRONT_NEW": {
+      "clock": 6.590239,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "ea7cc56edc06d8b41fb4575ff8f11c348f48b2462a31e7cdf6a21eb7c4288736"
+    },
+    "DEEP_HIGH_OLD": {
+      "clock": 7.2569019,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "354bc165208b2c18cd1ea1eb59f6a2266f8786e74e0e670af8d3595431b10472"
+    },
+    "DEEP_HIGH_NEW": {
+      "clock": 7.4235607,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "268e8c5bd2da65d2e1ebd7f71eb2b7428a65932843250ad9a8e69fc6c65448ae"
+    },
+    "DEEP_RETURN_OLD": {
+      "clock": 8.3401822,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "b22beb6df44549113b017a1c88471071ba89bd3af6c285a231ef408d029e2ade"
+    },
+    "DEEP_RETURN_NEW": {
+      "clock": 8.5068623,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "f8b63ee9aa36e3dc46909f465fd802fb64b653a66e1861dfcb3b4cad20cd109f"
+    }
+  }
+}

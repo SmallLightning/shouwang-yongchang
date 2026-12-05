@@ -1,0 +1,514 @@
+{
+  "UPPER": {
+    "candidate": "9b0325e187add1e0a9752498b7a3cadecc6360dc1ec9abaf22e343c012f01f81",
+    "base": "619d0cc2cb9cc308d637ed0be32eb8973ab0c36ab369ea7a5d2558f46083aac4",
+    "clips": {
+      "Idle": {},
+      "RaiseHand": {
+        "ForearmR/linen wrap upper R :: front twist 1 | UpperArmR/upper short sleeve R": {
+          "count": 33,
+          "max_BB": 0.08541,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 224,
+          "last": 256,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 1 | UpperArmR/sleeve folded edge R": {
+          "count": 219,
+          "max_BB": 0.08985,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 131,
+          "last": 349,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 2 | UpperArmR/upper short sleeve R": {
+          "count": 17,
+          "max_BB": 0.043509,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 232,
+          "last": 248,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 2 | UpperArmR/sleeve folded edge R": {
+          "count": 263,
+          "max_BB": 0.567847,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 109,
+          "last": 371,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 3 | UpperArmR/sleeve folded edge R": {
+          "count": 239,
+          "max_BB": 0.581923,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 121,
+          "last": 359,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 4 | UpperArmR/sleeve folded edge R": {
+          "count": 235,
+          "max_BB": 0.627465,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 123,
+          "last": 357,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 5 | UpperArmR/sleeve folded edge R": {
+          "count": 209,
+          "max_BB": 0.581642,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 136,
+          "last": 344,
+          "new_pair": true
+        }
+      },
+      "BendKnee": {},
+      "TurnHead": {},
+      "Walk": {},
+      "CrossArms": {
+        "ForearmL/linen wrap upper L :: front twist 1 | UpperArmL/upper short sleeve L": {
+          "count": 7,
+          "max_BB": 0.0177,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 237,
+          "last": 243,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 1 | UpperArmL/sleeve folded edge L": {
+          "count": 243,
+          "max_BB": 0.486465,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 119,
+          "last": 361,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 2 | UpperArmL/upper short sleeve L": {
+          "count": 47,
+          "max_BB": 0.119199,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 217,
+          "last": 263,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 2 | UpperArmL/sleeve folded edge L": {
+          "count": 271,
+          "max_BB": 0.549818,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 105,
+          "last": 375,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 2 | UpperArmL/sleeve underfold L": {
+          "count": 23,
+          "max_BB": 0.059199,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 229,
+          "last": 251,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 3 | UpperArmL/upper short sleeve L": {
+          "count": 65,
+          "max_BB": 0.164688,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 208,
+          "last": 272,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 3 | UpperArmL/sleeve folded edge L": {
+          "count": 279,
+          "max_BB": 0.575384,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 101,
+          "last": 379,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 3 | UpperArmL/sleeve underfold L": {
+          "count": 43,
+          "max_BB": 0.104688,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 219,
+          "last": 261,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 4 | UpperArmL/upper short sleeve L": {
+          "count": 105,
+          "max_BB": 0.268273,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 188,
+          "last": 292,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 4 | UpperArmL/sleeve folded edge L": {
+          "count": 301,
+          "max_BB": 0.318299,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 90,
+          "last": 390,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 4 | UpperArmL/sleeve outer hem L": {
+          "count": 17,
+          "max_BB": 0.038273,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 232,
+          "last": 248,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 4 | UpperArmL/sleeve underfold L": {
+          "count": 85,
+          "max_BB": 0.208273,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 198,
+          "last": 282,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 5 | UpperArmL/upper short sleeve L": {
+          "count": 107,
+          "max_BB": 0.221263,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 187,
+          "last": 293,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 5 | UpperArmL/sleeve outer hem L": {
+          "count": 19,
+          "max_BB": 0.043523,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 231,
+          "last": 249,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: front twist 5 | UpperArmL/sleeve underfold L": {
+          "count": 77,
+          "max_BB": 0.041263,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 202,
+          "last": 278,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: rear twist 5 | Spine/waist coat base": {
+          "count": 110,
+          "max_BB": 0.388888,
+          "class_name": "arm_Spine",
+          "first": 69,
+          "last": 411,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap upper L :: rear twist 5 | Spine/front low cladding": {
+          "count": 42,
+          "max_BB": 0.305043,
+          "class_name": "arm_Spine",
+          "first": 109,
+          "last": 371,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap two L :: front twist 4 | UpperArmL/sleeve folded edge L": {
+          "count": 17,
+          "max_BB": 0.040018,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 232,
+          "last": 248,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap two L :: rear twist 5 | Spine/waist coat base": {
+          "count": 68,
+          "max_BB": 0.273729,
+          "class_name": "arm_Spine",
+          "first": 66,
+          "last": 414,
+          "new_pair": true
+        },
+        "ForearmL/linen wrap two L :: rear twist 5 | Spine/front low cladding": {
+          "count": 32,
+          "max_BB": 0.194444,
+          "class_name": "arm_Spine",
+          "first": 89,
+          "last": 391,
+          "new_pair": true
+        },
+        "Chest/chest side panel L | UpperArmL/upper short sleeve L": {
+          "count": 135,
+          "max_BB": 0.542176,
+          "class_name": "arm_Chest",
+          "first": 173,
+          "last": 307,
+          "new_pair": true
+        },
+        "Chest/chest side panel L | UpperArmL/sleeve folded edge L": {
+          "count": 93,
+          "max_BB": 0.310115,
+          "class_name": "arm_Chest",
+          "first": 194,
+          "last": 286,
+          "new_pair": true
+        },
+        "Chest/chest side panel L | UpperArmL/sleeve outer hem L": {
+          "count": 111,
+          "max_BB": 0.448008,
+          "class_name": "arm_Chest",
+          "first": 185,
+          "last": 295,
+          "new_pair": true
+        },
+        "Chest/chest side panel L | UpperArmL/sleeve underfold L": {
+          "count": 89,
+          "max_BB": 0.406944,
+          "class_name": "arm_Chest",
+          "first": 196,
+          "last": 284,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap two R | Spine/front low cladding": {
+          "count": 2,
+          "max_BB": 0.190203,
+          "class_name": "arm_Spine",
+          "first": 79,
+          "last": 401,
+          "new_pair": false
+        },
+        "ForearmR/linen wrap upper R | Spine/front low cladding": {
+          "count": 2,
+          "max_BB": 0.319531,
+          "class_name": "arm_Spine",
+          "first": 89,
+          "last": 391,
+          "new_pair": false
+        },
+        "ForearmR/linen wrap upper R :: front twist 1 | UpperArmR/upper short sleeve R": {
+          "count": 129,
+          "max_BB": 0.260165,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 176,
+          "last": 304,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 1 | UpperArmR/sleeve outer hem R": {
+          "count": 47,
+          "max_BB": 0.10684,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 217,
+          "last": 263,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 1 | UpperArmR/sleeve underfold R": {
+          "count": 101,
+          "max_BB": 0.080165,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 190,
+          "last": 290,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 2 | UpperArmR/upper short sleeve R": {
+          "count": 125,
+          "max_BB": 0.324007,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 178,
+          "last": 302,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 2 | UpperArmR/sleeve folded edge R": {
+          "count": 311,
+          "max_BB": 0.342341,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 85,
+          "last": 395,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 2 | UpperArmR/sleeve outer hem R": {
+          "count": 43,
+          "max_BB": 0.094007,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 219,
+          "last": 261,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 2 | UpperArmR/sleeve underfold R": {
+          "count": 105,
+          "max_BB": 0.264007,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 188,
+          "last": 292,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 3 | UpperArmR/upper short sleeve R": {
+          "count": 85,
+          "max_BB": 0.22006,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 198,
+          "last": 282,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 3 | UpperArmR/sleeve folded edge R": {
+          "count": 291,
+          "max_BB": 0.576663,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 95,
+          "last": 385,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 3 | UpperArmR/sleeve underfold R": {
+          "count": 65,
+          "max_BB": 0.16006,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 208,
+          "last": 272,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 4 | UpperArmR/upper short sleeve R": {
+          "count": 67,
+          "max_BB": 0.171468,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 207,
+          "last": 273,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 4 | UpperArmR/sleeve folded edge R": {
+          "count": 281,
+          "max_BB": 0.555877,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 100,
+          "last": 380,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 4 | UpperArmR/sleeve underfold R": {
+          "count": 45,
+          "max_BB": 0.111468,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 218,
+          "last": 262,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 5 | UpperArmR/upper short sleeve R": {
+          "count": 27,
+          "max_BB": 0.069656,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 227,
+          "last": 253,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 5 | UpperArmR/sleeve folded edge R": {
+          "count": 255,
+          "max_BB": 0.498287,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 113,
+          "last": 367,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: front twist 5 | UpperArmR/sleeve underfold R": {
+          "count": 3,
+          "max_BB": 0.009656,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 239,
+          "last": 241,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: rear twist 1 | Spine/waist coat base": {
+          "count": 108,
+          "max_BB": 0.390635,
+          "class_name": "arm_Spine",
+          "first": 68,
+          "last": 412,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap upper R :: rear twist 1 | Spine/front low cladding": {
+          "count": 42,
+          "max_BB": 0.307925,
+          "class_name": "arm_Spine",
+          "first": 107,
+          "last": 373,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap two R :: front twist 2 | UpperArmR/sleeve folded edge R": {
+          "count": 41,
+          "max_BB": 0.110517,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 220,
+          "last": 260,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap two R :: front twist 2 | UpperArmR/sleeve underfold R": {
+          "count": 13,
+          "max_BB": 0.058255,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 234,
+          "last": 246,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap two R :: front twist 3 | UpperArmR/sleeve folded edge R": {
+          "count": 13,
+          "max_BB": 0.037208,
+          "class_name": "arm_joint_layers_same_side",
+          "first": 234,
+          "last": 246,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap two R :: rear twist 1 | Spine/waist coat base": {
+          "count": 66,
+          "max_BB": 0.271976,
+          "class_name": "arm_Spine",
+          "first": 65,
+          "last": 415,
+          "new_pair": true
+        },
+        "ForearmR/linen wrap two R :: rear twist 1 | Spine/front low cladding": {
+          "count": 32,
+          "max_BB": 0.179986,
+          "class_name": "arm_Spine",
+          "first": 87,
+          "last": 393,
+          "new_pair": true
+        },
+        "Chest/chest side panel R | UpperArmR/upper short sleeve R": {
+          "count": 135,
+          "max_BB": 0.542176,
+          "class_name": "arm_Chest",
+          "first": 173,
+          "last": 307,
+          "new_pair": true
+        },
+        "Chest/chest side panel R | UpperArmR/sleeve folded edge R": {
+          "count": 93,
+          "max_BB": 0.310115,
+          "class_name": "arm_Chest",
+          "first": 194,
+          "last": 286,
+          "new_pair": true
+        },
+        "Chest/chest side panel R | UpperArmR/sleeve outer hem R": {
+          "count": 111,
+          "max_BB": 0.448008,
+          "class_name": "arm_Chest",
+          "first": 185,
+          "last": 295,
+          "new_pair": true
+        },
+        "Chest/chest side panel R | UpperArmR/sleeve underfold R": {
+          "count": 89,
+          "max_BB": 0.406944,
+          "class_name": "arm_Chest",
+          "first": 196,
+          "last": 284,
+          "new_pair": true
+        }
+      },
+      "DeepBend": {},
+      "StanceDraft": {},
+      "ModerateIdleDraft": {}
+    }
+  },
+  "LOWER": {
+    "candidate": "9b0325e187add1e0a9752498b7a3cadecc6360dc1ec9abaf22e343c012f01f81",
+    "base": "619d0cc2cb9cc308d637ed0be32eb8973ab0c36ab369ea7a5d2558f46083aac4",
+    "clips": {
+      "Idle": {},
+      "RaiseHand": {},
+      "BendKnee": {},
+      "TurnHead": {},
+      "Walk": {},
+      "CrossArms": {},
+      "DeepBend": {},
+      "StanceDraft": {},
+      "ModerateIdleDraft": {}
+    }
+  }
+}

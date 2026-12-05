@@ -1,0 +1,110 @@
+{
+  "actor": "3D-SOL-003_v01/assembly/character.glb",
+  "actor_sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a",
+  "fixture_only": true,
+  "rate": 120,
+  "props": {
+    "intact": {
+      "source": "3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.glb",
+      "bone": "HandL",
+      "groups": [
+        "shield_face",
+        "dark_rim",
+        "rear_straps",
+        "rear_grip"
+      ],
+      "asset_pivot": [
+        0.000625,
+        0.42401875,
+        0.090625
+      ],
+      "offset": [
+        -0.045,
+        -0.098,
+        -0.042
+      ],
+      "angle": [
+        68,
+        -7,
+        -6
+      ],
+      "scale": 0.96,
+      "check_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.396875,
+          -0.015,
+          -0.125
+        ],
+        [
+          -0.04,
+          0.322,
+          -0.13
+        ]
+      ],
+      "original_sha256": "6585031c0d5704b52afdcec22ab60054d70d32e3f2291b607730745634b92641",
+      "isolated_sha256": "b777c510fa8b33822b0ca8346cf07b9f29f0fc076b0535683fdf1e5d89f9ff1d"
+    },
+    "damaged": {
+      "source": "3D-ENG-006_v01/assembly/shield_damaged.glb",
+      "bone": "HandL",
+      "groups": [
+        "shield_face",
+        "dark_rim",
+        "rear_straps",
+        "rear_grip",
+        "exposed fracture wood"
+      ],
+      "asset_pivot": [
+        0.000625,
+        0.42401875,
+        0.090625
+      ],
+      "offset": [
+        -0.045,
+        -0.098,
+        -0.042
+      ],
+      "angle": [
+        68,
+        -7,
+        -6
+      ],
+      "scale": 0.96,
+      "check_points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.396875,
+          -0.015,
+          -0.125
+        ],
+        [
+          -0.04,
+          0.322,
+          -0.13
+        ]
+      ],
+      "original_sha256": "eab55ed691aa75de960675528587d66c1825f3c1b21326beb539455ea9f5a9b2",
+      "isolated_sha256": "bab53078d63f743d3070433ec2adaf95234689c2e501c4d3a4729eea5f6c64e9"
+    }
+  },
+  "chain_animation_channel_counts": {
+    "intact": {
+      "Idle": 1,
+      "Walk": 2
+    },
+    "damaged": {
+      "Idle": 1,
+      "Walk": 2
+    }
+  },
+  "track_sha256": "3b9ca66799512f121d61ba4100266b6703a9429b85380a7ba358f299fd5eec5b"
+}

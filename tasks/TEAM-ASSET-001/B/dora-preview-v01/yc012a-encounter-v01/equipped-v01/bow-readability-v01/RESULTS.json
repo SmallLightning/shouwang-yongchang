@@ -1,0 +1,406 @@
+{
+  "engine": "1.10.2.17",
+  "frames": {
+    "ZOOM18_C0": {
+      "time": 0.2685615,
+      "event_size": "1280x720",
+      "sha256": "38b1a9a2a47cf2e26f4d2a70417c5838f170a5b58356f63b2e42df78cfb6b1ec",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM18_C1": {
+      "time": 0.4350752,
+      "event_size": "1280x720",
+      "sha256": "b444fa47df104406a0490b42d77cb6dc5ce1553a0f98a35ec530c4acebac6fc3",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM18_C2": {
+      "time": 0.6017441,
+      "event_size": "1280x720",
+      "sha256": "998bc096560b978e29f7c46a791548175933e87720b3a3afcd1cafc77281f496",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM18_C3": {
+      "time": 0.7684056,
+      "event_size": "1280x720",
+      "sha256": "41689344face1dba6cc3269c7a837cae25a6166f6108b3d6f7f1e183a9cd7752",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM18_C4": {
+      "time": 0.9350695,
+      "event_size": "1280x720",
+      "sha256": "2a51af44a36fd47ddfb487ef2a1c6d8cf51f1ae9a3c4803b2583a1e160908f5c",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM8_C0": {
+      "time": 1.1955046,
+      "event_size": "1280x720",
+      "sha256": "5a4577e209c62910caa9eae5fa11fbdd99ea41ee50af49c3aac3742e8799565e",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM8_C1": {
+      "time": 1.362104,
+      "event_size": "1280x720",
+      "sha256": "4c49257c24536316e39764def49bff1018b39c246af924ad4a6f8ed3ad35050c",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM8_C2": {
+      "time": 1.5288258,
+      "event_size": "1280x720",
+      "sha256": "7db7760894f13814554b541955d6237082a486ab1408d0d7650def4a58a12123",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM8_C3": {
+      "time": 1.6955875,
+      "event_size": "1280x720",
+      "sha256": "bfd04279064c42cdb86753fef4a0a8e60837d613b088f25a31b6901f0a669bea",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM8_C4": {
+      "time": 1.8620477,
+      "event_size": "1280x720",
+      "sha256": "88da267fc5fb651103dcd8470b830691a470de67a0c4de7492f929c5dcb71f68",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM105_C0": {
+      "time": 2.0289858,
+      "event_size": "1280x720",
+      "sha256": "432a664c6cda35dbf19b13fadec26a0def0071d685879d540b1ce14e9aef5dd1",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM105_C1": {
+      "time": 2.1955077,
+      "event_size": "1280x720",
+      "sha256": "65ea89310930e88b5320dca66e5d92a5300650dff98d7c5a2efbcf031323b1fe",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ZOOM105_C4": {
+      "time": 2.362173,
+      "event_size": "1280x720",
+      "sha256": "857b96e098956b221cdc778ee30dadd96b89b12e5d1fb40e03aea25b2b76df2d",
+      "size": [
+        1280,
+        720
+      ]
+    }
+  },
+  "slot": [
+    "91.0519104",
+    "0.0180000",
+    "52.1345596",
+    "6"
+  ],
+  "native_point_readback": 117,
+  "max_point_error": 7.629e-06,
+  "previous_near_control": {
+    "18": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "8": {
+      "changed_pixels": 0,
+      "bounds": null
+    }
+  },
+  "image_differences": {
+    "ZOOM18_C0": {
+      "previous_pose": {
+        "changed_pixels": 0,
+        "bounds": null
+      },
+      "without_bow": {
+        "changed_pixels": 32,
+        "bounds": [
+          624,
+          349,
+          654,
+          366
+        ]
+      }
+    },
+    "ZOOM18_C1": {
+      "previous_pose": {
+        "changed_pixels": 69,
+        "bounds": [
+          624,
+          349,
+          654,
+          366
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 44,
+        "bounds": [
+          624,
+          350,
+          652,
+          366
+        ]
+      }
+    },
+    "ZOOM18_C2": {
+      "previous_pose": {
+        "changed_pixels": 58,
+        "bounds": [
+          624,
+          349,
+          654,
+          367
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 38,
+        "bounds": [
+          624,
+          350,
+          651,
+          367
+        ]
+      }
+    },
+    "ZOOM18_C3": {
+      "previous_pose": {
+        "changed_pixels": 87,
+        "bounds": [
+          623,
+          349,
+          655,
+          367
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 59,
+        "bounds": [
+          623,
+          350,
+          655,
+          367
+        ]
+      }
+    },
+    "ZOOM18_C4": {
+      "previous_pose": {
+        "changed_pixels": 79,
+        "bounds": [
+          623,
+          349,
+          654,
+          366
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 51,
+        "bounds": [
+          623,
+          350,
+          654,
+          366
+        ]
+      }
+    },
+    "ZOOM8_C0": {
+      "previous_pose": {
+        "changed_pixels": 0,
+        "bounds": null
+      },
+      "without_bow": {
+        "changed_pixels": 163,
+        "bounds": [
+          605,
+          335,
+          672,
+          375
+        ]
+      }
+    },
+    "ZOOM8_C1": {
+      "previous_pose": {
+        "changed_pixels": 343,
+        "bounds": [
+          603,
+          335,
+          672,
+          375
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 219,
+        "bounds": [
+          603,
+          338,
+          668,
+          374
+        ]
+      }
+    },
+    "ZOOM8_C2": {
+      "previous_pose": {
+        "changed_pixels": 292,
+        "bounds": [
+          603,
+          335,
+          672,
+          376
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 206,
+        "bounds": [
+          603,
+          337,
+          664,
+          376
+        ]
+      }
+    },
+    "ZOOM8_C3": {
+      "previous_pose": {
+        "changed_pixels": 433,
+        "bounds": [
+          601,
+          335,
+          674,
+          375
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 305,
+        "bounds": [
+          601,
+          337,
+          674,
+          375
+        ]
+      }
+    },
+    "ZOOM8_C4": {
+      "previous_pose": {
+        "changed_pixels": 393,
+        "bounds": [
+          602,
+          335,
+          672,
+          375
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 263,
+        "bounds": [
+          602,
+          337,
+          672,
+          374
+        ]
+      }
+    },
+    "ZOOM105_C0": {
+      "previous_pose": {
+        "changed_pixels": 0,
+        "bounds": null
+      },
+      "without_bow": {
+        "changed_pixels": 1,
+        "bounds": [
+          688,
+          322,
+          689,
+          323
+        ]
+      }
+    },
+    "ZOOM105_C1": {
+      "previous_pose": {
+        "changed_pixels": 2,
+        "bounds": [
+          685,
+          320,
+          689,
+          323
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 1,
+        "bounds": [
+          685,
+          320,
+          686,
+          321
+        ]
+      }
+    },
+    "ZOOM105_C4": {
+      "previous_pose": {
+        "changed_pixels": 2,
+        "bounds": [
+          685,
+          320,
+          689,
+          323
+        ]
+      },
+      "without_bow": {
+        "changed_pixels": 1,
+        "bounds": [
+          685,
+          320,
+          686,
+          321
+        ]
+      }
+    }
+  },
+  "blind_key": {
+    "A": "ZOOM8_C0",
+    "B": "SPEAR_8_FITTED",
+    "C": "ZOOM105_C4",
+    "D": "ZOOM18_C1",
+    "E": "SPEAR_18_FITTED",
+    "F": "SHIELD_18_FITTED",
+    "G": "ZOOM18_C3",
+    "H": "ZOOM8_C3",
+    "I": "ZOOM105_C0",
+    "J": "ZOOM18_C4",
+    "K": "ZOOM8_C2",
+    "L": "ZOOM8_C4",
+    "M": "ZOOM8_C1",
+    "N": "ZOOM105_C1",
+    "O": "ZOOM18_C2",
+    "P": "ZOOM18_C0",
+    "Q": "SHIELD_8_FITTED"
+  }
+}

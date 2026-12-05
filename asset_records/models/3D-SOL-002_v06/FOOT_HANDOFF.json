@@ -1,0 +1,109 @@
+{
+  "statistics": {
+    "BASE": {
+      "samples": 1921,
+      "minimum_step": -0.0016617194792925283,
+      "negative_count": 40,
+      "reverse_windows": [
+        {
+          "from": 0.0,
+          "to": 0.020833333333333332,
+          "distance": 0.012809170350524146
+        }
+      ],
+      "backtrack": 0.012809170350524146,
+      "floor": -6.016205853639975e-05,
+      "support_max": 0.00010890094562377924,
+      "lowest_swing_times": [
+        0.0,
+        1.0
+      ],
+      "swing_near_floor_total_intervals_s": 0.019791666666666666,
+      "positions_matrices_seam_max": 0.0,
+      "hips_seam_60hz": 0.0,
+      "phase_path_distance_each_cycle": 0.7293966929386488
+    },
+    "BASE_DENSE": {
+      "samples": 7681,
+      "minimum_step": -0.0004154515393437336,
+      "negative_count": 160,
+      "reverse_windows": [
+        {
+          "from": 0.0,
+          "to": 0.020833333333333332,
+          "distance": 0.012809170350524146
+        }
+      ],
+      "backtrack": 0.012809170350524146,
+      "floor": -6.016205853639975e-05,
+      "support_max": 0.0001225829051871921,
+      "lowest_swing_times": [
+        0.0,
+        1.0
+      ],
+      "swing_near_floor_total_intervals_s": 0.020703125,
+      "positions_matrices_seam_max": 0.0,
+      "hips_seam_60hz": 0.0
+    },
+    "NEW": {
+      "samples": 1921,
+      "minimum_step": 7.430934307772752e-06,
+      "negative_count": 0,
+      "reverse_windows": [],
+      "backtrack": -0.0,
+      "floor": -6.016205853639975e-05,
+      "support_max": 0.00010890094562377924,
+      "lowest_swing_times": [
+        0.0,
+        1.0
+      ],
+      "swing_near_floor_total_intervals_s": 0.019791666666666666,
+      "positions_matrices_seam_max": 0.0,
+      "hips_seam_60hz": 0.0,
+      "phase_path_distance_each_cycle": 0.7480981953061312
+    },
+    "NEW_DENSE": {
+      "samples": 7681,
+      "minimum_step": 1.8424412105422228e-06,
+      "negative_count": 0,
+      "reverse_windows": [],
+      "backtrack": -0.0,
+      "floor": -6.016205853639975e-05,
+      "support_max": 0.0001225829051871921,
+      "lowest_swing_times": [
+        0.0,
+        1.0
+      ],
+      "swing_near_floor_total_intervals_s": 0.020572916666666666,
+      "positions_matrices_seam_max": 0.0,
+      "hips_seam_60hz": 0.0
+    }
+  },
+  "changed_keyframes": 255,
+  "first_last_changes": {
+    "ShinL": [
+      0.0,
+      1.0
+    ],
+    "ShinR": [
+      0.0,
+      1.0
+    ],
+    "Hips": [
+      0.0,
+      1.0
+    ],
+    "FootL": [
+      0.0,
+      1.0
+    ],
+    "FootR": [
+      0.0,
+      1.0
+    ]
+  },
+  "digests": {
+    "baseline": "1aca09498a1f8de4dcf5f99eb3a83c745a0f15bb19e2027f13c3ddd74cbec0f0",
+    "candidate": "cfaaa49a58c9bcacd6235f613158da4c03d9c83da86d696a0247e5eb15aaf751"
+  }
+}

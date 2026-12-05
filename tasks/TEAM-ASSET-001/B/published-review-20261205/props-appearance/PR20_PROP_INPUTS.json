@@ -1,0 +1,168 @@
+{
+  "commit": "5094230a73f653a0e32413176f2a62206837d970",
+  "objects": {
+    "WPN002": {
+      "id": "3D-WPN-002",
+      "directory": "asset_records/models/3D-WPN-002_v01",
+      "model_file": "3D-WPN-002_saber_DRAFT_v01.glb",
+      "glb_sha256": "5c0cba9151010ccf38efd11ee137aa54460aa949ed56727e9e400c3e29e3b71b",
+      "reference_sha256": {
+        "REFERENCE_DRAFT_v02.png": "1aff0f9b526ee9890cd987e6021e2e7dabe6f9d1bcf389a5b407006b65c0abbf"
+      },
+      "mesh_names": [
+        "saber_blade",
+        "saber_grip",
+        "saber_scabbard"
+      ],
+      "root_nodes": [
+        "saber_blade",
+        "saber_grip",
+        "saber_scabbard"
+      ]
+    },
+    "WPN003": {
+      "id": "3D-WPN-003",
+      "directory": "asset_records/models/3D-WPN-003_v01",
+      "model_file": "3D-WPN-003_spear_DRAFT_v01.glb",
+      "glb_sha256": "71a2aa8bf85bf0e0bf79707b321ea9c979cd70a96f7a6c46373dd4cd3cb1aed5",
+      "reference_sha256": {
+        "REFERENCE_DRAFT_v02.png": "07a1ae872a4773cb3e687a74240c0ea80ea2b41eaba8fd14d7dec90b6a4af1fc"
+      },
+      "mesh_names": [
+        "spear_pole",
+        "spear_end_marker",
+        "spear_butt"
+      ],
+      "root_nodes": [
+        "spear_pole",
+        "spear_end_marker",
+        "spear_butt"
+      ]
+    },
+    "WPN004": {
+      "id": "3D-WPN-004",
+      "directory": "asset_records/models/3D-WPN-004_v01",
+      "model_file": "3D-WPN-004_bow_DRAFT_v01.glb",
+      "glb_sha256": "f862626acc67bc5e50d952bbadcd5689d0121675dcacebfc5a37f4f0bf34cb5e",
+      "reference_sha256": {
+        "REFERENCE_DETAIL_TOP_DRAFT_v01.png": "26dc10adef5ab9c5de46839f0d0d6b8a14e7845deaaa3035eeef49b1a6c6675f",
+        "REFERENCE_DRAFT_v01.png": "85fae0044597550e4f5b9c521d6e9f490362975bed2f657d1b84dfb9dc9f75a5"
+      },
+      "mesh_names": [
+        "bow_stepped_body",
+        "bow_grip",
+        "bow_visual_string"
+      ],
+      "root_nodes": [
+        "bow_stepped_body",
+        "bow_grip",
+        "bow_visual_string"
+      ]
+    },
+    "WPN005": {
+      "id": "3D-WPN-005",
+      "directory": "asset_records/models/3D-WPN-005_v01",
+      "model_file": "3D-WPN-005_arrow_DRAFT_v01.glb",
+      "glb_sha256": "6c2470979157693adf93d181120d53de220397665db2e580cb734343944e61ce",
+      "reference_sha256": {
+        "REFERENCE_DETAIL_TOP_DRAFT_v01.png": "966f861d516f94f6f23e616570b6e5893dd51e302457b4a9239092544c0cd638",
+        "REFERENCE_DRAFT_v01.png": "4f26fd9e06f67da1f3aea8c45c8f95316d13e659cb90ca196c7ac17930fb2f85"
+      },
+      "mesh_names": [
+        "wooden_visual_shaft",
+        "voxel_tail",
+        "blunt_visual_marker"
+      ],
+      "root_nodes": [
+        "wooden_visual_shaft",
+        "voxel_tail",
+        "blunt_visual_marker"
+      ]
+    },
+    "WPN006": {
+      "id": "3D-WPN-006",
+      "directory": "asset_records/models/3D-WPN-006_v01",
+      "model_file": "3D-WPN-006_quiver_DRAFT_v01.glb",
+      "glb_sha256": "36e943fd00c9544a404d2539185bfee131480dc337574e9d4dd265b7208b942b",
+      "reference_sha256": {
+        "REFERENCE_DRAFT_v02.png": "6137ae8013713da789e8c9cab4b03dbabe46dbe6a15150f1aee95bb732e1dd5d"
+      },
+      "mesh_names": [
+        "quiver_body",
+        "linen_harness",
+        "visible_tail_markers"
+      ],
+      "root_nodes": [
+        "quiver_body",
+        "linen_harness",
+        "visible_tail_markers"
+      ]
+    },
+    "WPN007": {
+      "id": "3D-WPN-007",
+      "directory": "asset_records/models/3D-WPN-007_v01",
+      "model_file": "3D-WPN-007_shield_DRAFT_v01.glb",
+      "glb_sha256": "6585031c0d5704b52afdcec22ab60054d70d32e3f2291b607730745634b92641",
+      "reference_sha256": {
+        "REFERENCE_DRAFT_v01.png": "2331cca3cf8d819bdaa0dec8ad62cc1fe8d0d60d1b1b6e87cbc001fbc2535a74"
+      },
+      "mesh_names": [
+        "shield_face",
+        "dark_rim",
+        "rear_straps",
+        "rear_grip"
+      ],
+      "root_nodes": [
+        "shield_face",
+        "dark_rim",
+        "rear_straps",
+        "rear_grip"
+      ]
+    },
+    "WPN008": {
+      "id": "3D-WPN-008",
+      "directory": "asset_records/models/3D-WPN-008_v01",
+      "model_file": "3D-WPN-008_armor_DRAFT_v01.glb",
+      "glb_sha256": "3ac11710074ea4408c2104789b83279cca2e62f74c6767258533592c55ee31b3",
+      "reference_sha256": {
+        "REFERENCE_DETAIL_FIT_DRAFT_v01.png": "657a03736d80af3e63b40e74ff72048ef586a87625982d770657588618a8ea65",
+        "REFERENCE_DRAFT_v01.png": "cc2770f063baaa9542184db81edc609513668d3551df4a1bdb69792820017a43"
+      },
+      "mesh_names": [
+        "helmet",
+        "shoulder_plate",
+        "wrist_guard"
+      ],
+      "root_nodes": [
+        "helmet",
+        "shoulder_plate",
+        "wrist_guard"
+      ]
+    },
+    "BAT003": {
+      "id": "3D-BAT-003",
+      "directory": "asset_records/models/3D-BAT-003_v01",
+      "model_file": "3D-BAT-003_flags_DRAFT_v01.glb",
+      "glb_sha256": "343a75a0c138cd142f84f60298039c074511388ff2da3e0dfda3dc2c1ce69bdd",
+      "reference_sha256": {
+        "REFERENCE_DRAFT_v01.png": "10bce4e89770fc5888fa61ebb6614903a7686348fceab32bad18fb27c61e1639"
+      },
+      "mesh_names": [
+        "army_pole",
+        "army_cloth",
+        "army_hangers",
+        "squad_pole",
+        "squad_cloth",
+        "squad_hangers"
+      ],
+      "root_nodes": [
+        "army_pole",
+        "army_cloth",
+        "army_hangers",
+        "squad_pole",
+        "squad_cloth",
+        "squad_hangers"
+      ]
+    }
+  }
+}

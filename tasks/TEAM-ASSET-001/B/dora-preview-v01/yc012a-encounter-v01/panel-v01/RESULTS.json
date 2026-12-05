@@ -1,0 +1,258 @@
+{
+  "engine": "1.10.2.17",
+  "command_zoom": 55,
+  "states": {
+    "A_BOW_SELECTED": {
+      "selected": 1,
+      "orders": 2,
+      "phase": "部署",
+      "clock": 0.0,
+      "shield_eta": 0.0,
+      "shield_xz": [
+        50.81284,
+        66.967209
+      ]
+    },
+    "B_SPEAR_BUTTON": {
+      "selected": 2,
+      "orders": 2,
+      "phase": "部署",
+      "clock": 0.0,
+      "shield_eta": 0.0,
+      "shield_xz": [
+        50.81284,
+        66.967209
+      ]
+    },
+    "C_SHIELD_SELECTED": {
+      "selected": 3,
+      "orders": 2,
+      "phase": "部署",
+      "clock": 0.0,
+      "shield_eta": 0.0,
+      "shield_xz": [
+        50.81284,
+        66.967209
+      ]
+    },
+    "D_SHIELD_CENTERED": {
+      "selected": 3,
+      "orders": 2,
+      "phase": "部署",
+      "clock": 0.0,
+      "shield_eta": 0.0,
+      "shield_xz": [
+        50.81284,
+        66.967209
+      ]
+    },
+    "E_SHIELD_ORDERED": {
+      "selected": 3,
+      "orders": 1,
+      "phase": "部署",
+      "clock": 0.0,
+      "shield_eta": 21.112494,
+      "shield_xz": [
+        50.81284,
+        66.967209
+      ]
+    },
+    "F_SHIELD_MOVING": {
+      "selected": 3,
+      "orders": 1,
+      "phase": "交战",
+      "clock": 1.6,
+      "shield_eta": 19.512494,
+      "shield_xz": [
+        54.269379,
+        65.719025
+      ]
+    }
+  },
+  "frames": {
+    "A_BOW_SELECTED": {
+      "capture_time": 0.9011813,
+      "report_size": "1280x720",
+      "screenshot_sha256": "4be97306f25cf88d3649f96cccd10ec546ee9822eae94f086535cb120d26f2b8",
+      "world_sha256": "dca7d8e8f02d47960dbc3bcfd0ed839719bafcc68885eb6c8c53a994299e12a0"
+    },
+    "B_SPEAR_BUTTON": {
+      "capture_time": 1.2491343,
+      "report_size": "1280x720",
+      "screenshot_sha256": "d7a4e19a8db361ba75d223a97a4728535dd457fa12d8b1ed70261f62003e926c",
+      "world_sha256": "dca7d8e8f02d47960dbc3bcfd0ed839719bafcc68885eb6c8c53a994299e12a0"
+    },
+    "C_SHIELD_SELECTED": {
+      "capture_time": 1.5937085,
+      "report_size": "1280x720",
+      "screenshot_sha256": "64a5a7d3b3bc28b8bd8554de1994aaa87de710f547be15b22a8217b93e32f6a6",
+      "world_sha256": "dca7d8e8f02d47960dbc3bcfd0ed839719bafcc68885eb6c8c53a994299e12a0"
+    },
+    "D_SHIELD_CENTERED": {
+      "capture_time": 1.9106623,
+      "report_size": "1280x720",
+      "screenshot_sha256": "a3a403991d04dedc15012de2fe8cd641162740b996a92cf08c6583c892c60188",
+      "world_sha256": "97b98939aa16337fc197bd332b3fd708a90870249d93135ca972d94d94e0f1de"
+    },
+    "E_SHIELD_ORDERED": {
+      "capture_time": 2.239499,
+      "report_size": "1280x720",
+      "screenshot_sha256": "703c2f61a54cfb0933c4f1c89db9209a092efd2ce65e7babd81ede869e11c036",
+      "world_sha256": "dca7d8e8f02d47960dbc3bcfd0ed839719bafcc68885eb6c8c53a994299e12a0"
+    },
+    "F_SHIELD_MOVING": {
+      "capture_time": 2.5803793,
+      "report_size": "1280x720",
+      "screenshot_sha256": "da9376758b069feaf4e320f0b1b646ebe8321a4a0056d56ce3be11a5e74d1374",
+      "world_sha256": "280cdb73119a7b4b4f7083c7c83240b6d03b60be40cacef6e5b87d95a53c37b9"
+    }
+  },
+  "rays": [
+    {
+      "squad": 1,
+      "pixel": [
+        728.207,
+        289.067
+      ],
+      "world_xz": [
+        91.065309,
+        52.185705
+      ],
+      "ray_error_H": 0.0528715,
+      "original_guard_allowed": true
+    },
+    {
+      "squad": 3,
+      "pixel": [
+        265.373,
+        172.135
+      ],
+      "world_xz": [
+        50.861016,
+        66.996834
+      ],
+      "ray_error_H": 0.0565562,
+      "original_guard_allowed": false,
+      "scene_pixel_rgb": [
+        13,
+        13,
+        14
+      ],
+      "screenshot_pixel_rgb": [
+        25,
+        25,
+        25
+      ],
+      "panel_changes_team_center_pixel": true
+    },
+    {
+      "squad": 3,
+      "pixel": [
+        640.0,
+        360.0
+      ],
+      "world_xz": [
+        50.810174,
+        66.975861
+      ],
+      "ray_error_H": 0.0090535,
+      "original_guard_allowed": true,
+      "scene_pixel_rgb": [
+        111,
+        96,
+        83
+      ],
+      "screenshot_pixel_rgb": [
+        111,
+        96,
+        83
+      ],
+      "panel_changes_team_center_pixel": false
+    }
+  ],
+  "button_callbacks": [
+    "枪队2 · 6人 侧翼",
+    "刀盾队3 · 6人 水岸",
+    "枪队2 · 6人 侧翼",
+    "调往主陆路",
+    "开始本波"
+  ],
+  "map_without_simulated_click_overlays": {
+    "B_SPEAR_BUTTON": {
+      "pixels": 0,
+      "bounds": null
+    },
+    "C_SHIELD_SELECTED": {
+      "pixels": 0,
+      "bounds": null
+    }
+  },
+  "full_selection_difference": {
+    "pixels": 1593,
+    "bounds": [
+      124,
+      137,
+      245,
+      193
+    ]
+  },
+  "panel_overlays_vs_scene": {
+    "A_BOW_SELECTED": {
+      "pixels": 82120,
+      "bounds": [
+        8,
+        1,
+        1280,
+        720
+      ]
+    },
+    "B_SPEAR_BUTTON": {
+      "pixels": 82120,
+      "bounds": [
+        8,
+        1,
+        1280,
+        720
+      ]
+    },
+    "C_SHIELD_SELECTED": {
+      "pixels": 82120,
+      "bounds": [
+        8,
+        1,
+        1280,
+        720
+      ]
+    },
+    "D_SHIELD_CENTERED": {
+      "pixels": 81136,
+      "bounds": [
+        14,
+        12,
+        1280,
+        720
+      ]
+    },
+    "E_SHIELD_ORDERED": {
+      "pixels": 82120,
+      "bounds": [
+        8,
+        1,
+        1280,
+        720
+      ]
+    },
+    "F_SHIELD_MOVING": {
+      "pixels": 66321,
+      "bounds": [
+        8,
+        1,
+        1280,
+        720
+      ]
+    }
+  },
+  "shield_displacement_H": 3.67500002127578,
+  "shield_state_path_progress_H": 3.9200000000000004,
+  "shield_drawn_path_progress_H": 3.6750000000000003
+}

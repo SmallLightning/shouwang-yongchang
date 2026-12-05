@@ -1,0 +1,21 @@
+{
+  "engine_version": "1.10.2.17",
+  "actor_input_directory": "SmokeAssets/enm004-walk-v14",
+  "inputs": [
+    {
+      "trial_file": "baseline.glb",
+      "archive_source": "../appearance-v13-review/character.glb",
+      "sha256": "9aa0c37f3822aa4177e137c8044b74acc1457099a2f1171f513b8bfc642bd710"
+    },
+    {
+      "trial_file": "candidate.glb",
+      "archive_source": "character.glb",
+      "sha256": "e4eb78ff3ec4e8c17fa53a82ad3f8a433460032c3e3af426879fb18aee61278d"
+    },
+    {
+      "trial_file": "ground.glb",
+      "archive_source": "../previews/ground.glb",
+      "sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958"
+    }
+  ]
+}

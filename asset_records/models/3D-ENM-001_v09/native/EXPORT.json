@@ -1,0 +1,61 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/enm001-trousers-v09-pilot/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 297,
+  "meshes": 0,
+  "groups": 62,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    },
+    {
+      "name": "StanceDraft",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 597212,
+  "source_sha256": "69d07c7ada0a152038068f60278913255082389e0e37e105c7a7e50c4b310466",
+  "glb_sha256": "0c978520ddd57318a2c31595a16c3775fda2aa55034bc2bc208c9e0260053ff6"
+}

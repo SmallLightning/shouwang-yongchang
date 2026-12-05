@@ -1,0 +1,368 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "pillow": "13.0.0",
+  "assemblies": {
+    "3D-SOL-001": {
+      "module_lint_count": 4,
+      "modules": [
+        {
+          "id": "sol001_head",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "36e3756b5f85bb68bdd58ded5f2549b62cab842c10ca229e67fd98c2dadc6653",
+            "albedo.png": "d0396a98cfa21c5a46e22d785323ab1672c5024fa7f2585626ae4e13959eb817",
+            "module.json": "508f996ada2c14f01ef8a7be70d4e6b5022d56f00b6c9539564f172490a45af5"
+          }
+        },
+        {
+          "id": "sol001_lowtie",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "7efa799e277786cf14930ffa54b7bfbfef8c40a7fb3a6f88e4286841b964cd55",
+            "albedo.png": "44276e1be45975badef2ef848f0fb1097b8fa0d8ca5a10ff412fe71425029a27",
+            "module.json": "cb2252cc67b612cef55d3a06a1dd2f1cb15318313d869eca7de4810435d5522d"
+          }
+        },
+        {
+          "id": "sol001_outfit",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "f5edeef0c461e5d1e361283483e77be29b5641a5ac169b24fb560b7c0d16e0ef",
+            "albedo.png": "e80a1303dafc2ca363a5100ac87bc06dd04e7694ff8c21463153b4fe57ecd53d",
+            "module.json": "53ee9e8816a3598bb19cf7baf7c27a2f6f473805c41f216e5c1bf95c2f101536"
+          }
+        },
+        {
+          "id": "sol001_shoes",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "c6aa30c98caf7afc2d5c82cbc8e1e66c1e455b6826821dafe5d67ddd5e90378b",
+            "albedo.png": "e80a1303dafc2ca363a5100ac87bc06dd04e7694ff8c21463153b4fe57ecd53d",
+            "module.json": "6870a11836b94a6942db8f18ee7e93744ee324a1625f389784ca9d6bb74dd6ca"
+          }
+        }
+      ],
+      "covered_regions": 14,
+      "cubes": 107,
+      "clip_addendum": null,
+      "reproduced_files": {
+        "model.bbmodel": "378c92155758152220222242b0caa39609560bc3b0a6009e7a30897606d5699e",
+        "atlas.png": "214d09bc6f2ec990b70ae5e33d2f487f925963b4e203e2681c5bf673e50c9ea2",
+        "packing.json": "7349e194c381d3189557b683996cb28dd39d68fbd3b5fee464018d4879281e31"
+      },
+      "archived_glb_audit": {
+        "joint_count": 27,
+        "vertices": 2568,
+        "triangles": 1284,
+        "maximum_joint_origin_delta_glb_units": 0,
+        "vertices_by_joint": {
+          "Chest": 192,
+          "FootL": 120,
+          "FootR": 120,
+          "ForearmL": 96,
+          "ForearmR": 96,
+          "HairRoot": 552,
+          "HandL": 48,
+          "HandR": 48,
+          "Head": 336,
+          "Hips": 144,
+          "Neck": 24,
+          "Ponytail": 144,
+          "ShinL": 72,
+          "ShinR": 72,
+          "SkirtL": 72,
+          "SkirtR": 72,
+          "Spine": 72,
+          "ThighL": 72,
+          "ThighR": 72,
+          "UpperArmL": 72,
+          "UpperArmR": 72
+        },
+        "embedded_atlas_rgba_matches": true,
+        "clips": [
+          "Idle",
+          "RaiseHand",
+          "BendKnee",
+          "TurnHead",
+          "Walk",
+          "CrossArms",
+          "DeepBend"
+        ],
+        "glb_sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266"
+      }
+    },
+    "3D-SOL-002": {
+      "module_lint_count": 4,
+      "modules": [
+        {
+          "id": "sol002_head",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "f03435d84a4549fcf38a5beaa4ab60243a22f8b14b5849466c5957f9e61c87fc",
+            "albedo.png": "3ebe0edfc15d38c7f80328ceab76b426daafd90eaed13f0424b602526acb3cbf",
+            "module.json": "a5b9fa17fd79f775d519ca0736c9479316cb5fc251991cc6218e81a13fc096ac"
+          }
+        },
+        {
+          "id": "sol002_headwrap",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "a7cbda3e68c5490b353043de7baf6eb2faf57b79fd4a711a7a7dc39bff07688c",
+            "albedo.png": "3ebe0edfc15d38c7f80328ceab76b426daafd90eaed13f0424b602526acb3cbf",
+            "module.json": "d590f802c2a568a610497537b2287f4266e4847661554729e2e69d8afca2bd71"
+          }
+        },
+        {
+          "id": "sol002_outfit",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "388dacda5ef22d1f105e55d3cbc0085e70034d64a37f9049ad15484f51853184",
+            "albedo.png": "5d6f31ed6cf6da8d34fa677b8a7efdc8ae3bddd1fb58201e4b21866de23c4903",
+            "module.json": "83ab7dd8a7e149cf92462e38dd4fcd6e60360f2a15fd147a9c7f282cb68e18ff"
+          }
+        },
+        {
+          "id": "sol002_shoes",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "89b9d2acffd18aa397985651309c7a005cc0544f028eec4afa90d83b60d4adc6",
+            "albedo.png": "70f99a98c4f9f90288f3d1e3b76b51df9c7b7e55aa3fc766c5759d0ee9c2241b",
+            "module.json": "b8baead82ae4ea347623a40e9fa97415263bea292aeca0b98a8779f81e530bd7"
+          }
+        }
+      ],
+      "covered_regions": 14,
+      "cubes": 109,
+      "clip_addendum": null,
+      "reproduced_files": {
+        "model.bbmodel": "9f57b50ba4e319972abb4ede2a5e460889200b1f1eb2f073e0e7e1ca12e4806d",
+        "atlas.png": "5ba207ffb86d4adac95742ce13b6c8ec263d5c2e9f455699260262e81122e553",
+        "packing.json": "711d85be68ab6ceb47a0f07424147057880fd277650a52a10fb804f18c7c90f3"
+      },
+      "archived_glb_audit": {
+        "joint_count": 27,
+        "vertices": 2616,
+        "triangles": 1308,
+        "maximum_joint_origin_delta_glb_units": 0,
+        "vertices_by_joint": {
+          "Chest": 168,
+          "FootL": 120,
+          "FootR": 120,
+          "ForearmL": 72,
+          "ForearmR": 72,
+          "HairRoot": 456,
+          "HandL": 48,
+          "HandR": 48,
+          "Head": 408,
+          "Hips": 216,
+          "Neck": 24,
+          "ShinL": 120,
+          "ShinR": 120,
+          "SkirtL": 96,
+          "SkirtR": 96,
+          "Spine": 96,
+          "ThighL": 72,
+          "ThighR": 72,
+          "UpperArmL": 96,
+          "UpperArmR": 96
+        },
+        "embedded_atlas_rgba_matches": true,
+        "clips": [
+          "Idle",
+          "RaiseHand",
+          "BendKnee",
+          "TurnHead",
+          "Walk",
+          "CrossArms",
+          "DeepBend"
+        ],
+        "glb_sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3"
+      }
+    },
+    "3D-SOL-003": {
+      "module_lint_count": 4,
+      "modules": [
+        {
+          "id": "sol003_head",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "e3017640e7423d5f9aefb4ff20b04688c9e2820a9f6b9120857e031e2bb2167a",
+            "albedo.png": "c45241f778b051a91868ffbf48d60e4c8a7487df6902ad2eb2d4debcc65a55cb",
+            "module.json": "c72f4c756d732d5f913435b71bc36ddc5dba0e21762f17b6696de2ab7c472fcd"
+          }
+        },
+        {
+          "id": "sol003_hair",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "b245c57e5adfd71b34ff20bbb0fa97667b1947e1ef6cf9eade8d630febdc497c",
+            "albedo.png": "c9c3dd4abfcbf2e612040fd7e4634cae1af183c4a79e235370026fab9f03a769",
+            "module.json": "c0b116ab8124a236f744b974c3c0d9e35ac81c56f73c89a7e5ed79443bbb20d0"
+          }
+        },
+        {
+          "id": "sol003_outfit",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "dfc998c1b09764ffdc553682200d5061f27207048862fcad23362dd392081b97",
+            "albedo.png": "057028ba5ba382454c9e7e2a9bee57724dd4fc31614aa9adf952cd59670eda8b",
+            "module.json": "8adbd02bcf31a368536a4eaafdabf4d50af8314203efe7ecce2adc9aa0a22b6f"
+          }
+        },
+        {
+          "id": "sol003_shoes",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "e81c42efa354a543b75ef4c2a780ede02b47a54709f2f31cb194c3d24880967c",
+            "albedo.png": "057028ba5ba382454c9e7e2a9bee57724dd4fc31614aa9adf952cd59670eda8b",
+            "module.json": "067d1513a86c5a39e12763bf4d34a37f1f5e10bfa9aaa86d4161c9901e963ecf"
+          }
+        }
+      ],
+      "covered_regions": 14,
+      "cubes": 104,
+      "clip_addendum": {
+        "file": "3D-SOL-003_stance.json",
+        "sha256": "28519cc721ad49f2d3e50527fe450e3c7512aeff7e6a4296193b30964244db0c"
+      },
+      "reproduced_files": {
+        "model.bbmodel": "c02ac154ffc7ea78a93d5247b136fd8b13ec39c2affc65a6a97ab9ae2ae5bb01",
+        "atlas.png": "43d8fa31e6a256a9f5b70c58b96dbd326172971742c2d912daa3dadc4ca9474a",
+        "packing.json": "bcf4d668d14a9311b12e05f366fcc9b4b5988d8e1b18adbdabb327ea4f14ae3c"
+      },
+      "archived_glb_audit": {
+        "joint_count": 27,
+        "vertices": 2496,
+        "triangles": 1248,
+        "maximum_joint_origin_delta_glb_units": 0,
+        "vertices_by_joint": {
+          "Chest": 192,
+          "FootL": 120,
+          "FootR": 120,
+          "ForearmL": 120,
+          "ForearmR": 120,
+          "HairRoot": 552,
+          "HandL": 48,
+          "HandR": 48,
+          "Head": 336,
+          "Hips": 168,
+          "Neck": 24,
+          "ShinL": 72,
+          "ShinR": 72,
+          "SkirtL": 72,
+          "SkirtR": 72,
+          "Spine": 72,
+          "ThighL": 72,
+          "ThighR": 72,
+          "UpperArmL": 72,
+          "UpperArmR": 72
+        },
+        "embedded_atlas_rgba_matches": true,
+        "clips": [
+          "Idle",
+          "RaiseHand",
+          "BendKnee",
+          "TurnHead",
+          "Walk",
+          "CrossArms",
+          "DeepBend",
+          "StanceDraft"
+        ],
+        "glb_sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a"
+      }
+    },
+    "3D-ENM-001": {
+      "module_lint_count": 4,
+      "modules": [
+        {
+          "id": "enm001_head",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "23f96241cecdd22b4fa45f475de5712fce8deda169375dc4378c9213e65af932",
+            "albedo.png": "29299fabdc97aeaf75b5f81dee5a253447f8af45db861df21f1236c3c19dca93",
+            "module.json": "cdb648a60b582ac352891781690097c1a330662dca90da8db012aa93d3615ae2"
+          }
+        },
+        {
+          "id": "enm001_hair",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "e77c141de6f5593baf4edea25b90f237c9e5e80f2d461fb0a3d83c5b805f849f",
+            "albedo.png": "42baf4964ea8d63bf3850644f9ecc61858801dfdb571c0493cb99cdfa64109b0",
+            "module.json": "fd920e7c6c6834298936a5548f72e5a7b4805a9a68d50e48491ceddde45fdefc"
+          }
+        },
+        {
+          "id": "enm001_outfit",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "83bced3e4e6243c2fbe587f75625375e9dcc6681cc8431ce56e229cf05c314e0",
+            "albedo.png": "29299fabdc97aeaf75b5f81dee5a253447f8af45db861df21f1236c3c19dca93",
+            "module.json": "6f653620cb5867787f33a7bfdc32d374edffccc19ba41517ad9b71d00afc9fc8"
+          }
+        },
+        {
+          "id": "enm001_shoes",
+          "version": "1",
+          "files": {
+            "model.bbmodel": "567204db7061811173ed6c81e3493d51331a234cc865342cd262afe564770ade",
+            "albedo.png": "63553183bf33c59daa73af8db21f022177cac904b92b20ba9767813f15c90a7a",
+            "module.json": "d579afb8433be5fe13275a8cc1832978c9681317c2473d8ebf9840ca66331a35"
+          }
+        }
+      ],
+      "covered_regions": 14,
+      "cubes": 113,
+      "clip_addendum": {
+        "file": "3D-ENM-001_stance.json",
+        "sha256": "b3c1b570a37a908140bbbc311cd284f174244cb19ca6a93719ca2ede73db4f98"
+      },
+      "reproduced_files": {
+        "model.bbmodel": "1aaabf4ed052bb4f0fd943ad5146745db7d476bd3db61c296b25595f68fe8b8b",
+        "atlas.png": "44f483348cf2560c6d671b117f40cc111d9877d9494498e0019764ab6f3ce099",
+        "packing.json": "2725e1a44f41b146aff8033b5e5bb5afb8a0b7ae6593eb1d4ce7bf6acb244198"
+      },
+      "archived_glb_audit": {
+        "joint_count": 27,
+        "vertices": 2712,
+        "triangles": 1356,
+        "maximum_joint_origin_delta_glb_units": 0,
+        "vertices_by_joint": {
+          "Chest": 288,
+          "FootL": 120,
+          "FootR": 120,
+          "ForearmL": 96,
+          "ForearmR": 96,
+          "HairRoot": 552,
+          "HandL": 48,
+          "HandR": 48,
+          "Head": 336,
+          "Hips": 288,
+          "Neck": 24,
+          "ShinL": 72,
+          "ShinR": 72,
+          "SkirtL": 72,
+          "SkirtR": 72,
+          "Spine": 72,
+          "ThighL": 72,
+          "ThighR": 72,
+          "UpperArmL": 96,
+          "UpperArmR": 96
+        },
+        "embedded_atlas_rgba_matches": true,
+        "clips": [
+          "Idle",
+          "RaiseHand",
+          "BendKnee",
+          "TurnHead",
+          "Walk",
+          "CrossArms",
+          "DeepBend",
+          "StanceDraft"
+        ],
+        "glb_sha256": "f9508979aca6a7a5a64d6e60e80a87c967fb863957133a11ba4f4721fe4cb3e9"
+      }
+    }
+  }
+}

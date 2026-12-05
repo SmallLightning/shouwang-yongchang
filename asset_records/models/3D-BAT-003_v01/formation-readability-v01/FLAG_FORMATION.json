@@ -1,0 +1,479 @@
+{
+  "engine": "1.10.2.17",
+  "threshold": 16,
+  "pose_idle_seconds": 0.2783297,
+  "actors": [
+    [
+      "3D-SOL-001",
+      "-1.750",
+      "0.540"
+    ],
+    [
+      "3D-SOL-001",
+      "-1.750",
+      "1.280"
+    ],
+    [
+      "3D-SOL-001",
+      "-1.250",
+      "0.540"
+    ],
+    [
+      "3D-SOL-001",
+      "-1.250",
+      "1.280"
+    ],
+    [
+      "3D-SOL-002",
+      "1.250",
+      "0.540"
+    ],
+    [
+      "3D-SOL-002",
+      "1.250",
+      "1.280"
+    ],
+    [
+      "3D-SOL-002",
+      "1.750",
+      "0.540"
+    ],
+    [
+      "3D-SOL-002",
+      "1.750",
+      "1.280"
+    ],
+    [
+      "3D-SOL-003",
+      "-1.750",
+      "-1.280"
+    ],
+    [
+      "3D-SOL-003",
+      "-1.750",
+      "-0.540"
+    ],
+    [
+      "3D-SOL-003",
+      "-1.250",
+      "-1.280"
+    ],
+    [
+      "3D-SOL-003",
+      "-1.250",
+      "-0.540"
+    ],
+    [
+      "3D-ENM-001",
+      "1.250",
+      "-1.280"
+    ],
+    [
+      "3D-ENM-001",
+      "1.250",
+      "-0.540"
+    ],
+    [
+      "3D-ENM-001",
+      "1.750",
+      "-1.280"
+    ],
+    [
+      "3D-ENM-001",
+      "1.750",
+      "-0.540"
+    ]
+  ],
+  "flag_locations_x_z_height": {
+    "SQUAD": {
+      "3D-SOL-001": [
+        -1.5,
+        0.32,
+        0.74735743
+      ],
+      "3D-SOL-002": [
+        1.5,
+        0.32,
+        0.74735743
+      ],
+      "3D-SOL-003": [
+        -1.5,
+        -1.5,
+        0.74735743
+      ]
+    },
+    "SQUAD_FLANK": {
+      "3D-SOL-001": [
+        -0.62,
+        0.91,
+        0.74735743
+      ],
+      "3D-SOL-002": [
+        2.38,
+        0.91,
+        0.74735743
+      ],
+      "3D-SOL-003": [
+        -0.62,
+        -0.91,
+        0.74735743
+      ]
+    },
+    "ARMY": {
+      "3D-SOL-001": [
+        -1.5,
+        0.32,
+        0.96471643
+      ],
+      "3D-SOL-002": [
+        1.5,
+        0.32,
+        0.96471643
+      ],
+      "3D-SOL-003": [
+        -1.5,
+        -1.5,
+        0.96471643
+      ]
+    }
+  },
+  "frames": {
+    "HIGH8_EMPTY": {
+      "sha256": "c05fd291cc62e8e65a32c495b3274a81261ce01ab580248cd9968ecc48e7172d",
+      "clock": 0.3285189
+    },
+    "HIGH8_BARE": {
+      "sha256": "084ee23f60cc3ef1eb235adeda4865f049255b0b1120a55506066b7116beefe8",
+      "clock": 0.4785947
+    },
+    "HIGH8_SQUAD": {
+      "sha256": "42401fab8b98126f801f298731897675d022e8c5f4f6baab4fd481ea8c500724",
+      "clock": 0.6453436
+    },
+    "HIGH8_ARMY": {
+      "sha256": "7aed44bcba1f81407c96d46befb8ac450e3ef073d91d88d8ed12832589addb79",
+      "clock": 0.8119388
+    },
+    "HIGH8_SQUAD_ONLY": {
+      "sha256": "6f9458483035922f321e797be547cf997ea4fd23514a6f011c31bfeeced2ee92",
+      "clock": 0.9785822
+    },
+    "HIGH8_ARMY_ONLY": {
+      "sha256": "7a59bd3c8751d514f429ca8809779e1435391b7600a8cd45429b3dcc72e1939d",
+      "clock": 1.1629019
+    },
+    "HIGH8_SQUAD_FLANK": {
+      "sha256": "7e51df6cfaaeebcfe75d41fca52108b69db3697c0e2958401cf5597358652790",
+      "clock": 1.3129308
+    },
+    "HIGH8_SQUAD_FLANK_ONLY": {
+      "sha256": "5c80aef7752418be52622819199b95b892946f0a4690e23b8feb1bd8ba846a8c",
+      "clock": 1.4794298
+    },
+    "HIGH8_BARE_AGAIN": {
+      "sha256": "084ee23f60cc3ef1eb235adeda4865f049255b0b1120a55506066b7116beefe8",
+      "clock": 1.6296016
+    },
+    "FAR15_EMPTY": {
+      "sha256": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+      "clock": 1.7960933
+    },
+    "FAR15_BARE": {
+      "sha256": "cf5577f053dde7a19541c14106ce5f66cb6078aad8c75b589599ec0ea2f25742",
+      "clock": 1.9462905
+    },
+    "FAR15_SQUAD": {
+      "sha256": "0ac1a6a0b37df9998109dad0ddd9c4f79cd5a091d9421619ef65844b287ac4e5",
+      "clock": 2.0963396
+    },
+    "FAR15_ARMY": {
+      "sha256": "773766813c319b2a375aff310bf0f7338da0fa791a61e4c6e58e4d76e183b2d5",
+      "clock": 2.2463385
+    },
+    "FAR15_SQUAD_ONLY": {
+      "sha256": "3da4858e683df26d71e58e3ad1c4ce28b66effa3bb38d58e26981118467268a6",
+      "clock": 2.3961846
+    },
+    "FAR15_ARMY_ONLY": {
+      "sha256": "ff17faa0bf69ae5639b56453d3104d4e1b710e622ce1af3f936cdbcd18a37a38",
+      "clock": 2.5461196
+    },
+    "FAR15_SQUAD_FLANK": {
+      "sha256": "2f8038c2d647b6d48796caf3aa516e54a44885d0ecb44b95025ab214710d88ff",
+      "clock": 2.6963592
+    },
+    "FAR15_SQUAD_FLANK_ONLY": {
+      "sha256": "a503e1276a3878dbace0bb7f5a5b187fcaa3c9333939abd77acde6b65b5838af",
+      "clock": 2.8461068
+    },
+    "FAR15_BARE_AGAIN": {
+      "sha256": "cf5577f053dde7a19541c14106ce5f66cb6078aad8c75b589599ec0ea2f25742",
+      "clock": 2.996256
+    },
+    "FAR15_REAR_EMPTY": {
+      "sha256": "41376887eaf8c29002e94faab0fd530f30d356aa8012eee6bd2488285231b97a",
+      "clock": 3.146103
+    },
+    "FAR15_REAR_BARE": {
+      "sha256": "7a8b1299903ffd07eecddb41b928e60d3f11c784290c95071e5e2385e0d199c8",
+      "clock": 3.2962521
+    },
+    "FAR15_REAR_SQUAD": {
+      "sha256": "e9d3db21665cf88a306c54d46a1beaef20d31ca0bc0126a37003475916f54933",
+      "clock": 3.4463399
+    },
+    "FAR15_REAR_ARMY": {
+      "sha256": "0b9cdeb28a4a396e3c0e96df05bf2a66fc7af2d100108b9c788ff1cc166f07ce",
+      "clock": 3.596374
+    },
+    "FAR15_REAR_SQUAD_ONLY": {
+      "sha256": "2bac7e8623c67febfe4ab082f773c05f91ad411452d7cd7143f30e0b1e6a102c",
+      "clock": 3.7461499
+    },
+    "FAR15_REAR_ARMY_ONLY": {
+      "sha256": "ba80f34877d292842b0e25030784662aa09011d50305841cbd88b08c7d9b5290",
+      "clock": 3.8961446
+    },
+    "FAR15_REAR_SQUAD_FLANK": {
+      "sha256": "34f4ceb5b59112b72298a227d9375e9a6cfb9492845957e445320e18a80f7e57",
+      "clock": 4.0463442
+    },
+    "FAR15_REAR_SQUAD_FLANK_ONLY": {
+      "sha256": "3b149705a29457fe15b77fa37afc0e99150e2ae25a9f3e41629d91bc9af7ccd8",
+      "clock": 4.1961242
+    },
+    "FAR15_REAR_BARE_AGAIN": {
+      "sha256": "7a8b1299903ffd07eecddb41b928e60d3f11c784290c95071e5e2385e0d199c8",
+      "clock": 4.3463358
+    },
+    "FAR15_EDGE_EMPTY": {
+      "sha256": "6f5ec0e3cf0b719ab7c189c15fb43f2de272fb1aa0d99046b0924bf58bc25512",
+      "clock": 4.4961259
+    },
+    "FAR15_EDGE_BARE": {
+      "sha256": "98877fa831840baaca192a49cd2ab952dbad6bc16c3e2cd2c1e57a6ae82ddcdc",
+      "clock": 4.6463093
+    },
+    "FAR15_EDGE_SQUAD": {
+      "sha256": "8436e87f77ea70b182168e545c76800eee153bb49cea453ba9fc24f2763e17d0",
+      "clock": 4.7963001
+    },
+    "FAR15_EDGE_ARMY": {
+      "sha256": "b9d2d20aaea322035cd90d05717660556ece85d0fb57cd97a8f08b2eddf3aa82",
+      "clock": 4.946335
+    },
+    "FAR15_EDGE_SQUAD_ONLY": {
+      "sha256": "bf0a4463710a6d55c3136b63f04fe72828a1b3a7ee2af5a153abcdbe76aed59e",
+      "clock": 5.096141
+    },
+    "FAR15_EDGE_ARMY_ONLY": {
+      "sha256": "f6ac0b454e54ffdeee14d206656c3448de0f18f503ed66151a3ec7bfdf5312ee",
+      "clock": 5.2461679
+    },
+    "FAR15_EDGE_SQUAD_FLANK": {
+      "sha256": "314e5c26a6edbd28f9ebce023e18f8bba4609c3a75b2a1d98083d1a4d0c832f4",
+      "clock": 5.4129572
+    },
+    "FAR15_EDGE_SQUAD_FLANK_ONLY": {
+      "sha256": "096babc93a7bc7306bce283bff6d0e01e1cdacf9c615dfd3405d35f22d3e90a7",
+      "clock": 5.5628825
+    },
+    "FAR15_EDGE_BARE_AGAIN": {
+      "sha256": "98877fa831840baaca192a49cd2ab952dbad6bc16c3e2cd2c1e57a6ae82ddcdc",
+      "clock": 5.7129652
+    },
+    "MAX45_EMPTY": {
+      "sha256": "fd95a1b62c03e2d8bf97e2807fd61f3b566b453cd053b81b3512dbe14397fd6a",
+      "clock": 5.8627634
+    },
+    "MAX45_BARE": {
+      "sha256": "e43b926f02d2f6183be692036615052a5fc38422340c20158268b24dbdf392b1",
+      "clock": 6.0129936
+    },
+    "MAX45_SQUAD": {
+      "sha256": "bcedff20a63c7433e31118424fcdba9503c3ca36c49344c8c2afb3eb35da69c9",
+      "clock": 6.1629388
+    },
+    "MAX45_ARMY": {
+      "sha256": "b673925609720dc3f48ac1264eb59ec1baf2dda71b0c52a804bb5e31625dee6f",
+      "clock": 6.3130062
+    },
+    "MAX45_SQUAD_ONLY": {
+      "sha256": "2775ad953497893d55cf557c6cc6dd3688eca764231d0d21881e7f48b95a051d",
+      "clock": 6.4628496
+    },
+    "MAX45_ARMY_ONLY": {
+      "sha256": "d759886e80c595161dd8c2309939fbdd3992da02cecc8247b9f0c85ac7ce9069",
+      "clock": 6.6127854
+    },
+    "MAX45_SQUAD_FLANK": {
+      "sha256": "bcf304855145fa0bdadadbe7e9bff01b5c56daf2948a78d5597964c7b846a52f",
+      "clock": 6.7629688
+    },
+    "MAX45_SQUAD_FLANK_ONLY": {
+      "sha256": "e97022404c0e33172c63b06f0c868ca883485ba489965c37df308c79a2c6bac4",
+      "clock": 6.9128509
+    },
+    "MAX45_BARE_AGAIN": {
+      "sha256": "e43b926f02d2f6183be692036615052a5fc38422340c20158268b24dbdf392b1",
+      "clock": 7.0629362
+    }
+  },
+  "views": {
+    "HIGH8": {
+      "camera_height_pitch_yaw_fov": [
+        8.0,
+        56.0,
+        24.0,
+        50.0
+      ],
+      "flags": {
+        "SQUAD": {
+          "projected": 1615,
+          "visible_rgb_change": 848,
+          "retained_pct": 52.51,
+          "matches_flag_only_rgb": 848,
+          "outside_bare_figure_silhouette": 848
+        },
+        "SQUAD_FLANK": {
+          "projected": 1679,
+          "visible_rgb_change": 1678,
+          "retained_pct": 99.94,
+          "matches_flag_only_rgb": 1679,
+          "outside_bare_figure_silhouette": 1617
+        },
+        "ARMY": {
+          "projected": 2700,
+          "visible_rgb_change": 1732,
+          "retained_pct": 64.15,
+          "matches_flag_only_rgb": 1732,
+          "outside_bare_figure_silhouette": 1732
+        }
+      }
+    },
+    "FAR15": {
+      "camera_height_pitch_yaw_fov": [
+        15.0,
+        56.0,
+        -34.0,
+        52.0
+      ],
+      "flags": {
+        "SQUAD": {
+          "projected": 402,
+          "visible_rgb_change": 106,
+          "retained_pct": 26.37,
+          "matches_flag_only_rgb": 106,
+          "outside_bare_figure_silhouette": 106
+        },
+        "SQUAD_FLANK": {
+          "projected": 383,
+          "visible_rgb_change": 381,
+          "retained_pct": 99.48,
+          "matches_flag_only_rgb": 381,
+          "outside_bare_figure_silhouette": 381
+        },
+        "ARMY": {
+          "projected": 656,
+          "visible_rgb_change": 233,
+          "retained_pct": 35.52,
+          "matches_flag_only_rgb": 233,
+          "outside_bare_figure_silhouette": 233
+        }
+      }
+    },
+    "FAR15_REAR": {
+      "camera_height_pitch_yaw_fov": [
+        15.0,
+        56.0,
+        146.0,
+        52.0
+      ],
+      "flags": {
+        "SQUAD": {
+          "projected": 379,
+          "visible_rgb_change": 379,
+          "retained_pct": 100.0,
+          "matches_flag_only_rgb": 379,
+          "outside_bare_figure_silhouette": 183
+        },
+        "SQUAD_FLANK": {
+          "projected": 390,
+          "visible_rgb_change": 389,
+          "retained_pct": 99.74,
+          "matches_flag_only_rgb": 390,
+          "outside_bare_figure_silhouette": 369
+        },
+        "ARMY": {
+          "projected": 609,
+          "visible_rgb_change": 604,
+          "retained_pct": 99.18,
+          "matches_flag_only_rgb": 609,
+          "outside_bare_figure_silhouette": 229
+        }
+      }
+    },
+    "FAR15_EDGE": {
+      "camera_height_pitch_yaw_fov": [
+        15.0,
+        56.0,
+        82.0,
+        52.0
+      ],
+      "flags": {
+        "SQUAD": {
+          "projected": 187,
+          "visible_rgb_change": 183,
+          "retained_pct": 97.86,
+          "matches_flag_only_rgb": 183,
+          "outside_bare_figure_silhouette": 183
+        },
+        "SQUAD_FLANK": {
+          "projected": 176,
+          "visible_rgb_change": 176,
+          "retained_pct": 100.0,
+          "matches_flag_only_rgb": 176,
+          "outside_bare_figure_silhouette": 176
+        },
+        "ARMY": {
+          "projected": 241,
+          "visible_rgb_change": 229,
+          "retained_pct": 95.02,
+          "matches_flag_only_rgb": 229,
+          "outside_bare_figure_silhouette": 229
+        }
+      }
+    },
+    "MAX45": {
+      "camera_height_pitch_yaw_fov": [
+        45.0,
+        72.0,
+        -34.0,
+        56.0
+      ],
+      "flags": {
+        "SQUAD": {
+          "projected": 28,
+          "visible_rgb_change": 16,
+          "retained_pct": 57.14,
+          "matches_flag_only_rgb": 16,
+          "outside_bare_figure_silhouette": 16
+        },
+        "SQUAD_FLANK": {
+          "projected": 28,
+          "visible_rgb_change": 28,
+          "retained_pct": 100.0,
+          "matches_flag_only_rgb": 28,
+          "outside_bare_figure_silhouette": 28
+        },
+        "ARMY": {
+          "projected": 44,
+          "visible_rgb_change": 27,
+          "retained_pct": 61.36,
+          "matches_flag_only_rgb": 27,
+          "outside_bare_figure_silhouette": 27
+        }
+      }
+    }
+  }
+}

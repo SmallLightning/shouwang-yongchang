@@ -1,0 +1,524 @@
+{
+  "main": "941f7d2aff16e2e1220f3275f335c1162150edbf",
+  "published_b": "1267dda47ffafc1d818ca4b6ad879ea945aa2d56",
+  "merge_base": "3f205e6ae7930fd399dfbc3047e28085c6c190aa",
+  "published_added_paths": 270,
+  "path_collisions_with_main": [],
+  "verified_combined_tree": "6d8380c3d7869ffd91eb460fdd047551480c4d58",
+  "main_files_preserved": 9166,
+  "would_reuse_identical_main_paths": [],
+  "asset_count": 15,
+  "assets_with_glb": 12,
+  "assets_with_reuse_record_only": 3,
+  "glb_files": 16,
+  "bbmodel_files_including_modules": 32,
+  "reference_png": 31,
+  "asset_png_files": 135,
+  "manifest_rows_checked": 92,
+  "manifest_issues": [],
+  "assets": {
+    "3D-SOL-001": {
+      "priority": 1,
+      "remote_files": 42,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-SOL-001_v01/3D-SOL-001_gray_DRAFT_v01.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend"
+          ]
+        },
+        {
+          "file": "asset_records/models/3D-SOL-001_v01/assembly/character.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend"
+          ]
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-SOL-001_v01/3D-SOL-001_gray_DRAFT_v01.bbmodel",
+        "asset_records/models/3D-SOL-001_v01/assembly/model.bbmodel",
+        "asset_records/models/3D-SOL-001_v01/modules/sol001_head/1/model.bbmodel",
+        "asset_records/models/3D-SOL-001_v01/modules/sol001_lowtie/1/model.bbmodel",
+        "asset_records/models/3D-SOL-001_v01/modules/sol001_outfit/1/model.bbmodel",
+        "asset_records/models/3D-SOL-001_v01/modules/sol001_shoes/1/model.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-SOL-001_v01/REFERENCE_DETAIL_ACCESSORIES_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-001_v01/REFERENCE_DETAIL_CLOTH_CAPE_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-001_v01/REFERENCE_DETAIL_HEAD_HAIR_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-001_v01/REFERENCE_DETAIL_WEAPON_DRAFT_v02.png",
+        "asset_records/models/3D-SOL-001_v01/REFERENCE_MAIN_DRAFT_v02.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-SOL-002": {
+      "priority": 1,
+      "remote_files": 35,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-SOL-002_v01/3D-SOL-002_gray_DRAFT_v01.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend"
+          ]
+        },
+        {
+          "file": "asset_records/models/3D-SOL-002_v01/assembly/character.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend"
+          ]
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-SOL-002_v01/3D-SOL-002_gray_DRAFT_v01.bbmodel",
+        "asset_records/models/3D-SOL-002_v01/assembly/model.bbmodel",
+        "asset_records/models/3D-SOL-002_v01/modules/sol002_head/1/model.bbmodel",
+        "asset_records/models/3D-SOL-002_v01/modules/sol002_headwrap/1/model.bbmodel",
+        "asset_records/models/3D-SOL-002_v01/modules/sol002_outfit/1/model.bbmodel",
+        "asset_records/models/3D-SOL-002_v01/modules/sol002_shoes/1/model.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-SOL-002_v01/REFERENCE_DETAIL_ACCESSORIES_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-002_v01/REFERENCE_DETAIL_CLOTH_CAPE_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-002_v01/REFERENCE_DETAIL_HEAD_HAIR_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-002_v01/REFERENCE_DETAIL_WEAPON_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-002_v01/REFERENCE_MAIN_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-SOL-003": {
+      "priority": 1,
+      "remote_files": 36,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-SOL-003_v01/3D-SOL-003_gray_DRAFT_v01.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend",
+            "StanceDraft"
+          ]
+        },
+        {
+          "file": "asset_records/models/3D-SOL-003_v01/assembly/character.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend",
+            "StanceDraft"
+          ]
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-SOL-003_v01/3D-SOL-003_gray_DRAFT_v01.bbmodel",
+        "asset_records/models/3D-SOL-003_v01/assembly/model.bbmodel",
+        "asset_records/models/3D-SOL-003_v01/modules/sol003_hair/1/model.bbmodel",
+        "asset_records/models/3D-SOL-003_v01/modules/sol003_head/1/model.bbmodel",
+        "asset_records/models/3D-SOL-003_v01/modules/sol003_outfit/1/model.bbmodel",
+        "asset_records/models/3D-SOL-003_v01/modules/sol003_shoes/1/model.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-SOL-003_v01/REFERENCE_DETAIL_ACCESSORIES_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-003_v01/REFERENCE_DETAIL_CLOTH_CAPE_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-003_v01/REFERENCE_DETAIL_HEAD_HAIR_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-003_v01/REFERENCE_DETAIL_WEAPON_DRAFT_v01.png",
+        "asset_records/models/3D-SOL-003_v01/REFERENCE_MAIN_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-SOL-004": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-SOL-005": {
+      "priority": 1,
+      "remote_files": 1,
+      "reference_records": [
+        "asset_records/models/3D-SOL-005_v01/SOURCE_REFERENCES.md"
+      ],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-SOL-006": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-ENM-001": {
+      "priority": 1,
+      "remote_files": 36,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-ENM-001_v01/3D-ENM-001_gray_DRAFT_v01.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend",
+            "StanceDraft"
+          ]
+        },
+        {
+          "file": "asset_records/models/3D-ENM-001_v01/assembly/character.glb",
+          "joints": [
+            27
+          ],
+          "animations": [
+            "Idle",
+            "RaiseHand",
+            "BendKnee",
+            "TurnHead",
+            "Walk",
+            "CrossArms",
+            "DeepBend",
+            "StanceDraft"
+          ]
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-ENM-001_v01/3D-ENM-001_gray_DRAFT_v01.bbmodel",
+        "asset_records/models/3D-ENM-001_v01/assembly/model.bbmodel",
+        "asset_records/models/3D-ENM-001_v01/modules/enm001_hair/1/model.bbmodel",
+        "asset_records/models/3D-ENM-001_v01/modules/enm001_head/1/model.bbmodel",
+        "asset_records/models/3D-ENM-001_v01/modules/enm001_outfit/1/model.bbmodel",
+        "asset_records/models/3D-ENM-001_v01/modules/enm001_shoes/1/model.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-ENM-001_v01/REFERENCE_DETAIL_ACCESSORIES_DRAFT_v01.png",
+        "asset_records/models/3D-ENM-001_v01/REFERENCE_DETAIL_CLOTH_CAPE_DRAFT_v01.png",
+        "asset_records/models/3D-ENM-001_v01/REFERENCE_DETAIL_HEAD_HAIR_DRAFT_v01.png",
+        "asset_records/models/3D-ENM-001_v01/REFERENCE_DETAIL_REAR_DRAFT_v01.png",
+        "asset_records/models/3D-ENM-001_v01/REFERENCE_MAIN_DRAFT_v02.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-ENM-002": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-ENM-003": {
+      "priority": 3,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-ENM-004": {
+      "priority": 3,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-WPN-002": {
+      "priority": 1,
+      "remote_files": 10,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-002_v01/3D-WPN-002_saber_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-002_v01/3D-WPN-002_saber_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-002_v01/REFERENCE_DRAFT_v02.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-003": {
+      "priority": 1,
+      "remote_files": 10,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-003_v01/3D-WPN-003_spear_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-003_v01/3D-WPN-003_spear_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-003_v01/REFERENCE_DRAFT_v02.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-004": {
+      "priority": 1,
+      "remote_files": 11,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-004_v01/3D-WPN-004_bow_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-004_v01/3D-WPN-004_bow_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-004_v01/REFERENCE_DETAIL_TOP_DRAFT_v01.png",
+        "asset_records/models/3D-WPN-004_v01/REFERENCE_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-005": {
+      "priority": 1,
+      "remote_files": 13,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-005_v01/3D-WPN-005_arrow_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-005_v01/3D-WPN-005_arrow_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-005_v01/REFERENCE_DETAIL_TOP_DRAFT_v01.png",
+        "asset_records/models/3D-WPN-005_v01/REFERENCE_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-006": {
+      "priority": 1,
+      "remote_files": 12,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-006_v01/REFERENCE_DRAFT_v02.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-007": {
+      "priority": 1,
+      "remote_files": 13,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-007_v01/REFERENCE_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-008": {
+      "priority": 1,
+      "remote_files": 11,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-WPN-008_v01/3D-WPN-008_armor_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-WPN-008_v01/3D-WPN-008_armor_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-WPN-008_v01/REFERENCE_DETAIL_FIT_DRAFT_v01.png",
+        "asset_records/models/3D-WPN-008_v01/REFERENCE_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-WPN-012": {
+      "priority": 3,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": false
+    },
+    "3D-BAT-003": {
+      "priority": 1,
+      "remote_files": 13,
+      "reference_records": [],
+      "glb": [
+        {
+          "file": "asset_records/models/3D-BAT-003_v01/3D-BAT-003_flags_DRAFT_v01.glb",
+          "joints": [],
+          "animations": []
+        }
+      ],
+      "bbmodel": [
+        "asset_records/models/3D-BAT-003_v01/3D-BAT-003_flags_DRAFT_v01.bbmodel"
+      ],
+      "reference_png": [
+        "asset_records/models/3D-BAT-003_v01/REFERENCE_DRAFT_v01.png"
+      ],
+      "local_has_report": true
+    },
+    "3D-BAT-007": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-VMD-002": {
+      "priority": 1,
+      "remote_files": 1,
+      "reference_records": [
+        "asset_records/models/3D-VMD-002_v01/SOURCE_REFERENCES.md"
+      ],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": false
+    },
+    "3D-VMD-003": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": false
+    },
+    "3D-VMD-004": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": false
+    },
+    "3D-VMD-005": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": false
+    },
+    "3D-VMD-008": {
+      "priority": 1,
+      "remote_files": 3,
+      "reference_records": [
+        "asset_records/models/3D-VMD-008_v01/SOURCE_REFERENCES.md"
+      ],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    },
+    "3D-ENG-006": {
+      "priority": 2,
+      "remote_files": 0,
+      "reference_records": [],
+      "glb": [],
+      "bbmodel": [],
+      "reference_png": [],
+      "local_has_report": true
+    }
+  }
+}

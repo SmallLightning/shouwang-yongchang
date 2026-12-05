@@ -1,0 +1,57 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol002-headwrap-v02-final/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 134,
+  "meshes": 0,
+  "groups": 62,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 282436,
+  "source_sha256": "8f47d0272d09ff8e7c542c33ab10cad47195c42a40bf8f26e69d1031fe0fe670",
+  "glb_sha256": "0da61c30466c7b1c3285ff67a62d4d45583f65cab29d728b012543d7094a47e2"
+}

@@ -1,0 +1,68 @@
+{
+  "scope": "candidate game cuboids; rigid quiver body only; BB editor coordinates",
+  "scale_relative_to_prop": 0.28,
+  "existing_center_sample_y": 5.68,
+  "stagger_source": "quiver tail visual peg top relative to slot 3",
+  "placements": {
+    "1": [
+      -0.78,
+      5.479999999999997,
+      -0.42000000000000004
+    ],
+    "2": [
+      -0.38,
+      5.82,
+      0.31
+    ],
+    "3": [
+      0.11,
+      5.68,
+      -0.2
+    ],
+    "4": [
+      0.49,
+      5.899999999999999,
+      0.38
+    ],
+    "5": [
+      0.84,
+      5.539999999999999,
+      -0.35
+    ]
+  },
+  "prop_prop_overlaps": [
+    {
+      "slots": [
+        2,
+        4
+      ],
+      "intersecting_cube_pairs": 9,
+      "first_example": [
+        "right_tail_step_2",
+        "left_tail_step_1"
+      ]
+    },
+    {
+      "slots": [
+        3,
+        5
+      ],
+      "intersecting_cube_pairs": 18,
+      "first_example": [
+        "tail_center",
+        "left_tail_step_3"
+      ]
+    }
+  ],
+  "prop_quiver_overlaps": [],
+  "inputs": {
+    "asset_records/models/3D-WPN-005_v01/3D-WPN-005_arrow_DRAFT_v01.bbmodel": "71b49fcea4c71ce7e5e27b58caba3d7d2728dca6a945b89feba05fd5c16315cf",
+    "asset_records/models/3D-WPN-005_v01/3D-WPN-005_arrow_DRAFT_v01.glb": "6c2470979157693adf93d181120d53de220397665db2e580cb734343944e61ce",
+    "asset_records/models/3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.bbmodel": "4fcebc9b08a1fdfaae19c010d599f08e8c9314e73d8efee7d0ca1c25728faf09",
+    "asset_records/models/3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.glb": "36e943fd00c9544a404d2539185bfee131480dc337574e9d4dd265b7208b942b"
+  },
+  "outputs": {
+    "quiver-empty.glb": "644bf8a440a866001f483f2871bf3a31218c9ea5b903d9df1a1a9e832250dabd",
+    "slots.lua": "d32190b2e4ad95643cb8378d668c9ce7142fd20c0ad41ba2853dd7517ecf8739"
+  }
+}

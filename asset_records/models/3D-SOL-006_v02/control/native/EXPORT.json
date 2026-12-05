@@ -1,0 +1,65 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol006-full-fit-v02/candidate-L-bare/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 109,
+  "meshes": 0,
+  "groups": 62,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    },
+    {
+      "name": "SupportArmDraft",
+      "length": 1.3
+    },
+    {
+      "name": "SupportArmSlowWalkDraft",
+      "length": 1.64
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 242564,
+  "source_sha256": "69005d7e736f18a5f0c9d5e09919d7ca513db4a695f6781e8c5e40d57fb5844d",
+  "glb_sha256": "b3f4f6d9e5113e6a125e2ff009cbd776eabd223ae2d462cd84b5de9dac29d4e8"
+}

@@ -1,0 +1,213 @@
+{
+  "previous_glb_sha256": "d532e94a95e0ffd088f36148851dfb1d7fb06de99e12735a33826fe6efe3b066",
+  "glb_sha256": "788f4b74f163a78b7566787d6d12a98c2f2fa5e0b43f3dcec0216c1b70a129bb",
+  "existing_channels": 146,
+  "new_channels": 85,
+  "clips": {
+    "Resume_Abort_Early_DRAFT": {
+      "incoming_pose": {
+        "largest_joint_position_delta_dora": 1.1399398471068312e-09,
+        "largest_world_rotation_element_delta": 7.497061931118891e-09
+      },
+      "outgoing_pose": {
+        "largest_joint_position_delta_dora": 2.2184229541451452e-11,
+        "largest_world_rotation_element_delta": 3.6270380449066053e-09
+      },
+      "lowest_sole_dora": -0.0008647993548641808,
+      "max_lower_sole_dora": 1.9929268019326744e-07,
+      "clearance": {
+        "skirt": {
+          "certified_intervals": 235,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10064017399425233,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.1242962504256333
+        },
+        "hands": {
+          "certified_intervals": 155,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.11961609823774759,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.20322508813738188
+        },
+        "sleeves": {
+          "certified_intervals": 152,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 1.9080612370880519,
+          "smallest_evaluated_projection_gap_blockbench_units": 1.9082040819180337
+        }
+      }
+    },
+    "Resume_Abort_Mid_DRAFT": {
+      "incoming_pose": {
+        "largest_joint_position_delta_dora": 1.753999837222932e-09,
+        "largest_world_rotation_element_delta": 9.242050791335998e-09
+      },
+      "outgoing_pose": {
+        "largest_joint_position_delta_dora": 2.2184229541451452e-11,
+        "largest_world_rotation_element_delta": 3.6270380449066053e-09
+      },
+      "lowest_sole_dora": -0.00027119156831022966,
+      "max_lower_sole_dora": 2.0836675881308995e-08,
+      "clearance": {
+        "skirt": {
+          "certified_intervals": 138,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10058728877100993,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.21939171828263682
+        },
+        "hands": {
+          "certified_intervals": 106,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10178875351041587,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.2387433199614917
+        },
+        "sleeves": {
+          "certified_intervals": 100,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 1.9080648633720376,
+          "smallest_evaluated_projection_gap_blockbench_units": 1.908203938692943
+        }
+      }
+    },
+    "Resume_Abort_Late_DRAFT": {
+      "incoming_pose": {
+        "largest_joint_position_delta_dora": 1.9785270627060703e-08,
+        "largest_world_rotation_element_delta": 1.4339842022148552e-08
+      },
+      "outgoing_pose": {
+        "largest_joint_position_delta_dora": 2.2184229541451452e-11,
+        "largest_world_rotation_element_delta": 3.6270380449066053e-09
+      },
+      "lowest_sole_dora": -7.588125856513858e-05,
+      "max_lower_sole_dora": 4.262598194617855e-09,
+      "clearance": {
+        "skirt": {
+          "certified_intervals": 55,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10924341971215372,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.21604477700958036
+        },
+        "hands": {
+          "certified_intervals": 31,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.11706395287112897,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.2387433199614921
+        },
+        "sleeves": {
+          "certified_intervals": 31,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 1.9078953587559766,
+          "smallest_evaluated_projection_gap_blockbench_units": 1.9081854278409058
+        }
+      }
+    },
+    "Resume_Stop_A_DRAFT": {
+      "incoming_pose": {
+        "largest_joint_position_delta_dora": 1.1699087568841283e-09,
+        "largest_world_rotation_element_delta": 1.0017862928091148e-08
+      },
+      "outgoing_pose": {
+        "largest_joint_position_delta_dora": 2.2184229541451452e-11,
+        "largest_world_rotation_element_delta": 1.6653345369377348e-16
+      },
+      "lowest_sole_dora": -0.00012148883805764929,
+      "max_lower_sole_dora": 0.0004533358205948754,
+      "clearance": {
+        "skirt": {
+          "certified_intervals": 226,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10176974778536323,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.12863007296269768
+        },
+        "hands": {
+          "certified_intervals": 214,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10159360627778428,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.23874331996149156
+        },
+        "sleeves": {
+          "certified_intervals": 214,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 1.9029965388316228,
+          "smallest_evaluated_projection_gap_blockbench_units": 1.9094011966163398
+        }
+      }
+    },
+    "Resume_Stop_B_DRAFT": {
+      "incoming_pose": {
+        "largest_joint_position_delta_dora": 1.1699087568841283e-09,
+        "largest_world_rotation_element_delta": 1.0017873308676428e-08
+      },
+      "outgoing_pose": {
+        "largest_joint_position_delta_dora": 2.2184229541451452e-11,
+        "largest_world_rotation_element_delta": 1.6653345369377348e-16
+      },
+      "lowest_sole_dora": -0.0001375011487401754,
+      "max_lower_sole_dora": 0.000542681967258414,
+      "clearance": {
+        "skirt": {
+          "certified_intervals": 98,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.11280037585834217,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.16682129496600115
+        },
+        "hands": {
+          "certified_intervals": 94,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 0.10159364515825502,
+          "smallest_evaluated_projection_gap_blockbench_units": 0.23874331996149145
+        },
+        "sleeves": {
+          "certified_intervals": 94,
+          "unresolved_intervals": 0,
+          "target_gap_unproven_intervals": 0,
+          "target_gap_unproven_intervals_glb_units": [],
+          "intersecting_midpoint_intervals": 0,
+          "certified_projection_gap_lower_bound_blockbench_units": 1.9029965388316228,
+          "smallest_evaluated_projection_gap_blockbench_units": 1.9094011966163398
+        }
+      }
+    }
+  }
+}

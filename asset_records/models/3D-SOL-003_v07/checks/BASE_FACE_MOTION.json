@@ -1,0 +1,8641 @@
+{
+ "packed_sha256": "b6b7ce5728817bbf6e7d1803f268b549b589d9023c92249af8021381f314a235",
+ "native_sha256": "9ca74b6374a69759af5e01069865a5dfe00e7849c435115f900a052e6813bef2",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 2499,
+ "possible_classes": {
+  "face_attachment": 91,
+  "neck_head": 14,
+  "head_body": 2394
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/temple hair L",
+  "HairRoot/ear side edge L",
+  "HairRoot/tidy side lock L",
+  "HairRoot/temple hair R",
+  "HairRoot/ear side edge R",
+  "HairRoot/tidy side lock R",
+  "HairRoot/inner hair cap",
+  "HairRoot/rear crown mass",
+  "HairRoot/rear crown facet",
+  "HairRoot/upper hair tier",
+  "HairRoot/left raised hair run",
+  "HairRoot/right raised hair run",
+  "HairRoot/single crest tier",
+  "HairRoot/cloth band across brow",
+  "HairRoot/cloth band across nape",
+  "HairRoot/side band left",
+  "HairRoot/side band right",
+  "HairRoot/rear cloth knot",
+  "HairRoot/rear left ribbon",
+  "HairRoot/rear right ribbon",
+  "HairRoot/short top hair knot",
+  "HairRoot/hair knot upper tier",
+  "HairRoot/knot root",
+  "HairRoot/lower nape",
+  "HairRoot/secondary short temple lock R",
+  "HairRoot/secondary short temple lock L",
+  "HairRoot/ear cap facet R",
+  "HairRoot/ear cap facet L",
+  "HairRoot/nape flank facet R",
+  "HairRoot/nape flank facet L",
+  "HairRoot/nape middle facet R",
+  "HairRoot/nape middle facet L",
+  "HairRoot/crown outer sweep R",
+  "HairRoot/crown outer sweep L",
+  "HairRoot/crown mid sweep R",
+  "HairRoot/crown mid sweep L",
+  "HairRoot/crown inner sweep R",
+  "HairRoot/crown inner sweep L",
+  "HairRoot/front hairline foundation",
+  "HairRoot/front hairline sweep R",
+  "HairRoot/front hairline sweep L",
+  "HairRoot/fringe root over temples R",
+  "HairRoot/fringe root over temples L",
+  "HairRoot/nape tapered bottom R",
+  "HairRoot/nape tapered bottom L",
+  "HairRoot/nape back corner R",
+  "HairRoot/nape back corner L",
+  "HairRoot/temple crown join R",
+  "HairRoot/temple crown join L",
+  "HairRoot/rear side crown join R",
+  "HairRoot/rear side crown join L",
+  "HairRoot/nape central low lock",
+  "HairRoot/central swept fringe",
+  "HairRoot/crown central sweep",
+  "HairRoot/knot side coil R",
+  "HairRoot/knot side coil L",
+  "HairRoot/knot rear fold R",
+  "HairRoot/knot rear fold L",
+  "HairRoot/knot rear crest",
+  "HairRoot/knot narrow fastening",
+  "HairRoot/band front wrap bevel R",
+  "HairRoot/band front wrap bevel L",
+  "HairRoot/band rear wrap bevel R",
+  "HairRoot/band rear wrap bevel L",
+  "HairRoot/left ribbon turn",
+  "HairRoot/right ribbon turn",
+  "Head/sculpted face",
+  "Head/lower cheek",
+  "Head/chin block",
+  "Head/crown under hair",
+  "Head/ear left",
+  "Head/ear right",
+  "Head/nose",
+  "Head/mouth",
+  "Head/eye light L",
+  "Head/iris L",
+  "Head/brow L",
+  "Head/eye light R",
+  "Head/iris R",
+  "Head/brow R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/forearm volume L",
+  "ForearmL/brown wrist layer L",
+  "ForearmL/protective brown sleeve flap L",
+  "ForearmL/linen wrap two L",
+  "ForearmL/linen wrap upper L",
+  "UpperArmL/upper short sleeve L",
+  "UpperArmL/sleeve side fold L",
+  "UpperArmL/sleeve folded edge L",
+  "UpperArmL/sleeve shoulder cap L",
+  "UpperArmL/sleeve outer hem L",
+  "UpperArmL/sleeve hem front L",
+  "UpperArmL/sleeve hem rear L",
+  "UpperArmL/sleeve underfold L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/forearm volume R",
+  "ForearmR/brown wrist layer R",
+  "ForearmR/protective brown sleeve flap R",
+  "ForearmR/linen wrap two R",
+  "ForearmR/linen wrap upper R",
+  "UpperArmR/upper short sleeve R",
+  "UpperArmR/sleeve side fold R",
+  "UpperArmR/sleeve folded edge R",
+  "UpperArmR/sleeve shoulder cap R",
+  "UpperArmR/sleeve outer hem R",
+  "UpperArmR/sleeve hem front R",
+  "UpperArmR/sleeve hem rear R",
+  "UpperArmR/sleeve underfold R",
+  "Chest/main chest wrap",
+  "Chest/upper shoulder drape",
+  "Chest/shoulder join left",
+  "Chest/shoulder join right",
+  "Chest/inner collar inset",
+  "Chest/short grey collar",
+  "Chest/front crossover collar",
+  "Chest/rear shoulder break",
+  "Chest/diagonal lapel folded edge",
+  "Spine/waist coat base",
+  "Spine/rear cloth rise",
+  "Spine/front low cladding",
+  "FootL/thick rough sole L",
+  "FootL/boot vamp L",
+  "FootL/toe expansion L",
+  "FootL/toe band L",
+  "FootL/stepped block heel L",
+  "FootL/toe sole step L",
+  "FootL/instep sole step L",
+  "FootL/heel sole step L",
+  "FootL/toe end L",
+  "FootL/toe crown L",
+  "FootL/instep side welt L",
+  "ShinL/tapered shin L",
+  "ShinL/shin front rolled cloth L",
+  "ShinL/ankle band L",
+  "ShinL/knee wrap ridge L",
+  "ThighL/dark wide thigh L",
+  "ThighL/trouser side crease L",
+  "ThighL/worn hem cuff L",
+  "ThighL/trouser front fold L",
+  "ThighL/trouser seat fold L",
+  "ThighL/trouser outer gather L",
+  "ThighL/trouser gather facing L",
+  "ThighL/trouser gather rear L",
+  "ThighL/trouser inner pleat L",
+  "ThighL/trouser inner upper gore L",
+  "ThighL/trouser outer front roll L",
+  "ThighL/trouser inseam facing L",
+  "ThighL/dark wide thigh L fitted segment 2",
+  "ThighL/dark wide thigh L fitted segment 3",
+  "ThighL/dark wide thigh L fitted segment 4",
+  "SkirtL/front short coat panel L",
+  "SkirtL/front lower piping L",
+  "SkirtL/rear short coat panel L",
+  "SkirtL/front coat lower course L",
+  "SkirtL/front coat outer fold L",
+  "SkirtL/front linen corner L",
+  "SkirtL/rear coat lower course L",
+  "SkirtL/rear coat outer fold L",
+  "SkirtL/rear linen margin L",
+  "SkirtL/rear linen corner L",
+  "SkirtL/coat lateral gore L",
+  "SkirtL/coat linen side L",
+  "SkirtL/front coat middle drape L",
+  "SkirtL/linen middle drape L",
+  "SkirtL/lap skirt front seam L",
+  "SkirtL/lap skirt outer seam L",
+  "SkirtL/coat inner side gusset L",
+  "SkirtL/coat outer hem return L",
+  "SkirtL/coat rear hem return L",
+  "SkirtL/sash long tag",
+  "SkirtL/sash lower fall",
+  "SkirtL/sash folded tip",
+  "SkirtL/sash short tag",
+  "SkirtL/front short coat panel L fitted segment 2",
+  "SkirtL/front short coat panel L fitted segment 3",
+  "SkirtL/front short coat panel L fitted segment 4",
+  "SkirtL/front short coat panel L fitted segment 5",
+  "SkirtL/front short coat panel L fitted segment 6",
+  "FootR/thick rough sole R",
+  "FootR/boot vamp R",
+  "FootR/toe expansion R",
+  "FootR/toe band R",
+  "FootR/stepped block heel R",
+  "FootR/toe sole step R",
+  "FootR/instep sole step R",
+  "FootR/heel sole step R",
+  "FootR/toe end R",
+  "FootR/toe crown R",
+  "FootR/instep side welt R",
+  "ShinR/tapered shin R",
+  "ShinR/shin front rolled cloth R",
+  "ShinR/ankle band R",
+  "ShinR/knee wrap ridge R",
+  "ThighR/dark wide thigh R",
+  "ThighR/trouser side crease R",
+  "ThighR/worn hem cuff R",
+  "ThighR/trouser front fold R",
+  "ThighR/trouser seat fold R",
+  "ThighR/trouser outer gather R",
+  "ThighR/trouser gather facing R",
+  "ThighR/trouser gather rear R",
+  "ThighR/trouser inner pleat R",
+  "ThighR/trouser inner upper gore R",
+  "ThighR/trouser outer front roll R",
+  "ThighR/trouser inseam facing R",
+  "ThighR/dark wide thigh R fitted segment 2",
+  "ThighR/dark wide thigh R fitted segment 3",
+  "ThighR/dark wide thigh R fitted segment 4",
+  "SkirtR/front short coat panel R",
+  "SkirtR/front lower piping R",
+  "SkirtR/rear short coat panel R",
+  "SkirtR/front coat lower course R",
+  "SkirtR/front coat outer fold R",
+  "SkirtR/front linen corner R",
+  "SkirtR/rear coat lower course R",
+  "SkirtR/rear coat outer fold R",
+  "SkirtR/rear linen margin R",
+  "SkirtR/rear linen corner R",
+  "SkirtR/coat lateral gore R",
+  "SkirtR/coat linen side R",
+  "SkirtR/front coat middle drape R",
+  "SkirtR/linen middle drape R",
+  "SkirtR/lap skirt front seam R",
+  "SkirtR/lap skirt outer seam R",
+  "SkirtR/coat inner side gusset R",
+  "SkirtR/coat outer hem return R",
+  "SkirtR/coat rear hem return R",
+  "SkirtR/sash tucked anchor",
+  "SkirtR/sash tucked tab",
+  "SkirtR/front short coat panel R fitted segment 2",
+  "SkirtR/front short coat panel R fitted segment 3",
+  "SkirtR/front short coat panel R fitted segment 4",
+  "SkirtR/front short coat panel R fitted segment 5",
+  "SkirtR/front short coat panel R fitted segment 6",
+  "Hips/dark hip lining",
+  "Hips/main waist belt",
+  "Hips/belt face pipe",
+  "Hips/rear belt line",
+  "Hips/linen square knot",
+  "Hips/trouser crotch rise",
+  "Hips/trouser crotch tip",
+  "Hips/sash knot turn",
+  "Hips/sash tie fold",
+  "Hips/main waist belt fitted segment 2",
+  "Hips/main waist belt fitted segment 3",
+  "Hips/main waist belt fitted segment 4",
+  "Hips/belt face pipe fitted segment 2",
+  "Hips/belt face pipe fitted segment 3",
+  "Hips/belt face pipe fitted segment 4"
+ ],
+ "actions": {
+  "Idle": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 54
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 35
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 92
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 86
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 444
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 65
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 52
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 171
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 202
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 36
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 6
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.509003,
+    "max_at": 240
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 292
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 238
+   }
+  },
+  "RaiseHand": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   }
+  },
+  "BendKnee": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   }
+  },
+  "TurnHead": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 205
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 203
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 21
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 205
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 263
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 50
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 205
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 430
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 143
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 112
+   }
+  },
+  "Walk": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   }
+  },
+  "CrossArms": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   }
+  },
+  "DeepBend": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   }
+  },
+  "StanceDraft": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 0
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 0
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 0
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.484999,
+    "max_at": 0
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 0
+   }
+  },
+  "ModerateIdleDraft": {
+   "Head/lower cheek | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.59,
+    "max_at": 133
+   },
+   "Head/crown under hair | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.62,
+    "max_at": 110
+   },
+   "Head/ear left | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 92
+   },
+   "Head/ear right | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 86
+   },
+   "Head/nose | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 444
+   },
+   "Head/mouth | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 65
+   },
+   "Head/eye light L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 52
+   },
+   "Head/brow L | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 171
+   },
+   "Head/eye light R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 202
+   },
+   "Head/brow R | Head/sculpted face": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 43
+   },
+   "Head/chin block | Head/lower cheek": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 171
+   },
+   "Head/chin block | Neck/neck": {
+    "category": "neck_head",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.509003,
+    "max_at": 240
+   },
+   "Head/eye light L | Head/iris L": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 1
+   },
+   "Head/eye light R | Head/iris R": {
+    "category": "face_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 238
+   }
+  }
+ },
+ "metrics": {
+  "Idle": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "RaiseHand": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "BendKnee": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "TurnHead": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "Walk": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "CrossArms": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "DeepBend": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "StanceDraft": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "ModerateIdleDraft": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/heel sole step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe end L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe crown L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/instep side welt L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/knee wrap ridge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser front fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser seat fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer gather L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser gather rear L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inner upper gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser outer front roll L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser inseam facing L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat lower course L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear coat outer fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen margin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear linen corner L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat lateral gore L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat linen side L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front coat middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/linen middle drape L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt front seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/lap skirt outer seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat inner side gusset L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat outer hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/coat rear hem return L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash long tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash lower fall": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash folded tip": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/sash short tag": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/heel sole step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe end R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe crown R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/instep side welt R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/knee wrap ridge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser front fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser seat fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer gather R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser gather rear R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inner upper gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser outer front roll R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser inseam facing R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat lower course R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear coat outer fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen margin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear linen corner R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat lateral gore R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat linen side R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front coat middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/linen middle drape R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt front seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/lap skirt outer seam R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat inner side gusset R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat outer hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/coat rear hem return R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked anchor": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/sash tucked tab": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 2": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 3": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 4": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 5": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R fitted segment 6": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  }
+ }
+}

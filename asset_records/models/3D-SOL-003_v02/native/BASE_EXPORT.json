@@ -1,0 +1,61 @@
+{
+  "version": "5.2.2",
+  "source": "D:/赵奔昊/游戏/shouwang-yongchang/asset_records/models/3D-SOL-003_v01/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 104,
+  "meshes": 0,
+  "groups": 60,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    },
+    {
+      "name": "StanceDraft",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 228324,
+  "source_sha256": "c02ac154ffc7ea78a93d5247b136fd8b13ec39c2affc65a6a97ab9ae2ae5bb01",
+  "glb_sha256": "488ec77d24d75ff83d67c963b48ddaed3be58b75a969f642d00102cdc2b82611"
+}

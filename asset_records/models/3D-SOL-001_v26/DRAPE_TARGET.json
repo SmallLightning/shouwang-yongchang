@@ -1,0 +1,141 @@
+{
+  "source_model": "3D-SOL-001_v25_PEAK_EDITABLE.bbmodel",
+  "changes": {
+    "front skirt panel L": {
+      "modified_vertices": 36,
+      "before": {
+        "loss": 224.8008,
+        "contacts": {
+          "linen waist wrap": 23,
+          "outer skirt turn L": 23,
+          "pelvic cloth": 18,
+          "waist wrap upper edge": 13,
+          "waist jacket": 8,
+          "front waist fold": 4
+        },
+        "new": {},
+        "row1_to_2_angle_deg": 36.13540276954111,
+        "row2_to_3_angle_deg": 51.29927275938005,
+        "row_average_displacement_BB": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "after": {
+        "loss": 67.87324301532496,
+        "contacts": {
+          "linen waist wrap": 23,
+          "outer skirt turn L": 23,
+          "pelvic cloth": 18,
+          "waist wrap upper edge": 13,
+          "waist jacket": 8,
+          "front waist fold": 4
+        },
+        "new": {},
+        "row1_to_2_angle_deg": 49.15676216221183,
+        "row2_to_3_angle_deg": 50.634241564016804,
+        "row_average_displacement_BB": [
+          [
+            0.03608360766666667,
+            0.020647561000000002,
+            -0.07193678966666667
+          ],
+          [
+            0.024982483333333333,
+            -0.07263964166666667,
+            0.10497443333333334
+          ],
+          [
+            -0.038447800000000004,
+            -0.06533586666666667,
+            0.09238239166666665
+          ]
+        ]
+      }
+    },
+    "front skirt panel R": {
+      "modified_vertices": 36,
+      "before": {
+        "loss": 224.80080000000007,
+        "contacts": {
+          "linen waist wrap": 23,
+          "front fabric knot": 23,
+          "outer skirt turn R": 23,
+          "pelvic cloth": 18,
+          "waist wrap upper edge": 15,
+          "front waist fold": 3,
+          "waist jacket": 10
+        },
+        "new": {},
+        "row1_to_2_angle_deg": 30.82880352258331,
+        "row2_to_3_angle_deg": 30.6982423182093,
+        "row_average_displacement_BB": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "after": {
+        "loss": 150.25800873708567,
+        "contacts": {
+          "linen waist wrap": 23,
+          "front fabric knot": 23,
+          "outer skirt turn R": 23,
+          "pelvic cloth": 18,
+          "waist wrap upper edge": 15,
+          "front waist fold": 3,
+          "waist jacket": 10
+        },
+        "new": {},
+        "row1_to_2_angle_deg": 36.58599950157423,
+        "row2_to_3_angle_deg": 29.229075458656773,
+        "row_average_displacement_BB": [
+          [
+            0.06700479166666667,
+            0.017716975,
+            -0.046277283333333336
+          ],
+          [
+            -0.016135383333333333,
+            0.042612591666666665,
+            0.138288125
+          ],
+          [
+            -0.020410100000000004,
+            0.0,
+            0.005819566666666667
+          ]
+        ]
+      }
+    }
+  },
+  "sha256": {
+    "3D-SOL-001_v26_NEUTRAL_EDITABLE.bbmodel": "bc2347218e4aa7eb24a17b0e094f4411e8da1db69611d57ef913ec875c006813",
+    "3D-SOL-001_v26_PEAK_EDITABLE.bbmodel": "cc91644ddc7fdaa0721559405deedd12c8fadda1b0dbd729ced3b0f10f5faf9f"
+  }
+}

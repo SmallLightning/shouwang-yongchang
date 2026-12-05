@@ -1,0 +1,54 @@
+{
+  "published_head": "5094230a73f653a0e32413176f2a62206837d970",
+  "ground_sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958",
+  "actors": {
+    "3D-SOL-001": {
+      "path": "asset_records/models/3D-SOL-001_v01/assembly/character.glb",
+      "sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266"
+    },
+    "3D-SOL-002": {
+      "path": "asset_records/models/3D-SOL-002_v01/assembly/character.glb",
+      "sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3"
+    },
+    "3D-SOL-003": {
+      "path": "asset_records/models/3D-SOL-003_v01/assembly/character.glb",
+      "sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a"
+    },
+    "3D-ENM-001": {
+      "path": "asset_records/models/3D-ENM-001_v01/assembly/character.glb",
+      "sha256": "f9508979aca6a7a5a64d6e60e80a87c967fb863957133a11ba4f4721fe4cb3e9"
+    }
+  },
+  "flags": {
+    "army": {
+      "groups": [
+        "army_pole",
+        "army_cloth",
+        "army_hangers"
+      ],
+      "removed_display_pivot": [
+        0,
+        0,
+        0
+      ],
+      "sha256": "1fdb7430b265b6e3d78c13e518283a7096448c22709a320a05d3699f53221130"
+    },
+    "squad": {
+      "groups": [
+        "squad_pole",
+        "squad_cloth",
+        "squad_hangers"
+      ],
+      "removed_display_pivot": [
+        0.95,
+        0,
+        0
+      ],
+      "sha256": "a660c5794fed97a0025c8234c1d0d10fa8dabc9669c0495d1d8c1cd259addc39"
+    }
+  },
+  "flag_source": {
+    "path": "asset_records/models/3D-BAT-003_v01/3D-BAT-003_flags_DRAFT_v01.glb",
+    "sha256": "343a75a0c138cd142f84f60298039c074511388ff2da3e0dfda3dc2c1ce69bdd"
+  }
+}

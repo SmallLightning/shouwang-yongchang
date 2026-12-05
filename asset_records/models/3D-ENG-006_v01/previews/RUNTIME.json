@@ -1,0 +1,117 @@
+{
+  "engine": "Dora",
+  "version": "1.10.2.17",
+  "texture_isolation": {
+    "damage_face_uv": [
+      2,
+      120,
+      7,
+      125
+    ],
+    "guarded_pixel_box_half_open": [
+      1,
+      119,
+      8,
+      126
+    ],
+    "pixels_changed": 49,
+    "source_faces_overlapping": 0
+  },
+  "frames": {
+    "SHIELD_INTACT": {
+      "world_aabb": [
+        -0.3975,
+        -0.0,
+        -0.106875,
+        0.3975,
+        0.800625,
+        0.088125
+      ],
+      "max_error": 0.0,
+      "sha256_glb": "6585031c0d5704b52afdcec22ab60054d70d32e3f2291b607730745634b92641",
+      "material_entries": 4,
+      "capture_time": 0.147384,
+      "image_size": [
+        960,
+        720
+      ],
+      "sha256_frame": "0bcc060e2d1b544940f1ff81acbaf7c13a25246f31c43f668623266b1662f8ac"
+    },
+    "SHIELD_DAMAGED": {
+      "world_aabb": [
+        -0.3975,
+        -0.0,
+        -0.106875,
+        0.3975,
+        0.800625,
+        0.088125
+      ],
+      "max_error": 0.0,
+      "sha256_glb": "eab55ed691aa75de960675528587d66c1825f3c1b21326beb539455ea9f5a9b2",
+      "material_entries": 5,
+      "capture_time": 0.344807,
+      "image_size": [
+        960,
+        720
+      ],
+      "sha256_frame": "2e1d392516c6eef4655efdf92d6322cefc215aadc21dbcf67271d6bd1c235397"
+    },
+    "FLAGS_INTACT": {
+      "world_aabb": [
+        -1.6849999,
+        -0.0,
+        -0.061875,
+        0.064375,
+        2.0250001,
+        0.0618751
+      ],
+      "max_error": 0.0,
+      "sha256_glb": "343a75a0c138cd142f84f60298039c074511388ff2da3e0dfda3dc2c1ce69bdd",
+      "material_entries": 6,
+      "capture_time": 0.461477,
+      "image_size": [
+        960,
+        720
+      ],
+      "sha256_frame": "e6bed1b7bf393fc9cc96a9e350464d867b89ecb2fb0fac63a1e0f34b14ba1497"
+    },
+    "FLAGS_DAMAGED": {
+      "world_aabb": [
+        -1.6849999,
+        -0.0,
+        -0.061875,
+        0.064375,
+        2.0250001,
+        0.0618751
+      ],
+      "max_error": 0.0,
+      "sha256_glb": "9cce53ca5268997617f96db48b2ce7becae502b264131f0e55813db09f53b115",
+      "material_entries": 8,
+      "capture_time": 0.578149,
+      "image_size": [
+        960,
+        720
+      ],
+      "sha256_frame": "796eac11dfb6f764ebd1c684430e6737528247570175b7a8f538cf55bb711c7f"
+    },
+    "SHIELD_FRAGMENT": {
+      "world_aabb": [
+        -0.364375,
+        0.53375,
+        -0.03375,
+        -0.195,
+        0.68625,
+        0.041875
+      ],
+      "max_error": 0.0,
+      "sha256_glb": "ff654ec56ea8abdde406170419066f6bc3ff43e1cd836edc4264d67939f34a67",
+      "material_entries": 1,
+      "capture_time": 0.694785,
+      "image_size": [
+        960,
+        720
+      ],
+      "sha256_frame": "d37e102fc876a1269cf40a1dc7d942a7fa774d3ab4354a570d6d148635e298d0"
+    }
+  }
+}

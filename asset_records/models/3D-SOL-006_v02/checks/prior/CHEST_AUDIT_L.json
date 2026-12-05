@@ -1,0 +1,398 @@
+{
+  "hash_sha256": "4c431960323b683f3acce2e6c6c4081b0418b731e82eb8e20904563855d2e18a",
+  "closed_triangles": 164,
+  "deduplicated_vertices": 84,
+  "frames_per_clip": 241,
+  "source_side": "L",
+  "clips": {
+    "Idle": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        8.1571,
+        8.1571
+      ]
+    },
+    "RaiseHand": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.43244
+        },
+        "UpperArmR/sleeve shoulder fold R | Chest/narrow yoke": {
+          "samples": 29,
+          "max_BB": 0.02896
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        8.1571,
+        12.2735
+      ]
+    },
+    "BendKnee": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        8.1571,
+        8.1571
+      ]
+    },
+    "TurnHead": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        8.1571,
+        8.1571
+      ]
+    },
+    "Walk": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        8.1552,
+        8.8149
+      ]
+    },
+    "CrossArms": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "HandL/palm | ThighL/lowered dark trousers L": {
+          "samples": 2,
+          "max_BB": 0.00139
+        },
+        "HandL/palm | ThighL/outer trouser break L": {
+          "samples": 6,
+          "max_BB": 0.06822
+        },
+        "ForearmL/bare forearm L | ThighL/lowered dark trousers L": {
+          "samples": 4,
+          "max_BB": 0.00996
+        },
+        "ForearmL/linen wrist seam L | Hips/simple brown waist wrap": {
+          "samples": 8,
+          "max_BB": 0.04086
+        },
+        "ForearmL/linen wrist seam L | Hips/upper band of waist wrap": {
+          "samples": 4,
+          "max_BB": 0.01064
+        },
+        "UpperArmL/indigo sleeve L | Chest/indigo chest": {
+          "samples": 151,
+          "max_BB": 0.73391
+        },
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.22775
+        },
+        "UpperArmL/indigo sleeve L | Chest/front chest fold": {
+          "samples": 53,
+          "max_BB": 0.39791
+        },
+        "UpperArmL/indigo sleeve L | Spine/indigo waist panel": {
+          "samples": 40,
+          "max_BB": 0.10806
+        },
+        "UpperArmL/sleeve shoulder fold L | Chest/indigo chest": {
+          "samples": 15,
+          "max_BB": 0.04092
+        },
+        "UpperArmL/grey linen lower fold L | Chest/indigo chest": {
+          "samples": 117,
+          "max_BB": 0.56124
+        },
+        "UpperArmL/grey linen lower fold L | Chest/front chest fold": {
+          "samples": 25,
+          "max_BB": 0.21302
+        },
+        "UpperArmL/grey linen lower fold L | Spine/indigo waist panel": {
+          "samples": 54,
+          "max_BB": 0.19674
+        },
+        "UpperArmL/linen hem seam L | Chest/indigo chest": {
+          "samples": 108,
+          "max_BB": 0.48474
+        },
+        "UpperArmL/linen hem seam L | Spine/indigo waist panel": {
+          "samples": 52,
+          "max_BB": 0.18855
+        },
+        "HandR/palm | ThighR/outer trouser break R": {
+          "samples": 4,
+          "max_BB": 0.07574
+        },
+        "ForearmR/bare forearm R | ThighR/lowered dark trousers R": {
+          "samples": 2,
+          "max_BB": 0.01312
+        },
+        "ForearmR/linen wrist seam R | Hips/simple brown waist wrap": {
+          "samples": 6,
+          "max_BB": 0.03101
+        },
+        "UpperArmR/indigo sleeve R | Chest/indigo chest": {
+          "samples": 151,
+          "max_BB": 0.73391
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.22775
+        },
+        "UpperArmR/indigo sleeve R | Chest/front chest fold": {
+          "samples": 63,
+          "max_BB": 0.46634
+        },
+        "UpperArmR/indigo sleeve R | Spine/indigo waist panel": {
+          "samples": 40,
+          "max_BB": 0.10806
+        },
+        "UpperArmR/sleeve shoulder fold R | Chest/indigo chest": {
+          "samples": 15,
+          "max_BB": 0.04092
+        },
+        "UpperArmR/grey linen lower fold R | Chest/indigo chest": {
+          "samples": 117,
+          "max_BB": 0.56124
+        },
+        "UpperArmR/grey linen lower fold R | Chest/front chest fold": {
+          "samples": 33,
+          "max_BB": 0.27646
+        },
+        "UpperArmR/grey linen lower fold R | Spine/indigo waist panel": {
+          "samples": 54,
+          "max_BB": 0.19674
+        },
+        "UpperArmR/linen hem seam R | Chest/indigo chest": {
+          "samples": 108,
+          "max_BB": 0.48474
+        },
+        "UpperArmR/linen hem seam R | Spine/indigo waist panel": {
+          "samples": 52,
+          "max_BB": 0.18855
+        }
+      },
+      "palm_pairs": {
+        "HandL/palm | ThighL/lowered dark trousers L": {
+          "samples": 2,
+          "max_BB": 0.00139
+        },
+        "HandL/palm | ThighL/outer trouser break L": {
+          "samples": 6,
+          "max_BB": 0.06822
+        },
+        "HandR/palm | ThighR/outer trouser break R": {
+          "samples": 4,
+          "max_BB": 0.07574
+        }
+      },
+      "palm_nearest_vertex_BB": [
+        4.7353,
+        8.1571
+      ]
+    },
+    "DeepBend": {
+      "duration_s": 1.0,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.07543
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        8.1571,
+        8.1571
+      ]
+    },
+    "SupportArmDraft": {
+      "duration_s": 1.2999999523162842,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "ForearmL/bare forearm L | Chest/indigo chest": {
+          "samples": 241,
+          "max_BB": 0.06199
+        },
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.17051
+        },
+        "ForearmR/bare forearm R | Chest/indigo chest": {
+          "samples": 241,
+          "max_BB": 0.09541
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.17144
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        0.4184,
+        0.4637
+      ]
+    },
+    "SupportArmSlowWalkDraft": {
+      "duration_s": 1.6399999856948853,
+      "cloth_contacts": {
+        "ForearmL/bare forearm L": {
+          "samples": 241,
+          "triangle_time_pairs": 3133
+        },
+        "ForearmL/simple dark wrist wrap L": {
+          "samples": 241,
+          "triangle_time_pairs": 7230
+        }
+      },
+      "body_pairs": {
+        "ForearmL/bare forearm L | Chest/indigo chest": {
+          "samples": 241,
+          "max_BB": 0.06199
+        },
+        "UpperArmL/indigo sleeve L | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.17051
+        },
+        "ForearmR/bare forearm R | Chest/indigo chest": {
+          "samples": 241,
+          "max_BB": 0.09541
+        },
+        "UpperArmR/indigo sleeve R | Chest/narrow yoke": {
+          "samples": 241,
+          "max_BB": 0.17144
+        }
+      },
+      "palm_pairs": {},
+      "palm_nearest_vertex_BB": [
+        0.4184,
+        0.4637
+      ]
+    }
+  }
+}

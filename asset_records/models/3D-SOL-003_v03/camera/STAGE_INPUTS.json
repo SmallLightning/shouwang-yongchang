@@ -1,0 +1,153 @@
+{
+  "variants": {
+    "BASE": {
+      "sha256": "b4b7aeccf709e7ebd3bcb9b808363e7582c8ee4d85f42389edecb97156293f20",
+      "clip": "Idle",
+      "track_sha256": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    },
+    "POSE": {
+      "sha256": "b4b7aeccf709e7ebd3bcb9b808363e7582c8ee4d85f42389edecb97156293f20",
+      "clip": "ModerateIdleDraft",
+      "track_sha256": "9b449640b046947a569c257ffb628e0c18db2e27ed13032229a403f4748be8f4",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 2,
+          "Walk": 2
+        }
+      }
+    },
+    "CLOTH": {
+      "sha256": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+      "clip": "Idle",
+      "track_sha256": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    },
+    "BOTH": {
+      "sha256": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+      "clip": "ModerateIdleDraft",
+      "track_sha256": "9b449640b046947a569c257ffb628e0c18db2e27ed13032229a403f4748be8f4",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 2,
+          "Walk": 2
+        }
+      }
+    },
+    "PANTS": {
+      "sha256": "a886826e7c6677ce68e8d12fb8b08bae1e03570d77d9ea123fba674c395254fa",
+      "clip": "Idle",
+      "track_sha256": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    },
+    "PANTSPOSE": {
+      "sha256": "a886826e7c6677ce68e8d12fb8b08bae1e03570d77d9ea123fba674c395254fa",
+      "clip": "ModerateIdleDraft",
+      "track_sha256": "9b449640b046947a569c257ffb628e0c18db2e27ed13032229a403f4748be8f4",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 2,
+          "Walk": 2
+        }
+      }
+    },
+    "LEGACY": {
+      "sha256": "9768dfb8f919a6578379da1e61d9efec4714b0c411eee924d85ee102f3790c9d",
+      "clip": "Idle",
+      "track_sha256": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+      "nodes_sampled": {
+        "shield": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    }
+  },
+  "fixtures": {
+    "ground.glb": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958",
+    "3D-SOL-001\\actor.glb": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266",
+    "3D-SOL-001\\held.glb": "ac2466aedb166e501cb748d07f958cdc3aa6688949d6d4ac75165610cf20c519",
+    "3D-SOL-001\\equipment_track.lua": "6f73a849509f51d0679e011402759fdfc30b389a8e10131eddc5d51c471f6a5c",
+    "3D-SOL-002\\actor.glb": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3",
+    "3D-SOL-002\\held.glb": "c21b13cc706ecea0dcb6bd416a32642c9366f6e3b655e072adcb91465f9ba63c",
+    "3D-SOL-002\\equipment_track.lua": "cd75c1f06605cca4599e6ef2cdd5c32c850d5e9131495440272548f9bda67401",
+    "3D-SOL-003\\actor.glb": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a",
+    "3D-SOL-003\\held.glb": "b777c510fa8b33822b0ca8346cf07b9f29f0fc076b0535683fdf1e5d89f9ff1d",
+    "3D-SOL-003\\equipment_track.lua": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+    "3D-ENM-001\\actor.glb": "f9508979aca6a7a5a64d6e60e80a87c967fb863957133a11ba4f4721fe4cb3e9",
+    "3D-SOL-003\\base.glb": "b4b7aeccf709e7ebd3bcb9b808363e7582c8ee4d85f42389edecb97156293f20",
+    "3D-SOL-003\\base-track.lua": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+    "3D-SOL-003\\pose.glb": "b4b7aeccf709e7ebd3bcb9b808363e7582c8ee4d85f42389edecb97156293f20",
+    "3D-SOL-003\\pose-track.lua": "9b449640b046947a569c257ffb628e0c18db2e27ed13032229a403f4748be8f4",
+    "3D-SOL-003\\cloth.glb": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+    "3D-SOL-003\\cloth-track.lua": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+    "3D-SOL-003\\both.glb": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+    "3D-SOL-003\\both-track.lua": "9b449640b046947a569c257ffb628e0c18db2e27ed13032229a403f4748be8f4",
+    "3D-SOL-003\\pants.glb": "a886826e7c6677ce68e8d12fb8b08bae1e03570d77d9ea123fba674c395254fa",
+    "3D-SOL-003\\pants-track.lua": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+    "3D-SOL-003\\pantspose.glb": "a886826e7c6677ce68e8d12fb8b08bae1e03570d77d9ea123fba674c395254fa",
+    "3D-SOL-003\\pantspose-track.lua": "9b449640b046947a569c257ffb628e0c18db2e27ed13032229a403f4748be8f4",
+    "3D-SOL-003\\legacy.glb": "9768dfb8f919a6578379da1e61d9efec4714b0c411eee924d85ee102f3790c9d",
+    "3D-SOL-003\\legacy-track.lua": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2"
+  },
+  "mount_unchanged": {
+    "source": "3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.glb",
+    "bone": "HandL",
+    "groups": [
+      "shield_face",
+      "dark_rim",
+      "rear_straps",
+      "rear_grip"
+    ],
+    "asset_pivot": [
+      0.000625,
+      0.42401875,
+      0.090625
+    ],
+    "offset": [
+      -0.045,
+      -0.098,
+      -0.042
+    ],
+    "angle": [
+      68,
+      -7,
+      -6
+    ],
+    "scale": 0.96,
+    "check_points": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0.396875,
+        -0.015,
+        -0.125
+      ],
+      [
+        -0.04,
+        0.322,
+        -0.13
+      ]
+    ]
+  },
+  "template_sha256": "3c20bd02cc748a689007e1824ff751ab02c79848ab5ec257cc832e59990ed310",
+  "renderer_lua_sha256": "25a590ee1fd0e4ef0f9c35c8b5b1f70e2ff0bd19f2cdbb2dea84894e4ae0baec"
+}

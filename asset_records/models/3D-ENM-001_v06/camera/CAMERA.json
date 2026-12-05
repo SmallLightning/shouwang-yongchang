@@ -1,0 +1,178 @@
+{
+  "inputs": {
+    "ground": {
+      "source": "D:\\CodexData\\tmp\\yongchang-b-dora-v01\\host\\SmokeAssets\\sol003-stance-cloth-v03-drape-verified\\ground.glb",
+      "sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958"
+    },
+    "BASE": {
+      "source": "D:\\\u8d75\u5954\u660a\\\u6e38\u620f\\shouwang-yongchang\\asset_records\\models\\3D-ENM-001_v05\\assembly\\character.glb",
+      "sha256": "d6015252e8b1ebc38f623a48e5e1e1d3be1a8fc44744c688f9b254b7ff05fb41"
+    },
+    "NEW": {
+      "source": "D:\\CodexData\\tmp\\yongchang-b-dora-v01\\enm001-sleeve-v06-pilot\\assembly\\character.glb",
+      "sha256": "2c3efbf9570717fcb0e378428fb5bccec3fc2cecab8edefa5b05482982b54c8a"
+    }
+  },
+  "frames": {
+    "IDLE_FRONT_BASE": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "1f26e9d279ad2fd681ab73ada0eb595fc3a6e7295916b5a05118056756985a11"
+    },
+    "IDLE_FRONT_NEW": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "314d1b11a1cf3e899a13fcd9d8701cce1da0f960a43df794a324ffeba625be35"
+    },
+    "IDLE_RIGHT_BASE": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "4752e92f37ed4343767b8f1a23286d2e8db73a86ac7f3a43e7cb95d846f00eb9"
+    },
+    "IDLE_RIGHT_NEW": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "f949b89220ba3ce9cf9196dd27bc17732bf7aa503b8f8f1224fa586d32a76824"
+    },
+    "IDLE_LEFT_BASE": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "a21bcaefafee71b892639aed6737fa6883db07749395a387060f6315b9479cc9"
+    },
+    "IDLE_LEFT_NEW": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "7d0ec444c6043830c8034d92b939142afe7f8436f1c64793de1f252a1be10614"
+    },
+    "IDLE_REAR_BASE": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "e0212e517613df634758581f33840603d090c6b8bbe36fdf48305cef038f4f3d"
+    },
+    "IDLE_REAR_NEW": {
+      "clip": "Idle",
+      "time": 0.281107694,
+      "sha256": "e808c51236b151e7e631bcd635c4cbcbb151a3e469baa730da7fef13fc4503b7"
+    },
+    "WALK_FRONT_BASE": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "356d3c9fbcb92cadc8cb4715dcf2a8ca8866d250802ee26f65e8bd7a56446579"
+    },
+    "WALK_FRONT_NEW": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "08ee82edfed7dd051af177e694cc5e5c7b3ece10b8193f63503581df4904ab03"
+    },
+    "WALK_RIGHT_BASE": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "60f3668ed8547dbbe69a5f92d8a53dcb229747cf9435c7789926a0030f108339"
+    },
+    "WALK_RIGHT_NEW": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "8beee23816acbfdb5df8ae7c3f3033de900e0c0439dc636ebae1f78c9e23118e"
+    },
+    "WALK_LEFT_BASE": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "7e1966df0cf1b31403d111cfd3d16734e8366070c28bd51328e20fc400fbac52"
+    },
+    "WALK_LEFT_NEW": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "b7bc7af888acc0675bdc8ebcebc7e3a9455e451bfc5d0a74f25d2fed067389de"
+    },
+    "WALK_REAR_BASE": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "b2addfb49b3e167411f162bde20137e05a049c29f9b7fd6285bd6b954e772cdc"
+    },
+    "WALK_REAR_NEW": {
+      "clip": "Walk",
+      "time": 0.516667783,
+      "sha256": "4bbf414bab186b0380ae05e6a64ff3068f10073a1c898c3ab24dfac5377244cb"
+    },
+    "CROSS_FRONT_BASE": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "fa4d8943d48cdd3b1051f66c63eed1abfca1832f6ae527f7199541b341130fea"
+    },
+    "CROSS_FRONT_NEW": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "303037e5e75be6c626659195bc555c19c2c61ac6c9c0895729a9a901b5df4867"
+    },
+    "CROSS_RIGHT_BASE": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "5f7d150cdd137f00d18c57adf2258044f8cf834c3658bd1af6efc9ff5734471f"
+    },
+    "CROSS_RIGHT_NEW": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "eea21c6cc5d272bfd06dbf56487bf71672a69f79aa364e4c6c4cd7c5541c07d3"
+    },
+    "CROSS_LEFT_BASE": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "57a1b2b250e60391e349f80e3f6e4c8a5cc23a6f92a1f6f503a47804562c4d83"
+    },
+    "CROSS_LEFT_NEW": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "eae10e505301cdd7f08fea573d9035e35321e42e4444e09b05eb0781e67a65b3"
+    },
+    "CROSS_REAR_BASE": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "d4d556c0affd143c1a003675c4c55d83735511d2ffe3b57016ca93b59edac34c"
+    },
+    "CROSS_REAR_NEW": {
+      "clip": "CrossArms",
+      "time": 0.483334392,
+      "sha256": "dafade79ff62b1551ea3fe900aa048d4bd60ecfd16872b8421a6882597c269d2"
+    },
+    "DEEP_FRONT_BASE": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "c732c6ffa028399613e31881276a68273887157301d5fa6e1de9d92a5cc7ea7a"
+    },
+    "DEEP_FRONT_NEW": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "6a93d955e9fad534ca810912cb6e4f1e90547f0c3dc2ff1cd80129b271342a60"
+    },
+    "DEEP_RIGHT_BASE": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "484c46f96712e226c9eddac3f92441a2e360e2d0cd4570ead6b3bf568781ee24"
+    },
+    "DEEP_RIGHT_NEW": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "9d14ee1ca9504fb5f54701db827c24a65fee26f9749047cc80ba7e19725f49c8"
+    },
+    "DEEP_LEFT_BASE": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "db6a009d38aca3c003f8529a654ccf2c6ef9d47282e8d242101957dad6d99287"
+    },
+    "DEEP_LEFT_NEW": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "55796bbaf1d88a56259bbec4ff85dac672cf5a0c2fcb7debb1e96c6ba1c047f3"
+    },
+    "DEEP_REAR_BASE": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "147b1782989778200f281fbd16b69e403fd16bf4b53fe588bc0ea4da51d78cee"
+    },
+    "DEEP_REAR_NEW": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "sha256": "032b11185db25cd3f4cc8fdae830f6b65e0544d9aeac4546a91deda29a20cb72"
+    }
+  }
+}

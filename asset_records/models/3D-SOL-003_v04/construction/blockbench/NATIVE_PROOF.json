@@ -1,0 +1,41 @@
+{
+  "source_sha256": "499f8afb2c30779009457b392d6ae80df984cc4c1bc4ca07553c54c97c29b7f7",
+  "reference_sha256": "b8727ae104f1a5313f0cefcb5bba5116498c5a55dcf0593595f8f41dc482b943",
+  "camera_independent_all_four_equal": true,
+  "clip": "ModerateIdleDraft",
+  "time": 0.28,
+  "scope": "A fixed rectangular area over the deep trousers under the light hem, on the viewer-right side in the front orthographic-like perspective view at ModerateIdleDraft .28 s. Cloth-colour subset only. Left/side/3Q evidence should be read visually.",
+  "ROI_xyxy_exclusive": [
+    720,
+    454,
+    787,
+    554
+  ],
+  "test_rgb": "alpha>246,red>107,red-blue>19,red>=green>blue",
+  "v03_front": {
+    "count": 0,
+    "x_bounds": null,
+    "y_bounds": null
+  },
+  "v04_front": {
+    "count": 3362,
+    "x_bounds": [
+      725,
+      777
+    ],
+    "y_bounds": [
+      454,
+      522
+    ]
+  },
+  "frames_sha256": {
+    "BASE_FRONT.png": "1157fdcf83d95666719512b7f2a5fe345c5d51235a212cc3027dbca1d22149af",
+    "BASE_REAR.png": "18aa39fe57443ac025cd1361e91e0e1ee09eb6c4187176565bdd3612cbb39dc2",
+    "BASE_SIDE.png": "d6f2ebcfda629e01719e1c6c8545ab7c50d98a146fe68f2c09b7a606c4567fc4",
+    "BASE_THREEQ.png": "a4caee92ebbbb8f56d38674ba6d1115bb17c9c7d279c38cf6e5247a8981d9a60",
+    "NEW_FRONT.png": "7222798bf3d2d61b8af9a2784ae6619de9f585c363167770b823b48d46a6f4d5",
+    "NEW_REAR.png": "18aa39fe57443ac025cd1361e91e0e1ee09eb6c4187176565bdd3612cbb39dc2",
+    "NEW_SIDE.png": "900b5933233f5facfd99c22c47a813ed1e5ce229d9bcf679cb44242cf5a6de38",
+    "NEW_THREEQ.png": "0a9a596f3e14a171ee65524b757cc05ec54f93fc6c471a1024526ce218715cfa"
+  }
+}

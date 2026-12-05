@@ -1,0 +1,39 @@
+{
+  "clip": "Walk_Start_DRAFT",
+  "duration": 0.64,
+  "destination_walk_phase": 0.0,
+  "first_step_foot": "R",
+  "baseline_glb_sha256": "e1dee48f3d8df51ac2811f4c168dac8fc3ed0fc82926c2b432fc296dc726edf3",
+  "root_travel_bb": 12.020946281531044,
+  "root_travel_dora": 0.35792604679264683,
+  "root_positive_forward": "Model3D rotation 180 degrees from source -Z",
+  "root_exponent": 1.6678871342115558,
+  "end_speed_dora_per_second": 0.9327816381947795,
+  "walk_entry_slopes": {
+    "L": {
+      "contact_z": -52.6992280346299,
+      "floor": -1.4319452763738028,
+      "pitch": 0.41887904059589864
+    },
+    "R": {
+      "contact_z": 0.0,
+      "floor": -0.22373994749802506,
+      "pitch": -1.9547686491533378
+    }
+  },
+  "right_landing_clip_fraction": 0.86,
+  "left_release_clip_fraction": 0.88,
+  "fixed_contact_points_bb_local": {
+    "L": [
+      1.10999995470047,
+      -2.329999925613403,
+      -2.9709999561309814
+    ],
+    "R": [
+      1.0910000801086426,
+      -2.3299999181032183,
+      1.4789999723434448
+    ]
+  },
+  "notes": "Separate proposed presentation root curve; the exported animation stays in place."
+}
