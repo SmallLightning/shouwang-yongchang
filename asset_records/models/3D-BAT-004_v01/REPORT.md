@@ -1,6 +1,6 @@
 # 3D-BAT-004 营火 v01
 
-按 E 包任务卡和用户本次指示先制作为评审用造型候选。专属审图 PNG 和团队造型审批仍待完成。本目录灰模和贴图 PNG 是 Blockbench 实拍核对图。
+按 E 包任务卡和用户本次指示先制作为评审用造型候选。[专属复核板](REFERENCE_REVIEW.png)已补交，待团队审图。本目录灰模和贴图 PNG 是 Blockbench 实拍核对图。
 
 [任务卡](../../../tasks/TEAM-ASSET-001/E/PRODUCTION.md#3d-bat-004) · [编辑源](3D-BAT-004_v01.bbmodel) · [单文件 GLB](3D-BAT-004_v01.glb) · [灰模](GRAY_PREVIEW.png) · [实拍四视图](PREVIEW.png) · [校验](SHA256SUMS.txt)
 
