@@ -1,0 +1,24 @@
+{
+ "id": "enm002_headwrap",
+ "version": "1",
+ "author": "zzzbhhh",
+ "slot": "hair",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "compatible_body": "yc-boy-1",
+ "covers": [],
+ "retain": [],
+ "requires": [
+  "body",
+  "head"
+ ],
+ "replacements": {}
+}

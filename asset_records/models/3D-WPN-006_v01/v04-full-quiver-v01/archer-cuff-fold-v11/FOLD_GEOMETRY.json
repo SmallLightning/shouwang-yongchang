@@ -1,0 +1,239 @@
+{
+  "source_sha256": "2c30e0af4b2f0533a8a4fae2e7de5674fc26fe101cdf40ee9977c9504723a26d",
+  "native_sha256": "360dd2b55fa19ab558f79e30d9331bbd8c0472424c7fd0fcffc84abab2974dc6",
+  "same_clips": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend"
+  ],
+  "mesh_count": 122,
+  "unchanged_meshes": 120,
+  "intended_changes": {
+    "folded linen hem L": {
+      "welded_vertices": 80,
+      "triangles": 160,
+      "signed_volume": 0.001022876595980813
+    },
+    "folded linen hem R": {
+      "welded_vertices": 80,
+      "triangles": 160,
+      "signed_volume": 0.0010180245378482524
+    }
+  },
+  "motion": {
+    "Idle": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    },
+    "RaiseHand": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    },
+    "BendKnee": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    },
+    "TurnHead": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    },
+    "Walk": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    },
+    "CrossArms": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    },
+    "DeepBend": {
+      "samples": 481,
+      "local_interfaces": [
+        "folded linen hem L|bare forearm L",
+        "folded linen hem L|olive sleeve L",
+        "folded linen hem L|shoulder sleeve facet L",
+        "folded linen hem R|bare forearm R",
+        "folded linen hem R|olive sleeve R",
+        "folded linen hem R|shoulder sleeve facet R"
+      ],
+      "v10_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v11_phase_counts": {
+        "folded linen hem L|olive sleeve L": 481,
+        "folded linen hem R|olive sleeve R": 481
+      },
+      "v10_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 41847,
+        "folded linen hem R|olive sleeve R": 42809
+      },
+      "v11_triangle_pairs": {
+        "folded linen hem L|olive sleeve L": 34151,
+        "folded linen hem R|olive sleeve R": 35113
+      },
+      "test_pair_count": 117,
+      "new_phase_indices_at_other_pairs": {},
+      "new_phase_counts_at_local_pairs": {}
+    }
+  }
+}

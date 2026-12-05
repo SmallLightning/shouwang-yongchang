@@ -1,0 +1,129 @@
+{
+  "methods": {
+    "coordinate_order": "left, top, right, bottom; right and bottom exclusive",
+    "height": "manually marked hair top to sole on unscaled front source",
+    "widths": "maximum occupied luminance span in anatomically chosen row bands",
+    "shoe_gap": "empty horizontal pixels between left and right soles on marked row",
+    "limitations": "Image measurements for appearance triage only. Camera, stance and threshold can affect results."
+  },
+  "sources": {
+    "concept": {
+      "file": "REFERENCE_MAIN_DRAFT_v01.png",
+      "sha256": "1a173f83cb528e7575ae68c19d5cbf2f6a4d6b5dd5ca4263fb063a7ce6133f44"
+    },
+    "cloth": {
+      "file": "REFERENCE_DETAIL_CLOTH_DRAFT_v02.png",
+      "sha256": "384e39164e3d6702e0f82377f82f086f64a34dcf776b76bee0b2bdf58af5d512"
+    },
+    "fit": {
+      "file": "previews/BLOCKBENCH_SHOULDER_FIT.png",
+      "sha256": "4b00f69a90ae082c24a329a07edf7b4ee5536f78b23d29943c92239d9871d255"
+    },
+    "sides": {
+      "file": "previews/BLOCKBENCH_SIDES.png",
+      "sha256": "7f82dee3f4d65ab269e383af8b87de3126ad4607b26e99bc8bb1cc266527f100"
+    },
+    "runtime": {
+      "file": "previews/DORA_FIT.png",
+      "sha256": "7dec79f22ee72c19613eb3b35fb30b92dad61ba9f66763e93d9171f689fa7d5e"
+    }
+  },
+  "views": {
+    "concept": {
+      "body_bounds": [
+        134,
+        25,
+        427,
+        475
+      ],
+      "upper_band": [
+        140,
+        137,
+        423,
+        255
+      ],
+      "thigh_band": [
+        150,
+        338,
+        411,
+        411
+      ],
+      "shoe_row": 464,
+      "body_height_px": 450,
+      "thresholds": {
+        "155": {
+          "upper_px": 264,
+          "thigh_span_px": 198,
+          "shoe_gap_px": 75,
+          "upper_to_height": 0.5867,
+          "thigh_span_to_height": 0.44,
+          "shoe_gap_to_height": 0.1667
+        },
+        "165": {
+          "upper_px": 264,
+          "thigh_span_px": 198,
+          "shoe_gap_px": 64,
+          "upper_to_height": 0.5867,
+          "thigh_span_to_height": 0.44,
+          "shoe_gap_to_height": 0.1422
+        },
+        "175": {
+          "upper_px": 265,
+          "thigh_span_px": 198,
+          "shoe_gap_px": 58,
+          "upper_to_height": 0.5889,
+          "thigh_span_to_height": 0.44,
+          "shoe_gap_to_height": 0.1289
+        }
+      }
+    },
+    "fit": {
+      "body_bounds": [
+        89,
+        21,
+        242,
+        370
+      ],
+      "upper_band": [
+        89,
+        123,
+        242,
+        180
+      ],
+      "thigh_band": [
+        110,
+        243,
+        220,
+        298
+      ],
+      "shoe_row": 365,
+      "body_height_px": 349,
+      "thresholds": {
+        "155": {
+          "upper_px": 144,
+          "thigh_span_px": 76,
+          "shoe_gap_px": 12,
+          "upper_to_height": 0.4126,
+          "thigh_span_to_height": 0.2178,
+          "shoe_gap_to_height": 0.0344
+        },
+        "165": {
+          "upper_px": 144,
+          "thigh_span_px": 76,
+          "shoe_gap_px": 10,
+          "upper_to_height": 0.4126,
+          "thigh_span_to_height": 0.2178,
+          "shoe_gap_to_height": 0.0287
+        },
+        "175": {
+          "upper_px": 144,
+          "thigh_span_px": 76,
+          "shoe_gap_px": 10,
+          "upper_to_height": 0.4126,
+          "thigh_span_to_height": 0.2178,
+          "shoe_gap_to_height": 0.0287
+        }
+      }
+    }
+  }
+}

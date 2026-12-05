@@ -1,0 +1,518 @@
+{
+ "reference": "3D-SOL-003_v01/REFERENCE_MAIN_DRAFT_v01.png",
+ "source_module_sha256": "e81c42efa354a543b75ef4c2a780ede02b47a54709f2f31cb194c3d24880967c",
+ "fit": "Existing fitted R1 skeleton. Heel retained narrower than front. Positions in existing Blockbench units. The new outer envelope is an art candidate, not a game collision size.",
+ "cubes": [
+  {
+   "name": "thick rough sole L",
+   "from": [
+    -4.85,
+    0,
+    -2.56
+   ],
+   "to": [
+    -0.3,
+    0.47,
+    -0.97
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "toe sole step L",
+   "from": [
+    -4.6,
+    0,
+    -2.96
+   ],
+   "to": [
+    -0.4,
+    0.47,
+    -2.56
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "instep sole step L",
+   "from": [
+    -4.45,
+    0,
+    -0.97
+   ],
+   "to": [
+    -0.37,
+    0.47,
+    0.43
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "heel sole step L",
+   "from": [
+    -3.94,
+    0,
+    0.43
+   ],
+   "to": [
+    -0.59,
+    0.47,
+    1.42
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "boot vamp L",
+   "from": [
+    -3.77,
+    0.43,
+    -1.49
+   ],
+   "to": [
+    -0.55,
+    2.39,
+    1.1
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "toe expansion L",
+   "from": [
+    -4.63,
+    0.45,
+    -2.57
+   ],
+   "to": [
+    -0.4,
+    1.3,
+    -1.04
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "toe end L",
+   "from": [
+    -4.4,
+    0.45,
+    -2.87
+   ],
+   "to": [
+    -0.51,
+    1.1,
+    -2.57
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "toe crown L",
+   "from": [
+    -4.43,
+    1.28,
+    -2.3
+   ],
+   "to": [
+    -0.53,
+    1.52,
+    -0.92
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "instep side welt L",
+   "from": [
+    -4.15,
+    0.45,
+    -1.04
+   ],
+   "to": [
+    -3.65,
+    1.1,
+    0.22
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "toe band L",
+   "from": [
+    -4.04,
+    1.48,
+    -1.55
+   ],
+   "to": [
+    -0.58,
+    1.66,
+    -1.24
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "stepped block heel L",
+   "from": [
+    -3.72,
+    0.41,
+    1.02
+   ],
+   "to": [
+    -0.67,
+    1.43,
+    1.35
+   ],
+   "origin": [
+    -2,
+    1.2,
+    -0.2
+   ],
+   "rotation": [
+    0,
+    9,
+    0
+   ]
+  },
+  {
+   "name": "thick rough sole R",
+   "from": [
+    0.3,
+    0,
+    -2.56
+   ],
+   "to": [
+    4.85,
+    0.47,
+    -0.97
+   ],
+   "origin": [
+    2.575,
+    0.235,
+    -1.765
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "toe sole step R",
+   "from": [
+    0.4,
+    0,
+    -2.96
+   ],
+   "to": [
+    4.6,
+    0.47,
+    -2.56
+   ],
+   "origin": [
+    2.5,
+    0.235,
+    -2.76
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "instep sole step R",
+   "from": [
+    0.37,
+    0,
+    -0.97
+   ],
+   "to": [
+    4.45,
+    0.47,
+    0.43
+   ],
+   "origin": [
+    2.41,
+    0.235,
+    -0.27
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "heel sole step R",
+   "from": [
+    0.59,
+    0,
+    0.43
+   ],
+   "to": [
+    3.94,
+    0.47,
+    1.42
+   ],
+   "origin": [
+    2.265,
+    0.235,
+    0.925
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "boot vamp R",
+   "from": [
+    0.55,
+    0.43,
+    -1.49
+   ],
+   "to": [
+    3.77,
+    2.39,
+    1.1
+   ],
+   "origin": [
+    2.16,
+    1.41,
+    -0.195
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "toe expansion R",
+   "from": [
+    0.4,
+    0.45,
+    -2.57
+   ],
+   "to": [
+    4.63,
+    1.3,
+    -1.04
+   ],
+   "origin": [
+    2.515,
+    0.875,
+    -1.805
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "toe end R",
+   "from": [
+    0.51,
+    0.45,
+    -2.87
+   ],
+   "to": [
+    4.4,
+    1.1,
+    -2.57
+   ],
+   "origin": [
+    2.455,
+    0.775,
+    -2.72
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "toe crown R",
+   "from": [
+    0.53,
+    1.28,
+    -2.3
+   ],
+   "to": [
+    4.43,
+    1.52,
+    -0.92
+   ],
+   "origin": [
+    2.48,
+    1.4,
+    -1.61
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "instep side welt R",
+   "from": [
+    3.65,
+    0.45,
+    -1.04
+   ],
+   "to": [
+    4.15,
+    1.1,
+    0.22
+   ],
+   "origin": [
+    3.9,
+    0.775,
+    -0.41
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "toe band R",
+   "from": [
+    0.58,
+    1.45,
+    -1.55
+   ],
+   "to": [
+    4.04,
+    1.63,
+    -1.24
+   ],
+   "origin": [
+    2.31,
+    1.54,
+    -1.395
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stepped block heel R",
+   "from": [
+    0.67,
+    0.41,
+    1.02
+   ],
+   "to": [
+    3.72,
+    1.43,
+    1.35
+   ],
+   "origin": [
+    2.195,
+    0.92,
+    1.185
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "changed_existing": 10,
+ "added": 12,
+ "old_assembly_sha256": "e399e6a6729af1a69a145cba8256a427d91d6c8e6f78519f922bcf1b490ba376",
+ "result_sha256": "b4a7a545a82c2d12fef7fb4625d75e725c648ac981906aeae526e366045aeefb",
+ "unchanged_rig_and_animations": true
+}

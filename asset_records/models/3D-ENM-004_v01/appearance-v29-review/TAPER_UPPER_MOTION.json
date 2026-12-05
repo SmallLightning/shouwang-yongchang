@@ -1,0 +1,41 @@
+{
+  "candidate_sha256": "ab1154e9dfdf517e0e8a7c3fb512a4234dee9a10687dee0a4434be6ccf3260f0",
+  "source_sha256": "ed1be5931bce42bec0fc10f32607fc5fd97e36894bcd6bcbd6866394deff26fb",
+  "joint_count": 27,
+  "identical_exported_channels": 44,
+  "identical_walk_samples": 480,
+  "walk_limits": {
+    "deepest_supported_sole": -3.51566366027102e-05,
+    "highest_lower_sole": 0.0005121451292202394
+  },
+  "rigid_geometry_clearance_bb": {
+    "Idle": {
+      "sleeves_head": 1.713701878945177
+    },
+    "RaiseHand": {
+      "sleeves_head": 0.8404490901067208
+    },
+    "BendKnee": {
+      "sleeves_head": 2.0913856403310342
+    },
+    "TurnHead": {
+      "sleeves_head": 0.22231456818167591
+    },
+    "Walk": {
+      "sleeves_head": 1.6061399600498267
+    },
+    "CrossArms": {
+      "sleeves_head": 0.4280811271749362,
+      "arms_body": 0.12425250320794555,
+      "left_right": 0.12443230010073224,
+      "left_opposite_upper": 0.2949970667221148,
+      "right_opposite_upper": 0.28956119012315307
+    },
+    "DeepBend": {
+      "sleeves_head": 2.0777556684039746
+    },
+    "Command_Cue_DRAFT": {
+      "sleeves_head": 1.0818989727134
+    }
+  }
+}

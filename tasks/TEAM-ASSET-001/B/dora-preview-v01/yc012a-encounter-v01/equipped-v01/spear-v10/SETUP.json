@@ -1,0 +1,47 @@
+{
+  "candidate": "asset_records/models/3D-SOL-002_v10/assembly/character.glb",
+  "camera_sha256": "39ae3f5baf6050648d01e830a579fa53032df6482f8805de13b1d33822158a4a",
+  "spear_sha256": "c21b13cc706ecea0dcb6bd416a32642c9366f6e3b655e072adcb91465f9ba63c",
+  "original_view_sha256": "34636b39708529c56b422eced650398bbf20b3481e3bb7590f1c1d14093f1aaa",
+  "v10_view_sha256": "d7984afb097ae1eabbefd5191bf1afce23e7064c256952813f3e2d82d4eea86c",
+  "static_crossings": {
+    "BASE": {
+      "actor_sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3",
+      "scale": 0.3227665571826708,
+      "hand_grip_crosses": true,
+      "own_non_grip_crosses": [],
+      "peer_crosses": {
+        "1->2": 0,
+        "1->3": 0,
+        "2->1": 0,
+        "2->3": 0,
+        "3->1": 0,
+        "3->2": 0
+      },
+      "prop_crosses": {
+        "1<->2": 0,
+        "1<->3": 0,
+        "2<->3": 0
+      }
+    },
+    "V10": {
+      "actor_sha256": "8fc5de63a0aab32f02aed0377dddc3f7d78d4e021f234a5ee54c1ae4fbe49903",
+      "scale": 0.32285962006776,
+      "hand_grip_crosses": true,
+      "own_non_grip_crosses": [],
+      "peer_crosses": {
+        "1->2": 0,
+        "1->3": 0,
+        "2->1": 0,
+        "2->3": 0,
+        "3->1": 0,
+        "3->2": 0
+      },
+      "prop_crosses": {
+        "1<->2": 0,
+        "1<->3": 0,
+        "2<->3": 0
+      }
+    }
+  }
+}

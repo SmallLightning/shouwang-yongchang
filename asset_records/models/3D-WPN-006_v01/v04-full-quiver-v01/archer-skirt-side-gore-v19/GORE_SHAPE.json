@@ -1,0 +1,109 @@
+{
+  "scale": 1.5,
+  "v18_neutral_model_sha256": "007c993cd4c2002dbbe6588d360568ad005786d906c42c0f4598095b5b607664",
+  "v18_base_glb_sha256": "6334b193457278a0549db48bcf6863502b05a7c715e1a50a828e19581d759e34",
+  "hip_frame_controls": {
+    "front skirt panel L": {
+      "source_moved_vertices": 18,
+      "control": "p0-3-6",
+      "hip_BB_before_after": [
+        [
+          -3.958188269179172,
+          -0.9698434414016955,
+          -1.472
+        ],
+        [
+          -4.1581882653026305,
+          -0.9098434450895648,
+          -1.8719999999999999
+        ]
+      ],
+      "max_vertex_delta_BB": 0.45122056690713913
+    },
+    "back skirt panel L": {
+      "source_moved_vertices": 18,
+      "control": "p0-3-6",
+      "hip_BB_before_after": [
+        [
+          -3.916700202417668,
+          -1.0752933721602291,
+          1.418182
+        ],
+        [
+          -3.876700203024728,
+          -0.8652933726773452,
+          1.8831820000000001
+        ]
+      ],
+      "max_vertex_delta_BB": 0.5117860881266704
+    },
+    "outer skirt turn L": {
+      "source_moved_vertices": 12,
+      "control": "p0-2-1",
+      "hip_BB_before_after": [
+        [
+          -3.4837778608946417,
+          -0.12717995788349828,
+          0.0
+        ],
+        [
+          -3.483777860920438,
+          0.3378200374884773,
+          0.0
+        ]
+      ],
+      "max_vertex_delta_BB": 0.4650000000000001
+    },
+    "front skirt panel R": {
+      "source_moved_vertices": 18,
+      "control": "p0-3-6",
+      "hip_BB_before_after": [
+        [
+          3.958188269179172,
+          -0.9698434414016955,
+          -1.472
+        ],
+        [
+          3.9181882707967493,
+          -0.7598434375552503,
+          -1.937
+        ]
+      ],
+      "max_vertex_delta_BB": 0.5117860881266704
+    },
+    "back skirt panel R": {
+      "source_moved_vertices": 18,
+      "control": "p0-3-6",
+      "hip_BB_before_after": [
+        [
+          3.916700202417668,
+          -1.0752933721602291,
+          1.418182
+        ],
+        [
+          4.116700204707614,
+          -0.8652933730915308,
+          1.818182
+        ]
+      ],
+      "max_vertex_delta_BB": 0.49406477308142505
+    },
+    "outer skirt turn R": {
+      "source_moved_vertices": 12,
+      "control": "p0-2-1",
+      "hip_BB_before_after": [
+        [
+          3.4837778608946417,
+          -0.12717995788349828,
+          0.0
+        ],
+        [
+          3.483777860920438,
+          0.3378200374884773,
+          0.0
+        ]
+      ],
+      "max_vertex_delta_BB": 0.4650000000000001
+    }
+  }
+}

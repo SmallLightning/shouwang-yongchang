@@ -1,0 +1,602 @@
+{
+  "source_sha256": "363876c810467fe45201e714e9be94132976ea49a0af3eeb898e098cae7e72f5",
+  "candidate_sha256": "06af03c725c1b4cd7300949d9b6f352cfdde4a0475caffe00960610cffbb4900",
+  "native_direct_sha256": "f53ebf158c54f46a08adebd85218ad25b23b926a03a131673c4086168f74bb4a",
+  "r1_repacked_sha256": "3ff0a910c9b6ea9697d4b2dce940edd0c774da8a2b8e29e3fd343dd2df963838",
+  "core_bones": 27,
+  "native_direct_joints": 70,
+  "native_extra_groups": [
+    "body~body~Chest",
+    "body~body~FootL",
+    "body~body~FootR",
+    "body~body~ForearmL",
+    "body~body~ForearmR",
+    "body~body~HandL",
+    "body~body~HandR",
+    "body~body~Hips",
+    "body~body~Neck",
+    "body~body~ShinL",
+    "body~body~ShinR",
+    "body~body~Spine",
+    "body~body~ThighL",
+    "body~body~ThighR",
+    "body~body~UpperArmL",
+    "body~body~UpperArmR",
+    "enm004_boots~boots~FootL",
+    "enm004_boots~boots~FootR",
+    "enm004_headband~hair~HairRoot",
+    "enm004_headband~wrap~HairRoot",
+    "enm004_head~face~Head",
+    "enm004_outfit~belt~Hips",
+    "enm004_outfit~coat~Chest",
+    "enm004_outfit~coat~Hips",
+    "enm004_outfit~coat~Spine",
+    "enm004_outfit~collar~Chest",
+    "enm004_outfit~cuffs~ForearmL",
+    "enm004_outfit~cuffs~ForearmR",
+    "enm004_outfit~forearm~ForearmL",
+    "enm004_outfit~forearm~ForearmR",
+    "enm004_outfit~legging~ShinL",
+    "enm004_outfit~legging~ShinR",
+    "enm004_outfit~long_coat~SkirtL",
+    "enm004_outfit~long_coat~SkirtR",
+    "enm004_outfit~sash~Hips",
+    "enm004_outfit~sleeve~UpperArmL",
+    "enm004_outfit~sleeve~UpperArmR",
+    "enm004_outfit~trouser_cuffs~ShinL",
+    "enm004_outfit~trouser_cuffs~ShinR",
+    "enm004_outfit~trousers~ThighL",
+    "enm004_outfit~trousers~ThighR",
+    "enm004_outfit~waist_tail_join~Hips",
+    "enm004_outfit~waist_tail~SkirtL"
+  ],
+  "exact_rest_vertices": 7032,
+  "exact_triangles": 3516,
+  "exact_rgba_texture_hw": [
+    1024,
+    256
+  ],
+  "rest_inverse_bind_max_component_difference": 0.0,
+  "clips": {
+    "Idle": {
+      "key_count": 3,
+      "midpoint_count": 2,
+      "candidate_key_count": 3,
+      "repacked_key_count": 3,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.25,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "RaiseHand": {
+      "key_count": 3,
+      "midpoint_count": 2,
+      "candidate_key_count": 3,
+      "repacked_key_count": 3,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.25,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "BendKnee": {
+      "key_count": 25,
+      "midpoint_count": 24,
+      "candidate_key_count": 25,
+      "repacked_key_count": 25,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0208333358168602,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "TurnHead": {
+      "key_count": 3,
+      "midpoint_count": 2,
+      "candidate_key_count": 3,
+      "repacked_key_count": 3,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.25,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Walk": {
+      "key_count": 123,
+      "midpoint_count": 122,
+      "candidate_key_count": 123,
+      "repacked_key_count": 123,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.004166666883975267,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "CrossArms": {
+      "key_count": 6,
+      "midpoint_count": 5,
+      "candidate_key_count": 6,
+      "repacked_key_count": 6,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.10999999940395355,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "DeepBend": {
+      "key_count": 121,
+      "midpoint_count": 120,
+      "candidate_key_count": 121,
+      "repacked_key_count": 121,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.00416666641831398,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Command_Cue_DRAFT": {
+      "key_count": 4,
+      "midpoint_count": 3,
+      "candidate_key_count": 4,
+      "repacked_key_count": 4,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.17499999701976776,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Walk_Stop_A_DRAFT": {
+      "key_count": 91,
+      "midpoint_count": 90,
+      "candidate_key_count": 91,
+      "repacked_key_count": 91,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.004999999888241291,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Walk_Stop_B_DRAFT": {
+      "key_count": 91,
+      "midpoint_count": 90,
+      "candidate_key_count": 91,
+      "repacked_key_count": 91,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.004999999888241291,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Walk_Start_DRAFT": {
+      "key_count": 129,
+      "midpoint_count": 128,
+      "candidate_key_count": 129,
+      "repacked_key_count": 129,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0024999999441206455,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Start_Abort_Early_DRAFT": {
+      "key_count": 129,
+      "midpoint_count": 128,
+      "candidate_key_count": 129,
+      "repacked_key_count": 129,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0016666664741933346,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Start_Abort_Mid_DRAFT": {
+      "key_count": 129,
+      "midpoint_count": 128,
+      "candidate_key_count": 129,
+      "repacked_key_count": 129,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.002031249925494194,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Start_Abort_Late_DRAFT": {
+      "key_count": 129,
+      "midpoint_count": 128,
+      "candidate_key_count": 129,
+      "repacked_key_count": 129,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0024999999441206455,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Resume_Abort_Early_DRAFT": {
+      "key_count": 153,
+      "midpoint_count": 152,
+      "candidate_key_count": 153,
+      "repacked_key_count": 153,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0020888159051537514,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Resume_Abort_Mid_DRAFT": {
+      "key_count": 101,
+      "midpoint_count": 100,
+      "candidate_key_count": 101,
+      "repacked_key_count": 101,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0020749999675899744,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Resume_Abort_Late_DRAFT": {
+      "key_count": 32,
+      "midpoint_count": 31,
+      "candidate_key_count": 32,
+      "repacked_key_count": 32,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0020967740565538406,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Resume_Stop_A_DRAFT": {
+      "key_count": 215,
+      "midpoint_count": 214,
+      "candidate_key_count": 215,
+      "repacked_key_count": 215,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0020833334419876337,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Resume_Stop_B_DRAFT": {
+      "key_count": 95,
+      "midpoint_count": 94,
+      "candidate_key_count": 95,
+      "repacked_key_count": 95,
+      "max_at_key": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0,
+        "vertex": 0,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 0.0,
+        "time_seconds": 0.0020833334419876337,
+        "vertex": 0,
+        "bone": "HairRoot"
+      }
+    },
+    "Stance_Ramp_DRAFT": {
+      "key_count": 33,
+      "midpoint_count": 32,
+      "candidate_key_count": 31,
+      "repacked_key_count": 31,
+      "max_at_key": {
+        "difference_dora": 2.7842209626757233e-10,
+        "time_seconds": 0.03333333507180214,
+        "vertex": 3627,
+        "bone": "FootL"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 2.517091481137922e-10,
+        "time_seconds": 0.03333333320915699,
+        "vertex": 3627,
+        "bone": "FootL"
+      }
+    },
+    "Stance_SideSlope_DRAFT": {
+      "key_count": 33,
+      "midpoint_count": 32,
+      "candidate_key_count": 31,
+      "repacked_key_count": 31,
+      "max_at_key": {
+        "difference_dora": 8.390889174399968e-10,
+        "time_seconds": 0.03333333507180214,
+        "vertex": 5282,
+        "bone": "FootR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 7.58562576246953e-10,
+        "time_seconds": 0.03333333320915699,
+        "vertex": 5282,
+        "bone": "FootR"
+      }
+    },
+    "Ramp_Stop_Trace_DRAFT": {
+      "key_count": 106,
+      "midpoint_count": 105,
+      "candidate_key_count": 106,
+      "repacked_key_count": 106,
+      "max_at_key": {
+        "difference_dora": 6.433201219470414e-09,
+        "time_seconds": 0.20000040531158447,
+        "vertex": 6626,
+        "bone": "SkirtR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 3.27349806330706e-09,
+        "time_seconds": 0.19166705012321472,
+        "vertex": 6626,
+        "bone": "SkirtR"
+      }
+    },
+    "Ramp_Restart_Trace_DRAFT": {
+      "key_count": 218,
+      "midpoint_count": 217,
+      "candidate_key_count": 218,
+      "repacked_key_count": 218,
+      "max_at_key": {
+        "difference_dora": 2.1183050502731893e-08,
+        "time_seconds": 1.450002908706665,
+        "vertex": 5259,
+        "bone": "FootR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 1.0640797949767824e-08,
+        "time_seconds": 1.4583362340927124,
+        "vertex": 5259,
+        "bone": "FootR"
+      }
+    },
+    "Ramp_Stop_Support_DRAFT": {
+      "key_count": 106,
+      "midpoint_count": 105,
+      "candidate_key_count": 106,
+      "repacked_key_count": 106,
+      "max_at_key": {
+        "difference_dora": 6.433201219470414e-09,
+        "time_seconds": 0.20000040531158447,
+        "vertex": 6626,
+        "bone": "SkirtR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 3.27349806330706e-09,
+        "time_seconds": 0.19166705012321472,
+        "vertex": 6626,
+        "bone": "SkirtR"
+      }
+    },
+    "Ramp_Restart_Support_DRAFT": {
+      "key_count": 218,
+      "midpoint_count": 217,
+      "candidate_key_count": 218,
+      "repacked_key_count": 218,
+      "max_at_key": {
+        "difference_dora": 2.1183050502731893e-08,
+        "time_seconds": 1.450002908706665,
+        "vertex": 5259,
+        "bone": "FootR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 1.0640797949767824e-08,
+        "time_seconds": 1.4583362340927124,
+        "vertex": 5259,
+        "bone": "FootR"
+      }
+    },
+    "Ramp_Stop_Sole_DRAFT": {
+      "key_count": 106,
+      "midpoint_count": 105,
+      "candidate_key_count": 106,
+      "repacked_key_count": 106,
+      "max_at_key": {
+        "difference_dora": 6.433201219470414e-09,
+        "time_seconds": 0.20000040531158447,
+        "vertex": 6626,
+        "bone": "SkirtR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 3.27349806330706e-09,
+        "time_seconds": 0.19166705012321472,
+        "vertex": 6626,
+        "bone": "SkirtR"
+      }
+    },
+    "Ramp_Restart_Sole_DRAFT": {
+      "key_count": 218,
+      "midpoint_count": 217,
+      "candidate_key_count": 218,
+      "repacked_key_count": 218,
+      "max_at_key": {
+        "difference_dora": 2.0971639607860004e-08,
+        "time_seconds": 1.450002908706665,
+        "vertex": 5259,
+        "bone": "FootR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 1.0545209701014363e-08,
+        "time_seconds": 1.4583362340927124,
+        "vertex": 5259,
+        "bone": "FootR"
+      }
+    },
+    "Ramp_Stop_Entry_DRAFT": {
+      "key_count": 122,
+      "midpoint_count": 121,
+      "candidate_key_count": 122,
+      "repacked_key_count": 122,
+      "max_at_key": {
+        "difference_dora": 7.388440064423108e-13,
+        "time_seconds": 1.7166701555252075,
+        "vertex": 288,
+        "bone": "HairRoot"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 3.925013632820485e-13,
+        "time_seconds": 0.7250014543533325,
+        "vertex": 3650,
+        "bone": "FootL"
+      }
+    },
+    "Ramp_Restart_Entry_DRAFT": {
+      "key_count": 234,
+      "midpoint_count": 233,
+      "candidate_key_count": 234,
+      "repacked_key_count": 234,
+      "max_at_key": {
+        "difference_dora": 2.0971639588442915e-08,
+        "time_seconds": 1.7166701555252075,
+        "vertex": 5259,
+        "bone": "FootR"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 1.0545209869700197e-08,
+        "time_seconds": 1.7250034809112549,
+        "vertex": 5259,
+        "bone": "FootR"
+      }
+    },
+    "Low_Step_Transfer_Trace_DRAFT": {
+      "key_count": 31,
+      "midpoint_count": 30,
+      "candidate_key_count": 31,
+      "repacked_key_count": 31,
+      "max_at_key": {
+        "difference_dora": 7.302241244032805e-09,
+        "time_seconds": 0.4833343029022217,
+        "vertex": 4994,
+        "bone": "SkirtL"
+      },
+      "max_at_midpoint": {
+        "difference_dora": 4.295074534791948e-09,
+        "time_seconds": 0.47500094771385193,
+        "vertex": 4994,
+        "bone": "SkirtL"
+      }
+    }
+  }
+}

@@ -1,0 +1,1208 @@
+{
+ "base": "3D-ENM-001_v09",
+ "source_front": "-Z",
+ "variants": [
+  "body",
+  "enm001_head@2",
+  "enm001_hair@2",
+  "enm001_outfit@8",
+  "enm001_shoes"
+ ],
+ "target_size": {
+  "blockbench_units": [
+   12.42,
+   34.55,
+   8.06
+  ]
+ },
+ "before": [
+  {
+   "name": "front crossover collar",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -0.13,
+    19.42,
+    -2.47
+   ],
+   "to": [
+    0.8,
+    23.93,
+    -2.1
+   ],
+   "autouv": 1,
+   "color": 0,
+   "rotation": [
+    0,
+    0,
+    -35
+   ],
+   "origin": [
+    0.33,
+    21.86,
+    -2.26
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      33,
+      17,
+      39,
+      23
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      41,
+      17,
+      47,
+      23
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      49,
+      17,
+      55,
+      23
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      57,
+      17,
+      63,
+      23
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      65,
+      17,
+      71,
+      23
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      73,
+      17,
+      79,
+      23
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "25e08209-593b-32a5-ec66-53cf7248363f"
+  },
+  {
+   "name": "broad ochre cloth support",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.72,
+    19.03,
+    -2.3
+   ],
+   "to": [
+    2.68,
+    21.78,
+    -1.82
+   ],
+   "autouv": 1,
+   "color": 5,
+   "origin": [
+    -0.02,
+    20.405,
+    -2.06
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      97,
+      1,
+      103,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      105,
+      1,
+      111,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      113,
+      1,
+      119,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      121,
+      1,
+      127,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      9,
+      7,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      9,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "fd83281b-78cd-ffd9-d199-367cb71623d4"
+  },
+  {
+   "name": "ochre chest band top",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.64,
+    21.04,
+    -2.43
+   ],
+   "to": [
+    2.62,
+    21.76,
+    -2.21
+   ],
+   "autouv": 1,
+   "color": 3,
+   "origin": [
+    -0.01,
+    21.4,
+    -2.32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      1,
+      7,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      9,
+      1,
+      15,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      17,
+      1,
+      23,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      25,
+      1,
+      31,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      33,
+      1,
+      39,
+      7
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      41,
+      1,
+      47,
+      7
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "d0aa012d-1873-fee1-a6b6-c8f6b1367b74"
+  },
+  {
+   "name": "ochre chest band middle",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.75,
+    20.28,
+    -2.42
+   ],
+   "to": [
+    2.5,
+    20.99,
+    -2.21
+   ],
+   "autouv": 1,
+   "color": 1,
+   "origin": [
+    -0.125,
+    20.635,
+    -2.315
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      49,
+      1,
+      55,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      57,
+      1,
+      63,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      65,
+      1,
+      71,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      1,
+      79,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      81,
+      1,
+      87,
+      7
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      89,
+      1,
+      95,
+      7
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "66336a9c-2e2a-be41-3c7e-535793b3a6e3"
+  },
+  {
+   "name": "ochre chest band base",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.61,
+    19.35,
+    -2.37
+   ],
+   "to": [
+    2.66,
+    20.21,
+    -2.16
+   ],
+   "autouv": 1,
+   "color": 7,
+   "origin": [
+    0.025,
+    19.78,
+    -2.265
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      1,
+      7,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      9,
+      1,
+      15,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      17,
+      1,
+      23,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      25,
+      1,
+      31,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      33,
+      1,
+      39,
+      7
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      41,
+      1,
+      47,
+      7
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "2469ff90-b478-8c21-5837-fa0a6edd36ec"
+  }
+ ],
+ "cubes": [
+  {
+   "name": "front crossover collar",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -0.13,
+    21.09,
+    -2.47
+   ],
+   "to": [
+    0.8,
+    23.93,
+    -2.1
+   ],
+   "autouv": 1,
+   "color": 0,
+   "rotation": [
+    0,
+    0,
+    -35
+   ],
+   "origin": [
+    0.33,
+    21.86,
+    -2.26
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      33,
+      17,
+      39,
+      23
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      41,
+      17,
+      47,
+      23
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      49,
+      17,
+      55,
+      23
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      57,
+      17,
+      63,
+      23
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      65,
+      17,
+      71,
+      23
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      73,
+      17,
+      79,
+      23
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "25e08209-593b-32a5-ec66-53cf7248363f"
+  },
+  {
+   "name": "broad ochre cloth support",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.48,
+    17.89,
+    -2.27
+   ],
+   "to": [
+    2.47,
+    21.38,
+    -1.86
+   ],
+   "autouv": 1,
+   "color": 5,
+   "origin": [
+    -0.02,
+    20.405,
+    -2.06
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      113,
+      57,
+      119,
+      63
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      121,
+      57,
+      127,
+      63
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      1,
+      65,
+      7,
+      71
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      9,
+      65,
+      15,
+      71
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      17,
+      65,
+      23,
+      71
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      25,
+      65,
+      31,
+      71
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "fd83281b-78cd-ffd9-d199-367cb71623d4"
+  },
+  {
+   "name": "ochre chest band top",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.3,
+    20.69,
+    -2.43
+   ],
+   "to": [
+    2.31,
+    21.56,
+    -2.23
+   ],
+   "autouv": 1,
+   "color": 3,
+   "origin": [
+    -0.01,
+    21.4,
+    -2.32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      49,
+      25,
+      55,
+      31
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      57,
+      25,
+      63,
+      31
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      65,
+      25,
+      71,
+      31
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      25,
+      79,
+      31
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      81,
+      25,
+      87,
+      31
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      89,
+      25,
+      95,
+      31
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "d0aa012d-1873-fee1-a6b6-c8f6b1367b74"
+  },
+  {
+   "name": "ochre chest band middle",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.41,
+    19.72,
+    -2.42
+   ],
+   "to": [
+    2.42,
+    20.57,
+    -2.22
+   ],
+   "autouv": 1,
+   "color": 1,
+   "origin": [
+    -0.125,
+    20.635,
+    -2.315
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      49,
+      25,
+      55,
+      31
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      57,
+      25,
+      63,
+      31
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      65,
+      25,
+      71,
+      31
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      25,
+      79,
+      31
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      81,
+      25,
+      87,
+      31
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      89,
+      25,
+      95,
+      31
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "66336a9c-2e2a-be41-3c7e-535793b3a6e3"
+  },
+  {
+   "name": "ochre chest band base",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.39,
+    18.81,
+    -2.37
+   ],
+   "to": [
+    2.38,
+    19.59,
+    -2.19
+   ],
+   "autouv": 1,
+   "color": 7,
+   "origin": [
+    0.025,
+    19.78,
+    -2.265
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      49,
+      25,
+      55,
+      31
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      57,
+      25,
+      63,
+      31
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      65,
+      25,
+      71,
+      31
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      25,
+      79,
+      31
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      81,
+      25,
+      87,
+      31
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      89,
+      25,
+      95,
+      31
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "2469ff90-b478-8c21-5837-fa0a6edd36ec"
+  },
+  {
+   "name": "ochre chest lower panel",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.48,
+    17.9,
+    -2.36
+   ],
+   "to": [
+    2.48,
+    18.69,
+    -2.14
+   ],
+   "autouv": 1,
+   "color": 3,
+   "origin": [
+    -0.01,
+    21.4,
+    -2.32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      49,
+      25,
+      55,
+      31
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      57,
+      25,
+      63,
+      31
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      65,
+      25,
+      71,
+      31
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      73,
+      25,
+      79,
+      31
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      81,
+      25,
+      87,
+      31
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      89,
+      25,
+      95,
+      31
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "52e38e8b-7aa3-5b38-b219-6b8164d85b86"
+  },
+  {
+   "name": "ochre chest rim at lower edge",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.36,
+    17.8,
+    -2.35
+   ],
+   "to": [
+    2.36,
+    17.99,
+    -2.13
+   ],
+   "autouv": 1,
+   "color": 3,
+   "origin": [
+    -0.01,
+    21.4,
+    -2.32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      97,
+      1,
+      103,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      105,
+      1,
+      111,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      113,
+      1,
+      119,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      121,
+      1,
+      127,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      9,
+      7,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      9,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "246b3b04-6572-510d-a9c1-2f9805e46c0f"
+  },
+  {
+   "name": "ochre chest return L",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    -2.52,
+    18.71,
+    -2.29
+   ],
+   "to": [
+    -2.34,
+    20.57,
+    -1.87
+   ],
+   "autouv": 1,
+   "color": 3,
+   "origin": [
+    -0.01,
+    21.4,
+    -2.32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      97,
+      1,
+      103,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      105,
+      1,
+      111,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      113,
+      1,
+      119,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      121,
+      1,
+      127,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      9,
+      7,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      9,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "784bd4d2-b181-5557-9f09-c785714457c7"
+  },
+  {
+   "name": "ochre chest return R",
+   "box_uv": false,
+   "render_order": "default",
+   "locked": false,
+   "export": true,
+   "scope": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    2.34,
+    18.68,
+    -2.29
+   ],
+   "to": [
+    2.52,
+    20.56,
+    -1.87
+   ],
+   "autouv": 1,
+   "color": 3,
+   "origin": [
+    -0.01,
+    21.4,
+    -2.32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      97,
+      1,
+      103,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      105,
+      1,
+      111,
+      7
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      113,
+      1,
+      119,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      121,
+      1,
+      127,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      9,
+      7,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      9,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "5368c040-ccd5-5802-afc7-8bf3eb027cbe"
+  }
+ ]
+}

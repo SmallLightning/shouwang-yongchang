@@ -1,0 +1,188 @@
+{
+  "source_sha256": "1d1462b0d5c11ca19afb14d8982484116a33fe94416fa9382d929a81e215813d",
+  "native_sha256": "aba371bda9552727ca02529cb703899985f80f6c6f4214f5c678de7adabac9f8",
+  "reference_sha256": "5f7d3a990257f3777f76c40fb2efed0bb04d713ebb13aa05d15bd686934fc7de",
+  "mesh_count": 122,
+  "equal_primitive_positions_and_indices": 120,
+  "exact_tracks": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend"
+  ],
+  "changed_source_elements": [
+    "back skirt panel L",
+    "back skirt panel R",
+    "chest jacket",
+    "cross linen collar",
+    "folded linen hem L",
+    "folded linen hem R",
+    "front skirt panel L",
+    "front skirt panel R",
+    "inset neckline",
+    "olive sleeve L",
+    "olive sleeve R",
+    "outer skirt turn L",
+    "outer skirt turn R",
+    "rear neck piping",
+    "short linen collar",
+    "shoulder roll L",
+    "shoulder roll R",
+    "shoulder sleeve facet L",
+    "shoulder sleeve facet R",
+    "upper shoulder drape",
+    "waist jacket"
+  ],
+  "sleeve_closed_surface_topology": {
+    "folded linen hem L": {
+      "vertices": 80,
+      "triangles": 160,
+      "signed_volume": 0.0012635030517578123
+    },
+    "folded linen hem R": {
+      "vertices": 80,
+      "triangles": 160,
+      "signed_volume": 0.0012635030517578123
+    }
+  },
+  "same_pose": {
+    "FULL": {
+      "phase": 0.265445799,
+      "clip": "Idle",
+      "changed_pixels": 23296,
+      "bounds": [
+        517,
+        245,
+        764,
+        459
+      ],
+      "files": {
+        "FULL_OLD": "e5ed36a57fe2f13b09e30c154b67ca534e6e6a6c8151604b9ba62858f2ac8e61",
+        "FULL_NEW": "110eadd9ef6c1b16446e188d2cbe2abf9ac45aa206730821c9a52f7bec649668"
+      }
+    },
+    "FRONT": {
+      "phase": 0.250000447,
+      "clip": "Idle",
+      "changed_pixels": 64439,
+      "bounds": [
+        434,
+        219,
+        847,
+        575
+      ],
+      "files": {
+        "FRONT_OLD": "5598d4b71356e90d8afdeb3538cc42284fc23827f18d0042775e3537b3954573",
+        "FRONT_NEW": "dec3d717d6e2bc19d2574b606f46ac6f9ceb118dc110017d11dcdfcb97bf00f4"
+      }
+    },
+    "LEFT": {
+      "phase": 0.250000447,
+      "clip": "Idle",
+      "changed_pixels": 42813,
+      "bounds": [
+        519,
+        201,
+        728,
+        582
+      ],
+      "files": {
+        "LEFT_OLD": "6b613416d8a0627b25f96cfe50cdb6f5250d991ffb886b8f14bf341cb29db0f5",
+        "LEFT_NEW": "14a57f3684ca83ea05c85954b2f0c4bf5f356e1e7b9d7c201add2beb432a1825"
+      }
+    },
+    "RIGHT": {
+      "phase": 0.250000447,
+      "clip": "Idle",
+      "changed_pixels": 45901,
+      "bounds": [
+        532,
+        205,
+        781,
+        569
+      ],
+      "files": {
+        "RIGHT_OLD": "d4d2e47bac74f34f5e45f7e36ac088248601e07caaeddc06367be4097ce72432",
+        "RIGHT_NEW": "857de74c93b8ba1cde02c8cfd13104c1cdfc54bc8fd25f58302d1c47ddca7f35"
+      }
+    },
+    "REAR": {
+      "phase": 0.250000447,
+      "clip": "Idle",
+      "changed_pixels": 57666,
+      "bounds": [
+        433,
+        216,
+        846,
+        578
+      ],
+      "files": {
+        "REAR_OLD": "2df846e8d32c3ffa41ab7e65e620b1caf306a72809fc0d652a269b84ef0b5354",
+        "REAR_NEW": "a19b0aebfbe0f35b13ec2496a62cb123e17a00c28f66252e873f8dbd7d8f8def"
+      }
+    },
+    "WALK": {
+      "phase": 0.500001073,
+      "clip": "Walk",
+      "changed_pixels": 55065,
+      "bounds": [
+        506,
+        223,
+        813,
+        585
+      ],
+      "files": {
+        "WALK_OLD": "315e24570376d67799718a4c52a917580046a115ac8964c2973e66ffb2ed233d",
+        "WALK_NEW": "2e2faa9f8588dd7de22262e18c1dbbe2f51b80394b307e82028c959962da3d95"
+      }
+    },
+    "RAISE": {
+      "phase": 0.516667783,
+      "clip": "RaiseHand",
+      "changed_pixels": 53184,
+      "bounds": [
+        463,
+        183,
+        781,
+        578
+      ],
+      "files": {
+        "RAISE_OLD": "bab8d097ddd0a132465be0027d3e95968deb36491ee40503876251b52693ae10",
+        "RAISE_NEW": "cdfbc00a0ddea29d2c655db6731267b6d4eb67b7a2bfa8091388cac5d8ec80d5"
+      }
+    },
+    "CROSS": {
+      "phase": 0.233333752,
+      "clip": "CrossArms",
+      "changed_pixels": 63942,
+      "bounds": [
+        444,
+        221,
+        841,
+        575
+      ],
+      "files": {
+        "CROSS_OLD": "ccdaad6717d9bdd2c04234cb4d6304c8e9211dab6adf654284fbc7e77b5ae743",
+        "CROSS_NEW": "f4f2ff034eb7a942cdae462cc15f33810696176405713df2cb361e73020c3c3f"
+      }
+    },
+    "BEND": {
+      "phase": 0.533334494,
+      "clip": "BendKnee",
+      "changed_pixels": 42390,
+      "bounds": [
+        519,
+        203,
+        728,
+        593
+      ],
+      "files": {
+        "BEND_OLD": "76494c2af0b54945aea25504a8dbf88498436e84de97387af71d49265aa73522",
+        "BEND_NEW": "32a419e436a99c2506d987070320f99a94027a44f5f4235cee981c6435bb2000"
+      }
+    }
+  }
+}

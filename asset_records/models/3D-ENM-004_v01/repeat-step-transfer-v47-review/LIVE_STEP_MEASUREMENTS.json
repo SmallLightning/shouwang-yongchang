@@ -1,0 +1,7250 @@
+{
+  "rays": 653568,
+  "candidate_sha256": "06af03c725c1b4cd7300949d9b6f352cfdde4a0475caffe00960610cffbb4900",
+  "sample_count": 888,
+  "cases": {
+    "TWO_STEPS": {
+      "events": [
+        {
+          "frame": 59,
+          "event": "ARM",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.11666688,
+          "distance": 0.280625,
+          "height": 0.12
+        },
+        {
+          "frame": 60,
+          "event": "BEGIN",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.13333358,
+          "distance": 0.280625,
+          "height": 0.12000002,
+          "max_joint_position_difference_dora": 5.0274919984282855e-09
+        },
+        {
+          "frame": 90,
+          "event": "COMPLETE",
+          "visible_elapsed": 0.50000107,
+          "source_elapsed": 0.63333476,
+          "distance": 0.0,
+          "height": 0.0,
+          "max_joint_position_difference_dora": 2e-07
+        },
+        {
+          "frame": 119,
+          "event": "ARM",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.11666894,
+          "distance": 0.280625,
+          "height": 0.12
+        },
+        {
+          "frame": 120,
+          "event": "BEGIN",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.13333559,
+          "distance": 0.280625,
+          "height": 0.12,
+          "max_joint_position_difference_dora": 1.6686353104775957e-06
+        },
+        {
+          "frame": 150,
+          "event": "COMPLETE",
+          "visible_elapsed": 0.50000209,
+          "source_elapsed": 1.63333619,
+          "distance": 0.0,
+          "height": 0.0,
+          "max_joint_position_difference_dora": 1.2269323742480515e-06
+        }
+      ],
+      "rows": {
+        "11": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 0.1833337
+        },
+        "12": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.2000004
+        },
+        "13": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 0.2166671
+        },
+        "14": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 0.2333338
+        },
+        "15": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 0.2500005
+        },
+        "16": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 0.2666672
+        },
+        "17": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 0.2833339
+        },
+        "18": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 0.3000006
+        },
+        "19": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 0.3166673
+        },
+        "20": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 0.333334
+        },
+        "21": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 0.3500007
+        },
+        "22": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 0.3666674
+        },
+        "23": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 0.3833341
+        },
+        "24": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 0.4000008
+        },
+        "25": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 0.4166675
+        },
+        "26": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 0.4333342
+        },
+        "27": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 0.4500009
+        },
+        "28": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 0.4666676
+        },
+        "29": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 0.4833343
+        },
+        "30": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 0.500001
+        },
+        "31": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 0.5166677
+        },
+        "32": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 0.5333344
+        },
+        "33": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 0.5500011
+        },
+        "34": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 0.5666678
+        },
+        "35": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 0.5833345
+        },
+        "36": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 0.6000012
+        },
+        "37": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 0.6166679
+        },
+        "38": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 0.6333346
+        },
+        "39": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 0.6500013
+        },
+        "40": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 0.666668
+        },
+        "41": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 0.6833347
+        },
+        "42": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 0.7000014
+        },
+        "43": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 0.7166681
+        },
+        "44": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 0.7333348
+        },
+        "45": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 0.7500015
+        },
+        "46": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 0.7666682
+        },
+        "47": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 0.7833349
+        },
+        "48": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 0.8000016
+        },
+        "49": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 0.8166683
+        },
+        "50": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 0.833335
+        },
+        "51": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.8500017
+        },
+        "52": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.8666684
+        },
+        "53": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 0.8833351
+        },
+        "54": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 0.9000018
+        },
+        "55": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 0.9166685
+        },
+        "56": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 0.9333352
+        },
+        "57": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 0.9500019
+        },
+        "58": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 0.9666686
+        },
+        "59": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 0.9833353
+        },
+        "60": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.13333358,
+          "t": 1.000002
+        },
+        "61": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.15000027,
+          "t": 1.0166687
+        },
+        "62": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.16666697,
+          "t": 1.0333354
+        },
+        "63": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.18333367,
+          "t": 1.0500021
+        },
+        "64": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.20000036,
+          "t": 1.0666688
+        },
+        "65": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.21666706,
+          "t": 1.0833355
+        },
+        "66": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.23333375,
+          "t": 1.1000022
+        },
+        "67": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.25000045,
+          "t": 1.1166689
+        },
+        "68": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.26666716,
+          "t": 1.1333356
+        },
+        "69": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.28333387,
+          "t": 1.1500023
+        },
+        "70": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.30000058,
+          "t": 1.166669
+        },
+        "71": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.31666729,
+          "t": 1.1833357
+        },
+        "72": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.333334,
+          "t": 1.2000024
+        },
+        "73": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.35000071,
+          "t": 1.2166691
+        },
+        "74": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.36666742,
+          "t": 1.2333358
+        },
+        "75": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.38333413,
+          "t": 1.2500025
+        },
+        "76": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.40000084,
+          "t": 1.2666692
+        },
+        "77": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.41666755,
+          "t": 1.2833359
+        },
+        "78": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.43333426,
+          "t": 1.3000026
+        },
+        "79": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.45000097,
+          "t": 1.3166693
+        },
+        "80": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.46666768,
+          "t": 1.333336
+        },
+        "81": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.48333439,
+          "t": 1.3500027
+        },
+        "82": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.50000107,
+          "t": 1.3666694
+        },
+        "83": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.51666778,
+          "t": 1.3833361
+        },
+        "84": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.53333449,
+          "t": 1.4000028
+        },
+        "85": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.5500012,
+          "t": 1.4166695
+        },
+        "86": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.56666791,
+          "t": 1.4333362
+        },
+        "87": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.58333462,
+          "t": 1.4500029
+        },
+        "88": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.60000134,
+          "t": 1.4666696
+        },
+        "89": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.61666805,
+          "t": 1.4833363
+        },
+        "90": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 1.500003
+        },
+        "91": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.65000147,
+          "source_phase": 0.65000147,
+          "t": 1.5166697
+        },
+        "92": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.66666818,
+          "source_phase": 0.66666818,
+          "t": 1.5333364
+        },
+        "93": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.68333489,
+          "source_phase": 0.68333489,
+          "t": 1.5500031
+        },
+        "94": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.7000016,
+          "source_phase": 0.7000016,
+          "t": 1.5666698
+        },
+        "95": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.71666831,
+          "source_phase": 0.71666831,
+          "t": 1.5833365
+        },
+        "96": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.73333502,
+          "source_phase": 0.73333502,
+          "t": 1.6000032
+        },
+        "97": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.75000173,
+          "source_phase": 0.75000173,
+          "t": 1.6166699
+        },
+        "98": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.76666844,
+          "source_phase": 0.76666844,
+          "t": 1.6333366
+        },
+        "99": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.78333515,
+          "source_phase": 0.78333515,
+          "t": 1.6500033
+        },
+        "100": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.80000186,
+          "source_phase": 0.80000186,
+          "t": 1.66667
+        },
+        "101": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.81666857,
+          "source_phase": 0.81666857,
+          "t": 1.6833367
+        },
+        "102": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.83333528,
+          "source_phase": 0.83333528,
+          "t": 1.7000034
+        },
+        "103": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.85000199,
+          "source_phase": 0.85000199,
+          "t": 1.7166701
+        },
+        "104": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.8666687,
+          "source_phase": 0.8666687,
+          "t": 1.7333368
+        },
+        "105": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.88333541,
+          "source_phase": 0.88333541,
+          "t": 1.7500035
+        },
+        "106": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.90000212,
+          "source_phase": 0.90000212,
+          "t": 1.7666702
+        },
+        "107": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.91666883,
+          "source_phase": 0.91666883,
+          "t": 1.7833369
+        },
+        "108": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.93333554,
+          "source_phase": 0.93333554,
+          "t": 1.8000036
+        },
+        "109": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.95000225,
+          "source_phase": 0.95000225,
+          "t": 1.8166703
+        },
+        "110": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.96666896,
+          "source_phase": 0.96666896,
+          "t": 1.833337
+        },
+        "111": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.98333567,
+          "source_phase": 0.98333567,
+          "t": 1.8500037
+        },
+        "112": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.00000238,
+          "source_phase": 1.00000238,
+          "t": 1.8666704
+        },
+        "113": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.01666903,
+          "source_phase": 1.01666903,
+          "t": 1.8833371
+        },
+        "114": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.03333569,
+          "source_phase": 1.03333569,
+          "t": 1.9000038
+        },
+        "115": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.05000234,
+          "source_phase": 1.05000234,
+          "t": 1.9166705
+        },
+        "116": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.06666899,
+          "source_phase": 1.06666899,
+          "t": 1.9333372
+        },
+        "117": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.08333564,
+          "source_phase": 1.08333564,
+          "t": 1.9500039
+        },
+        "118": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.10000229,
+          "source_phase": 1.10000229,
+          "t": 1.9666706
+        },
+        "119": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.11666894,
+          "source_phase": 1.11666894,
+          "t": 1.9833373
+        },
+        "120": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0,
+          "source_phase": 1.13333559,
+          "t": 2.000004
+        },
+        "121": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 1.15000224,
+          "t": 2.0166707
+        },
+        "122": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 1.16666889,
+          "t": 2.0333374
+        },
+        "123": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 1.18333554,
+          "t": 2.0500041
+        },
+        "124": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 1.20000219,
+          "t": 2.0666708
+        },
+        "125": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 1.21666884,
+          "t": 2.0833375
+        },
+        "126": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 1.23333549,
+          "t": 2.1000042
+        },
+        "127": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 1.25000215,
+          "t": 2.1166709
+        },
+        "128": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 1.2666688,
+          "t": 2.1333376
+        },
+        "129": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 1.28333545,
+          "t": 2.1500043
+        },
+        "130": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 1.3000021,
+          "t": 2.166671
+        },
+        "131": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 1.31666875,
+          "t": 2.1833377
+        },
+        "132": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 1.3333354,
+          "t": 2.2000044
+        },
+        "133": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 1.35000205,
+          "t": 2.2166711
+        },
+        "134": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 1.3666687,
+          "t": 2.2333378
+        },
+        "135": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 1.38333535,
+          "t": 2.2500045
+        },
+        "136": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 1.400002,
+          "t": 2.2666712
+        },
+        "137": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 1.41666865,
+          "t": 2.2833379
+        },
+        "138": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 1.4333353,
+          "t": 2.3000046
+        },
+        "139": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 1.45000196,
+          "t": 2.3166713
+        },
+        "140": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 1.46666861,
+          "t": 2.333338
+        },
+        "141": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 1.48333526,
+          "t": 2.3500047
+        },
+        "142": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 1.50000191,
+          "t": 2.3666714
+        },
+        "143": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 1.51666856,
+          "t": 2.3833381
+        },
+        "144": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 1.53333521,
+          "t": 2.4000048
+        },
+        "145": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 1.55000186,
+          "t": 2.4166715
+        },
+        "146": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 1.56666851,
+          "t": 2.4333382
+        },
+        "147": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 1.58333516,
+          "t": 2.4500059
+        },
+        "148": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.46666867,
+          "source_phase": 1.60000288,
+          "t": 2.4666726
+        },
+        "149": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.48333538,
+          "source_phase": 1.61666954,
+          "t": 2.4833393
+        },
+        "150": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.63333619,
+          "source_phase": 1.63333619,
+          "t": 2.500006
+        },
+        "151": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.65000284,
+          "source_phase": 1.65000284,
+          "t": 2.5166727
+        },
+        "152": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.66666949,
+          "source_phase": 1.66666949,
+          "t": 2.5333394
+        },
+        "153": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.68333614,
+          "source_phase": 1.68333614,
+          "t": 2.5500061
+        },
+        "154": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.70000279,
+          "source_phase": 1.70000279,
+          "t": 2.5666728
+        },
+        "155": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.71666944,
+          "source_phase": 1.71666944,
+          "t": 2.5833395
+        },
+        "156": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.73333609,
+          "source_phase": 1.73333609,
+          "t": 2.6000062
+        },
+        "157": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.75000274,
+          "source_phase": 1.75000274,
+          "t": 2.6166729
+        },
+        "158": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.76666939,
+          "source_phase": 1.76666939,
+          "t": 2.6333396
+        },
+        "159": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.78333604,
+          "source_phase": 1.78333604,
+          "t": 2.6500063
+        },
+        "160": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.80000269,
+          "source_phase": 1.80000269,
+          "t": 2.666673
+        },
+        "161": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.81666934,
+          "source_phase": 1.81666934,
+          "t": 2.6833397
+        },
+        "162": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.833336,
+          "source_phase": 1.833336,
+          "t": 2.7000064
+        },
+        "163": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.85000265,
+          "source_phase": 1.85000265,
+          "t": 2.7166731
+        },
+        "164": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.8666693,
+          "source_phase": 1.8666693,
+          "t": 2.7333398
+        },
+        "165": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.88333595,
+          "source_phase": 1.88333595,
+          "t": 2.7500065
+        },
+        "166": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.9000026,
+          "source_phase": 1.9000026,
+          "t": 2.7666732
+        },
+        "167": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.91666925,
+          "source_phase": 1.91666925,
+          "t": 2.7833399
+        },
+        "168": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.9333359,
+          "source_phase": 1.9333359,
+          "t": 2.8000066
+        },
+        "169": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.95000255,
+          "source_phase": 1.95000255,
+          "t": 2.8166733
+        },
+        "170": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.9666692,
+          "source_phase": 1.9666692,
+          "t": 2.83334
+        },
+        "171": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.98333585,
+          "source_phase": 1.98333585,
+          "t": 2.8500067
+        },
+        "172": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.00000262,
+          "source_phase": 2.00000262,
+          "t": 2.8666734
+        },
+        "173": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.01666927,
+          "source_phase": 2.01666927,
+          "t": 2.8833401
+        },
+        "174": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.03333592,
+          "source_phase": 2.03333592,
+          "t": 2.9000068
+        },
+        "175": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.05000257,
+          "source_phase": 2.05000257,
+          "t": 2.9166735
+        },
+        "176": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.06666923,
+          "source_phase": 2.06666923,
+          "t": 2.9333402
+        },
+        "177": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.08333588,
+          "source_phase": 2.08333588,
+          "t": 2.9500069
+        },
+        "178": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.10000253,
+          "source_phase": 2.10000253,
+          "t": 2.9666736
+        },
+        "179": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.11666918,
+          "source_phase": 2.11666918,
+          "t": 2.9833403
+        },
+        "180": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.13333583,
+          "source_phase": 2.13333583,
+          "t": 3.000007
+        },
+        "181": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.15000248,
+          "source_phase": 2.15000248,
+          "t": 3.0166737
+        },
+        "182": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.16666913,
+          "source_phase": 2.16666913,
+          "t": 3.0333404
+        },
+        "183": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.18333578,
+          "source_phase": 2.18333578,
+          "t": 3.0500071
+        },
+        "184": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.20000243,
+          "source_phase": 2.20000243,
+          "t": 3.0666738
+        },
+        "185": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.21666908,
+          "source_phase": 2.21666908,
+          "t": 3.0833405
+        },
+        "186": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.23333573,
+          "source_phase": 2.23333573,
+          "t": 3.1000072
+        },
+        "187": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.25000238,
+          "source_phase": 2.25000238,
+          "t": 3.1166739
+        },
+        "188": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.26666903,
+          "source_phase": 2.26666903,
+          "t": 3.1333406
+        },
+        "189": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.28333569,
+          "source_phase": 2.28333569,
+          "t": 3.1500073
+        },
+        "190": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.30000234,
+          "source_phase": 2.30000234,
+          "t": 3.166674
+        },
+        "191": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.31666899,
+          "source_phase": 2.31666899,
+          "t": 3.1833407
+        },
+        "192": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.33333564,
+          "source_phase": 2.33333564,
+          "t": 3.2000074
+        },
+        "193": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.35000229,
+          "source_phase": 2.35000229,
+          "t": 3.2166741
+        },
+        "194": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.36666894,
+          "source_phase": 2.36666894,
+          "t": 3.2333408
+        },
+        "195": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.38333559,
+          "source_phase": 2.38333559,
+          "t": 3.2500075
+        },
+        "196": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.40000224,
+          "source_phase": 2.40000224,
+          "t": 3.2666742
+        },
+        "197": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.41666889,
+          "source_phase": 2.41666889,
+          "t": 3.2833409
+        },
+        "198": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.43333554,
+          "source_phase": 2.43333554,
+          "t": 3.3000076
+        },
+        "199": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.45000219,
+          "source_phase": 2.45000219,
+          "t": 3.3166743
+        },
+        "200": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.46666884,
+          "source_phase": 2.46666884,
+          "t": 3.333341
+        },
+        "201": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.48333549,
+          "source_phase": 2.48333549,
+          "t": 3.3500077
+        },
+        "202": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.50000215,
+          "source_phase": 2.50000215,
+          "t": 3.3666744
+        },
+        "203": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.5166688,
+          "source_phase": 2.5166688,
+          "t": 3.3833411
+        },
+        "204": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.53333545,
+          "source_phase": 2.53333545,
+          "t": 3.4000078
+        },
+        "205": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.5500021,
+          "source_phase": 2.5500021,
+          "t": 3.4166745
+        },
+        "206": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.56666875,
+          "source_phase": 2.56666875,
+          "t": 3.4333412
+        },
+        "207": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.5833354,
+          "source_phase": 2.5833354,
+          "t": 3.4500079
+        },
+        "208": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.60000205,
+          "source_phase": 2.60000205,
+          "t": 3.4666746
+        },
+        "209": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.6166687,
+          "source_phase": 2.6166687,
+          "t": 3.4833413
+        },
+        "210": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.63333535,
+          "source_phase": 2.63333535,
+          "t": 3.500008
+        },
+        "211": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.650002,
+          "source_phase": 2.650002,
+          "t": 3.5166747
+        },
+        "212": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.66666865,
+          "source_phase": 2.66666865,
+          "t": 3.5333414
+        },
+        "213": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.6833353,
+          "source_phase": 2.6833353,
+          "t": 3.5500081
+        },
+        "214": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.70000196,
+          "source_phase": 2.70000196,
+          "t": 3.5666748
+        },
+        "215": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.71666861,
+          "source_phase": 2.71666861,
+          "t": 3.5833415
+        },
+        "216": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.73333526,
+          "source_phase": 2.73333526,
+          "t": 3.6000082
+        },
+        "217": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.75000191,
+          "source_phase": 2.75000191,
+          "t": 3.6166749
+        },
+        "218": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.76666856,
+          "source_phase": 2.76666856,
+          "t": 3.6333416
+        },
+        "219": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.7782414,
+          "source_phase": 2.7782414,
+          "t": 3.6500083
+        },
+        "220": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.78177738,
+          "source_phase": 2.78177738,
+          "t": 3.666675
+        },
+        "221": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 3.6833417
+        },
+        "222": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 3.7000084
+        },
+        "223": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 3.7166751
+        },
+        "224": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 3.7333418
+        },
+        "225": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 3.7500085
+        },
+        "226": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 3.7666752
+        },
+        "227": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 3.7833419
+        },
+        "228": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 3.8000086
+        },
+        "229": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 3.8166753
+        },
+        "230": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 3.833342
+        },
+        "231": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 3.8500087
+        },
+        "232": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 3.8666754
+        },
+        "233": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 3.8833421
+        },
+        "234": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 3.9000088
+        },
+        "235": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 3.9166755
+        },
+        "236": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 3.9333422
+        },
+        "237": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 3.9500089
+        },
+        "238": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 3.9666756
+        },
+        "239": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 3.9833423
+        },
+        "240": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 4.000009
+        },
+        "241": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 4.0166757
+        },
+        "242": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 4.0333424
+        },
+        "243": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 4.0500091
+        },
+        "244": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 4.0666758
+        },
+        "245": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 4.0833425
+        },
+        "246": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 4.1000092
+        },
+        "247": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 4.1166759
+        },
+        "248": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 4.1333426
+        },
+        "249": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 4.1500093
+        },
+        "250": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 4.166676
+        },
+        "251": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 4.1833427
+        },
+        "252": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 4.2000094
+        },
+        "253": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 4.2166761
+        },
+        "254": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 4.2333428
+        },
+        "255": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 4.2500095
+        },
+        "256": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 4.2666762
+        },
+        "257": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 4.2833429
+        },
+        "258": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 4.3000096
+        },
+        "259": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 4.3166763
+        },
+        "260": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 4.333343
+        },
+        "261": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 4.3500097
+        },
+        "262": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 4.3666764
+        },
+        "263": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 4.3833431
+        },
+        "264": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 4.4000098
+        },
+        "265": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 4.4166765
+        },
+        "266": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 4.4333432
+        },
+        "267": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 4.4500099
+        },
+        "268": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 4.4666766
+        },
+        "269": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 4.4833433
+        },
+        "270": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 4.50001
+        },
+        "271": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 4.5166767
+        },
+        "272": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 4.5333434
+        },
+        "273": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 4.5500101
+        },
+        "274": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 4.5666768
+        },
+        "275": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 4.5833435
+        },
+        "276": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 4.6000102
+        },
+        "277": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 4.6166769
+        },
+        "278": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 4.6333436
+        },
+        "279": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 4.6500103
+        },
+        "280": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 4.666677
+        },
+        "281": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 4.6833437
+        },
+        "282": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 4.7000104
+        },
+        "283": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 4.7166771
+        },
+        "284": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 4.7333438
+        },
+        "285": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 4.7500105
+        },
+        "286": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 4.7666772
+        },
+        "287": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 4.7833439
+        },
+        "288": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 4.8000106
+        },
+        "289": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 4.8166773
+        },
+        "290": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 4.833344
+        },
+        "291": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 4.8500107
+        },
+        "292": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 4.8666774
+        },
+        "293": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 4.8833441
+        },
+        "294": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 4.9000108
+        },
+        "295": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 4.9166786
+        },
+        "296": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.60000241,
+          "source_phase": 0.60000241,
+          "t": 4.9333453
+        },
+        "297": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.61666912,
+          "source_phase": 0.61666912,
+          "t": 4.950012
+        },
+        "298": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.63333583,
+          "source_phase": 0.63333583,
+          "t": 4.9666787
+        },
+        "299": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.65000254,
+          "source_phase": 0.65000254,
+          "t": 4.9833454
+        },
+        "300": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.66666925,
+          "source_phase": 0.66666925,
+          "t": 5.0000121
+        },
+        "301": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.68333596,
+          "source_phase": 0.68333596,
+          "t": 5.0166788
+        },
+        "302": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.70000267,
+          "source_phase": 0.70000267,
+          "t": 5.0333455
+        },
+        "303": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.71666938,
+          "source_phase": 0.71666938,
+          "t": 5.0500122
+        },
+        "304": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.73333609,
+          "source_phase": 0.73333609,
+          "t": 5.0666789
+        },
+        "305": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.7500028,
+          "source_phase": 0.7500028,
+          "t": 5.0833456
+        },
+        "306": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.76666951,
+          "source_phase": 0.76666951,
+          "t": 5.1000123
+        }
+      }
+    },
+    "TWO_STEPS_PHASE_MISS": {
+      "events": [
+        {
+          "frame": 59,
+          "event": "ARM",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.11666688,
+          "distance": 0.280625,
+          "height": 0.12
+        },
+        {
+          "frame": 60,
+          "event": "BEGIN",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.13333358,
+          "distance": 0.280625,
+          "height": 0.12000002,
+          "max_joint_position_difference_dora": 5.0274919984282855e-09
+        },
+        {
+          "frame": 90,
+          "event": "COMPLETE",
+          "visible_elapsed": 0.50000107,
+          "source_elapsed": 0.63333476,
+          "distance": 0.0,
+          "height": 0.0,
+          "max_joint_position_difference_dora": 2e-07
+        }
+      ],
+      "rows": {
+        "11": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 0.1833337
+        },
+        "12": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.2000004
+        },
+        "13": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 0.2166671
+        },
+        "14": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 0.2333338
+        },
+        "15": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 0.2500005
+        },
+        "16": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 0.2666672
+        },
+        "17": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 0.2833339
+        },
+        "18": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 0.3000006
+        },
+        "19": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 0.3166673
+        },
+        "20": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 0.333334
+        },
+        "21": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 0.3500007
+        },
+        "22": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 0.3666674
+        },
+        "23": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 0.3833341
+        },
+        "24": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 0.4000008
+        },
+        "25": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 0.4166675
+        },
+        "26": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 0.4333342
+        },
+        "27": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 0.4500009
+        },
+        "28": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 0.4666676
+        },
+        "29": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 0.4833343
+        },
+        "30": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 0.500001
+        },
+        "31": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 0.5166677
+        },
+        "32": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 0.5333344
+        },
+        "33": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 0.5500011
+        },
+        "34": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 0.5666678
+        },
+        "35": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 0.5833345
+        },
+        "36": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 0.6000012
+        },
+        "37": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 0.6166679
+        },
+        "38": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 0.6333346
+        },
+        "39": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 0.6500013
+        },
+        "40": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 0.666668
+        },
+        "41": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 0.6833347
+        },
+        "42": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 0.7000014
+        },
+        "43": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 0.7166681
+        },
+        "44": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 0.7333348
+        },
+        "45": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 0.7500015
+        },
+        "46": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 0.7666682
+        },
+        "47": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 0.7833349
+        },
+        "48": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 0.8000016
+        },
+        "49": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 0.8166683
+        },
+        "50": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 0.833335
+        },
+        "51": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.8500017
+        },
+        "52": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.8666684
+        },
+        "53": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 0.8833351
+        },
+        "54": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 0.9000018
+        },
+        "55": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 0.9166685
+        },
+        "56": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 0.9333352
+        },
+        "57": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 0.9500019
+        },
+        "58": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 0.9666686
+        },
+        "59": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 0.9833353
+        },
+        "60": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.13333358,
+          "t": 1.000002
+        },
+        "61": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.15000027,
+          "t": 1.0166687
+        },
+        "62": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.16666697,
+          "t": 1.0333354
+        },
+        "63": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.18333367,
+          "t": 1.0500021
+        },
+        "64": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.20000036,
+          "t": 1.0666688
+        },
+        "65": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.21666706,
+          "t": 1.0833355
+        },
+        "66": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.23333375,
+          "t": 1.1000022
+        },
+        "67": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.25000045,
+          "t": 1.1166689
+        },
+        "68": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.26666716,
+          "t": 1.1333356
+        },
+        "69": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.28333387,
+          "t": 1.1500023
+        },
+        "70": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.30000058,
+          "t": 1.166669
+        },
+        "71": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.31666729,
+          "t": 1.1833357
+        },
+        "72": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.333334,
+          "t": 1.2000024
+        },
+        "73": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.35000071,
+          "t": 1.2166691
+        },
+        "74": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.36666742,
+          "t": 1.2333358
+        },
+        "75": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.38333413,
+          "t": 1.2500025
+        },
+        "76": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.40000084,
+          "t": 1.2666692
+        },
+        "77": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.41666755,
+          "t": 1.2833359
+        },
+        "78": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.43333426,
+          "t": 1.3000026
+        },
+        "79": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.45000097,
+          "t": 1.3166693
+        },
+        "80": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.46666768,
+          "t": 1.333336
+        },
+        "81": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.48333439,
+          "t": 1.3500027
+        },
+        "82": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.50000107,
+          "t": 1.3666694
+        },
+        "83": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.51666778,
+          "t": 1.3833361
+        },
+        "84": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.53333449,
+          "t": 1.4000028
+        },
+        "85": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.5500012,
+          "t": 1.4166695
+        },
+        "86": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.56666791,
+          "t": 1.4333362
+        },
+        "87": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.58333462,
+          "t": 1.4500029
+        },
+        "88": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.60000134,
+          "t": 1.4666696
+        },
+        "89": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.61666805,
+          "t": 1.4833363
+        },
+        "90": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 1.500003
+        },
+        "91": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.65000147,
+          "source_phase": 0.65000147,
+          "t": 1.5166697
+        },
+        "92": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.66666818,
+          "source_phase": 0.66666818,
+          "t": 1.5333364
+        },
+        "93": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.68333489,
+          "source_phase": 0.68333489,
+          "t": 1.5500031
+        },
+        "94": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.7000016,
+          "source_phase": 0.7000016,
+          "t": 1.5666698
+        },
+        "95": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.71666831,
+          "source_phase": 0.71666831,
+          "t": 1.5833365
+        },
+        "96": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.73333502,
+          "source_phase": 0.73333502,
+          "t": 1.6000032
+        },
+        "97": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.75000173,
+          "source_phase": 0.75000173,
+          "t": 1.6166699
+        },
+        "98": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.76666844,
+          "source_phase": 0.76666844,
+          "t": 1.6333366
+        },
+        "99": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.78333515,
+          "source_phase": 0.78333515,
+          "t": 1.6500033
+        },
+        "100": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.80000186,
+          "source_phase": 0.80000186,
+          "t": 1.66667
+        },
+        "101": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.81666857,
+          "source_phase": 0.81666857,
+          "t": 1.6833367
+        },
+        "102": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.83333528,
+          "source_phase": 0.83333528,
+          "t": 1.7000034
+        },
+        "103": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.85000199,
+          "source_phase": 0.85000199,
+          "t": 1.7166701
+        },
+        "104": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.8666687,
+          "source_phase": 0.8666687,
+          "t": 1.7333368
+        },
+        "105": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.88333541,
+          "source_phase": 0.88333541,
+          "t": 1.7500035
+        },
+        "106": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.90000212,
+          "source_phase": 0.90000212,
+          "t": 1.7666702
+        },
+        "107": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.91666883,
+          "source_phase": 0.91666883,
+          "t": 1.7833369
+        },
+        "108": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.93333554,
+          "source_phase": 0.93333554,
+          "t": 1.8000036
+        },
+        "109": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.95000225,
+          "source_phase": 0.95000225,
+          "t": 1.8166703
+        },
+        "110": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.96666896,
+          "source_phase": 0.96666896,
+          "t": 1.833337
+        },
+        "111": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.98333567,
+          "source_phase": 0.98333567,
+          "t": 1.8500037
+        },
+        "112": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.00000238,
+          "source_phase": 1.00000238,
+          "t": 1.8666704
+        },
+        "113": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.01666903,
+          "source_phase": 1.01666903,
+          "t": 1.8833371
+        },
+        "114": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.03333569,
+          "source_phase": 1.03333569,
+          "t": 1.9000038
+        },
+        "115": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.05000234,
+          "source_phase": 1.05000234,
+          "t": 1.9166705
+        },
+        "116": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.06666899,
+          "source_phase": 1.06666899,
+          "t": 1.9333372
+        },
+        "117": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.08333564,
+          "source_phase": 1.08333564,
+          "t": 1.9500039
+        },
+        "118": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.10000229,
+          "source_phase": 1.10000229,
+          "t": 1.9666706
+        },
+        "119": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.11666894,
+          "source_phase": 1.11666894,
+          "t": 1.9833373
+        },
+        "120": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.13333559,
+          "source_phase": 1.13333559,
+          "t": 2.000004
+        },
+        "121": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.15000224,
+          "source_phase": 1.15000224,
+          "t": 2.0166707
+        },
+        "122": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.16666889,
+          "source_phase": 1.16666889,
+          "t": 2.0333374
+        },
+        "123": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.18333554,
+          "source_phase": 1.18333554,
+          "t": 2.0500041
+        },
+        "124": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.20000219,
+          "source_phase": 1.20000219,
+          "t": 2.0666708
+        },
+        "125": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.21666884,
+          "source_phase": 1.21666884,
+          "t": 2.0833375
+        },
+        "126": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.23333549,
+          "source_phase": 1.23333549,
+          "t": 2.1000042
+        },
+        "127": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.25000215,
+          "source_phase": 1.25000215,
+          "t": 2.1166709
+        },
+        "128": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.2666688,
+          "source_phase": 1.2666688,
+          "t": 2.1333376
+        },
+        "129": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.28333545,
+          "source_phase": 1.28333545,
+          "t": 2.1500043
+        },
+        "130": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.3000021,
+          "source_phase": 1.3000021,
+          "t": 2.166671
+        },
+        "131": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.31666875,
+          "source_phase": 1.31666875,
+          "t": 2.1833377
+        },
+        "132": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.3333354,
+          "source_phase": 1.3333354,
+          "t": 2.2000044
+        },
+        "133": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.35000205,
+          "source_phase": 1.35000205,
+          "t": 2.2166711
+        },
+        "134": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.3666687,
+          "source_phase": 1.3666687,
+          "t": 2.2333378
+        },
+        "135": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.38333535,
+          "source_phase": 1.38333535,
+          "t": 2.2500045
+        },
+        "136": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.400002,
+          "source_phase": 1.400002,
+          "t": 2.2666712
+        },
+        "137": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.41666865,
+          "source_phase": 1.41666865,
+          "t": 2.2833379
+        },
+        "138": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.4333353,
+          "source_phase": 1.4333353,
+          "t": 2.3000046
+        },
+        "139": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.45000196,
+          "source_phase": 1.45000196,
+          "t": 2.3166713
+        },
+        "140": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.46666861,
+          "source_phase": 1.46666861,
+          "t": 2.333338
+        },
+        "141": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.48333526,
+          "source_phase": 1.48333526,
+          "t": 2.3500047
+        },
+        "142": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.50000191,
+          "source_phase": 1.50000191,
+          "t": 2.3666714
+        },
+        "143": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.51666856,
+          "source_phase": 1.51666856,
+          "t": 2.3833381
+        },
+        "144": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.53333521,
+          "source_phase": 1.53333521,
+          "t": 2.4000048
+        },
+        "145": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.55000186,
+          "source_phase": 1.55000186,
+          "t": 2.4166715
+        },
+        "146": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.56666851,
+          "source_phase": 1.56666851,
+          "t": 2.4333382
+        },
+        "147": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.58333516,
+          "source_phase": 1.58333516,
+          "t": 2.4500049
+        },
+        "148": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.60000181,
+          "source_phase": 1.60000181,
+          "t": 2.4666716
+        },
+        "149": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.61666846,
+          "source_phase": 1.61666846,
+          "t": 2.4833383
+        },
+        "150": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.63333511,
+          "source_phase": 1.63333511,
+          "t": 2.500005
+        },
+        "151": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.65000176,
+          "source_phase": 1.65000176,
+          "t": 2.5166717
+        },
+        "152": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.66666842,
+          "source_phase": 1.66666842,
+          "t": 2.5333384
+        },
+        "153": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.68333507,
+          "source_phase": 1.68333507,
+          "t": 2.5500051
+        },
+        "154": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.70000172,
+          "source_phase": 1.70000172,
+          "t": 2.5666718
+        },
+        "155": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.71666837,
+          "source_phase": 1.71666837,
+          "t": 2.5833385
+        },
+        "156": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.73333502,
+          "source_phase": 1.73333502,
+          "t": 2.6000052
+        },
+        "157": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.75000167,
+          "source_phase": 1.75000167,
+          "t": 2.6166719
+        },
+        "158": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.76666832,
+          "source_phase": 1.76666832,
+          "t": 2.6333386
+        },
+        "159": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.78333497,
+          "source_phase": 1.78333497,
+          "t": 2.6500053
+        },
+        "160": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.80000162,
+          "source_phase": 1.80000162,
+          "t": 2.666672
+        },
+        "161": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.81666827,
+          "source_phase": 1.81666827,
+          "t": 2.6833387
+        },
+        "162": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.83333492,
+          "source_phase": 1.83333492,
+          "t": 2.7000054
+        },
+        "163": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.85000157,
+          "source_phase": 1.85000157,
+          "t": 2.7166721
+        },
+        "164": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.86666822,
+          "source_phase": 1.86666822,
+          "t": 2.7333388
+        },
+        "165": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.88333488,
+          "source_phase": 1.88333488,
+          "t": 2.7500055
+        },
+        "166": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.90000153,
+          "source_phase": 1.90000153,
+          "t": 2.7666722
+        },
+        "167": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.91666818,
+          "source_phase": 1.91666818,
+          "t": 2.783346
+        },
+        "168": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.93334198,
+          "source_phase": 1.93334198,
+          "t": 2.8000127
+        },
+        "169": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.95000863,
+          "source_phase": 1.95000863,
+          "t": 2.8166794
+        },
+        "170": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.96667528,
+          "source_phase": 1.96667528,
+          "t": 2.8333461
+        },
+        "171": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.98334193,
+          "source_phase": 1.98334193,
+          "t": 2.8500128
+        },
+        "172": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.00000858,
+          "source_phase": 2.00000858,
+          "t": 2.8666795
+        },
+        "173": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.01667523,
+          "source_phase": 2.01667523,
+          "t": 2.8833462
+        },
+        "174": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.03334188,
+          "source_phase": 2.03334188,
+          "t": 2.9000129
+        },
+        "175": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.05000854,
+          "source_phase": 2.05000854,
+          "t": 2.9166796
+        },
+        "176": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.06667519,
+          "source_phase": 2.06667519,
+          "t": 2.9333463
+        },
+        "177": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.08334184,
+          "source_phase": 2.08334184,
+          "t": 2.950013
+        },
+        "178": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.10000849,
+          "source_phase": 2.10000849,
+          "t": 2.9666797
+        },
+        "179": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.11667514,
+          "source_phase": 2.11667514,
+          "t": 2.9833464
+        },
+        "180": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.13334179,
+          "source_phase": 2.13334179,
+          "t": 3.0000131
+        },
+        "181": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.15000844,
+          "source_phase": 2.15000844,
+          "t": 3.0166798
+        },
+        "182": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.16667509,
+          "source_phase": 2.16667509,
+          "t": 3.0333465
+        },
+        "183": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.18334174,
+          "source_phase": 2.18334174,
+          "t": 3.0500132
+        },
+        "184": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.20000839,
+          "source_phase": 2.20000839,
+          "t": 3.0666799
+        },
+        "185": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.21667504,
+          "source_phase": 2.21667504,
+          "t": 3.0833466
+        },
+        "186": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.23334169,
+          "source_phase": 2.23334169,
+          "t": 3.1000133
+        },
+        "187": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.25000834,
+          "source_phase": 2.25000834,
+          "t": 3.11668
+        },
+        "188": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.266675,
+          "source_phase": 2.266675,
+          "t": 3.1333467
+        },
+        "189": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.28334165,
+          "source_phase": 2.28334165,
+          "t": 3.1500134
+        },
+        "190": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.3000083,
+          "source_phase": 2.3000083,
+          "t": 3.1666801
+        },
+        "191": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.31667495,
+          "source_phase": 2.31667495,
+          "t": 3.1833468
+        },
+        "192": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.3333416,
+          "source_phase": 2.3333416,
+          "t": 3.2000135
+        },
+        "193": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.35000825,
+          "source_phase": 2.35000825,
+          "t": 3.2166802
+        },
+        "194": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.3666749,
+          "source_phase": 2.3666749,
+          "t": 3.2333469
+        },
+        "195": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.38334155,
+          "source_phase": 2.38334155,
+          "t": 3.2500136
+        },
+        "196": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.4000082,
+          "source_phase": 2.4000082,
+          "t": 3.2666803
+        },
+        "197": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.41667485,
+          "source_phase": 2.41667485,
+          "t": 3.283347
+        },
+        "198": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.4333415,
+          "source_phase": 2.4333415,
+          "t": 3.3000137
+        },
+        "199": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.45000815,
+          "source_phase": 2.45000815,
+          "t": 3.3166804
+        },
+        "200": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.4666748,
+          "source_phase": 2.4666748,
+          "t": 3.3333471
+        },
+        "201": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.48334146,
+          "source_phase": 2.48334146,
+          "t": 3.3500138
+        },
+        "202": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.50000811,
+          "source_phase": 2.50000811,
+          "t": 3.3666805
+        },
+        "203": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.51667476,
+          "source_phase": 2.51667476,
+          "t": 3.3833472
+        },
+        "204": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.53334141,
+          "source_phase": 2.53334141,
+          "t": 3.4000139
+        },
+        "205": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.55000806,
+          "source_phase": 2.55000806,
+          "t": 3.4166806
+        },
+        "206": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.56667471,
+          "source_phase": 2.56667471,
+          "t": 3.4333473
+        },
+        "207": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.58334136,
+          "source_phase": 2.58334136,
+          "t": 3.450014
+        },
+        "208": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.60000801,
+          "source_phase": 2.60000801,
+          "t": 3.4666807
+        },
+        "209": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.61667466,
+          "source_phase": 2.61667466,
+          "t": 3.4833474
+        },
+        "210": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.63334131,
+          "source_phase": 2.63334131,
+          "t": 3.5000141
+        },
+        "211": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.65000796,
+          "source_phase": 2.65000796,
+          "t": 3.5166808
+        },
+        "212": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.66667461,
+          "source_phase": 2.66667461,
+          "t": 3.5333475
+        },
+        "213": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.68334126,
+          "source_phase": 2.68334126,
+          "t": 3.5500142
+        },
+        "214": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.70000792,
+          "source_phase": 2.70000792,
+          "t": 3.5666809
+        },
+        "215": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.71667457,
+          "source_phase": 2.71667457,
+          "t": 3.5833476
+        },
+        "216": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.73334122,
+          "source_phase": 2.73334122,
+          "t": 3.6000143
+        },
+        "217": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.75000787,
+          "source_phase": 2.75000787,
+          "t": 3.616681
+        },
+        "218": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.76667452,
+          "source_phase": 2.76667452,
+          "t": 3.6333477
+        },
+        "219": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.77824306,
+          "source_phase": 2.77824306,
+          "t": 3.6500144
+        },
+        "220": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.7817781,
+          "source_phase": 2.7817781,
+          "t": 3.6666811
+        },
+        "221": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 3.6833478
+        },
+        "222": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 3.7000145
+        },
+        "223": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 3.7166812
+        },
+        "224": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 3.7333479
+        },
+        "225": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 3.7500146
+        },
+        "226": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 3.7666813
+        },
+        "227": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 3.783348
+        },
+        "228": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 3.8000147
+        },
+        "229": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 3.8166814
+        },
+        "230": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 3.8333481
+        },
+        "231": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 3.8500148
+        },
+        "232": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 3.8666815
+        },
+        "233": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 3.8833482
+        },
+        "234": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 3.9000149
+        },
+        "235": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 3.9166816
+        },
+        "236": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 3.9333483
+        },
+        "237": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 3.950015
+        },
+        "238": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 3.9666817
+        },
+        "239": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 3.9833484
+        },
+        "240": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 4.0000151
+        },
+        "241": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 4.0166818
+        },
+        "242": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 4.0333485
+        },
+        "243": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 4.0500152
+        },
+        "244": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 4.0666819
+        },
+        "245": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 4.0833486
+        },
+        "246": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 4.1000153
+        },
+        "247": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 4.116682
+        },
+        "248": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 4.1333487
+        },
+        "249": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 4.1500154
+        },
+        "250": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 4.1666821
+        },
+        "251": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 4.1833488
+        },
+        "252": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 4.2000155
+        },
+        "253": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 4.2166822
+        },
+        "254": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 4.2333489
+        },
+        "255": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 4.2500156
+        },
+        "256": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 4.2666823
+        },
+        "257": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 4.283349
+        },
+        "258": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 4.3000157
+        },
+        "259": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 4.3166824
+        },
+        "260": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 4.3333491
+        },
+        "261": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 4.3500158
+        },
+        "262": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 4.3666825
+        },
+        "263": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 4.3833492
+        },
+        "264": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 4.4000159
+        },
+        "265": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 4.4166826
+        },
+        "266": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 4.4333493
+        },
+        "267": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 4.450016
+        },
+        "268": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 4.4666827
+        },
+        "269": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 4.4833494
+        },
+        "270": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 4.5000161
+        },
+        "271": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 4.5166828
+        },
+        "272": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 4.5333495
+        },
+        "273": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 4.5500162
+        },
+        "274": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 4.5666829
+        },
+        "275": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 4.5833496
+        },
+        "276": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 4.6000163
+        },
+        "277": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 4.616683
+        },
+        "278": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 4.6333497
+        },
+        "279": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 4.6500164
+        },
+        "280": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 4.6666831
+        },
+        "281": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 4.6833498
+        },
+        "282": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 4.7000165
+        },
+        "283": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 4.7166832
+        },
+        "284": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 4.7333499
+        },
+        "285": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 4.7500166
+        },
+        "286": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 4.7666833
+        },
+        "287": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 4.78335
+        },
+        "288": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 4.8000167
+        },
+        "289": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 4.8166834
+        },
+        "290": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 4.8333501
+        },
+        "291": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 4.8500168
+        },
+        "292": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 4.8666835
+        },
+        "293": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 4.8833502
+        },
+        "294": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 4.9000169
+        },
+        "295": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 4.9166836
+        },
+        "296": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 4.9333503
+        },
+        "297": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 4.950017
+        },
+        "298": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 4.9666837
+        },
+        "299": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.65000147,
+          "source_phase": 0.65000147,
+          "t": 4.9833504
+        },
+        "300": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.66666818,
+          "source_phase": 0.66666818,
+          "t": 5.0000171
+        },
+        "301": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.68333489,
+          "source_phase": 0.68333489,
+          "t": 5.0166838
+        },
+        "302": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.7000016,
+          "source_phase": 0.7000016,
+          "t": 5.0333505
+        },
+        "303": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.71666831,
+          "source_phase": 0.71666831,
+          "t": 5.0500172
+        },
+        "304": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.73333502,
+          "source_phase": 0.73333502,
+          "t": 5.0666839
+        },
+        "305": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.75000173,
+          "source_phase": 0.75000173,
+          "t": 5.0833506
+        },
+        "306": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.76666844,
+          "source_phase": 0.76666844,
+          "t": 5.1000173
+        }
+      }
+    },
+    "REARM_AFTER_CANCEL": {
+      "events": [
+        {
+          "frame": 59,
+          "event": "ARM",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.1166672,
+          "distance": 0.280625,
+          "height": 0.12
+        },
+        {
+          "frame": 60,
+          "event": "MISSED_SYNC",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.13333389,
+          "distance": 0.0,
+          "height": 0.0,
+          "max_joint_position_difference_dora": 2.595660627364073e-07
+        },
+        {
+          "frame": 119,
+          "event": "ARM",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.1166693,
+          "distance": 0.280625,
+          "height": 0.12
+        },
+        {
+          "frame": 120,
+          "event": "BEGIN",
+          "visible_elapsed": 0.0,
+          "source_elapsed": 0.13333595,
+          "distance": 0.280625,
+          "height": 0.12,
+          "max_joint_position_difference_dora": 1.967032026524375e-06
+        },
+        {
+          "frame": 150,
+          "event": "COMPLETE",
+          "visible_elapsed": 0.50000107,
+          "source_elapsed": 1.63333547,
+          "distance": 0.0,
+          "height": 0.0,
+          "max_joint_position_difference_dora": 6.021069795048033e-07
+        }
+      ],
+      "rows": {
+        "11": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 0.1833337
+        },
+        "12": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.2000004
+        },
+        "13": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 0.2166671
+        },
+        "14": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 0.2333338
+        },
+        "15": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 0.2500005
+        },
+        "16": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 0.2666672
+        },
+        "17": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 0.2833339
+        },
+        "18": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 0.3000006
+        },
+        "19": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 0.3166673
+        },
+        "20": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 0.333334
+        },
+        "21": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 0.3500007
+        },
+        "22": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 0.3666674
+        },
+        "23": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 0.3833341
+        },
+        "24": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 0.4000008
+        },
+        "25": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 0.4166675
+        },
+        "26": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 0.4333342
+        },
+        "27": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 0.4500009
+        },
+        "28": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 0.4666676
+        },
+        "29": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 0.4833343
+        },
+        "30": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 0.500001
+        },
+        "31": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 0.5166677
+        },
+        "32": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 0.5333344
+        },
+        "33": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 0.5500011
+        },
+        "34": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 0.5666678
+        },
+        "35": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 0.5833345
+        },
+        "36": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 0.6000012
+        },
+        "37": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 0.6166679
+        },
+        "38": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 0.6333346
+        },
+        "39": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 0.6500013
+        },
+        "40": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 0.666668
+        },
+        "41": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 0.6833347
+        },
+        "42": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 0.7000014
+        },
+        "43": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 0.7166681
+        },
+        "44": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 0.7333348
+        },
+        "45": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 0.7500015
+        },
+        "46": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 0.7666682
+        },
+        "47": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 0.7833349
+        },
+        "48": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 0.8000016
+        },
+        "49": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 0.8166683
+        },
+        "50": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Start_DRAFT",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 0.833335
+        },
+        "51": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.8500017
+        },
+        "52": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 0.8666684
+        },
+        "53": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 0.8833351
+        },
+        "54": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 0.9000018
+        },
+        "55": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 0.9166685
+        },
+        "56": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 0.9333355
+        },
+        "57": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.0833338,
+          "source_phase": 0.0833338,
+          "t": 0.9500022
+        },
+        "58": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.1000005,
+          "source_phase": 0.1000005,
+          "t": 0.9666689
+        },
+        "59": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.1166672,
+          "source_phase": 0.1166672,
+          "t": 0.9833356
+        },
+        "60": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.13333389,
+          "source_phase": 0.13333389,
+          "t": 1.0000023
+        },
+        "61": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.15000059,
+          "source_phase": 0.15000059,
+          "t": 1.016669
+        },
+        "62": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.16666728,
+          "source_phase": 0.16666728,
+          "t": 1.0333357
+        },
+        "63": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.18333398,
+          "source_phase": 0.18333398,
+          "t": 1.0500024
+        },
+        "64": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.20000067,
+          "source_phase": 0.20000067,
+          "t": 1.0666691
+        },
+        "65": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.21666737,
+          "source_phase": 0.21666737,
+          "t": 1.0833358
+        },
+        "66": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.23333406,
+          "source_phase": 0.23333406,
+          "t": 1.1000025
+        },
+        "67": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.25000077,
+          "source_phase": 0.25000077,
+          "t": 1.1166692
+        },
+        "68": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.26666749,
+          "source_phase": 0.26666749,
+          "t": 1.1333359
+        },
+        "69": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.2833342,
+          "source_phase": 0.2833342,
+          "t": 1.1500026
+        },
+        "70": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.30000091,
+          "source_phase": 0.30000091,
+          "t": 1.1666693
+        },
+        "71": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.31666762,
+          "source_phase": 0.31666762,
+          "t": 1.183336
+        },
+        "72": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.33333433,
+          "source_phase": 0.33333433,
+          "t": 1.2000027
+        },
+        "73": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.35000104,
+          "source_phase": 0.35000104,
+          "t": 1.2166694
+        },
+        "74": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.36666775,
+          "source_phase": 0.36666775,
+          "t": 1.2333361
+        },
+        "75": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.38333446,
+          "source_phase": 0.38333446,
+          "t": 1.2500028
+        },
+        "76": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.40000117,
+          "source_phase": 0.40000117,
+          "t": 1.2666695
+        },
+        "77": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.41666788,
+          "source_phase": 0.41666788,
+          "t": 1.2833362
+        },
+        "78": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.43333459,
+          "source_phase": 0.43333459,
+          "t": 1.3000029
+        },
+        "79": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.4500013,
+          "source_phase": 0.4500013,
+          "t": 1.3166696
+        },
+        "80": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.46666801,
+          "source_phase": 0.46666801,
+          "t": 1.3333363
+        },
+        "81": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.48333472,
+          "source_phase": 0.48333472,
+          "t": 1.350003
+        },
+        "82": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.50000143,
+          "source_phase": 0.50000143,
+          "t": 1.3666697
+        },
+        "83": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.51666814,
+          "source_phase": 0.51666814,
+          "t": 1.3833364
+        },
+        "84": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.53333485,
+          "source_phase": 0.53333485,
+          "t": 1.4000031
+        },
+        "85": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.55000156,
+          "source_phase": 0.55000156,
+          "t": 1.4166698
+        },
+        "86": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.56666827,
+          "source_phase": 0.56666827,
+          "t": 1.4333365
+        },
+        "87": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.58333498,
+          "source_phase": 0.58333498,
+          "t": 1.4500032
+        },
+        "88": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.60000169,
+          "source_phase": 0.60000169,
+          "t": 1.4666699
+        },
+        "89": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.6166684,
+          "source_phase": 0.6166684,
+          "t": 1.4833366
+        },
+        "90": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.63333511,
+          "source_phase": 0.63333511,
+          "t": 1.5000033
+        },
+        "91": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.65000182,
+          "source_phase": 0.65000182,
+          "t": 1.51667
+        },
+        "92": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.66666853,
+          "source_phase": 0.66666853,
+          "t": 1.5333367
+        },
+        "93": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.68333524,
+          "source_phase": 0.68333524,
+          "t": 1.5500034
+        },
+        "94": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.70000196,
+          "source_phase": 0.70000196,
+          "t": 1.5666701
+        },
+        "95": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.71666867,
+          "source_phase": 0.71666867,
+          "t": 1.5833368
+        },
+        "96": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.73333538,
+          "source_phase": 0.73333538,
+          "t": 1.6000035
+        },
+        "97": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.75000209,
+          "source_phase": 0.75000209,
+          "t": 1.6166702
+        },
+        "98": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.7666688,
+          "source_phase": 0.7666688,
+          "t": 1.6333369
+        },
+        "99": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.78333551,
+          "source_phase": 0.78333551,
+          "t": 1.6500036
+        },
+        "100": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.80000222,
+          "source_phase": 0.80000222,
+          "t": 1.6666703
+        },
+        "101": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.81666893,
+          "source_phase": 0.81666893,
+          "t": 1.683337
+        },
+        "102": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.83333564,
+          "source_phase": 0.83333564,
+          "t": 1.7000037
+        },
+        "103": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.85000235,
+          "source_phase": 0.85000235,
+          "t": 1.7166704
+        },
+        "104": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.86666906,
+          "source_phase": 0.86666906,
+          "t": 1.7333371
+        },
+        "105": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.88333577,
+          "source_phase": 0.88333577,
+          "t": 1.7500038
+        },
+        "106": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.90000248,
+          "source_phase": 0.90000248,
+          "t": 1.7666705
+        },
+        "107": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.91666919,
+          "source_phase": 0.91666919,
+          "t": 1.7833372
+        },
+        "108": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.9333359,
+          "source_phase": 0.9333359,
+          "t": 1.8000039
+        },
+        "109": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.95000261,
+          "source_phase": 0.95000261,
+          "t": 1.8166706
+        },
+        "110": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.96666932,
+          "source_phase": 0.96666932,
+          "t": 1.8333373
+        },
+        "111": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 0.98333603,
+          "source_phase": 0.98333603,
+          "t": 1.850004
+        },
+        "112": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.00000274,
+          "source_phase": 1.00000274,
+          "t": 1.8666707
+        },
+        "113": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.01666939,
+          "source_phase": 1.01666939,
+          "t": 1.8833374
+        },
+        "114": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.03333604,
+          "source_phase": 1.03333604,
+          "t": 1.9000041
+        },
+        "115": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.05000269,
+          "source_phase": 1.05000269,
+          "t": 1.9166708
+        },
+        "116": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.06666934,
+          "source_phase": 1.06666934,
+          "t": 1.9333375
+        },
+        "117": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.083336,
+          "source_phase": 1.083336,
+          "t": 1.9500042
+        },
+        "118": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.10000265,
+          "source_phase": 1.10000265,
+          "t": 1.9666709
+        },
+        "119": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.1166693,
+          "source_phase": 1.1166693,
+          "t": 1.9833376
+        },
+        "120": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0,
+          "source_phase": 1.13333595,
+          "t": 2.0000043
+        },
+        "121": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 1.1500026,
+          "t": 2.016671
+        },
+        "122": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 1.16666925,
+          "t": 2.0333377
+        },
+        "123": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 1.1833359,
+          "t": 2.0500044
+        },
+        "124": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 1.20000255,
+          "t": 2.0666711
+        },
+        "125": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 1.2166692,
+          "t": 2.0833378
+        },
+        "126": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 1.23333585,
+          "t": 2.1000045
+        },
+        "127": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 1.2500025,
+          "t": 2.1166712
+        },
+        "128": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 1.26666915,
+          "t": 2.1333379
+        },
+        "129": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 1.2833358,
+          "t": 2.1500046
+        },
+        "130": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 1.30000246,
+          "t": 2.1666713
+        },
+        "131": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 1.31666911,
+          "t": 2.183338
+        },
+        "132": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 1.33333576,
+          "t": 2.2000047
+        },
+        "133": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 1.35000241,
+          "t": 2.2166714
+        },
+        "134": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 1.36666906,
+          "t": 2.2333381
+        },
+        "135": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 1.38333571,
+          "t": 2.2500048
+        },
+        "136": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 1.40000236,
+          "t": 2.2666715
+        },
+        "137": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 1.41666901,
+          "t": 2.2833382
+        },
+        "138": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 1.43333566,
+          "t": 2.3000049
+        },
+        "139": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 1.45000231,
+          "t": 2.3166716
+        },
+        "140": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 1.46666896,
+          "t": 2.3333383
+        },
+        "141": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 1.48333561,
+          "t": 2.350005
+        },
+        "142": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 1.50000226,
+          "t": 2.3666717
+        },
+        "143": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 1.51666892,
+          "t": 2.3833384
+        },
+        "144": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 1.53333557,
+          "t": 2.4000051
+        },
+        "145": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 1.55000222,
+          "t": 2.4166718
+        },
+        "146": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 1.56666887,
+          "t": 2.4333385
+        },
+        "147": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 1.58333552,
+          "t": 2.4500052
+        },
+        "148": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 1.60000217,
+          "t": 2.4666719
+        },
+        "149": {
+          "ground": true,
+          "step_visible": true,
+          "clip": "Low_Step_Transfer_Trace_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 1.61666882,
+          "t": 2.4833386
+        },
+        "150": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.63333547,
+          "source_phase": 1.63333547,
+          "t": 2.5000053
+        },
+        "151": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.65000212,
+          "source_phase": 1.65000212,
+          "t": 2.516672
+        },
+        "152": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.66666877,
+          "source_phase": 1.66666877,
+          "t": 2.5333387
+        },
+        "153": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.68333542,
+          "source_phase": 1.68333542,
+          "t": 2.5500054
+        },
+        "154": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.70000207,
+          "source_phase": 1.70000207,
+          "t": 2.5666721
+        },
+        "155": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.71666873,
+          "source_phase": 1.71666873,
+          "t": 2.5833388
+        },
+        "156": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.73333538,
+          "source_phase": 1.73333538,
+          "t": 2.6000055
+        },
+        "157": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.75000203,
+          "source_phase": 1.75000203,
+          "t": 2.6166722
+        },
+        "158": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.76666868,
+          "source_phase": 1.76666868,
+          "t": 2.6333389
+        },
+        "159": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.78333533,
+          "source_phase": 1.78333533,
+          "t": 2.6500056
+        },
+        "160": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.80000198,
+          "source_phase": 1.80000198,
+          "t": 2.6666723
+        },
+        "161": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.81666863,
+          "source_phase": 1.81666863,
+          "t": 2.683339
+        },
+        "162": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.83333528,
+          "source_phase": 1.83333528,
+          "t": 2.7000057
+        },
+        "163": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.85000193,
+          "source_phase": 1.85000193,
+          "t": 2.7166724
+        },
+        "164": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.86666858,
+          "source_phase": 1.86666858,
+          "t": 2.7333391
+        },
+        "165": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.88333523,
+          "source_phase": 1.88333523,
+          "t": 2.7500058
+        },
+        "166": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.90000188,
+          "source_phase": 1.90000188,
+          "t": 2.7666725
+        },
+        "167": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.91666853,
+          "source_phase": 1.91666853,
+          "t": 2.7833392
+        },
+        "168": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.93333519,
+          "source_phase": 1.93333519,
+          "t": 2.8000059
+        },
+        "169": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.95000184,
+          "source_phase": 1.95000184,
+          "t": 2.8166726
+        },
+        "170": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.96666849,
+          "source_phase": 1.96666849,
+          "t": 2.8333393
+        },
+        "171": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 1.98333514,
+          "source_phase": 1.98333514,
+          "t": 2.850006
+        },
+        "172": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.00000191,
+          "source_phase": 2.00000191,
+          "t": 2.8666727
+        },
+        "173": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.01666856,
+          "source_phase": 2.01666856,
+          "t": 2.8833394
+        },
+        "174": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.03333521,
+          "source_phase": 2.03333521,
+          "t": 2.9000061
+        },
+        "175": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.05000186,
+          "source_phase": 2.05000186,
+          "t": 2.9166728
+        },
+        "176": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.06666851,
+          "source_phase": 2.06666851,
+          "t": 2.9333395
+        },
+        "177": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.08333516,
+          "source_phase": 2.08333516,
+          "t": 2.9500062
+        },
+        "178": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.10000181,
+          "source_phase": 2.10000181,
+          "t": 2.9666729
+        },
+        "179": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.11666846,
+          "source_phase": 2.11666846,
+          "t": 2.9833396
+        },
+        "180": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.13333511,
+          "source_phase": 2.13333511,
+          "t": 3.0000063
+        },
+        "181": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.15000176,
+          "source_phase": 2.15000176,
+          "t": 3.016673
+        },
+        "182": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.16666842,
+          "source_phase": 2.16666842,
+          "t": 3.0333397
+        },
+        "183": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.18333507,
+          "source_phase": 2.18333507,
+          "t": 3.0500064
+        },
+        "184": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.20000172,
+          "source_phase": 2.20000172,
+          "t": 3.0666731
+        },
+        "185": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.21666837,
+          "source_phase": 2.21666837,
+          "t": 3.0833398
+        },
+        "186": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.23333502,
+          "source_phase": 2.23333502,
+          "t": 3.1000065
+        },
+        "187": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.25000167,
+          "source_phase": 2.25000167,
+          "t": 3.1166732
+        },
+        "188": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.26666832,
+          "source_phase": 2.26666832,
+          "t": 3.1333399
+        },
+        "189": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.28333497,
+          "source_phase": 2.28333497,
+          "t": 3.1500066
+        },
+        "190": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.30000162,
+          "source_phase": 2.30000162,
+          "t": 3.1666733
+        },
+        "191": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.31666827,
+          "source_phase": 2.31666827,
+          "t": 3.18334
+        },
+        "192": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.33333492,
+          "source_phase": 2.33333492,
+          "t": 3.2000067
+        },
+        "193": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.35000157,
+          "source_phase": 2.35000157,
+          "t": 3.2166734
+        },
+        "194": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.36666822,
+          "source_phase": 2.36666822,
+          "t": 3.2333401
+        },
+        "195": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.38333488,
+          "source_phase": 2.38333488,
+          "t": 3.2500068
+        },
+        "196": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.40000153,
+          "source_phase": 2.40000153,
+          "t": 3.2666735
+        },
+        "197": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.41666818,
+          "source_phase": 2.41666818,
+          "t": 3.2833402
+        },
+        "198": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.43333483,
+          "source_phase": 2.43333483,
+          "t": 3.3000069
+        },
+        "199": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.45000148,
+          "source_phase": 2.45000148,
+          "t": 3.3166736
+        },
+        "200": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.46666813,
+          "source_phase": 2.46666813,
+          "t": 3.3333403
+        },
+        "201": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.48333478,
+          "source_phase": 2.48333478,
+          "t": 3.350007
+        },
+        "202": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.50000143,
+          "source_phase": 2.50000143,
+          "t": 3.3666737
+        },
+        "203": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.51666808,
+          "source_phase": 2.51666808,
+          "t": 3.3833404
+        },
+        "204": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.53333473,
+          "source_phase": 2.53333473,
+          "t": 3.4000071
+        },
+        "205": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.55000138,
+          "source_phase": 2.55000138,
+          "t": 3.4166738
+        },
+        "206": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.56666803,
+          "source_phase": 2.56666803,
+          "t": 3.4333405
+        },
+        "207": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.58333468,
+          "source_phase": 2.58333468,
+          "t": 3.4500072
+        },
+        "208": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.60000134,
+          "source_phase": 2.60000134,
+          "t": 3.4666739
+        },
+        "209": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.61666799,
+          "source_phase": 2.61666799,
+          "t": 3.4833406
+        },
+        "210": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.63333464,
+          "source_phase": 2.63333464,
+          "t": 3.5000073
+        },
+        "211": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.65000129,
+          "source_phase": 2.65000129,
+          "t": 3.516674
+        },
+        "212": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.66666794,
+          "source_phase": 2.66666794,
+          "t": 3.5333407
+        },
+        "213": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.68333459,
+          "source_phase": 2.68333459,
+          "t": 3.5500074
+        },
+        "214": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.70000124,
+          "source_phase": 2.70000124,
+          "t": 3.5666741
+        },
+        "215": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.71666789,
+          "source_phase": 2.71666789,
+          "t": 3.5833408
+        },
+        "216": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.73333454,
+          "source_phase": 2.73333454,
+          "t": 3.6000075
+        },
+        "217": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.75000119,
+          "source_phase": 2.75000119,
+          "t": 3.6166742
+        },
+        "218": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.76666784,
+          "source_phase": 2.76666784,
+          "t": 3.6333409
+        },
+        "219": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.77824116,
+          "source_phase": 2.77824116,
+          "t": 3.6500076
+        },
+        "220": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk",
+          "phase": 2.78177738,
+          "source_phase": 2.78177738,
+          "t": 3.6666743
+        },
+        "221": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 3.683341
+        },
+        "222": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 3.7000077
+        },
+        "223": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 3.7166744
+        },
+        "224": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 3.7333411
+        },
+        "225": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 3.7500078
+        },
+        "226": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 3.7666745
+        },
+        "227": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 3.7833412
+        },
+        "228": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 3.8000079
+        },
+        "229": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 3.8166746
+        },
+        "230": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 3.8333413
+        },
+        "231": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 3.850008
+        },
+        "232": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 3.8666747
+        },
+        "233": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 3.8833414
+        },
+        "234": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 3.9000081
+        },
+        "235": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 3.9166748
+        },
+        "236": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 3.9333415
+        },
+        "237": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 3.9500082
+        },
+        "238": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 3.9666749
+        },
+        "239": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 3.9833416
+        },
+        "240": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 4.0000083
+        },
+        "241": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 4.016675
+        },
+        "242": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 4.0333417
+        },
+        "243": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 4.0500084
+        },
+        "244": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 4.0666751
+        },
+        "245": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 4.0833418
+        },
+        "246": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 4.1000085
+        },
+        "247": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 4.1166752
+        },
+        "248": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 4.1333419
+        },
+        "249": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 4.1500086
+        },
+        "250": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 4.1666753
+        },
+        "251": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 4.183342
+        },
+        "252": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 4.2000087
+        },
+        "253": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 4.2166754
+        },
+        "254": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 4.2333421
+        },
+        "255": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 4.2500088
+        },
+        "256": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 4.2666755
+        },
+        "257": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 4.2833422
+        },
+        "258": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Walk_Stop_B_DRAFT",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 4.3000089
+        },
+        "259": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 4.3166756
+        },
+        "260": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0,
+          "source_phase": 0.0,
+          "t": 4.3333423
+        },
+        "261": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0166667,
+          "source_phase": 0.0166667,
+          "t": 4.350009
+        },
+        "262": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0333334,
+          "source_phase": 0.0333334,
+          "t": 4.3666757
+        },
+        "263": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0500001,
+          "source_phase": 0.0500001,
+          "t": 4.3833424
+        },
+        "264": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.0666668,
+          "source_phase": 0.0666668,
+          "t": 4.4000091
+        },
+        "265": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.08333349,
+          "source_phase": 0.08333349,
+          "t": 4.4166758
+        },
+        "266": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.10000019,
+          "source_phase": 0.10000019,
+          "t": 4.4333425
+        },
+        "267": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.11666688,
+          "source_phase": 0.11666688,
+          "t": 4.4500092
+        },
+        "268": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.13333358,
+          "source_phase": 0.13333358,
+          "t": 4.4666759
+        },
+        "269": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.15000027,
+          "source_phase": 0.15000027,
+          "t": 4.4833426
+        },
+        "270": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.16666697,
+          "source_phase": 0.16666697,
+          "t": 4.5000093
+        },
+        "271": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.18333367,
+          "source_phase": 0.18333367,
+          "t": 4.516676
+        },
+        "272": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.20000036,
+          "source_phase": 0.20000036,
+          "t": 4.5333427
+        },
+        "273": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.21666706,
+          "source_phase": 0.21666706,
+          "t": 4.5500094
+        },
+        "274": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.23333375,
+          "source_phase": 0.23333375,
+          "t": 4.5666761
+        },
+        "275": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.25000045,
+          "source_phase": 0.25000045,
+          "t": 4.5833428
+        },
+        "276": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.26666716,
+          "source_phase": 0.26666716,
+          "t": 4.6000095
+        },
+        "277": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.28333387,
+          "source_phase": 0.28333387,
+          "t": 4.6166762
+        },
+        "278": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.30000058,
+          "source_phase": 0.30000058,
+          "t": 4.6333429
+        },
+        "279": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.31666729,
+          "source_phase": 0.31666729,
+          "t": 4.6500096
+        },
+        "280": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.333334,
+          "source_phase": 0.333334,
+          "t": 4.6666763
+        },
+        "281": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.35000071,
+          "source_phase": 0.35000071,
+          "t": 4.683343
+        },
+        "282": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.36666742,
+          "source_phase": 0.36666742,
+          "t": 4.7000097
+        },
+        "283": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.38333413,
+          "source_phase": 0.38333413,
+          "t": 4.7166764
+        },
+        "284": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.40000084,
+          "source_phase": 0.40000084,
+          "t": 4.7333431
+        },
+        "285": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.41666755,
+          "source_phase": 0.41666755,
+          "t": 4.7500098
+        },
+        "286": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.43333426,
+          "source_phase": 0.43333426,
+          "t": 4.7666765
+        },
+        "287": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.45000097,
+          "source_phase": 0.45000097,
+          "t": 4.7833432
+        },
+        "288": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.46666768,
+          "source_phase": 0.46666768,
+          "t": 4.8000099
+        },
+        "289": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.48333439,
+          "source_phase": 0.48333439,
+          "t": 4.8166766
+        },
+        "290": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.50000107,
+          "source_phase": 0.50000107,
+          "t": 4.8333433
+        },
+        "291": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.51666778,
+          "source_phase": 0.51666778,
+          "t": 4.85001
+        },
+        "292": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.53333449,
+          "source_phase": 0.53333449,
+          "t": 4.8666767
+        },
+        "293": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.5500012,
+          "source_phase": 0.5500012,
+          "t": 4.8833434
+        },
+        "294": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.56666791,
+          "source_phase": 0.56666791,
+          "t": 4.9000101
+        },
+        "295": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.58333462,
+          "source_phase": 0.58333462,
+          "t": 4.9166768
+        },
+        "296": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.60000134,
+          "source_phase": 0.60000134,
+          "t": 4.9333435
+        },
+        "297": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.61666805,
+          "source_phase": 0.61666805,
+          "t": 4.9500102
+        },
+        "298": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.63333476,
+          "source_phase": 0.63333476,
+          "t": 4.9666769
+        },
+        "299": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.65000147,
+          "source_phase": 0.65000147,
+          "t": 4.9833436
+        },
+        "300": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.66666818,
+          "source_phase": 0.66666818,
+          "t": 5.0000103
+        },
+        "301": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.68333489,
+          "source_phase": 0.68333489,
+          "t": 5.016677
+        },
+        "302": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.7000016,
+          "source_phase": 0.7000016,
+          "t": 5.0333437
+        },
+        "303": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.71666831,
+          "source_phase": 0.71666831,
+          "t": 5.0500104
+        },
+        "304": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.73333502,
+          "source_phase": 0.73333502,
+          "t": 5.0666771
+        },
+        "305": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.75000173,
+          "source_phase": 0.75000173,
+          "t": 5.0833438
+        },
+        "306": {
+          "ground": true,
+          "step_visible": false,
+          "clip": "Idle",
+          "phase": 0.76666844,
+          "source_phase": 0.76666844,
+          "t": 5.1000105
+        }
+      }
+    }
+  }
+}

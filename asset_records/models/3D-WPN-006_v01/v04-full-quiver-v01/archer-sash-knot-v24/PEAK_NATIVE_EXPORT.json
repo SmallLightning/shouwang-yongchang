@@ -1,0 +1,81 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/yongchang-v24-knot-final/3D-SOL-001_v24_PEAK_EDITABLE.bbmodel",
+  "format": "free",
+  "cubes": 89,
+  "meshes": 33,
+  "groups": 72,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "archer-v03.png",
+      "width": 512,
+      "height": 512,
+      "naturalWidth": 512
+    },
+    {
+      "name": "woven-hemp.png",
+      "width": 256,
+      "height": 256,
+      "naturalWidth": 256
+    },
+    {
+      "name": "quiver-material-0.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    },
+    {
+      "name": "quiver-material-1.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    },
+    {
+      "name": "bow-material-0.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 661540,
+  "runtime_sha256": "b3b88aa64741ffd753ebfeba2d2f63552d8a56116ccb8abfdd70a5b782ae08d3",
+  "source_sha256": "e09ecf85d393661fc3c97dcb749b6d495910eb0e9cb49d14d09c182395b0d46a"
+}

@@ -1,0 +1,2438 @@
+{
+ "packed_sha256": "e43b419e24fa9a237832096b8d3ec8d871764f9bbd2c8a5fbdfcde77c290978e",
+ "native_sha256": "c5914581f61a6c56251374be98242fae5d443866ba6168ccbb29efa3847096b7",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 5697,
+ "possible_classes": {
+  "distal_arm_upper_body": 686,
+  "upper_arm_shoulder_or_torso": 784,
+  "own_arm_join": 132,
+  "opposite_arms": 225,
+  "arms_lower": 3870
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/temple hair L",
+  "HairRoot/ear side edge L",
+  "HairRoot/tidy side lock L",
+  "HairRoot/temple hair R",
+  "HairRoot/ear side edge R",
+  "HairRoot/tidy side lock R",
+  "HairRoot/inner hair cap",
+  "HairRoot/rear crown mass",
+  "HairRoot/rear crown facet",
+  "HairRoot/upper hair tier",
+  "HairRoot/left raised hair run",
+  "HairRoot/right raised hair run",
+  "HairRoot/single crest tier",
+  "HairRoot/cloth band across brow",
+  "HairRoot/cloth band across nape",
+  "HairRoot/side band left",
+  "HairRoot/side band right",
+  "HairRoot/rear cloth knot",
+  "HairRoot/rear left ribbon",
+  "HairRoot/rear right ribbon",
+  "HairRoot/short top hair knot",
+  "HairRoot/hair knot upper tier",
+  "HairRoot/knot root",
+  "Head/sculpted face",
+  "Head/lower cheek",
+  "Head/chin block",
+  "Head/crown under hair",
+  "Head/ear left",
+  "Head/ear right",
+  "Head/nose",
+  "Head/mouth",
+  "Head/eye light L",
+  "Head/iris L",
+  "Head/brow L",
+  "Head/eye light R",
+  "Head/iris R",
+  "Head/brow R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/forearm volume L",
+  "ForearmL/brown wrist layer L",
+  "ForearmL/protective brown sleeve flap L",
+  "ForearmL/linen wrap two L",
+  "ForearmL/linen wrap upper L",
+  "UpperArmL/upper short sleeve L",
+  "UpperArmL/sleeve side fold L",
+  "UpperArmL/sleeve folded edge L",
+  "UpperArmL/sleeve shoulder cap L",
+  "UpperArmL/sleeve outer hem L",
+  "UpperArmL/sleeve hem front L",
+  "UpperArmL/sleeve hem rear L",
+  "UpperArmL/sleeve underfold L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/forearm volume R",
+  "ForearmR/brown wrist layer R",
+  "ForearmR/protective brown sleeve flap R",
+  "ForearmR/linen wrap two R",
+  "ForearmR/linen wrap upper R",
+  "UpperArmR/upper short sleeve R",
+  "UpperArmR/sleeve side fold R",
+  "UpperArmR/sleeve folded edge R",
+  "UpperArmR/sleeve shoulder cap R",
+  "UpperArmR/sleeve outer hem R",
+  "UpperArmR/sleeve hem front R",
+  "UpperArmR/sleeve hem rear R",
+  "UpperArmR/sleeve underfold R",
+  "Chest/main chest wrap",
+  "Chest/upper shoulder drape",
+  "Chest/shoulder join left",
+  "Chest/shoulder join right",
+  "Chest/inner collar inset",
+  "Chest/short grey collar",
+  "Chest/front crossover collar",
+  "Chest/rear shoulder break",
+  "Spine/waist coat base",
+  "Spine/rear cloth rise",
+  "Spine/front low cladding",
+  "FootL/thick rough sole L",
+  "FootL/boot vamp L",
+  "FootL/toe expansion L",
+  "FootL/toe band L",
+  "FootL/stepped block heel L",
+  "FootL/toe sole step L",
+  "FootL/instep sole step L",
+  "FootL/heel sole step L",
+  "FootL/toe end L",
+  "FootL/toe crown L",
+  "FootL/instep side welt L",
+  "ShinL/tapered shin L",
+  "ShinL/shin front rolled cloth L",
+  "ShinL/ankle band L",
+  "ShinL/knee wrap ridge L",
+  "ThighL/dark wide thigh L",
+  "ThighL/trouser side crease L",
+  "ThighL/worn hem cuff L",
+  "ThighL/trouser front fold L",
+  "ThighL/trouser seat fold L",
+  "ThighL/trouser outer gather L",
+  "ThighL/trouser gather facing L",
+  "ThighL/trouser gather rear L",
+  "ThighL/trouser inner pleat L",
+  "ThighL/trouser inner upper gore L",
+  "ThighL/trouser outer front roll L",
+  "ThighL/trouser inseam facing L",
+  "ThighL/dark wide thigh L fitted segment 2",
+  "ThighL/dark wide thigh L fitted segment 3",
+  "ThighL/dark wide thigh L fitted segment 4",
+  "SkirtL/front short coat panel L",
+  "SkirtL/front lower piping L",
+  "SkirtL/rear short coat panel L",
+  "SkirtL/front coat lower course L",
+  "SkirtL/front coat outer fold L",
+  "SkirtL/front linen corner L",
+  "SkirtL/rear coat lower course L",
+  "SkirtL/rear coat outer fold L",
+  "SkirtL/rear linen margin L",
+  "SkirtL/rear linen corner L",
+  "SkirtL/coat lateral gore L",
+  "SkirtL/coat linen side L",
+  "SkirtL/front coat middle drape L",
+  "SkirtL/linen middle drape L",
+  "SkirtL/lap skirt front seam L",
+  "SkirtL/lap skirt outer seam L",
+  "SkirtL/coat inner side gusset L",
+  "SkirtL/coat outer hem return L",
+  "SkirtL/coat rear hem return L",
+  "SkirtL/sash long tag",
+  "SkirtL/sash lower fall",
+  "SkirtL/sash folded tip",
+  "SkirtL/sash short tag",
+  "SkirtL/front short coat panel L fitted segment 2",
+  "SkirtL/front short coat panel L fitted segment 3",
+  "SkirtL/front short coat panel L fitted segment 4",
+  "SkirtL/front short coat panel L fitted segment 5",
+  "SkirtL/front short coat panel L fitted segment 6",
+  "FootR/thick rough sole R",
+  "FootR/boot vamp R",
+  "FootR/toe expansion R",
+  "FootR/toe band R",
+  "FootR/stepped block heel R",
+  "FootR/toe sole step R",
+  "FootR/instep sole step R",
+  "FootR/heel sole step R",
+  "FootR/toe end R",
+  "FootR/toe crown R",
+  "FootR/instep side welt R",
+  "ShinR/tapered shin R",
+  "ShinR/shin front rolled cloth R",
+  "ShinR/ankle band R",
+  "ShinR/knee wrap ridge R",
+  "ThighR/dark wide thigh R",
+  "ThighR/trouser side crease R",
+  "ThighR/worn hem cuff R",
+  "ThighR/trouser front fold R",
+  "ThighR/trouser seat fold R",
+  "ThighR/trouser outer gather R",
+  "ThighR/trouser gather facing R",
+  "ThighR/trouser gather rear R",
+  "ThighR/trouser inner pleat R",
+  "ThighR/trouser inner upper gore R",
+  "ThighR/trouser outer front roll R",
+  "ThighR/trouser inseam facing R",
+  "ThighR/dark wide thigh R fitted segment 2",
+  "ThighR/dark wide thigh R fitted segment 3",
+  "ThighR/dark wide thigh R fitted segment 4",
+  "SkirtR/front short coat panel R",
+  "SkirtR/front lower piping R",
+  "SkirtR/rear short coat panel R",
+  "SkirtR/front coat lower course R",
+  "SkirtR/front coat outer fold R",
+  "SkirtR/front linen corner R",
+  "SkirtR/rear coat lower course R",
+  "SkirtR/rear coat outer fold R",
+  "SkirtR/rear linen margin R",
+  "SkirtR/rear linen corner R",
+  "SkirtR/coat lateral gore R",
+  "SkirtR/coat linen side R",
+  "SkirtR/front coat middle drape R",
+  "SkirtR/linen middle drape R",
+  "SkirtR/lap skirt front seam R",
+  "SkirtR/lap skirt outer seam R",
+  "SkirtR/coat inner side gusset R",
+  "SkirtR/coat outer hem return R",
+  "SkirtR/coat rear hem return R",
+  "SkirtR/sash tucked anchor",
+  "SkirtR/sash tucked tab",
+  "SkirtR/front short coat panel R fitted segment 2",
+  "SkirtR/front short coat panel R fitted segment 3",
+  "SkirtR/front short coat panel R fitted segment 4",
+  "SkirtR/front short coat panel R fitted segment 5",
+  "SkirtR/front short coat panel R fitted segment 6",
+  "Hips/dark hip lining",
+  "Hips/main waist belt",
+  "Hips/belt face pipe",
+  "Hips/rear belt line",
+  "Hips/linen square knot",
+  "Hips/trouser crotch rise",
+  "Hips/trouser crotch tip",
+  "Hips/sash knot turn",
+  "Hips/sash tie fold",
+  "Hips/main waist belt fitted segment 2",
+  "Hips/main waist belt fitted segment 3",
+  "Hips/main waist belt fitted segment 4",
+  "Hips/belt face pipe fitted segment 2",
+  "Hips/belt face pipe fitted segment 3",
+  "Hips/belt face pipe fitted segment 4"
+ ],
+ "actions": {
+  "CrossArms": {
+   "ForearmL/forearm volume L | HandL/palm": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.407803,
+    "max_at": 447
+   },
+   "ForearmL/brown wrist layer L | HandL/palm": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.257803,
+    "max_at": 277
+   },
+   "ForearmL/forearm volume L | HandL/thumb": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.147771,
+    "max_at": 250
+   },
+   "ForearmL/forearm volume L | UpperArmL/upper short sleeve L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      105,
+      375
+     ]
+    ],
+    "volume_overlap": [
+     [
+      105,
+      375
+     ]
+    ],
+    "max_penetration_BB": 0.234547,
+    "max_at": 218
+   },
+   "ForearmL/forearm volume L | UpperArmL/sleeve folded edge L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.932361,
+    "max_at": 226
+   },
+   "ForearmL/forearm volume L | UpperArmL/sleeve outer hem L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      203,
+      233
+     ],
+     [
+      247,
+      277
+     ]
+    ],
+    "volume_overlap": [
+     [
+      203,
+      233
+     ],
+     [
+      247,
+      277
+     ]
+    ],
+    "max_penetration_BB": 0.004547,
+    "max_at": 218
+   },
+   "ForearmL/forearm volume L | UpperArmL/sleeve underfold L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      125,
+      355
+     ]
+    ],
+    "volume_overlap": [
+     [
+      125,
+      355
+     ]
+    ],
+    "max_penetration_BB": 0.174547,
+    "max_at": 218
+   },
+   "Chest/main chest wrap | ForearmL/forearm volume L": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      57,
+      152
+     ],
+     [
+      328,
+      423
+     ]
+    ],
+    "volume_overlap": [
+     [
+      57,
+      152
+     ],
+     [
+      328,
+      423
+     ]
+    ],
+    "max_penetration_BB": 0.418331,
+    "max_at": 121
+   },
+   "ForearmL/forearm volume L | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      78,
+      148
+     ],
+     [
+      332,
+      402
+     ]
+    ],
+    "volume_overlap": [
+     [
+      78,
+      148
+     ],
+     [
+      332,
+      402
+     ]
+    ],
+    "max_penetration_BB": 0.220493,
+    "max_at": 139
+   },
+   "ForearmL/forearm volume L | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      106,
+      156
+     ],
+     [
+      324,
+      374
+     ]
+    ],
+    "volume_overlap": [
+     [
+      106,
+      156
+     ],
+     [
+      324,
+      374
+     ]
+    ],
+    "max_penetration_BB": 0.142555,
+    "max_at": 149
+   },
+   "ForearmL/brown wrist layer L | UpperArmL/sleeve folded edge L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      230,
+      250
+     ]
+    ],
+    "volume_overlap": [
+     [
+      230,
+      250
+     ]
+    ],
+    "max_penetration_BB": 0.05027,
+    "max_at": 240
+   },
+   "ForearmL/brown wrist layer L | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      68,
+      92
+     ],
+     [
+      388,
+      412
+     ]
+    ],
+    "volume_overlap": [
+     [
+      68,
+      92
+     ],
+     [
+      388,
+      412
+     ]
+    ],
+    "max_penetration_BB": 0.176373,
+    "max_at": 393
+   },
+   "ForearmL/brown wrist layer L | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      84,
+      98
+     ],
+     [
+      382,
+      396
+     ]
+    ],
+    "volume_overlap": [
+     [
+      84,
+      98
+     ],
+     [
+      382,
+      396
+     ]
+    ],
+    "max_penetration_BB": 0.102967,
+    "max_at": 95
+   },
+   "ForearmL/protective brown sleeve flap L | UpperArmL/upper short sleeve L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      136,
+      344
+     ]
+    ],
+    "volume_overlap": [
+     [
+      136,
+      344
+     ]
+    ],
+    "max_penetration_BB": 0.414752,
+    "max_at": 240
+   },
+   "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve folded edge L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      39,
+      441
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      441
+     ]
+    ],
+    "max_penetration_BB": 1.085878,
+    "max_at": 240
+   },
+   "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve outer hem L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      183,
+      297
+     ]
+    ],
+    "volume_overlap": [
+     [
+      183,
+      297
+     ]
+    ],
+    "max_penetration_BB": 0.179789,
+    "max_at": 240
+   },
+   "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve underfold L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      152,
+      328
+     ]
+    ],
+    "volume_overlap": [
+     [
+      153,
+      327
+     ]
+    ],
+    "max_penetration_BB": 0.327667,
+    "max_at": 240
+   },
+   "Chest/main chest wrap | ForearmL/protective brown sleeve flap L": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      38,
+      122
+     ],
+     [
+      358,
+      442
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      122
+     ],
+     [
+      358,
+      441
+     ]
+    ],
+    "max_penetration_BB": 0.224718,
+    "max_at": 80
+   },
+   "ForearmL/protective brown sleeve flap L | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      65,
+      136
+     ],
+     [
+      344,
+      415
+     ]
+    ],
+    "volume_overlap": [
+     [
+      65,
+      136
+     ],
+     [
+      344,
+      415
+     ]
+    ],
+    "max_penetration_BB": 0.377823,
+    "max_at": 123
+   },
+   "ForearmL/protective brown sleeve flap L | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      81,
+      144
+     ],
+     [
+      336,
+      399
+     ]
+    ],
+    "volume_overlap": [
+     [
+      81,
+      144
+     ],
+     [
+      336,
+      399
+     ]
+    ],
+    "max_penetration_BB": 0.302901,
+    "max_at": 133
+   },
+   "ForearmL/linen wrap two L | UpperArmL/sleeve folded edge L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      198,
+      282
+     ]
+    ],
+    "volume_overlap": [
+     [
+      198,
+      282
+     ]
+    ],
+    "max_penetration_BB": 0.23027,
+    "max_at": 240
+   },
+   "ForearmL/linen wrap two L | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      63,
+      100
+     ],
+     [
+      380,
+      417
+     ]
+    ],
+    "volume_overlap": [
+     [
+      63,
+      100
+     ],
+     [
+      380,
+      417
+     ]
+    ],
+    "max_penetration_BB": 0.308809,
+    "max_at": 91
+   },
+   "ForearmL/linen wrap two L | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      79,
+      106
+     ],
+     [
+      374,
+      401
+     ]
+    ],
+    "volume_overlap": [
+     [
+      79,
+      106
+     ],
+     [
+      374,
+      401
+     ]
+    ],
+    "max_penetration_BB": 0.234704,
+    "max_at": 381
+   },
+   "ForearmL/linen wrap upper L | UpperArmL/upper short sleeve L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      180,
+      300
+     ]
+    ],
+    "volume_overlap": [
+     [
+      180,
+      300
+     ]
+    ],
+    "max_penetration_BB": 0.313196,
+    "max_at": 240
+   },
+   "ForearmL/linen wrap upper L | UpperArmL/sleeve folded edge L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      88,
+      392
+     ]
+    ],
+    "volume_overlap": [
+     [
+      88,
+      392
+     ]
+    ],
+    "max_penetration_BB": 0.984321,
+    "max_at": 240
+   },
+   "ForearmL/linen wrap upper L | UpperArmL/sleeve outer hem L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      223,
+      257
+     ]
+    ],
+    "volume_overlap": [
+     [
+      223,
+      257
+     ]
+    ],
+    "max_penetration_BB": 0.078232,
+    "max_at": 240
+   },
+   "ForearmL/linen wrap upper L | UpperArmL/sleeve underfold L": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      195,
+      285
+     ]
+    ],
+    "volume_overlap": [
+     [
+      195,
+      285
+     ]
+    ],
+    "max_penetration_BB": 0.22611,
+    "max_at": 240
+   },
+   "ForearmL/linen wrap upper L | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      66,
+      124
+     ],
+     [
+      356,
+      414
+     ]
+    ],
+    "volume_overlap": [
+     [
+      66,
+      124
+     ],
+     [
+      356,
+      414
+     ]
+    ],
+    "max_penetration_BB": 0.425364,
+    "max_at": 110
+   },
+   "ForearmL/linen wrap upper L | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      89,
+      131
+     ],
+     [
+      349,
+      391
+     ]
+    ],
+    "volume_overlap": [
+     [
+      89,
+      131
+     ],
+     [
+      349,
+      391
+     ]
+    ],
+    "max_penetration_BB": 0.361478,
+    "max_at": 119
+   },
+   "Chest/main chest wrap | UpperArmL/upper short sleeve L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23854,
+    "max_at": 240
+   },
+   "Chest/upper shoulder drape | UpperArmL/upper short sleeve L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      51,
+      429
+     ]
+    ],
+    "volume_overlap": [
+     [
+      51,
+      429
+     ]
+    ],
+    "max_penetration_BB": 0.524942,
+    "max_at": 240
+   },
+   "Chest/shoulder join left | UpperArmL/upper short sleeve L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.237719,
+    "max_at": 240
+   },
+   "Spine/waist coat base | UpperArmL/upper short sleeve L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      91,
+      193
+     ],
+     [
+      287,
+      389
+     ]
+    ],
+    "volume_overlap": [
+     [
+      91,
+      193
+     ],
+     [
+      287,
+      389
+     ]
+    ],
+    "max_penetration_BB": 0.259208,
+    "max_at": 131
+   },
+   "Chest/main chest wrap | UpperArmL/sleeve side fold L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.064264,
+    "max_at": 240
+   },
+   "Chest/upper shoulder drape | UpperArmL/sleeve side fold L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      66,
+      414
+     ]
+    ],
+    "volume_overlap": [
+     [
+      66,
+      414
+     ]
+    ],
+    "max_penetration_BB": 0.454864,
+    "max_at": 240
+   },
+   "Chest/shoulder join left | UpperArmL/sleeve side fold L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.167641,
+    "max_at": 240
+   },
+   "Chest/main chest wrap | UpperArmL/sleeve folded edge L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      75,
+      405
+     ]
+    ],
+    "volume_overlap": [
+     [
+      75,
+      405
+     ]
+    ],
+    "max_penetration_BB": 0.950841,
+    "max_at": 207
+   },
+   "Spine/waist coat base | UpperArmL/sleeve folded edge L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      132,
+      238
+     ],
+     [
+      242,
+      348
+     ]
+    ],
+    "volume_overlap": [
+     [
+      132,
+      238
+     ],
+     [
+      242,
+      348
+     ]
+    ],
+    "max_penetration_BB": 0.463852,
+    "max_at": 276
+   },
+   "Chest/main chest wrap | UpperArmL/sleeve shoulder cap L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.044884,
+    "max_at": 240
+   },
+   "Chest/upper shoulder drape | UpperArmL/sleeve shoulder cap L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.701961,
+    "max_at": 240
+   },
+   "Chest/shoulder join left | UpperArmL/sleeve shoulder cap L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.414738,
+    "max_at": 240
+   },
+   "Chest/main chest wrap | UpperArmL/sleeve outer hem L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      4,
+      476
+     ]
+    ],
+    "volume_overlap": [
+     [
+      4,
+      476
+     ]
+    ],
+    "max_penetration_BB": 1.226607,
+    "max_at": 240
+   },
+   "Chest/shoulder join left | UpperArmL/sleeve outer hem L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      237,
+      243
+     ]
+    ],
+    "volume_overlap": [
+     [
+      237,
+      243
+     ]
+    ],
+    "max_penetration_BB": 0.006263,
+    "max_at": 240
+   },
+   "Spine/waist coat base | UpperArmL/sleeve outer hem L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      96,
+      175
+     ],
+     [
+      305,
+      384
+     ]
+    ],
+    "volume_overlap": [
+     [
+      96,
+      175
+     ],
+     [
+      305,
+      384
+     ]
+    ],
+    "max_penetration_BB": 0.148753,
+    "max_at": 118
+   },
+   "Chest/main chest wrap | UpperArmL/sleeve hem rear L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      37,
+      443
+     ]
+    ],
+    "volume_overlap": [
+     [
+      37,
+      443
+     ]
+    ],
+    "max_penetration_BB": 1.151734,
+    "max_at": 240
+   },
+   "Spine/waist coat base | UpperArmL/sleeve hem rear L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      117,
+      214
+     ],
+     [
+      266,
+      363
+     ]
+    ],
+    "volume_overlap": [
+     [
+      117,
+      214
+     ],
+     [
+      266,
+      363
+     ]
+    ],
+    "max_penetration_BB": 0.203596,
+    "max_at": 147
+   },
+   "Chest/main chest wrap | UpperArmL/sleeve underfold L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      47,
+      433
+     ]
+    ],
+    "volume_overlap": [
+     [
+      47,
+      433
+     ]
+    ],
+    "max_penetration_BB": 1.059719,
+    "max_at": 212
+   },
+   "Spine/waist coat base | UpperArmL/sleeve underfold L": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      112,
+      223
+     ],
+     [
+      257,
+      368
+     ]
+    ],
+    "volume_overlap": [
+     [
+      112,
+      223
+     ],
+     [
+      257,
+      368
+     ]
+    ],
+    "max_penetration_BB": 0.287722,
+    "max_at": 325
+   },
+   "ForearmR/forearm volume R | HandR/palm": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.407803,
+    "max_at": 462
+   },
+   "ForearmR/brown wrist layer R | HandR/palm": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.257803,
+    "max_at": 46
+   },
+   "ForearmR/forearm volume R | HandR/thumb": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.147771,
+    "max_at": 466
+   },
+   "ForearmR/forearm volume R | UpperArmR/upper short sleeve R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      99,
+      381
+     ]
+    ],
+    "volume_overlap": [
+     [
+      100,
+      380
+     ]
+    ],
+    "max_penetration_BB": 0.239801,
+    "max_at": 208
+   },
+   "ForearmR/forearm volume R | UpperArmR/sleeve folded edge R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.937151,
+    "max_at": 265
+   },
+   "ForearmR/forearm volume R | UpperArmR/sleeve outer hem R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      186,
+      229
+     ],
+     [
+      251,
+      294
+     ]
+    ],
+    "volume_overlap": [
+     [
+      187,
+      229
+     ],
+     [
+      251,
+      293
+     ]
+    ],
+    "max_penetration_BB": 0.009801,
+    "max_at": 208
+   },
+   "ForearmR/forearm volume R | UpperArmR/sleeve underfold R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      117,
+      363
+     ]
+    ],
+    "volume_overlap": [
+     [
+      117,
+      363
+     ]
+    ],
+    "max_penetration_BB": 0.179801,
+    "max_at": 208
+   },
+   "Chest/main chest wrap | ForearmR/forearm volume R": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      58,
+      151
+     ],
+     [
+      329,
+      422
+     ]
+    ],
+    "volume_overlap": [
+     [
+      58,
+      151
+     ],
+     [
+      329,
+      422
+     ]
+    ],
+    "max_penetration_BB": 0.418053,
+    "max_at": 121
+   },
+   "ForearmR/forearm volume R | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      79,
+      146
+     ],
+     [
+      334,
+      401
+     ]
+    ],
+    "volume_overlap": [
+     [
+      79,
+      146
+     ],
+     [
+      334,
+      401
+     ]
+    ],
+    "max_penetration_BB": 0.219222,
+    "max_at": 137
+   },
+   "ForearmR/forearm volume R | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      111,
+      154
+     ],
+     [
+      326,
+      369
+     ]
+    ],
+    "volume_overlap": [
+     [
+      112,
+      154
+     ],
+     [
+      326,
+      368
+     ]
+    ],
+    "max_penetration_BB": 0.129365,
+    "max_at": 149
+   },
+   "ForearmR/brown wrist layer R | UpperArmR/sleeve folded edge R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      218,
+      262
+     ]
+    ],
+    "volume_overlap": [
+     [
+      218,
+      262
+     ]
+    ],
+    "max_penetration_BB": 0.111268,
+    "max_at": 240
+   },
+   "ForearmR/brown wrist layer R | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      68,
+      91
+     ],
+     [
+      389,
+      412
+     ]
+    ],
+    "volume_overlap": [
+     [
+      68,
+      91
+     ],
+     [
+      389,
+      412
+     ]
+    ],
+    "max_penetration_BB": 0.171344,
+    "max_at": 394
+   },
+   "ForearmR/brown wrist layer R | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      85,
+      96
+     ],
+     [
+      384,
+      395
+     ]
+    ],
+    "volume_overlap": [
+     [
+      85,
+      96
+     ],
+     [
+      384,
+      395
+     ]
+    ],
+    "max_penetration_BB": 0.07826,
+    "max_at": 94
+   },
+   "ForearmR/protective brown sleeve flap R | UpperArmR/upper short sleeve R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      128,
+      352
+     ]
+    ],
+    "volume_overlap": [
+     [
+      128,
+      352
+     ]
+    ],
+    "max_penetration_BB": 0.447539,
+    "max_at": 240
+   },
+   "ForearmR/protective brown sleeve flap R | UpperArmR/sleeve folded edge R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      37,
+      443
+     ]
+    ],
+    "volume_overlap": [
+     [
+      37,
+      443
+     ]
+    ],
+    "max_penetration_BB": 1.11706,
+    "max_at": 240
+   },
+   "ForearmR/protective brown sleeve flap R | UpperArmR/sleeve outer hem R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      172,
+      308
+     ]
+    ],
+    "volume_overlap": [
+     [
+      172,
+      308
+     ]
+    ],
+    "max_penetration_BB": 0.212528,
+    "max_at": 240
+   },
+   "ForearmR/protective brown sleeve flap R | UpperArmR/sleeve underfold R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      144,
+      336
+     ]
+    ],
+    "volume_overlap": [
+     [
+      144,
+      336
+     ]
+    ],
+    "max_penetration_BB": 0.35985,
+    "max_at": 240
+   },
+   "Chest/main chest wrap | ForearmR/protective brown sleeve flap R": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      37,
+      122
+     ],
+     [
+      358,
+      443
+     ]
+    ],
+    "volume_overlap": [
+     [
+      37,
+      122
+     ],
+     [
+      358,
+      443
+     ]
+    ],
+    "max_penetration_BB": 0.238929,
+    "max_at": 401
+   },
+   "ForearmR/protective brown sleeve flap R | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      65,
+      134
+     ],
+     [
+      346,
+      415
+     ]
+    ],
+    "volume_overlap": [
+     [
+      65,
+      134
+     ],
+     [
+      346,
+      415
+     ]
+    ],
+    "max_penetration_BB": 0.374014,
+    "max_at": 121
+   },
+   "ForearmR/protective brown sleeve flap R | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      82,
+      141
+     ],
+     [
+      339,
+      398
+     ]
+    ],
+    "volume_overlap": [
+     [
+      82,
+      141
+     ],
+     [
+      339,
+      398
+     ]
+    ],
+    "max_penetration_BB": 0.280064,
+    "max_at": 132
+   },
+   "ForearmR/linen wrap two R | UpperArmR/upper short sleeve R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      240,
+      240
+     ]
+    ],
+    "volume_overlap": [
+     [
+      240,
+      240
+     ]
+    ],
+    "max_penetration_BB": 0.007209,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap two R | UpperArmR/sleeve folded edge R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      188,
+      292
+     ]
+    ],
+    "volume_overlap": [
+     [
+      188,
+      292
+     ]
+    ],
+    "max_penetration_BB": 0.291268,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap two R | UpperArmR/sleeve underfold R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      233,
+      247
+     ]
+    ],
+    "volume_overlap": [
+     [
+      233,
+      247
+     ]
+    ],
+    "max_penetration_BB": 0.062,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap two R | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      63,
+      98
+     ],
+     [
+      382,
+      417
+     ]
+    ],
+    "volume_overlap": [
+     [
+      63,
+      98
+     ],
+     [
+      382,
+      417
+     ]
+    ],
+    "max_penetration_BB": 0.299835,
+    "max_at": 90
+   },
+   "ForearmR/linen wrap two R | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      80,
+      104
+     ],
+     [
+      376,
+      400
+     ]
+    ],
+    "volume_overlap": [
+     [
+      80,
+      104
+     ],
+     [
+      376,
+      400
+     ]
+    ],
+    "max_penetration_BB": 0.210438,
+    "max_at": 382
+   },
+   "ForearmR/linen wrap upper R | UpperArmR/upper short sleeve R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      169,
+      311
+     ]
+    ],
+    "volume_overlap": [
+     [
+      169,
+      311
+     ]
+    ],
+    "max_penetration_BB": 0.37444,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap upper R | UpperArmR/sleeve folded edge R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      84,
+      396
+     ]
+    ],
+    "volume_overlap": [
+     [
+      84,
+      396
+     ]
+    ],
+    "max_penetration_BB": 1.043962,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap upper R | UpperArmR/sleeve outer hem R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      209,
+      271
+     ]
+    ],
+    "volume_overlap": [
+     [
+      209,
+      271
+     ]
+    ],
+    "max_penetration_BB": 0.139429,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap upper R | UpperArmR/sleeve underfold R": {
+    "category": "own_arm_join",
+    "contact": [
+     [
+      184,
+      296
+     ]
+    ],
+    "volume_overlap": [
+     [
+      184,
+      296
+     ]
+    ],
+    "max_penetration_BB": 0.286751,
+    "max_at": 240
+   },
+   "ForearmR/linen wrap upper R | Spine/waist coat base": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      65,
+      122
+     ],
+     [
+      358,
+      415
+     ]
+    ],
+    "volume_overlap": [
+     [
+      65,
+      122
+     ],
+     [
+      358,
+      415
+     ]
+    ],
+    "max_penetration_BB": 0.418398,
+    "max_at": 108
+   },
+   "ForearmR/linen wrap upper R | Spine/front low cladding": {
+    "category": "distal_arm_upper_body",
+    "contact": [
+     [
+      90,
+      129
+     ],
+     [
+      351,
+      390
+     ]
+    ],
+    "volume_overlap": [
+     [
+      90,
+      129
+     ],
+     [
+      351,
+      390
+     ]
+    ],
+    "max_penetration_BB": 0.339867,
+    "max_at": 118
+   },
+   "Chest/main chest wrap | UpperArmR/upper short sleeve R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23854,
+    "max_at": 240
+   },
+   "Chest/upper shoulder drape | UpperArmR/upper short sleeve R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      51,
+      429
+     ]
+    ],
+    "volume_overlap": [
+     [
+      51,
+      429
+     ]
+    ],
+    "max_penetration_BB": 0.524942,
+    "max_at": 240
+   },
+   "Chest/shoulder join right | UpperArmR/upper short sleeve R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.177808,
+    "max_at": 240
+   },
+   "Spine/waist coat base | UpperArmR/upper short sleeve R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      91,
+      193
+     ],
+     [
+      287,
+      389
+     ]
+    ],
+    "volume_overlap": [
+     [
+      91,
+      193
+     ],
+     [
+      287,
+      389
+     ]
+    ],
+    "max_penetration_BB": 0.259208,
+    "max_at": 131
+   },
+   "Chest/main chest wrap | UpperArmR/sleeve side fold R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.064264,
+    "max_at": 240
+   },
+   "Chest/upper shoulder drape | UpperArmR/sleeve side fold R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      66,
+      414
+     ]
+    ],
+    "volume_overlap": [
+     [
+      66,
+      414
+     ]
+    ],
+    "max_penetration_BB": 0.454864,
+    "max_at": 240
+   },
+   "Chest/shoulder join right | UpperArmR/sleeve side fold R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.10773,
+    "max_at": 240
+   },
+   "Chest/main chest wrap | UpperArmR/sleeve folded edge R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      75,
+      405
+     ]
+    ],
+    "volume_overlap": [
+     [
+      75,
+      405
+     ]
+    ],
+    "max_penetration_BB": 0.950841,
+    "max_at": 207
+   },
+   "Spine/waist coat base | UpperArmR/sleeve folded edge R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      132,
+      238
+     ],
+     [
+      242,
+      348
+     ]
+    ],
+    "volume_overlap": [
+     [
+      132,
+      238
+     ],
+     [
+      242,
+      348
+     ]
+    ],
+    "max_penetration_BB": 0.463852,
+    "max_at": 276
+   },
+   "Chest/main chest wrap | UpperArmR/sleeve shoulder cap R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.044884,
+    "max_at": 240
+   },
+   "Chest/upper shoulder drape | UpperArmR/sleeve shoulder cap R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.701961,
+    "max_at": 240
+   },
+   "Chest/shoulder join right | UpperArmR/sleeve shoulder cap R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.354827,
+    "max_at": 240
+   },
+   "Chest/main chest wrap | UpperArmR/sleeve outer hem R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      4,
+      476
+     ]
+    ],
+    "volume_overlap": [
+     [
+      4,
+      476
+     ]
+    ],
+    "max_penetration_BB": 1.226607,
+    "max_at": 240
+   },
+   "Spine/waist coat base | UpperArmR/sleeve outer hem R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      96,
+      175
+     ],
+     [
+      305,
+      384
+     ]
+    ],
+    "volume_overlap": [
+     [
+      96,
+      175
+     ],
+     [
+      305,
+      384
+     ]
+    ],
+    "max_penetration_BB": 0.148753,
+    "max_at": 118
+   },
+   "Chest/main chest wrap | UpperArmR/sleeve hem rear R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      37,
+      443
+     ]
+    ],
+    "volume_overlap": [
+     [
+      37,
+      443
+     ]
+    ],
+    "max_penetration_BB": 1.151734,
+    "max_at": 240
+   },
+   "Spine/waist coat base | UpperArmR/sleeve hem rear R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      117,
+      214
+     ],
+     [
+      266,
+      363
+     ]
+    ],
+    "volume_overlap": [
+     [
+      117,
+      214
+     ],
+     [
+      266,
+      363
+     ]
+    ],
+    "max_penetration_BB": 0.203596,
+    "max_at": 147
+   },
+   "Chest/main chest wrap | UpperArmR/sleeve underfold R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      47,
+      433
+     ]
+    ],
+    "volume_overlap": [
+     [
+      47,
+      433
+     ]
+    ],
+    "max_penetration_BB": 1.059719,
+    "max_at": 212
+   },
+   "Spine/waist coat base | UpperArmR/sleeve underfold R": {
+    "category": "upper_arm_shoulder_or_torso",
+    "contact": [
+     [
+      112,
+      223
+     ],
+     [
+      257,
+      368
+     ]
+    ],
+    "volume_overlap": [
+     [
+      112,
+      223
+     ],
+     [
+      257,
+      368
+     ]
+    ],
+    "max_penetration_BB": 0.287722,
+    "max_at": 325
+   }
+  }
+ },
+ "metrics": {
+  "CrossArms": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  }
+ },
+ "category_positive": {
+  "own_arm_join": 36,
+  "distal_arm_upper_body": 24,
+  "upper_arm_shoulder_or_torso": 37
+ },
+ "wrist_motion": {
+  "HandL": {
+   "peak_BB": [
+    -3.7641494856926934,
+    22.34983623434653,
+    -6.887312028129908
+   ],
+   "neutral_BB": [
+    -4.98,
+    14.0,
+    -0.35
+   ],
+   "at_quarters_BB": [
+    [
+     -4.98,
+     14.0,
+     -0.35
+    ],
+    [
+     -3.427409882595012,
+     16.78383500167595,
+     -5.725783533471519
+    ],
+    [
+     -3.7641494856926934,
+     22.34983623434653,
+     -6.887312028129908
+    ],
+    [
+     -3.427409882595012,
+     16.78383500167595,
+     -5.725783533471519
+    ],
+    [
+     -4.98,
+     14.0,
+     -0.35
+    ]
+   ],
+   "max_step_BB": 0.05497312800684551,
+   "final_matches_start": true
+  },
+  "HandR": {
+   "peak_BB": [
+    3.841689144921427,
+    22.547486040727772,
+    -6.716627112657335
+   ],
+   "neutral_BB": [
+    4.98,
+    14.0,
+    -0.35
+   ],
+   "at_quarters_BB": [
+    [
+     4.98,
+     14.0,
+     -0.35
+    ],
+    [
+     3.4389657230775383,
+     16.90708959867109,
+     -5.782396454167099
+    ],
+    [
+     3.841689144921427,
+     22.547486040727772,
+     -6.716627112657335
+    ],
+    [
+     3.4389657230775383,
+     16.90708959867109,
+     -5.782396454167099
+    ],
+    [
+     4.98,
+     14.0,
+     -0.35
+    ]
+   ],
+   "max_step_BB": 0.05608541919046428,
+   "final_matches_start": true
+  },
+  "ForearmL": {
+   "peak_BB": [
+    -3.539079406810806,
+    19.960526470472455,
+    -3.800899497075754
+   ],
+   "neutral_BB": [
+    -4.75,
+    17.9,
+    -0.2
+   ],
+   "at_quarters_BB": [
+    [
+     -4.75,
+     17.9,
+     -0.2
+    ],
+    [
+     -3.9176289131087465,
+     18.426902558919615,
+     -2.2121793576350464
+    ],
+    [
+     -3.539079406810806,
+     19.960526470472455,
+     -3.800899497075754
+    ],
+    [
+     -3.9176289131087465,
+     18.426902558919615,
+     -2.2121793576350464
+    ],
+    [
+     -4.75,
+     17.9,
+     -0.2
+    ]
+   ],
+   "max_step_BB": 0.018893752184256873,
+   "final_matches_start": true
+  },
+  "ForearmR": {
+   "peak_BB": [
+    3.539079406810806,
+    19.960526470472455,
+    -3.800899497075754
+   ],
+   "neutral_BB": [
+    4.75,
+    17.9,
+    -0.2
+   ],
+   "at_quarters_BB": [
+    [
+     4.75,
+     17.9,
+     -0.2
+    ],
+    [
+     3.9176289131087465,
+     18.426902558919615,
+     -2.2121793576350464
+    ],
+    [
+     3.539079406810806,
+     19.960526470472455,
+     -3.800899497075754
+    ],
+    [
+     3.9176289131087465,
+     18.426902558919615,
+     -2.2121793576350464
+    ],
+    [
+     4.75,
+     17.9,
+     -0.2
+    ]
+   ],
+   "max_step_BB": 0.018893752184256873,
+   "final_matches_start": true
+  },
+  "UpperArmL": {
+   "peak_BB": [
+    -4.1,
+    22.4,
+    0.0
+   ],
+   "neutral_BB": [
+    -4.1,
+    22.4,
+    0.0
+   ],
+   "at_quarters_BB": [
+    [
+     -4.1,
+     22.4,
+     0.0
+    ],
+    [
+     -4.1,
+     22.4,
+     0.0
+    ],
+    [
+     -4.1,
+     22.4,
+     0.0
+    ],
+    [
+     -4.1,
+     22.4,
+     0.0
+    ],
+    [
+     -4.1,
+     22.4,
+     0.0
+    ]
+   ],
+   "max_step_BB": 0.0,
+   "final_matches_start": true
+  },
+  "UpperArmR": {
+   "peak_BB": [
+    4.1,
+    22.4,
+    0.0
+   ],
+   "neutral_BB": [
+    4.1,
+    22.4,
+    0.0
+   ],
+   "at_quarters_BB": [
+    [
+     4.1,
+     22.4,
+     0.0
+    ],
+    [
+     4.1,
+     22.4,
+     0.0
+    ],
+    [
+     4.1,
+     22.4,
+     0.0
+    ],
+    [
+     4.1,
+     22.4,
+     0.0
+    ],
+    [
+     4.1,
+     22.4,
+     0.0
+    ]
+   ],
+   "max_step_BB": 0.0,
+   "final_matches_start": true
+  }
+ },
+ "peak_palm_centers": {
+  "HandL/palm": [
+   -3.7805986872750155,
+   22.692882894718686,
+   -7.342777078305095
+  ],
+  "HandR/palm": [
+   3.8694712082766913,
+   22.919938189221277,
+   -7.147797094676687
+  ]
+ }
+}

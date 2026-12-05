@@ -1,0 +1,129 @@
+{
+  "baseline_runtime_sha256": "6d2db86328dc419952e8e54d33cfe180fab5d5745fb7beebeb95faf4640a8606",
+  "group": "short sash follow",
+  "native_euler_order": "ZYX",
+  "actions": {
+    "BendKnee": {
+      "keys_per_track": 123,
+      "peak_angles_and_offset": [
+        -0.22403,
+        -1.41617,
+        -3.0581,
+        -0.00023,
+        0.06018,
+        -0.05599
+      ],
+      "hinge_local_BB": [
+        -0.003117424125872533,
+        0.02988020229820956,
+        -0.23354925
+      ]
+    },
+    "Walk": {
+      "keys_per_track": 123,
+      "peak_angles_and_offset": [
+        -1.29411,
+        -3.4114,
+        -2.12554,
+        -0.00238,
+        0.09417,
+        -0.18867
+      ],
+      "hinge_local_BB": [
+        -0.003117424125872533,
+        0.02988020229820956,
+        -0.23354925
+      ]
+    }
+  },
+  "transition_margin": {
+    "clip": "BendKnee",
+    "phase_support_seconds": 0.13,
+    "fore_aft_peak_BB": -0.012,
+    "candidate": {
+      "residual": [],
+      "new_external": [],
+      "lost_knot": []
+    },
+    "source_runtime_sha256": "0ab101ed84721203d4e9239540ed68f1d40231b78e64bf0d530e871a4154b636",
+    "counts": [
+      [
+        0.0,
+        16,
+        0,
+        0
+      ],
+      [
+        -0.004,
+        6,
+        0,
+        0
+      ],
+      [
+        -0.008,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.012,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.016,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.02,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.024,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.028,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.035,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.045,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.06,
+        0,
+        0,
+        0
+      ],
+      [
+        0.02,
+        52,
+        36,
+        0
+      ]
+    ],
+    "first_zero_fit_BB": -0.008
+  },
+  "endpoint_source_sha256": {
+    "3D-SOL-001_v23_NEUTRAL_EDITABLE.bbmodel": "b5144f9bbd907be3c0eeb431387683ca7f1de72ec5f7a8ff21f69684e8a49709",
+    "3D-SOL-001_v23_PEAK_EDITABLE.bbmodel": "3ef48ac28ee37963c0e5cee27f75f4720aca3ef24ac529a12b1f52bb691a6de9"
+  }
+}

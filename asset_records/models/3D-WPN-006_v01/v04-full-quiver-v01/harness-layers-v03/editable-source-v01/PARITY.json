@@ -1,0 +1,96 @@
+{
+  "archer_units": [
+    12.9946126938,
+    34.7499999946,
+    8.5499999523
+  ],
+  "full_neutral_units": [
+    16.5822743875,
+    34.7499999946,
+    21.3990685399
+  ],
+  "scale": 16.0,
+  "range_min": [
+    -10.0849680406,
+    5.4e-09,
+    -12.5050705078
+  ],
+  "range_max": [
+    6.4973063469,
+    34.75,
+    8.8939980321
+  ],
+  "bone_count": 63,
+  "animations": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend"
+  ],
+  "original_character_cubes": 107,
+  "collar_uuids": {
+    "short linen collar": "1ab78a32-7e88-feea-c5ab-9eec9d520c00",
+    "cross linen collar": "14b607ca-38a3-e6d4-7e7f-265cd6aa89fa"
+  },
+  "harness_cube_corner_errors": {
+    "front diagonal hemp strap 0-1": 1.3148178763065757e-06,
+    "back diagonal hemp strap 4-5": 1.5491543014429536e-06,
+    "hemp shoulder bridge 5-6": 1.334631331201555e-06,
+    "hemp shoulder bridge 6-0": 5.761527852372885e-07
+  },
+  "equipment_meshes": {
+    "quiver_body": {
+      "parent": "Chest",
+      "vertices": 280,
+      "quads": 210
+    },
+    "linen_harness": {
+      "parent": "Chest",
+      "vertices": 96,
+      "quads": 72
+    },
+    "arrow_slot_1": {
+      "parent": "Chest",
+      "vertices": 184,
+      "quads": 138
+    },
+    "arrow_slot_2": {
+      "parent": "Chest",
+      "vertices": 184,
+      "quads": 138
+    },
+    "arrow_slot_3": {
+      "parent": "Chest",
+      "vertices": 184,
+      "quads": 138
+    },
+    "arrow_slot_4": {
+      "parent": "Chest",
+      "vertices": 184,
+      "quads": 138
+    },
+    "arrow_slot_5": {
+      "parent": "Chest",
+      "vertices": 184,
+      "quads": 138
+    },
+    "bow_stepped_body": {
+      "parent": "HandL",
+      "vertices": 112,
+      "quads": 84
+    },
+    "bow_grip": {
+      "parent": "HandL",
+      "vertices": 56,
+      "quads": 42
+    },
+    "bow_visual_string": {
+      "parent": "HandL",
+      "vertices": 8,
+      "quads": 6
+    }
+  }
+}

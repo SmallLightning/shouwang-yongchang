@@ -1,0 +1,52 @@
+{
+  "actor_source": "tasks/TEAM-ASSET-001/B/dora-preview-v01/walk-contact-v01/forward-travel-v04/candidates/3D-SOL-001/moving-contact.glb",
+  "actor_sha256": "a1f5e72d9afd3f5c2723e58f30ea1cc30d3a9a9bfe90148ccf8f359ea6ae4c56",
+  "prior_views_sha256": "34636b39708529c56b422eced650398bbf20b3481e3bb7590f1c1d14093f1aaa",
+  "walk_view_sha256": "e3240c992a4d873e0615ae52f9587dccb79b64029742b0df41426bcae4b15f52",
+  "bow_sha256": "ac2466aedb166e501cb748d07f958cdc3aa6688949d6d4ac75165610cf20c519",
+  "track_hz": 240,
+  "variants": {
+    "C0": {
+      "angle": [
+        -3,
+        -45,
+        0
+      ],
+      "sha256": "55e03c2e40384176ad50d5c8c8febec8842941a0af1329dc26c59508fa5f79bb",
+      "channels": {
+        "bow": {
+          "Idle": 1,
+          "Walk": 3
+        }
+      }
+    },
+    "C1": {
+      "angle": [
+        -63,
+        -30,
+        60
+      ],
+      "sha256": "d74d043696c92bcfcb0996e115e0a76a04330b8c8d105ec8f6053acc362916f5",
+      "channels": {
+        "bow": {
+          "Idle": 1,
+          "Walk": 3
+        }
+      }
+    },
+    "C4": {
+      "angle": [
+        -63,
+        -45,
+        60
+      ],
+      "sha256": "1be68b9064db91aedce72e44aaace3e0a0cd055e07a96a1b12488efb6a64e5d4",
+      "channels": {
+        "bow": {
+          "Idle": 1,
+          "Walk": 3
+        }
+      }
+    }
+  }
+}

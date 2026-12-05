@@ -1,0 +1,280 @@
+{
+  "glb_sha256": "788f4b74f163a78b7566787d6d12a98c2f2fa5e0b43f3dcec0216c1b70a129bb",
+  "same_exported_channels": 231,
+  "updated_exported_channels": [],
+  "same_walk_samples": 480,
+  "same_joints_and_inverse_bind": true,
+  "tail_and_robe_front_depth": {
+    "inner short folded cloth end": {
+      "shell_front_to_coat_front_bb": [
+        0.21972189869948666,
+        0.3201671404091875
+      ],
+      "shell_rear_to_coat_front_bb": [
+        -0.04075195681642407,
+        0.0596932848932763
+      ],
+      "points_with_coat_underneath": 40
+    },
+    "outer long folded cloth end": {
+      "shell_front_to_coat_front_bb": [
+        0.32563656423698717,
+        0.38863562481927216
+      ],
+      "shell_rear_to_coat_front_bb": [
+        0.065162830036678,
+        0.12816189061896255
+      ],
+      "points_with_coat_underneath": 40
+    }
+  },
+  "sash_tail_vs_hands_forearms": {
+    "Idle": {
+      "minimum_bb": 0.1565857048344531,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "RaiseHand": {
+      "minimum_bb": 0.10353186215831627,
+      "worst_evaluated_bb": 0.29307530387628233,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "BendKnee": {
+      "minimum_bb": 0.2816119060170462,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "TurnHead": {
+      "minimum_bb": 0.2816119060170462,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Walk": {
+      "minimum_bb": 0.10005873545682188,
+      "worst_evaluated_bb": 0.22255775881054185,
+      "worst_pair": [
+        "SkirtL",
+        1,
+        "HandL",
+        4
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "CrossArms": {
+      "minimum_bb": 0.14137158036920836,
+      "worst_evaluated_bb": 0.5126457414275042,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "DeepBend": {
+      "minimum_bb": 0.18919111356358995,
+      "worst_evaluated_bb": 0.2827154468437403,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Command_Cue_DRAFT": {
+      "minimum_bb": 0.10263240264803074,
+      "worst_evaluated_bb": 0.2739267048384779,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Walk_Stop_A_DRAFT": {
+      "minimum_bb": 0.2543516137565822,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Walk_Stop_B_DRAFT": {
+      "minimum_bb": 0.2655525311116477,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Walk_Start_DRAFT": {
+      "minimum_bb": 0.20609569770561434,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Start_Abort_Early_DRAFT": {
+      "minimum_bb": 0.21990939481080865,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Start_Abort_Mid_DRAFT": {
+      "minimum_bb": 0.2653293430252158,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Start_Abort_Late_DRAFT": {
+      "minimum_bb": 0.12552188095739916,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Resume_Abort_Early_DRAFT": {
+      "minimum_bb": 0.26730660897685504,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Resume_Abort_Mid_DRAFT": {
+      "minimum_bb": 0.2593561011670327,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Resume_Abort_Late_DRAFT": {
+      "minimum_bb": 0.2582535529305472,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Resume_Stop_A_DRAFT": {
+      "minimum_bb": 0.2583126834086079,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    },
+    "Resume_Stop_B_DRAFT": {
+      "minimum_bb": 0.2599012171645947,
+      "worst_evaluated_bb": 0.2816151060170462,
+      "worst_pair": [
+        "Hips",
+        3,
+        "ForearmR",
+        3
+      ],
+      "unproved": 0,
+      "intersecting_midpoints": 0,
+      "unresolved": 0
+    }
+  }
+}

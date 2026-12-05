@@ -1,0 +1,55 @@
+{
+ "id": "sol002_outfit",
+ "version": "2",
+ "author": "zzzbhhh",
+ "slot": "outfit",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "compatible_body": "yc-boy-1",
+ "covers": [
+  "Hips.pelvis",
+  "Spine.abdomen",
+  "Chest.ribs",
+  "Chest.shoulder yoke",
+  "UpperArmL.upper sleeve",
+  "ForearmL.lower sleeve",
+  "ThighL.upper leg",
+  "ShinL.calf",
+  "UpperArmR.upper sleeve",
+  "ForearmR.lower sleeve",
+  "ThighR.upper leg",
+  "ShinR.calf"
+ ],
+ "retain": [
+  "Neck.neck",
+  "HandL.palm",
+  "HandL.thumb",
+  "HandR.palm",
+  "HandR.thumb"
+ ],
+ "requires": [
+  "body"
+ ],
+ "replacements": {
+  "Hips.pelvis": "dark hip underlayer",
+  "Spine.abdomen": "indigo waist panel",
+  "Chest.ribs": "indigo chest",
+  "Chest.shoulder yoke": "narrow yoke",
+  "UpperArmL.upper sleeve": "indigo sleeve L",
+  "ForearmL.lower sleeve": "bare forearm L",
+  "ThighL.upper leg": "lowered dark trousers L",
+  "ShinL.calf": "bound cloth leg L",
+  "UpperArmR.upper sleeve": "indigo sleeve R",
+  "ForearmR.lower sleeve": "bare forearm R",
+  "ThighR.upper leg": "lowered dark trousers R",
+  "ShinR.calf": "bound cloth leg R"
+ }
+}

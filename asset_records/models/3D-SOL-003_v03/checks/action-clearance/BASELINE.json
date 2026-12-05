@@ -1,0 +1,9913 @@
+{
+ "packed_sha256": "9768dfb8f919a6578379da1e61d9efec4714b0c411eee924d85ee102f3790c9d",
+ "native_sha256": "b7549675fb30a9f7cf936bdd08279d3424d969c8e4c7788783e4d581ae573a30",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 2996,
+ "possible_classes": {
+  "other_body": 1064,
+  "arm_lower_body": 1050,
+  "waist_coat_or_hip_root": 504,
+  "same_bone_attachment": 38,
+  "same_shin_boot": 30,
+  "thigh_boot": 30,
+  "coat_over_leg_same_side": 66,
+  "opposite_legs": 121,
+  "coat_over_leg_other_side": 66,
+  "same_knee_layers": 18,
+  "opposite_coat_halves": 9
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/temple hair L",
+  "HairRoot/ear side edge L",
+  "HairRoot/tidy side lock L",
+  "HairRoot/temple hair R",
+  "HairRoot/ear side edge R",
+  "HairRoot/tidy side lock R",
+  "HairRoot/inner hair cap",
+  "HairRoot/rear crown mass",
+  "HairRoot/rear crown facet",
+  "HairRoot/upper hair tier",
+  "HairRoot/left raised hair run",
+  "HairRoot/right raised hair run",
+  "HairRoot/single crest tier",
+  "HairRoot/cloth band across brow",
+  "HairRoot/cloth band across nape",
+  "HairRoot/side band left",
+  "HairRoot/side band right",
+  "HairRoot/rear cloth knot",
+  "HairRoot/rear left ribbon",
+  "HairRoot/rear right ribbon",
+  "HairRoot/short top hair knot",
+  "HairRoot/hair knot upper tier",
+  "HairRoot/knot root",
+  "Head/sculpted face",
+  "Head/lower cheek",
+  "Head/chin block",
+  "Head/crown under hair",
+  "Head/ear left",
+  "Head/ear right",
+  "Head/nose",
+  "Head/mouth",
+  "Head/eye light L",
+  "Head/iris L",
+  "Head/brow L",
+  "Head/eye light R",
+  "Head/iris R",
+  "Head/brow R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/forearm volume L",
+  "ForearmL/brown wrist layer L",
+  "ForearmL/protective brown sleeve flap L",
+  "ForearmL/linen wrap two L",
+  "ForearmL/linen wrap upper L",
+  "UpperArmL/upper short sleeve L",
+  "UpperArmL/sleeve side fold L",
+  "UpperArmL/sleeve folded edge L",
+  "UpperArmL/sleeve shoulder cap L",
+  "UpperArmL/sleeve outer hem L",
+  "UpperArmL/sleeve hem front L",
+  "UpperArmL/sleeve hem rear L",
+  "UpperArmL/sleeve underfold L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/forearm volume R",
+  "ForearmR/brown wrist layer R",
+  "ForearmR/protective brown sleeve flap R",
+  "ForearmR/linen wrap two R",
+  "ForearmR/linen wrap upper R",
+  "UpperArmR/upper short sleeve R",
+  "UpperArmR/sleeve side fold R",
+  "UpperArmR/sleeve folded edge R",
+  "UpperArmR/sleeve shoulder cap R",
+  "UpperArmR/sleeve outer hem R",
+  "UpperArmR/sleeve hem front R",
+  "UpperArmR/sleeve hem rear R",
+  "UpperArmR/sleeve underfold R",
+  "Chest/main chest wrap",
+  "Chest/upper shoulder drape",
+  "Chest/shoulder join left",
+  "Chest/shoulder join right",
+  "Chest/inner collar inset",
+  "Chest/short grey collar",
+  "Chest/front crossover collar",
+  "Chest/rear shoulder break",
+  "Spine/waist coat base",
+  "Spine/rear cloth rise",
+  "Spine/front low cladding",
+  "FootL/thick rough sole L",
+  "FootL/boot vamp L",
+  "FootL/toe expansion L",
+  "FootL/toe band L",
+  "FootL/stepped block heel L",
+  "ShinL/tapered shin L",
+  "ShinL/shin front rolled cloth L",
+  "ShinL/ankle band L",
+  "ThighL/dark wide thigh L",
+  "ThighL/trouser side crease L",
+  "ThighL/worn hem cuff L",
+  "SkirtL/front short coat panel L",
+  "SkirtL/front lower piping L",
+  "SkirtL/rear short coat panel L",
+  "FootR/thick rough sole R",
+  "FootR/boot vamp R",
+  "FootR/toe expansion R",
+  "FootR/toe band R",
+  "FootR/stepped block heel R",
+  "ShinR/tapered shin R",
+  "ShinR/shin front rolled cloth R",
+  "ShinR/ankle band R",
+  "ThighR/dark wide thigh R",
+  "ThighR/trouser side crease R",
+  "ThighR/worn hem cuff R",
+  "SkirtR/front short coat panel R",
+  "SkirtR/front lower piping R",
+  "SkirtR/rear short coat panel R",
+  "Hips/dark hip lining",
+  "Hips/main waist belt",
+  "Hips/belt face pipe",
+  "Hips/rear belt line",
+  "Hips/linen square knot",
+  "Hips/sash long tag",
+  "Hips/sash short tag"
+ ],
+ "actions": {
+  "Idle": {
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236062,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236933,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   }
+  },
+  "RaiseHand": {
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236062,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236933,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   }
+  },
+  "BendKnee": {
+   "SkirtR/front short coat panel R | Spine/waist coat base": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      210,
+      270
+     ]
+    ],
+    "volume_overlap": [
+     [
+      210,
+      270
+     ]
+    ],
+    "max_penetration_BB": 0.104573,
+    "max_at": 240
+   },
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236062,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 194
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 151
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 235
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 289
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 160
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 5
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.632922,
+    "max_at": 240
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.590829,
+    "max_at": 240
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 294
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 39
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.188842,
+    "max_at": 240
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.488842,
+    "max_at": 240
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 155
+   },
+   "ShinR/shin front rolled cloth R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      133,
+      347
+     ]
+    ],
+    "volume_overlap": [
+     [
+      133,
+      347
+     ]
+    ],
+    "max_penetration_BB": 0.663732,
+    "max_at": 240
+   },
+   "ShinR/shin front rolled cloth R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      95,
+      385
+     ]
+    ],
+    "volume_overlap": [
+     [
+      95,
+      385
+     ]
+    ],
+    "max_penetration_BB": 0.826976,
+    "max_at": 240
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 260
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.673358,
+    "max_at": 240
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.712845,
+    "max_at": 240
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.223389,
+    "max_at": 211
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.525826,
+    "max_at": 240
+   },
+   "Hips/main waist belt | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      163,
+      317
+     ]
+    ],
+    "volume_overlap": [
+     [
+      163,
+      317
+     ]
+    ],
+    "max_penetration_BB": 0.354525,
+    "max_at": 240
+   },
+   "Hips/sash long tag | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      65,
+      415
+     ]
+    ],
+    "volume_overlap": [
+     [
+      65,
+      415
+     ]
+    ],
+    "max_penetration_BB": 1.066831,
+    "max_at": 201
+   },
+   "Hips/sash short tag | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      95,
+      385
+     ]
+    ],
+    "volume_overlap": [
+     [
+      95,
+      385
+     ]
+    ],
+    "max_penetration_BB": 0.819262,
+    "max_at": 240
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.714478,
+    "max_at": 240
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.863523,
+    "max_at": 240
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 11
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.349075,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.837249,
+    "max_at": 240
+   },
+   "Hips/belt face pipe | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      87,
+      393
+     ]
+    ],
+    "volume_overlap": [
+     [
+      87,
+      393
+     ]
+    ],
+    "max_penetration_BB": 0.535664,
+    "max_at": 240
+   },
+   "Hips/linen square knot | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      1,
+      479
+     ]
+    ],
+    "volume_overlap": [
+     [
+      1,
+      479
+     ]
+    ],
+    "max_penetration_BB": 0.372235,
+    "max_at": 240
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.865703,
+    "max_at": 240
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.90702,
+    "max_at": 240
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.626422,
+    "max_at": 107
+   },
+   "Hips/sash short tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      110,
+      370
+     ]
+    ],
+    "volume_overlap": [
+     [
+      110,
+      370
+     ]
+    ],
+    "max_penetration_BB": 0.324016,
+    "max_at": 208
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.518637,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      145
+     ],
+     [
+      335,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      145
+     ],
+     [
+      335,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      167
+     ],
+     [
+      313,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      167
+     ],
+     [
+      313,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.339458,
+    "max_at": 60
+   }
+  },
+  "TurnHead": {
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236062,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236933,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   }
+  },
+  "Walk": {
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 43
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 10
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 479
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 23
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 253
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 64
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 2
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 478
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 31
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 463
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.997659,
+    "max_at": 120
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.297659,
+    "max_at": 120
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 17
+   },
+   "ShinL/shin front rolled cloth L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      88,
+      141
+     ]
+    ],
+    "volume_overlap": [
+     [
+      89,
+      140
+     ]
+    ],
+    "max_penetration_BB": 0.174101,
+    "max_at": 120
+   },
+   "ShinL/shin front rolled cloth L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      34,
+      176
+     ]
+    ],
+    "volume_overlap": [
+     [
+      34,
+      176
+     ]
+    ],
+    "max_penetration_BB": 0.44808,
+    "max_at": 120
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 6
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.40933,
+    "max_at": 240
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.420858,
+    "max_at": 240
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.341797,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.264899,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      87,
+      374
+     ]
+    ],
+    "volume_overlap": [
+     [
+      87,
+      374
+     ]
+    ],
+    "max_penetration_BB": 0.375244,
+    "max_at": 240
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      2,
+      477
+     ]
+    ],
+    "volume_overlap": [
+     [
+      3,
+      477
+     ]
+    ],
+    "max_penetration_BB": 0.575244,
+    "max_at": 240
+   },
+   "SkirtL/rear short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      75
+     ],
+     [
+      387,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      75
+     ],
+     [
+      387,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.126432,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 396
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.395431,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      43,
+      428
+     ]
+    ],
+    "volume_overlap": [
+     [
+      43,
+      428
+     ]
+    ],
+    "max_penetration_BB": 0.717949,
+    "max_at": 240
+   },
+   "Hips/belt face pipe | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      174,
+      293
+     ]
+    ],
+    "volume_overlap": [
+     [
+      174,
+      293
+     ]
+    ],
+    "max_penetration_BB": 0.252172,
+    "max_at": 240
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.41509,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      228
+     ],
+     [
+      249,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      228
+     ],
+     [
+      249,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.756526,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      69
+     ],
+     [
+      397,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      69
+     ],
+     [
+      398,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.380507,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.373528,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 216
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 255
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 224
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 230
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 7
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 196
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 141
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 259
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 215
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 223
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.997659,
+    "max_at": 360
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.297659,
+    "max_at": 360
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 257
+   },
+   "ShinR/shin front rolled cloth R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      328,
+      381
+     ]
+    ],
+    "volume_overlap": [
+     [
+      329,
+      380
+     ]
+    ],
+    "max_penetration_BB": 0.174101,
+    "max_at": 360
+   },
+   "ShinR/shin front rolled cloth R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      274,
+      416
+     ]
+    ],
+    "volume_overlap": [
+     [
+      274,
+      416
+     ]
+    ],
+    "max_penetration_BB": 0.44808,
+    "max_at": 360
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 221
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.40933,
+    "max_at": 480
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.420858,
+    "max_at": 480
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.341797,
+    "max_at": 240
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.264899,
+    "max_at": 240
+   },
+   "Hips/sash long tag | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      66
+     ],
+     [
+      397,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      66
+     ],
+     [
+      397,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.599946,
+    "max_at": 480
+   },
+   "Hips/sash short tag | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      41
+     ],
+     [
+      428,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      41
+     ],
+     [
+      428,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.250736,
+    "max_at": 480
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      134
+     ],
+     [
+      327,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      134
+     ],
+     [
+      327,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.375244,
+    "max_at": 480
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      237
+     ],
+     [
+      242,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      237
+     ],
+     [
+      243,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.575244,
+    "max_at": 480
+   },
+   "SkirtR/rear short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      147,
+      315
+     ]
+    ],
+    "volume_overlap": [
+     [
+      147,
+      315
+     ]
+    ],
+    "max_penetration_BB": 0.126432,
+    "max_at": 240
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 405
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.395431,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      188
+     ],
+     [
+      283,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      188
+     ],
+     [
+      283,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.718175,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      53
+     ],
+     [
+      414,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      53
+     ],
+     [
+      414,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25133,
+    "max_at": 0
+   },
+   "Hips/linen square knot | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      119
+     ],
+     [
+      341,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      119
+     ],
+     [
+      341,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.310867,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.648788,
+    "max_at": 0
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.629593,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      163
+     ],
+     [
+      304,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      163
+     ],
+     [
+      304,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.626546,
+    "max_at": 38
+   },
+   "Hips/sash short tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      35
+     ],
+     [
+      436,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      35
+     ],
+     [
+      436,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.161967,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.41509,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      9,
+      469
+     ]
+    ],
+    "volume_overlap": [
+     [
+      9,
+      469
+     ]
+    ],
+    "max_penetration_BB": 0.756707,
+    "max_at": 240
+   },
+   "Hips/belt face pipe | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      158,
+      309
+     ]
+    ],
+    "volume_overlap": [
+     [
+      158,
+      309
+     ]
+    ],
+    "max_penetration_BB": 0.379833,
+    "max_at": 240
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.373528,
+    "max_at": 240
+   }
+  },
+  "CrossArms": {
+   "HandL/palm | ThighL/dark wide thigh L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      21,
+      44
+     ],
+     [
+      436,
+      459
+     ]
+    ],
+    "volume_overlap": [
+     [
+      21,
+      44
+     ],
+     [
+      436,
+      459
+     ]
+    ],
+    "max_penetration_BB": 0.301387,
+    "max_at": 442
+   },
+   "HandL/palm | ThighL/trouser side crease L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      16,
+      31
+     ],
+     [
+      449,
+      464
+     ]
+    ],
+    "volume_overlap": [
+     [
+      16,
+      31
+     ],
+     [
+      449,
+      464
+     ]
+    ],
+    "max_penetration_BB": 0.076343,
+    "max_at": 20
+   },
+   "HandL/palm | SkirtL/front short coat panel L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      28,
+      58
+     ],
+     [
+      422,
+      452
+     ]
+    ],
+    "volume_overlap": [
+     [
+      28,
+      58
+     ],
+     [
+      422,
+      452
+     ]
+    ],
+    "max_penetration_BB": 0.279355,
+    "max_at": 437
+   },
+   "HandL/palm | SkirtL/front lower piping L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      26,
+      46
+     ],
+     [
+      434,
+      454
+     ]
+    ],
+    "volume_overlap": [
+     [
+      26,
+      46
+     ],
+     [
+      434,
+      454
+     ]
+    ],
+    "max_penetration_BB": 0.279101,
+    "max_at": 440
+   },
+   "ForearmL/forearm volume L | ThighL/dark wide thigh L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      23,
+      53
+     ],
+     [
+      427,
+      457
+     ]
+    ],
+    "volume_overlap": [
+     [
+      23,
+      53
+     ],
+     [
+      427,
+      457
+     ]
+    ],
+    "max_penetration_BB": 0.171819,
+    "max_at": 32
+   },
+   "ForearmL/forearm volume L | SkirtL/front short coat panel L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      39,
+      74
+     ],
+     [
+      406,
+      441
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      74
+     ],
+     [
+      406,
+      441
+     ]
+    ],
+    "max_penetration_BB": 0.362819,
+    "max_at": 62
+   },
+   "ForearmL/forearm volume L | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      60,
+      86
+     ],
+     [
+      394,
+      420
+     ]
+    ],
+    "volume_overlap": [
+     [
+      60,
+      86
+     ],
+     [
+      394,
+      420
+     ]
+    ],
+    "max_penetration_BB": 0.182693,
+    "max_at": 399
+   },
+   "ForearmL/forearm volume L | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      58,
+      85
+     ],
+     [
+      395,
+      422
+     ]
+    ],
+    "volume_overlap": [
+     [
+      58,
+      85
+     ],
+     [
+      395,
+      422
+     ]
+    ],
+    "max_penetration_BB": 0.253669,
+    "max_at": 78
+   },
+   "ForearmL/brown wrist layer L | ThighL/dark wide thigh L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      17,
+      52
+     ],
+     [
+      428,
+      463
+     ]
+    ],
+    "volume_overlap": [
+     [
+      17,
+      52
+     ],
+     [
+      428,
+      463
+     ]
+    ],
+    "max_penetration_BB": 0.084796,
+    "max_at": 30
+   },
+   "ForearmL/brown wrist layer L | SkirtL/front short coat panel L": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      35,
+      79
+     ],
+     [
+      401,
+      445
+     ]
+    ],
+    "volume_overlap": [
+     [
+      35,
+      79
+     ],
+     [
+      401,
+      445
+     ]
+    ],
+    "max_penetration_BB": 0.513085,
+    "max_at": 413
+   },
+   "ForearmL/brown wrist layer L | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      53,
+      92
+     ],
+     [
+      388,
+      427
+     ]
+    ],
+    "volume_overlap": [
+     [
+      53,
+      92
+     ],
+     [
+      388,
+      427
+     ]
+    ],
+    "max_penetration_BB": 0.32406,
+    "max_at": 398
+   },
+   "ForearmL/brown wrist layer L | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      51,
+      90
+     ],
+     [
+      390,
+      429
+     ]
+    ],
+    "volume_overlap": [
+     [
+      51,
+      90
+     ],
+     [
+      390,
+      429
+     ]
+    ],
+    "max_penetration_BB": 0.384632,
+    "max_at": 80
+   },
+   "ForearmL/protective brown sleeve flap L | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      54,
+      97
+     ],
+     [
+      383,
+      426
+     ]
+    ],
+    "volume_overlap": [
+     [
+      54,
+      97
+     ],
+     [
+      383,
+      426
+     ]
+    ],
+    "max_penetration_BB": 0.3773,
+    "max_at": 395
+   },
+   "ForearmL/protective brown sleeve flap L | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      49,
+      95
+     ],
+     [
+      385,
+      431
+     ]
+    ],
+    "volume_overlap": [
+     [
+      49,
+      95
+     ],
+     [
+      385,
+      431
+     ]
+    ],
+    "max_penetration_BB": 0.314005,
+    "max_at": 74
+   },
+   "ForearmL/linen wrap two L | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      53,
+      95
+     ],
+     [
+      385,
+      427
+     ]
+    ],
+    "volume_overlap": [
+     [
+      53,
+      95
+     ],
+     [
+      385,
+      427
+     ]
+    ],
+    "max_penetration_BB": 0.156117,
+    "max_at": 66
+   },
+   "ForearmL/linen wrap two L | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      47,
+      68
+     ],
+     [
+      412,
+      433
+     ]
+    ],
+    "volume_overlap": [
+     [
+      48,
+      68
+     ],
+     [
+      412,
+      432
+     ]
+    ],
+    "max_penetration_BB": 0.013611,
+    "max_at": 58
+   },
+   "HandR/palm | ThighR/dark wide thigh R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      21,
+      43
+     ],
+     [
+      437,
+      459
+     ]
+    ],
+    "volume_overlap": [
+     [
+      21,
+      43
+     ],
+     [
+      437,
+      459
+     ]
+    ],
+    "max_penetration_BB": 0.292853,
+    "max_at": 443
+   },
+   "HandR/palm | ThighR/trouser side crease R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      16,
+      31
+     ],
+     [
+      449,
+      464
+     ]
+    ],
+    "volume_overlap": [
+     [
+      16,
+      31
+     ],
+     [
+      449,
+      464
+     ]
+    ],
+    "max_penetration_BB": 0.078537,
+    "max_at": 461
+   },
+   "HandR/palm | SkirtR/front short coat panel R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      28,
+      57
+     ],
+     [
+      423,
+      452
+     ]
+    ],
+    "volume_overlap": [
+     [
+      28,
+      57
+     ],
+     [
+      423,
+      452
+     ]
+    ],
+    "max_penetration_BB": 0.270072,
+    "max_at": 42
+   },
+   "HandR/palm | SkirtR/front lower piping R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      26,
+      45
+     ],
+     [
+      435,
+      454
+     ]
+    ],
+    "volume_overlap": [
+     [
+      26,
+      45
+     ],
+     [
+      435,
+      454
+     ]
+    ],
+    "max_penetration_BB": 0.269245,
+    "max_at": 441
+   },
+   "ForearmR/forearm volume R | ThighR/dark wide thigh R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      22,
+      51
+     ],
+     [
+      429,
+      458
+     ]
+    ],
+    "volume_overlap": [
+     [
+      22,
+      51
+     ],
+     [
+      429,
+      458
+     ]
+    ],
+    "max_penetration_BB": 0.171503,
+    "max_at": 32
+   },
+   "ForearmR/forearm volume R | SkirtR/front short coat panel R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      39,
+      73
+     ],
+     [
+      407,
+      441
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      72
+     ],
+     [
+      408,
+      441
+     ]
+    ],
+    "max_penetration_BB": 0.352049,
+    "max_at": 61
+   },
+   "ForearmR/forearm volume R | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      59,
+      84
+     ],
+     [
+      396,
+      421
+     ]
+    ],
+    "volume_overlap": [
+     [
+      59,
+      84
+     ],
+     [
+      396,
+      421
+     ]
+    ],
+    "max_penetration_BB": 0.181654,
+    "max_at": 401
+   },
+   "ForearmR/forearm volume R | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      59,
+      83
+     ],
+     [
+      397,
+      421
+     ]
+    ],
+    "volume_overlap": [
+     [
+      59,
+      83
+     ],
+     [
+      397,
+      421
+     ]
+    ],
+    "max_penetration_BB": 0.236784,
+    "max_at": 77
+   },
+   "ForearmR/brown wrist layer R | ThighR/dark wide thigh R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      17,
+      51
+     ],
+     [
+      429,
+      463
+     ]
+    ],
+    "volume_overlap": [
+     [
+      17,
+      51
+     ],
+     [
+      429,
+      463
+     ]
+    ],
+    "max_penetration_BB": 0.087102,
+    "max_at": 30
+   },
+   "ForearmR/brown wrist layer R | SkirtR/front short coat panel R": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      35,
+      77
+     ],
+     [
+      403,
+      445
+     ]
+    ],
+    "volume_overlap": [
+     [
+      35,
+      77
+     ],
+     [
+      403,
+      445
+     ]
+    ],
+    "max_penetration_BB": 0.504021,
+    "max_at": 65
+   },
+   "ForearmR/brown wrist layer R | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      52,
+      90
+     ],
+     [
+      390,
+      428
+     ]
+    ],
+    "volume_overlap": [
+     [
+      52,
+      90
+     ],
+     [
+      390,
+      428
+     ]
+    ],
+    "max_penetration_BB": 0.327434,
+    "max_at": 399
+   },
+   "ForearmR/brown wrist layer R | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      51,
+      89
+     ],
+     [
+      391,
+      429
+     ]
+    ],
+    "volume_overlap": [
+     [
+      51,
+      89
+     ],
+     [
+      391,
+      429
+     ]
+    ],
+    "max_penetration_BB": 0.371538,
+    "max_at": 79
+   },
+   "ForearmR/protective brown sleeve flap R | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      53,
+      95
+     ],
+     [
+      385,
+      427
+     ]
+    ],
+    "volume_overlap": [
+     [
+      53,
+      95
+     ],
+     [
+      385,
+      427
+     ]
+    ],
+    "max_penetration_BB": 0.377988,
+    "max_at": 84
+   },
+   "ForearmR/protective brown sleeve flap R | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      49,
+      93
+     ],
+     [
+      387,
+      431
+     ]
+    ],
+    "volume_overlap": [
+     [
+      49,
+      93
+     ],
+     [
+      387,
+      431
+     ]
+    ],
+    "max_penetration_BB": 0.309187,
+    "max_at": 73
+   },
+   "ForearmR/linen wrap two R | Hips/main waist belt": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      52,
+      94
+     ],
+     [
+      386,
+      428
+     ]
+    ],
+    "volume_overlap": [
+     [
+      52,
+      94
+     ],
+     [
+      386,
+      428
+     ]
+    ],
+    "max_penetration_BB": 0.164132,
+    "max_at": 414
+   },
+   "ForearmR/linen wrap two R | Hips/belt face pipe": {
+    "category": "arm_lower_body",
+    "contact": [
+     [
+      48,
+      70
+     ],
+     [
+      410,
+      432
+     ]
+    ],
+    "volume_overlap": [
+     [
+      48,
+      69
+     ],
+     [
+      411,
+      432
+     ]
+    ],
+    "max_penetration_BB": 0.020195,
+    "max_at": 423
+   },
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236062,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.19,
+    "max_at": 0
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.028615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.228615,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236933,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   }
+  },
+  "DeepBend": {
+   "SkirtL/front short coat panel L | Spine/waist coat base": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      151,
+      329
+     ]
+    ],
+    "volume_overlap": [
+     [
+      151,
+      329
+     ]
+    ],
+    "max_penetration_BB": 0.434108,
+    "max_at": 240
+   },
+   "Spine/waist coat base | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      237,
+      243
+     ]
+    ],
+    "volume_overlap": [
+     [
+      237,
+      243
+     ]
+    ],
+    "max_penetration_BB": 0.016194,
+    "max_at": 240
+   },
+   "SkirtR/front short coat panel R | Spine/waist coat base": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      135,
+      345
+     ]
+    ],
+    "volume_overlap": [
+     [
+      135,
+      345
+     ]
+    ],
+    "max_penetration_BB": 0.580427,
+    "max_at": 240
+   },
+   "SkirtL/front short coat panel L | Spine/front low cladding": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      222,
+      258
+     ]
+    ],
+    "volume_overlap": [
+     [
+      222,
+      258
+     ]
+    ],
+    "max_penetration_BB": 0.051603,
+    "max_at": 235
+   },
+   "SkirtR/front short coat panel R | Spine/front low cladding": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      198,
+      282
+     ]
+    ],
+    "volume_overlap": [
+     [
+      198,
+      282
+     ]
+    ],
+    "max_penetration_BB": 0.051513,
+    "max_at": 209
+   },
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 244
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 246
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 218
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 106
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 245
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 194
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 259
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 228
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 153
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 32
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.200504,
+    "max_at": 223
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.500504,
+    "max_at": 223
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 51
+   },
+   "ShinL/shin front rolled cloth L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      111,
+      369
+     ]
+    ],
+    "volume_overlap": [
+     [
+      111,
+      369
+     ]
+    ],
+    "max_penetration_BB": 0.812765,
+    "max_at": 240
+   },
+   "ShinL/shin front rolled cloth L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      80,
+      400
+     ]
+    ],
+    "volume_overlap": [
+     [
+      80,
+      400
+     ]
+    ],
+    "max_penetration_BB": 0.914099,
+    "max_at": 240
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 369
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.660704,
+    "max_at": 240
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.703642,
+    "max_at": 240
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.279463,
+    "max_at": 240
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.624431,
+    "max_at": 240
+   },
+   "Hips/main waist belt | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      131,
+      349
+     ]
+    ],
+    "volume_overlap": [
+     [
+      131,
+      349
+     ]
+    ],
+    "max_penetration_BB": 0.597341,
+    "max_at": 240
+   },
+   "Hips/belt face pipe | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      235,
+      245
+     ]
+    ],
+    "volume_overlap": [
+     [
+      235,
+      245
+     ]
+    ],
+    "max_penetration_BB": 0.027341,
+    "max_at": 240
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.797689,
+    "max_at": 240
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.850931,
+    "max_at": 240
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 415
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.507779,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.925013,
+    "max_at": 233
+   },
+   "Hips/belt face pipe | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      63,
+      417
+     ]
+    ],
+    "volume_overlap": [
+     [
+      63,
+      417
+     ]
+    ],
+    "max_penetration_BB": 0.827637,
+    "max_at": 240
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.586931,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      104
+     ],
+     [
+      376,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      104
+     ],
+     [
+      376,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      120
+     ],
+     [
+      360,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      120
+     ],
+     [
+      360,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.339306,
+    "max_at": 43
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 276
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 231
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 276
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 278
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 233
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 163
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 319
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 181
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 206
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 210
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.32973,
+    "max_at": 240
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.633313,
+    "max_at": 240
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 210
+   },
+   "ShinR/shin front rolled cloth R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      93,
+      387
+     ]
+    ],
+    "volume_overlap": [
+     [
+      93,
+      387
+     ]
+    ],
+    "max_penetration_BB": 1.023032,
+    "max_at": 240
+   },
+   "ShinR/shin front rolled cloth R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      67,
+      413
+     ]
+    ],
+    "volume_overlap": [
+     [
+      67,
+      413
+     ]
+    ],
+    "max_penetration_BB": 1.018023,
+    "max_at": 240
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 25
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.281279,
+    "max_at": 240
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.37061,
+    "max_at": 240
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.197778,
+    "max_at": 89
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.669545,
+    "max_at": 221
+   },
+   "Hips/main waist belt | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      96,
+      384
+     ]
+    ],
+    "volume_overlap": [
+     [
+      96,
+      384
+     ]
+    ],
+    "max_penetration_BB": 0.936194,
+    "max_at": 240
+   },
+   "Hips/belt face pipe | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      173,
+      307
+     ]
+    ],
+    "volume_overlap": [
+     [
+      173,
+      307
+     ]
+    ],
+    "max_penetration_BB": 0.366194,
+    "max_at": 240
+   },
+   "Hips/linen square knot | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      188,
+      292
+     ]
+    ],
+    "volume_overlap": [
+     [
+      188,
+      292
+     ]
+    ],
+    "max_penetration_BB": 0.356961,
+    "max_at": 240
+   },
+   "Hips/sash long tag | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      38,
+      442
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      441
+     ]
+    ],
+    "max_penetration_BB": 1.066831,
+    "max_at": 118
+   },
+   "Hips/sash short tag | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      56,
+      424
+     ]
+    ],
+    "volume_overlap": [
+     [
+      56,
+      424
+     ]
+    ],
+    "max_penetration_BB": 1.497886,
+    "max_at": 240
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.812484,
+    "max_at": 152
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.869763,
+    "max_at": 124
+   },
+   "Hips/main waist belt | ThighR/trouser side crease R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      238,
+      242
+     ]
+    ],
+    "volume_overlap": [
+     [
+      238,
+      242
+     ]
+    ],
+    "max_penetration_BB": 0.018899,
+    "max_at": 240
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 40
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.5856,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.925014,
+    "max_at": 207
+   },
+   "Hips/belt face pipe | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      56,
+      424
+     ]
+    ],
+    "volume_overlap": [
+     [
+      56,
+      424
+     ]
+    ],
+    "max_penetration_BB": 0.903051,
+    "max_at": 249
+   },
+   "Hips/linen square knot | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      1,
+      479
+     ]
+    ],
+    "volume_overlap": [
+     [
+      1,
+      479
+     ]
+    ],
+    "max_penetration_BB": 0.550744,
+    "max_at": 240
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.917029,
+    "max_at": 169
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.92408,
+    "max_at": 321
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.625914,
+    "max_at": 68
+   },
+   "Hips/sash short tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      71,
+      409
+     ]
+    ],
+    "volume_overlap": [
+     [
+      71,
+      409
+     ]
+    ],
+    "max_penetration_BB": 0.32363,
+    "max_at": 133
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.600446,
+    "max_at": 240
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      92
+     ],
+     [
+      388,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      92
+     ],
+     [
+      388,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      107
+     ],
+     [
+      373,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      107
+     ],
+     [
+      373,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.339213,
+    "max_at": 38
+   }
+  },
+  "StanceDraft": {
+   "FootL/boot vamp L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootL/thick rough sole L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootL/stepped block heel L | FootL/thick rough sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/toe band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | FootL/stepped block heel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/tapered shin L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.453883,
+    "max_at": 0
+   },
+   "FootL/boot vamp L | ShinL/ankle band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.394199,
+    "max_at": 0
+   },
+   "FootL/toe band L | FootL/toe expansion L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinL/shin front rolled cloth L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/tapered shin L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/dark wide thigh L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.661285,
+    "max_at": 0
+   },
+   "ShinL/tapered shin L | ThighL/worn hem cuff L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.961285,
+    "max_at": 0
+   },
+   "ShinL/ankle band L | ShinL/shin front rolled cloth L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/trouser side crease L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighL/dark wide thigh L | ThighL/worn hem cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.649763,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.671832,
+    "max_at": 0
+   },
+   "SkirtL/rear short coat panel L | ThighL/dark wide thigh L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08105,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighL/dark wide thigh L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.98634,
+    "max_at": 0
+   },
+   "SkirtL/front short coat panel L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.464929,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | ThighL/trouser side crease L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.676156,
+    "max_at": 0
+   },
+   "SkirtL/front lower piping L | SkirtL/front short coat panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/front short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236062,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386157,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtL/rear short coat panel L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 0
+   },
+   "FootR/thick rough sole R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   },
+   "FootR/stepped block heel R | FootR/thick rough sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.02,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/toe band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | FootR/stepped block heel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/tapered shin R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.430904,
+    "max_at": 0
+   },
+   "FootR/boot vamp R | ShinR/ankle band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.369097,
+    "max_at": 0
+   },
+   "FootR/toe band R | FootR/toe expansion R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "ShinR/shin front rolled cloth R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.42,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/tapered shin R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.23,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/dark wide thigh R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.582884,
+    "max_at": 0
+   },
+   "ShinR/tapered shin R | ThighR/worn hem cuff R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.882884,
+    "max_at": 0
+   },
+   "ShinR/ankle band R | ShinR/shin front rolled cloth R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/trouser side crease R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "ThighR/dark wide thigh R | ThighR/worn hem cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.534469,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.546009,
+    "max_at": 0
+   },
+   "SkirtR/rear short coat panel R | ThighR/dark wide thigh R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.10766,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | ThighR/dark wide thigh R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.909093,
+    "max_at": 0
+   },
+   "SkirtR/front short coat panel R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.358272,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | ThighR/trouser side crease R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.558272,
+    "max_at": 0
+   },
+   "SkirtR/front lower piping R | SkirtR/front short coat panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.236933,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/sash short tag | SkirtR/front short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/sash long tag | SkirtR/front lower piping R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.12,
+    "max_at": 0
+   },
+   "Hips/main waist belt | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.386854,
+    "max_at": 0
+   },
+   "Hips/rear belt line | SkirtR/rear short coat panel R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 0
+   }
+  }
+ },
+ "metrics": {
+  "Idle": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "RaiseHand": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "BendKnee": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "TurnHead": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "Walk": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "CrossArms": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "DeepBend": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  },
+  "StanceDraft": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  }
+ }
+}

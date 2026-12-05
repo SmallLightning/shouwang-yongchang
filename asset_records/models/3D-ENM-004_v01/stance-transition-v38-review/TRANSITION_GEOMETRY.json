@@ -1,0 +1,39 @@
+{
+  "RAMP": {
+    "clip": "Stance_Ramp_DRAFT",
+    "samples": 61,
+    "start_pose_max_matrix_delta": 2.3841857821338408e-08,
+    "min_gap_bb": {
+      "skirt_to_legs": 0.1722214609745829,
+      "arms_to_legs": 0.3784092961146465
+    },
+    "min_gap_frame": {
+      "skirt_to_legs": 61,
+      "arms_to_legs": 24
+    },
+    "end_gap_bb": {
+      "skirt_to_legs": 0.1722214609745829,
+      "arms_to_legs": 0.3784092961146471
+    }
+  },
+  "SIDE_IDLE": {
+    "clip": "Stance_SideSlope_DRAFT",
+    "samples": 61,
+    "start_pose_max_matrix_delta": 2.3841857821338408e-08,
+    "min_gap_bb": {
+      "skirt_to_legs": 0.10219837167587276,
+      "arms_to_legs": 0.37840929611464635
+    },
+    "min_gap_frame": {
+      "skirt_to_legs": 51,
+      "arms_to_legs": 3
+    },
+    "end_gap_bb": {
+      "skirt_to_legs": 0.10219837167587276,
+      "arms_to_legs": 0.37840929611464724
+    }
+  },
+  "rays": 44896,
+  "baseline_glb_sha256": "788f4b74f163a78b7566787d6d12a98c2f2fa5e0b43f3dcec0216c1b70a129bb",
+  "candidate_glb_sha256": "fe2c36f81258b1b92ad9d4244e26fe6c1a53bdbf27f441188406e32b14b37ff3"
+}

@@ -1,0 +1,275 @@
+{
+  "frozen_times": {
+    "NEW": "0.30775797",
+    "ARCHIVE": "0.30775797",
+    "BASE": "0.30775797"
+  },
+  "role_pixels": {
+    "FAR15_BASE_3D-SOL-001": {
+      "w_h": [
+        26,
+        32
+      ],
+      "count": 370
+    },
+    "FAR15_BASE_3D-SOL-002": {
+      "w_h": [
+        20,
+        32
+      ],
+      "count": 326
+    },
+    "FAR15_BASE_3D-SOL-003": {
+      "w_h": [
+        21,
+        32
+      ],
+      "count": 405
+    },
+    "FAR15_BASE_3D-ENM-001": {
+      "w_h": [
+        16,
+        33
+      ],
+      "count": 336
+    },
+    "FAR15_NEW_3D-SOL-001": {
+      "w_h": [
+        26,
+        32
+      ],
+      "count": 370
+    },
+    "FAR15_NEW_3D-SOL-002": {
+      "w_h": [
+        20,
+        32
+      ],
+      "count": 326
+    },
+    "FAR15_NEW_3D-SOL-003": {
+      "w_h": [
+        21,
+        32
+      ],
+      "count": 407
+    },
+    "FAR15_NEW_3D-ENM-001": {
+      "w_h": [
+        16,
+        33
+      ],
+      "count": 336
+    },
+    "FAR15_REAR_BASE_3D-SOL-001": {
+      "w_h": [
+        26,
+        36
+      ],
+      "count": 363
+    },
+    "FAR15_REAR_BASE_3D-SOL-002": {
+      "w_h": [
+        19,
+        46
+      ],
+      "count": 367
+    },
+    "FAR15_REAR_BASE_3D-SOL-003": {
+      "w_h": [
+        21,
+        31
+      ],
+      "count": 353
+    },
+    "FAR15_REAR_BASE_3D-ENM-001": {
+      "w_h": [
+        16,
+        31
+      ],
+      "count": 317
+    },
+    "FAR15_REAR_NEW_3D-SOL-001": {
+      "w_h": [
+        26,
+        36
+      ],
+      "count": 363
+    },
+    "FAR15_REAR_NEW_3D-SOL-002": {
+      "w_h": [
+        19,
+        46
+      ],
+      "count": 367
+    },
+    "FAR15_REAR_NEW_3D-SOL-003": {
+      "w_h": [
+        21,
+        31
+      ],
+      "count": 351
+    },
+    "FAR15_REAR_NEW_3D-ENM-001": {
+      "w_h": [
+        16,
+        31
+      ],
+      "count": 317
+    }
+  },
+  "source_pngs": {
+    "FAR15_EMPTY": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+    "FAR15_ARCHIVE": "7d03bc334f0c20dc967946f48c223e9208ff4ea4ffc97772e1e1288a50e4b7bc",
+    "FAR15_BASE": "7d03bc334f0c20dc967946f48c223e9208ff4ea4ffc97772e1e1288a50e4b7bc",
+    "FAR15_NEW": "78fa5e6820417dd69f2b9d2505a308cb50531af9ace1fcb727f02af117024234",
+    "FAR15_BASE_BARE": "585ae50044216f020c7f8d825c99fa19901da6e323bd70bd225f3e74ec49c19f",
+    "FAR15_NEW_BARE": "eb948334f3bf5b56d0a54baad1d751c7d9a0bb9fcaeccf53e9262893db606460",
+    "FAR15_EMPTY_AGAIN": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+    "FAR15_BASE_AGAIN": "7d03bc334f0c20dc967946f48c223e9208ff4ea4ffc97772e1e1288a50e4b7bc",
+    "FAR15_REAR_EMPTY": "41376887eaf8c29002e94faab0fd530f30d356aa8012eee6bd2488285231b97a",
+    "FAR15_REAR_ARCHIVE": "cb3e89cd516c649652eed9ad5167504f990be3565a01b5e1e4a80190529ac1d0",
+    "FAR15_REAR_BASE": "cb3e89cd516c649652eed9ad5167504f990be3565a01b5e1e4a80190529ac1d0",
+    "FAR15_REAR_NEW": "858c5efabc7ad70073ef05005628461f7468961237fbdd05d152054ce734e830",
+    "FAR15_REAR_BASE_BARE": "724b5f33e634221501de5228143efa5e7b1a2d2f2ba09e000562cf008d93d152",
+    "FAR15_REAR_NEW_BARE": "235986ede8f2211abedc83429112093c7b3dd47b412cacc0a286a360bb225ad3",
+    "FAR15_REAR_EMPTY_AGAIN": "41376887eaf8c29002e94faab0fd530f30d356aa8012eee6bd2488285231b97a",
+    "FAR15_REAR_BASE_AGAIN": "cb3e89cd516c649652eed9ad5167504f990be3565a01b5e1e4a80190529ac1d0"
+  },
+  "frame_differences": {
+    "FAR15": {
+      "new_from_base": {
+        "pixels_any": 47,
+        "pixels_ge16": 43,
+        "max_channel_delta": 162
+      },
+      "base_from_archive": {
+        "pixels_any": 0,
+        "pixels_ge16": 0,
+        "max_channel_delta": 0
+      },
+      "new_from_base_bare": {
+        "pixels_any": 47,
+        "pixels_ge16": 43,
+        "max_channel_delta": 162
+      },
+      "archive_from_historical_gear_pixels_any": 211
+    },
+    "FAR15_REAR": {
+      "new_from_base": {
+        "pixels_any": 38,
+        "pixels_ge16": 36,
+        "max_channel_delta": 167
+      },
+      "base_from_archive": {
+        "pixels_any": 0,
+        "pixels_ge16": 0,
+        "max_channel_delta": 0
+      },
+      "new_from_base_bare": {
+        "pixels_any": 38,
+        "pixels_ge16": 36,
+        "max_channel_delta": 167
+      },
+      "archive_from_historical_gear_pixels_any": 127
+    }
+  },
+  "tile_crops": {
+    "FAR15_BASE_3D-SOL-001": [
+      479,
+      328,
+      535,
+      384
+    ],
+    "FAR15_BASE_3D-SOL-002": [
+      625,
+      328,
+      681,
+      384
+    ],
+    "FAR15_BASE_3D-SOL-003": [
+      399,
+      328,
+      455,
+      384
+    ],
+    "FAR15_BASE_3D-ENM-001": [
+      550,
+      327,
+      606,
+      383
+    ],
+    "FAR15_NEW_3D-SOL-001": [
+      479,
+      328,
+      535,
+      384
+    ],
+    "FAR15_NEW_3D-SOL-002": [
+      625,
+      328,
+      681,
+      384
+    ],
+    "FAR15_NEW_3D-SOL-003": [
+      399,
+      328,
+      455,
+      384
+    ],
+    "FAR15_NEW_3D-ENM-001": [
+      550,
+      327,
+      606,
+      383
+    ],
+    "FAR15_REAR_BASE_3D-SOL-001": [
+      545,
+      330,
+      601,
+      386
+    ],
+    "FAR15_REAR_BASE_3D-SOL-002": [
+      399,
+      320,
+      455,
+      376
+    ],
+    "FAR15_REAR_BASE_3D-SOL-003": [
+      624,
+      327,
+      680,
+      383
+    ],
+    "FAR15_REAR_BASE_3D-ENM-001": [
+      474,
+      327,
+      530,
+      383
+    ],
+    "FAR15_REAR_NEW_3D-SOL-001": [
+      545,
+      330,
+      601,
+      386
+    ],
+    "FAR15_REAR_NEW_3D-SOL-002": [
+      399,
+      320,
+      455,
+      376
+    ],
+    "FAR15_REAR_NEW_3D-SOL-003": [
+      624,
+      327,
+      680,
+      383
+    ],
+    "FAR15_REAR_NEW_3D-ENM-001": [
+      474,
+      327,
+      530,
+      383
+    ]
+  }
+}

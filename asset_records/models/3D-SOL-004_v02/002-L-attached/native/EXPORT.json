@@ -1,0 +1,57 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol004-full-fit-v02/approved-test-002-L-attached/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 124,
+  "meshes": 3,
+  "groups": 64,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 276008,
+  "source_sha256": "fab9e5fb7149a22b02095b5a83dbd8e3a2363efd0b61dae8e1b2d7e66a263cc5",
+  "glb_sha256": "2429e2f6b9f5793d70f5ea8149e08926566d0a9201778d7de25d6175e6fa6fd3"
+}

@@ -1,0 +1,387 @@
+{
+  "engine": "1.10.2.17",
+  "same_pose_comparison": {
+    "FRONT": {
+      "diff_pixels": 797,
+      "bounds": [
+        615,
+        238,
+        700,
+        356
+      ]
+    },
+    "LEFT": {
+      "diff_pixels": 5870,
+      "bounds": [
+        534,
+        344,
+        767,
+        631
+      ]
+    },
+    "REAR": {
+      "diff_pixels": 1327,
+      "bounds": [
+        512,
+        339,
+        605,
+        404
+      ]
+    },
+    "TOP": {
+      "diff_pixels": 5268,
+      "bounds": [
+        523,
+        310,
+        779,
+        545
+      ]
+    },
+    "WALK": {
+      "diff_pixels": 6092,
+      "bounds": [
+        531,
+        365,
+        763,
+        651
+      ]
+    },
+    "RAISE": {
+      "diff_pixels": 4002,
+      "bounds": [
+        541,
+        332,
+        762,
+        612
+      ]
+    },
+    "CROSS": {
+      "diff_pixels": 3999,
+      "bounds": [
+        541,
+        332,
+        762,
+        612
+      ]
+    },
+    "TURN": {
+      "diff_pixels": 1278,
+      "bounds": [
+        511,
+        340,
+        603,
+        401
+      ]
+    }
+  },
+  "actual_frame_new_crossings": {
+    "FRONT_NEW": {},
+    "LEFT_NEW": {},
+    "REAR_NEW": {},
+    "TOP_NEW": {},
+    "WALK_NEW": {},
+    "RAISE_NEW": {},
+    "CROSS_NEW": {},
+    "TURN_NEW": {},
+    "KNEE_NEW": {},
+    "DEEP_NEW": {}
+  },
+  "poses": {
+    "FRONT_OLD": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "old"
+    },
+    "FRONT_NEW": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "new"
+    },
+    "LEFT_OLD": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "old"
+    },
+    "LEFT_NEW": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "new"
+    },
+    "REAR_OLD": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "old"
+    },
+    "REAR_NEW": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "new"
+    },
+    "TOP_OLD": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "old"
+    },
+    "TOP_NEW": {
+      "clip": "Idle",
+      "time": 0.263910294,
+      "mode": "new"
+    },
+    "WALK_OLD": {
+      "clip": "Walk",
+      "time": 0.500001073,
+      "mode": "old"
+    },
+    "WALK_NEW": {
+      "clip": "Walk",
+      "time": 0.500001073,
+      "mode": "new"
+    },
+    "RAISE_OLD": {
+      "clip": "RaiseHand",
+      "time": 0.516667783,
+      "mode": "oldworn"
+    },
+    "RAISE_NEW": {
+      "clip": "RaiseHand",
+      "time": 0.516667783,
+      "mode": "newworn"
+    },
+    "CROSS_OLD": {
+      "clip": "CrossArms",
+      "time": 0.233333752,
+      "mode": "oldworn"
+    },
+    "CROSS_NEW": {
+      "clip": "CrossArms",
+      "time": 0.233333752,
+      "mode": "newworn"
+    },
+    "TURN_OLD": {
+      "clip": "TurnHead",
+      "time": 0.500001073,
+      "mode": "oldworn"
+    },
+    "TURN_NEW": {
+      "clip": "TurnHead",
+      "time": 0.500001073,
+      "mode": "newworn"
+    },
+    "KNEE_NEW": {
+      "clip": "BendKnee",
+      "time": 0.533334494,
+      "mode": "newworn"
+    },
+    "DEEP_NEW": {
+      "clip": "DeepBend",
+      "time": 0.500001073,
+      "mode": "newworn"
+    }
+  },
+  "frames": {
+    "FRONT_OLD": {
+      "sha256": "cdfa61d22efaf650a045167ea71e4e9553ec2ffbb6c115d378b1c852ecc268f5",
+      "capture_time": 0.3313963
+    },
+    "FRONT_NEW": {
+      "sha256": "6970826b12edb3217cc46c96ae8f7ebb948d831ea6b098494cd2f7dd721b151b",
+      "capture_time": 0.4812838
+    },
+    "LEFT_OLD": {
+      "sha256": "91995bdbbaf2a4ee003cc8f218b6684b7dfed290f98938d0a3beaa133bd2d808",
+      "capture_time": 0.6312037
+    },
+    "LEFT_NEW": {
+      "sha256": "c7acab9b1a1afdcd35c24b3f1753a9e2af43b9f9b97ab40dee6f9ab420bdb991",
+      "capture_time": 0.7978575
+    },
+    "REAR_OLD": {
+      "sha256": "8c2d904884055e7c331ff46f8ab4ddae41b92d5d346b7893b87bc683c907483f",
+      "capture_time": 0.9645974
+    },
+    "REAR_NEW": {
+      "sha256": "69af28f2eac393cabfa02fb0de4b519a1bd4fd7a4f27b66eaa5bf7e5d41f5980",
+      "capture_time": 1.131194
+    },
+    "TOP_OLD": {
+      "sha256": "8c7ba4307df3154fee52cd2daf3a9d45e7fddc99350a6d4ad00e061d259d60da",
+      "capture_time": 1.2979653
+    },
+    "TOP_NEW": {
+      "sha256": "5510dfa6c4a0178606aaabf468765bc3150dc4caa36f1bfd8f1d888327e94da0",
+      "capture_time": 1.4645802
+    },
+    "WALK_OLD": {
+      "sha256": "6154060613f6ef0561a238d26a5cdb5409fc015d565734b0ead4bb0e1f908a2e",
+      "capture_time": 2.1478766
+    },
+    "WALK_NEW": {
+      "sha256": "4f005a21f08a8a2f0d28beacdbdbe41654d513f29564ee7306e6f8734bb343e3",
+      "capture_time": 2.3145849
+    },
+    "RAISE_OLD": {
+      "sha256": "a01498ecb46186cd37fc059adf12e9a0100c962e75cd16dec6db79081144ec64",
+      "capture_time": 3.0148023
+    },
+    "RAISE_NEW": {
+      "sha256": "51d4fbb0a98f76f21f3e0c460e4df9087c912ff0ef3ec5118729e155e25aa06b",
+      "capture_time": 3.16459
+    },
+    "CROSS_OLD": {
+      "sha256": "4484e82bcf6987ab6b97887e54f7313ec3f2ae9bd5cc2d787f510928378e8704",
+      "capture_time": 3.5479189
+    },
+    "CROSS_NEW": {
+      "sha256": "803ddb4ca4651cee3f8b184a73d2c82e1078905eb2f5f01175c6759c3ca80079",
+      "capture_time": 3.7145912
+    },
+    "TURN_OLD": {
+      "sha256": "308ff120c5e9dabc86806970b3cd14b7ea20787e342b2f660cb7ba0e3b77e455",
+      "capture_time": 4.3812786
+    },
+    "TURN_NEW": {
+      "sha256": "c6adf28e82df750ca708a5c01e3ee71cc3ad0a3dded879b4955ae60755cb62da",
+      "capture_time": 4.5479213
+    },
+    "KNEE_NEW": {
+      "sha256": "0522d3545277e429e2ea2fd769c22ed1b39fc5447f22838d592d307a71efcd61",
+      "capture_time": 5.2478488
+    },
+    "DEEP_NEW": {
+      "sha256": "c92c6c44ea8324c0ca4dde37c487d16cb822aa563d1e7954b63179967f6a0920",
+      "capture_time": 5.914519
+    }
+  },
+  "max_blockbench_position_delta": 0.0,
+  "max_blockbench_uv_delta": 0.0,
+  "unaltered_named_pieces_max_delta": {
+    "front sash pocket fold": 0.0,
+    "front sash pocket facing": 0.0,
+    "rear sash pocket fold": 0.0,
+    "rear sash pocket facing": 0.0,
+    "cross linen collar": 0.0,
+    "short linen collar": 0.0,
+    "quiver_body": 0.0,
+    "arrow_slot_3": 0.0
+  },
+  "watertight_topology": {
+    "vertices": 56,
+    "edges": 162,
+    "triangles": 108
+  },
+  "self_intersections": {
+    "unintended_transverse_pairs": [],
+    "broad_phase_points_or_seams": 16
+  },
+  "waist_endpoint_max_delta": [
+    1.0000000005838672e-07,
+    1.0000000005838672e-07
+  ],
+  "under_crest_vertical_clearance": [
+    {
+      "z": -0.087,
+      "old_clearance": 0.008289759640076388,
+      "new_clearance": 0.0036101451499093162
+    },
+    {
+      "z": -0.07819999999999999,
+      "old_clearance": 0.007918675302727163,
+      "new_clearance": 0.003468304725025906
+    },
+    {
+      "z": -0.06939999999999999,
+      "old_clearance": 0.007547590965377715,
+      "new_clearance": 0.0033264643001422733
+    },
+    {
+      "z": -0.0606,
+      "old_clearance": 0.0071765066280282674,
+      "new_clearance": 0.003184623875258863
+    },
+    {
+      "z": -0.0518,
+      "old_clearance": 0.00680542229067882,
+      "new_clearance": 0.0030427834503752305
+    },
+    {
+      "z": -0.043,
+      "old_clearance": 0.006434337953329372,
+      "new_clearance": 0.00290094302549182
+    },
+    {
+      "z": -0.0342,
+      "old_clearance": 0.006063253615979924,
+      "new_clearance": 0.0027591026006081876
+    },
+    {
+      "z": -0.025400000000000006,
+      "old_clearance": 0.005692169278630699,
+      "new_clearance": 0.002617262175724777
+    },
+    {
+      "z": -0.016600000000000004,
+      "old_clearance": 0.005321084941281251,
+      "new_clearance": 0.0024754217508413667
+    },
+    {
+      "z": -0.007800000000000001,
+      "old_clearance": 0.004950000603931803,
+      "new_clearance": 0.0023335813259577343
+    },
+    {
+      "z": 0.0010000000000000009,
+      "old_clearance": 0.0045804890892018335,
+      "new_clearance": 0.002191740901074324
+    },
+    {
+      "z": 0.00979999999999999,
+      "old_clearance": 0.005497752183627691,
+      "new_clearance": 0.0020499004761909134
+    },
+    {
+      "z": 0.01859999999999999,
+      "old_clearance": 0.006297752183627825,
+      "new_clearance": 0.001908060051307281
+    },
+    {
+      "z": 0.027399999999999994,
+      "old_clearance": 0.007097752183627737,
+      "new_clearance": 0.0017662196264238705
+    },
+    {
+      "z": 0.03619999999999998,
+      "old_clearance": 0.007897752183627649,
+      "new_clearance": 0.0016243792015404601
+    },
+    {
+      "z": 0.044999999999999984,
+      "old_clearance": 0.008697752183627783,
+      "new_clearance": 0.0014825387766568277
+    },
+    {
+      "z": 0.05379999999999999,
+      "old_clearance": 0.009497752183627695,
+      "new_clearance": 0.0013406983517734172
+    },
+    {
+      "z": 0.06259999999999999,
+      "old_clearance": 0.010297752183627829,
+      "new_clearance": 0.0011988579268897848
+    },
+    {
+      "z": 0.07139999999999999,
+      "old_clearance": 0.01109775218362774,
+      "new_clearance": 0.0010570175020063743
+    },
+    {
+      "z": 0.0802,
+      "old_clearance": 0.011897752183627874,
+      "new_clearance": 0.0009151770771227419
+    },
+    {
+      "z": 0.089,
+      "old_clearance": 0.012697752183627786,
+      "new_clearance": 0.0007733366522393315
+    }
+  ]
+}

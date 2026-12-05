@@ -1,0 +1,206 @@
+{
+  "native_reference_sha256": "33c2612ba62b29d1bb6d3519bcc3689a9c4699c8668195c89f65dd5a48333eca",
+  "frames_per_second": 240,
+  "clips": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend"
+  ],
+  "bone_tracks": [
+    "Chest",
+    "HandL"
+  ],
+  "parts": {
+    "actor": {
+      "file": "live-actor.glb",
+      "sha256": "4f99aaba0cc2e3bbf36949837cf61a03419aba0060255048f70d92f12a4f1de6",
+      "nodes": 175,
+      "draw_nodes": [
+        "crown inner",
+        "crown uplift",
+        "crown ridge",
+        "left upper contour",
+        "right upper contour",
+        "occiput",
+        "occiput middle",
+        "rear crown cap",
+        "nape taper",
+        "left side temple",
+        "left side taper",
+        "right side temple",
+        "right side taper",
+        "fringe left crown",
+        "fringe left run",
+        "fringe left tip",
+        "fringe right crown",
+        "fringe right run",
+        "fringe right tip",
+        "part left crest",
+        "part right crest",
+        "left swept lock",
+        "right swept lock",
+        "tie lead",
+        "linen tie",
+        "lower knot",
+        "knot left step",
+        "knot right step",
+        "knot tail",
+        "face block",
+        "scalp inset",
+        "cheek falloff",
+        "chin",
+        "ear left",
+        "ear right",
+        "nose",
+        "mouth",
+        "eye white L",
+        "eye white R",
+        "eye iris L",
+        "eye iris R",
+        "brow L",
+        "brow R",
+        "neck",
+        "palm",
+        "thumb",
+        "bare forearm L",
+        "dark wrist guard L",
+        "guard lower rim L",
+        "guard upper rim L",
+        "olive sleeve L",
+        "shoulder sleeve facet L",
+        "folded linen hem L",
+        "palm",
+        "thumb",
+        "bare forearm R",
+        "dark wrist guard R",
+        "guard lower rim R",
+        "guard upper rim R",
+        "olive sleeve R",
+        "shoulder sleeve facet R",
+        "folded linen hem R",
+        "chest jacket",
+        "upper shoulder drape",
+        "shoulder roll L",
+        "shoulder roll R",
+        "inset neckline",
+        "short linen collar",
+        "cross linen collar",
+        "rear neck piping",
+        "front diagonal hemp strap 0-1",
+        "back diagonal hemp strap 4-5",
+        "hemp shoulder bridge 5-6",
+        "hemp shoulder bridge 6-0",
+        "waist jacket",
+        "front waist fold",
+        "back waist rise",
+        "sole L",
+        "toe box L",
+        "vamp L",
+        "heel step L",
+        "narrow shoe band L",
+        "lower leg L",
+        "shin cloth front L",
+        "ankle wrap L",
+        "upper trouser leg L",
+        "outer trouser fold L",
+        "cuffed trouser hem L",
+        "front skirt panel L",
+        "back skirt panel L",
+        "outer skirt turn L",
+        "sole R",
+        "toe box R",
+        "vamp R",
+        "heel step R",
+        "narrow shoe band R",
+        "lower leg R",
+        "shin cloth front R",
+        "ankle wrap R",
+        "upper trouser leg R",
+        "outer trouser fold R",
+        "cuffed trouser hem R",
+        "front skirt panel R",
+        "back skirt panel R",
+        "outer skirt turn R",
+        "pelvic cloth",
+        "linen waist wrap",
+        "waist wrap upper edge",
+        "front fabric knot",
+        "tall sash tab",
+        "short sash tab"
+      ],
+      "payload_unchanged": true
+    },
+    "bow": {
+      "file": "live-c4.glb",
+      "sha256": "2d43705ceb3ed386172709fc15b9be1e7158cf63b09c8dd378f6a1d93f4a6d24",
+      "nodes": 4,
+      "draw_nodes": [
+        "bow_stepped_body",
+        "bow_grip",
+        "bow_visual_string"
+      ],
+      "payload_unchanged": true
+    },
+    "bag": {
+      "file": "live-bag.glb",
+      "sha256": "771d69d7cca5b87787ec2d3780f1f52701b1da7824db8bd4e3bce0377d537f1c",
+      "nodes": 3,
+      "draw_nodes": [
+        "quiver_body",
+        "linen_harness"
+      ],
+      "payload_unchanged": true
+    },
+    "arrow_slot_1": {
+      "file": "live-arrow-1.glb",
+      "sha256": "cddea8f0fad10c2aaf038094613da4cafdab934c7dcce497b9f9b4e2e78a3761",
+      "nodes": 2,
+      "draw_nodes": [
+        "arrow_slot_1"
+      ],
+      "payload_unchanged": true
+    },
+    "arrow_slot_2": {
+      "file": "live-arrow-2.glb",
+      "sha256": "4ffc224a17503a800739b4c144d6fa734cfd6cd3aa33645023cf9c4df6a8fd11",
+      "nodes": 2,
+      "draw_nodes": [
+        "arrow_slot_2"
+      ],
+      "payload_unchanged": true
+    },
+    "arrow_slot_3": {
+      "file": "live-arrow-3.glb",
+      "sha256": "5da79c3c9467327c5dd71ccf7e81dcd20e1470b69e9c2ffb5dc721a0176c08d4",
+      "nodes": 2,
+      "draw_nodes": [
+        "arrow_slot_3"
+      ],
+      "payload_unchanged": true
+    },
+    "arrow_slot_4": {
+      "file": "live-arrow-4.glb",
+      "sha256": "db875aaf374851dd3bd00956b515e529b82146d96c790f6428c188a722e52179",
+      "nodes": 2,
+      "draw_nodes": [
+        "arrow_slot_4"
+      ],
+      "payload_unchanged": true
+    },
+    "arrow_slot_5": {
+      "file": "live-arrow-5.glb",
+      "sha256": "10349b98e7247a4ea0b0bec12f0037aeafeb9ec268d3f31ad903689fde2d3686",
+      "nodes": 2,
+      "draw_nodes": [
+        "arrow_slot_5"
+      ],
+      "payload_unchanged": true
+    }
+  },
+  "tracks_sha256": "d1208276537fde23ab43f6f882211ab04db714699d950ea888071db8d661d8af",
+  "bind_method": "GLB descendants of Chest and HandL retain their native local transforms."
+}

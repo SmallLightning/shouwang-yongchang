@@ -1,0 +1,49 @@
+{
+  "asset_sha256": "90a4944bcd6f4dad732a28ddb958b573a7c1ab0d2bc3b3e0a1a95e30108ddef7",
+  "base_sha256": "6be72315250685b06aabb49339576c0407bc8d187b3b6346a09b148c3b595d6a",
+  "cases": {
+    "RAMP": {
+      "clip": "Ramp_Stop_Entry_DRAFT",
+      "original_clip": "Ramp_Stop_Sole_DRAFT",
+      "first_frame": 113,
+      "stop_entry": 129,
+      "last_frame": 234,
+      "duration": 2.0166707038879395,
+      "frame_count": 122,
+      "pre_roll_seconds": 0.2666671872138977,
+      "added_hip_min_max_dora": [
+        -0.03656622460975042,
+        0.018141876662488565
+      ],
+      "max_added_hip_speed": 0.4206283569044804,
+      "peak_foot_pitch_step_degrees": {
+        "FootR": 2.6309757884672775,
+        "FootL": 5.500068979096451
+      },
+      "substeps": 485,
+      "overlap_start_substep": 65
+    },
+    "RAMP_RESTART": {
+      "clip": "Ramp_Restart_Entry_DRAFT",
+      "original_clip": "Ramp_Restart_Sole_DRAFT",
+      "first_frame": 85,
+      "stop_entry": 101,
+      "last_frame": 318,
+      "duration": 3.883344888687134,
+      "frame_count": 234,
+      "pre_roll_seconds": 0.2666671872138977,
+      "added_hip_min_max_dora": [
+        -0.0388410668367373,
+        0.01569373149132566
+      ],
+      "max_added_hip_speed": 0.4334823365806928,
+      "peak_foot_pitch_step_degrees": {
+        "FootR": 5.565150147355485,
+        "FootL": 5.50000921988557
+      },
+      "substeps": 933,
+      "overlap_start_substep": 65
+    }
+  },
+  "rays": 567200
+}

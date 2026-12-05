@@ -1,0 +1,3463 @@
+{
+ "packed_sha256": "7f86523803e5c4f1c6d00e92607400a0cb6ef073009c4b7be9452272473e9949",
+ "native_sha256": "3954d8a21b3067912f7feacc4ff3571cbc3a1f216785b97d60b0f6fd8ccae3de",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 8760,
+ "possible_classes": {
+  "other_body": 3720,
+  "arm_lower_body": 2070,
+  "waist_coat_or_hip_root": 1200,
+  "same_bone_attachment": 244,
+  "same_shin_boot": 130,
+  "thigh_boot": 208,
+  "coat_over_leg_same_side": 208,
+  "opposite_legs": 676,
+  "coat_over_leg_other_side": 208,
+  "same_knee_layers": 80,
+  "opposite_coat_halves": 16
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/dark lower hair mass",
+  "HairRoot/dark rear hair rounding",
+  "HairRoot/rear lower hair strip",
+  "HairRoot/left hair side",
+  "HairRoot/right hair side",
+  "HairRoot/small left temple lock",
+  "HairRoot/small right temple lock",
+  "HairRoot/main grey cloth mass",
+  "HairRoot/grey outer wrap band",
+  "HairRoot/front elevated band",
+  "HairRoot/raised upper roll",
+  "HairRoot/headwrap crown",
+  "HairRoot/flatter top cloth",
+  "HairRoot/left wedge of wrap",
+  "HairRoot/right wedge of wrap",
+  "HairRoot/rear band crease",
+  "HairRoot/rear knot",
+  "HairRoot/rear left cloth tab",
+  "HairRoot/rear right cloth tab",
+  "HairRoot/front hairline foundation",
+  "HairRoot/central fringe notch",
+  "HairRoot/temple hairlock R",
+  "HairRoot/temple hairlock L",
+  "HairRoot/temple outer hairlock R",
+  "HairRoot/temple outer hairlock L",
+  "HairRoot/front wrap corner R",
+  "HairRoot/front wrap corner L",
+  "HairRoot/long slanted side fold R",
+  "HairRoot/long slanted side fold L",
+  "HairRoot/rear slanted side fold R",
+  "HairRoot/rear slanted side fold L",
+  "HairRoot/back wrap corner R",
+  "HairRoot/back wrap corner L",
+  "HairRoot/wrap behind ear R",
+  "HairRoot/wrap behind ear L",
+  "HairRoot/rear fold into knot R",
+  "HairRoot/rear fold into knot L",
+  "HairRoot/central crown fold",
+  "HairRoot/upper strip side R",
+  "HairRoot/upper strip side L",
+  "HairRoot/rear left folded end",
+  "HairRoot/rear right folded end",
+  "HairRoot/left tail inner crease",
+  "HairRoot/right tail inner crease",
+  "Head/face",
+  "Head/long cheek base",
+  "Head/chin wedge",
+  "Head/crown under wrap",
+  "Head/ear L",
+  "Head/ear R",
+  "Head/nose",
+  "Head/mouth line",
+  "Head/soft stubble centre",
+  "Head/soft stubble L",
+  "Head/soft stubble R",
+  "Head/white L",
+  "Head/white R",
+  "Head/iris L",
+  "Head/iris R",
+  "Head/straight brow L",
+  "Head/straight brow R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/bare forearm L",
+  "ForearmL/linen under-sleeve L",
+  "ForearmL/linen cuff upper fold L",
+  "ForearmL/linen cuff rolled face L",
+  "ForearmL/linen cuff lower return L",
+  "ForearmL/simple dark wrist wrap L",
+  "ForearmL/linen wrist seam L",
+  "UpperArmL/indigo sleeve L",
+  "UpperArmL/sleeve shoulder fold L",
+  "UpperArmL/grey linen lower fold L",
+  "UpperArmL/linen hem seam L",
+  "UpperArmL/slanted shoulder outer panel L",
+  "UpperArmL/indigo roll face L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/bare forearm R",
+  "ForearmR/linen under-sleeve R",
+  "ForearmR/linen cuff upper fold R",
+  "ForearmR/linen cuff rolled face R",
+  "ForearmR/linen cuff lower return R",
+  "ForearmR/simple dark wrist wrap R",
+  "ForearmR/linen wrist seam R",
+  "UpperArmR/indigo sleeve R",
+  "UpperArmR/sleeve shoulder fold R",
+  "UpperArmR/grey linen lower fold R",
+  "UpperArmR/linen hem seam R",
+  "UpperArmR/slanted shoulder outer panel R",
+  "UpperArmR/indigo roll face R",
+  "Chest/indigo chest",
+  "Chest/narrow yoke",
+  "Chest/front chest fold",
+  "Chest/rear shoulder folded edge",
+  "Chest/inner neck shape",
+  "Chest/short fold of collar",
+  "Chest/flat collar front overlap",
+  "Spine/indigo waist panel",
+  "Spine/right hem face",
+  "Spine/left hem face",
+  "Spine/plain rear waist cloth",
+  "FootL/grey sole L",
+  "FootL/grey shoe vamp L",
+  "FootL/toe step L",
+  "FootL/front topline L",
+  "FootL/dark heel block L",
+  "FootL/sole stepped toe shoulder L",
+  "FootL/sole toe tip L",
+  "FootL/sole rear step L",
+  "FootL/sole heel tip L",
+  "FootL/inset nose step L",
+  "FootL/shoe mouth outer edge L",
+  "FootL/shoe mouth inner edge L",
+  "FootL/shoe mouth rear rim L",
+  "ShinL/bound cloth leg L",
+  "ShinL/lower linen band L",
+  "ShinL/middle linen band L",
+  "ShinL/upper linen band L",
+  "ShinL/seam under pant cuff L",
+  "ThighL/lowered dark trousers L",
+  "ThighL/outer trouser break L",
+  "ThighL/cuffed trouser hem L",
+  "ThighL/outer baggy trouser panel L",
+  "ThighL/front trouser fold L",
+  "ThighL/rear trouser fold L",
+  "ThighL/wide turned trouser lip L",
+  "ThighL/raised fold outside turned lip L",
+  "SkirtL/indigo front hem L",
+  "SkirtL/front pale edge L",
+  "SkirtL/plain rear hem L",
+  "SkirtL/plain rear hem seam L",
+  "FootR/grey sole R",
+  "FootR/grey shoe vamp R",
+  "FootR/toe step R",
+  "FootR/front topline R",
+  "FootR/dark heel block R",
+  "FootR/sole stepped toe shoulder R",
+  "FootR/sole toe tip R",
+  "FootR/sole rear step R",
+  "FootR/sole heel tip R",
+  "FootR/inset nose step R",
+  "FootR/shoe mouth outer edge R",
+  "FootR/shoe mouth inner edge R",
+  "FootR/shoe mouth rear rim R",
+  "ShinR/bound cloth leg R",
+  "ShinR/lower linen band R",
+  "ShinR/middle linen band R",
+  "ShinR/upper linen band R",
+  "ShinR/seam under pant cuff R",
+  "ThighR/lowered dark trousers R",
+  "ThighR/outer trouser break R",
+  "ThighR/cuffed trouser hem R",
+  "ThighR/outer baggy trouser panel R",
+  "ThighR/front trouser fold R",
+  "ThighR/rear trouser fold R",
+  "ThighR/wide turned trouser lip R",
+  "ThighR/raised fold outside turned lip R",
+  "SkirtR/indigo front hem R",
+  "SkirtR/front pale edge R",
+  "SkirtR/plain rear hem R",
+  "SkirtR/plain rear hem seam R",
+  "Hips/simple brown waist wrap",
+  "Hips/upper band of waist wrap",
+  "Hips/lower edge of waist wrap",
+  "Hips/left pouch loop",
+  "Hips/left pouch upper fold",
+  "Hips/left pouch main",
+  "Hips/left pouch corner",
+  "Hips/pouch tie",
+  "Hips/dark hip underlayer"
+ ],
+ "actions": {
+  "Walk": {
+   "SkirtL/indigo front hem L | Spine/indigo waist panel": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      195,
+      276
+     ]
+    ],
+    "volume_overlap": [
+     [
+      195,
+      276
+     ]
+    ],
+    "max_penetration_BB": 0.152105,
+    "max_at": 240
+   },
+   "SkirtL/plain rear hem L | Spine/indigo waist panel": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      3
+     ],
+     [
+      476,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      3
+     ],
+     [
+      476,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.017381,
+    "max_at": 0
+   },
+   "SkirtR/indigo front hem R | Spine/indigo waist panel": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      36
+     ],
+     [
+      435,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      36
+     ],
+     [
+      435,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.152105,
+    "max_at": 0
+   },
+   "SkirtR/plain rear hem R | Spine/indigo waist panel": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      236,
+      243
+     ]
+    ],
+    "volume_overlap": [
+     [
+      236,
+      243
+     ]
+    ],
+    "max_penetration_BB": 0.017381,
+    "max_at": 240
+   },
+   "SkirtR/indigo front hem R | Spine/right hem face": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.487597,
+    "max_at": 0
+   },
+   "SkirtL/indigo front hem L | Spine/left hem face": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.494669,
+    "max_at": 240
+   },
+   "SkirtL/plain rear hem L | Spine/plain rear waist cloth": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.449671,
+    "max_at": 0
+   },
+   "SkirtR/plain rear hem R | Spine/plain rear waist cloth": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.449671,
+    "max_at": 240
+   },
+   "FootL/grey shoe vamp L | FootL/grey sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 37
+   },
+   "FootL/grey sole L | FootL/toe step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 37
+   },
+   "FootL/dark heel block L | FootL/grey sole L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 429
+   },
+   "FootL/grey sole L | FootL/sole stepped toe shoulder L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 298
+   },
+   "FootL/grey sole L | FootL/sole rear step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 80
+   },
+   "FootL/grey shoe vamp L | FootL/toe step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.69,
+    "max_at": 4
+   },
+   "FootL/front topline L | FootL/grey shoe vamp L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.57,
+    "max_at": 236
+   },
+   "FootL/dark heel block L | FootL/grey shoe vamp L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 27
+   },
+   "FootL/grey shoe vamp L | FootL/sole rear step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 478
+   },
+   "FootL/grey shoe vamp L | FootL/shoe mouth outer edge L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.4,
+    "max_at": 0
+   },
+   "FootL/grey shoe vamp L | FootL/shoe mouth inner edge L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "FootL/grey shoe vamp L | FootL/shoe mouth rear rim L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 454
+   },
+   "FootL/grey shoe vamp L | ShinL/bound cloth leg L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.420786,
+    "max_at": 68
+   },
+   "FootL/grey shoe vamp L | ShinL/lower linen band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.428702,
+    "max_at": 68
+   },
+   "FootL/sole stepped toe shoulder L | FootL/toe step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 37
+   },
+   "FootL/inset nose step L | FootL/toe step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 277
+   },
+   "FootL/dark heel block L | FootL/sole rear step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.06,
+    "max_at": 478
+   },
+   "FootL/sole stepped toe shoulder L | FootL/sole toe tip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 197
+   },
+   "FootL/inset nose step L | FootL/sole stepped toe shoulder L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 468
+   },
+   "FootL/inset nose step L | FootL/sole toe tip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 468
+   },
+   "FootL/sole heel tip L | FootL/sole rear step L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 8
+   },
+   "FootL/shoe mouth outer edge L | FootL/shoe mouth rear rim L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 3
+   },
+   "FootL/shoe mouth outer edge L | ShinL/bound cloth leg L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 31
+   },
+   "FootL/shoe mouth outer edge L | ShinL/lower linen band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 58
+   },
+   "FootL/shoe mouth inner edge L | FootL/shoe mouth rear rim L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 119
+   },
+   "FootL/shoe mouth inner edge L | ShinL/bound cloth leg L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 53
+   },
+   "FootL/shoe mouth inner edge L | ShinL/lower linen band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 31
+   },
+   "FootL/shoe mouth rear rim L | ShinL/bound cloth leg L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.318505,
+    "max_at": 333
+   },
+   "FootL/shoe mouth rear rim L | ShinL/lower linen band L": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      65
+     ],
+     [
+      70,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      65
+     ],
+     [
+      70,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.312059,
+    "max_at": 333
+   },
+   "ShinL/bound cloth leg L | ShinL/lower linen band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.95,
+    "max_at": 16
+   },
+   "ShinL/bound cloth leg L | ShinL/middle linen band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.07,
+    "max_at": 0
+   },
+   "ShinL/bound cloth leg L | ShinL/upper linen band L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.18,
+    "max_at": 0
+   },
+   "ShinL/bound cloth leg L | ShinL/seam under pant cuff L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.19,
+    "max_at": 193
+   },
+   "ShinL/bound cloth leg L | ThighL/lowered dark trousers L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.887046,
+    "max_at": 69
+   },
+   "ShinL/bound cloth leg L | ThighL/cuffed trouser hem L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.067046,
+    "max_at": 69
+   },
+   "ShinL/bound cloth leg L | ThighL/wide turned trouser lip L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      34,
+      164
+     ]
+    ],
+    "volume_overlap": [
+     [
+      34,
+      164
+     ]
+    ],
+    "max_penetration_BB": 0.107046,
+    "max_at": 69
+   },
+   "ShinL/bound cloth leg L | ThighL/raised fold outside turned lip L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      49,
+      150
+     ]
+    ],
+    "volume_overlap": [
+     [
+      49,
+      149
+     ]
+    ],
+    "max_penetration_BB": 0.057046,
+    "max_at": 69
+   },
+   "ShinL/upper linen band L | ThighL/lowered dark trousers L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      68,
+      73
+     ]
+    ],
+    "volume_overlap": [
+     [
+      68,
+      73
+     ]
+    ],
+    "max_penetration_BB": 0.007591,
+    "max_at": 69
+   },
+   "ShinL/upper linen band L | ThighL/cuffed trouser hem L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      47,
+      151
+     ]
+    ],
+    "volume_overlap": [
+     [
+      47,
+      151
+     ]
+    ],
+    "max_penetration_BB": 0.121365,
+    "max_at": 69
+   },
+   "ShinL/seam under pant cuff L | ThighL/lowered dark trousers L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      9,
+      193
+     ],
+     [
+      219,
+      225
+     ]
+    ],
+    "volume_overlap": [
+     [
+      9,
+      193
+     ],
+     [
+      219,
+      225
+     ]
+    ],
+    "max_penetration_BB": 0.512087,
+    "max_at": 69
+   },
+   "ShinL/seam under pant cuff L | ThighL/cuffed trouser hem L": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      232
+     ],
+     [
+      429,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      232
+     ],
+     [
+      429,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.692087,
+    "max_at": 69
+   },
+   "ThighL/lowered dark trousers L | ThighL/outer trouser break L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.99,
+    "max_at": 0
+   },
+   "ThighL/cuffed trouser hem L | ThighL/lowered dark trousers L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.83,
+    "max_at": 50
+   },
+   "ThighL/lowered dark trousers L | ThighL/outer baggy trouser panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.77,
+    "max_at": 0
+   },
+   "ThighL/front trouser fold L | ThighL/lowered dark trousers L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 250
+   },
+   "ThighL/lowered dark trousers L | ThighL/rear trouser fold L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 189
+   },
+   "ThighL/lowered dark trousers L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.71,
+    "max_at": 45
+   },
+   "ThighL/lowered dark trousers L | ThighL/raised fold outside turned lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.58,
+    "max_at": 0
+   },
+   "SkirtL/indigo front hem L | ThighL/lowered dark trousers L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.448551,
+    "max_at": 224
+   },
+   "SkirtL/front pale edge L | ThighL/lowered dark trousers L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.508423,
+    "max_at": 224
+   },
+   "SkirtL/plain rear hem L | ThighL/lowered dark trousers L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      35
+     ],
+     [
+      88,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      34
+     ],
+     [
+      88,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.216026,
+    "max_at": 475
+   },
+   "SkirtL/plain rear hem seam L | ThighL/lowered dark trousers L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      15
+     ],
+     [
+      332,
+      333
+     ],
+     [
+      419,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      15
+     ],
+     [
+      332,
+      333
+     ],
+     [
+      419,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.133527,
+    "max_at": 475
+   },
+   "Hips/lower edge of waist wrap | ThighL/lowered dark trousers L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      222,
+      229
+     ]
+    ],
+    "volume_overlap": [
+     [
+      222,
+      229
+     ]
+    ],
+    "max_penetration_BB": 0.014145,
+    "max_at": 225
+   },
+   "Hips/left pouch loop | ThighL/lowered dark trousers L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      155,
+      275
+     ]
+    ],
+    "volume_overlap": [
+     [
+      155,
+      274
+     ]
+    ],
+    "max_penetration_BB": 0.117163,
+    "max_at": 225
+   },
+   "Hips/left pouch upper fold | ThighL/lowered dark trousers L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      175,
+      265
+     ]
+    ],
+    "volume_overlap": [
+     [
+      176,
+      264
+     ]
+    ],
+    "max_penetration_BB": 0.21352,
+    "max_at": 225
+   },
+   "Hips/left pouch main | ThighL/lowered dark trousers L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      126,
+      303
+     ]
+    ],
+    "volume_overlap": [
+     [
+      126,
+      303
+     ]
+    ],
+    "max_penetration_BB": 0.653924,
+    "max_at": 225
+   },
+   "Hips/left pouch corner | ThighL/lowered dark trousers L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      128,
+      301
+     ]
+    ],
+    "volume_overlap": [
+     [
+      128,
+      301
+     ]
+    ],
+    "max_penetration_BB": 0.711411,
+    "max_at": 225
+   },
+   "Hips/dark hip underlayer | ThighL/lowered dark trousers L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.230394,
+    "max_at": 225
+   },
+   "ThighL/outer baggy trouser panel L | ThighL/outer trouser break L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 0
+   },
+   "ThighL/front trouser fold L | ThighL/outer trouser break L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.34,
+    "max_at": 185
+   },
+   "ThighL/outer trouser break L | ThighL/rear trouser fold L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 442
+   },
+   "ThighL/outer trouser break L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 33
+   },
+   "ThighL/outer trouser break L | ThighL/raised fold outside turned lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 37
+   },
+   "SkirtL/indigo front hem L | ThighL/outer trouser break L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      135,
+      264
+     ]
+    ],
+    "volume_overlap": [
+     [
+      135,
+      264
+     ]
+    ],
+    "max_penetration_BB": 0.266487,
+    "max_at": 224
+   },
+   "SkirtL/front pale edge L | ThighL/outer trouser break L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      52,
+      314
+     ],
+     [
+      336,
+      356
+     ]
+    ],
+    "volume_overlap": [
+     [
+      52,
+      314
+     ],
+     [
+      336,
+      356
+     ]
+    ],
+    "max_penetration_BB": 0.446487,
+    "max_at": 224
+   },
+   "SkirtL/plain rear hem L | ThighL/outer trouser break L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      18
+     ],
+     [
+      332,
+      333
+     ],
+     [
+      394,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      17
+     ],
+     [
+      333,
+      333
+     ],
+     [
+      394,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.138065,
+    "max_at": 475
+   },
+   "SkirtL/plain rear hem seam L | ThighL/outer trouser break L": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      8
+     ],
+     [
+      455,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      8
+     ],
+     [
+      455,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.055566,
+    "max_at": 475
+   },
+   "Hips/left pouch upper fold | ThighL/outer trouser break L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      220,
+      233
+     ]
+    ],
+    "volume_overlap": [
+     [
+      220,
+      233
+     ]
+    ],
+    "max_penetration_BB": 0.059966,
+    "max_at": 225
+   },
+   "Hips/left pouch main | ThighL/outer trouser break L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      106,
+      322
+     ]
+    ],
+    "volume_overlap": [
+     [
+      106,
+      322
+     ]
+    ],
+    "max_penetration_BB": 0.4,
+    "max_at": 171
+   },
+   "Hips/left pouch corner | ThighL/outer trouser break L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      111,
+      317
+     ]
+    ],
+    "volume_overlap": [
+     [
+      111,
+      317
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 153
+   },
+   "ThighL/cuffed trouser hem L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 51
+   },
+   "ThighL/cuffed trouser hem L | ThighL/raised fold outside turned lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 433
+   },
+   "ThighL/front trouser fold L | ThighL/outer baggy trouser panel L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 160
+   },
+   "ThighL/outer baggy trouser panel L | ThighL/rear trouser fold L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 227
+   },
+   "ThighL/outer baggy trouser panel L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.47,
+    "max_at": 263
+   },
+   "ThighL/outer baggy trouser panel L | ThighL/raised fold outside turned lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 339
+   },
+   "ThighL/front trouser fold L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.06,
+    "max_at": 33
+   },
+   "ThighL/rear trouser fold L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 279
+   },
+   "ThighL/raised fold outside turned lip L | ThighL/wide turned trouser lip L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 2
+   },
+   "SkirtL/front pale edge L | SkirtL/indigo front hem L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.24,
+    "max_at": 210
+   },
+   "Hips/simple brown waist wrap | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.857366,
+    "max_at": 240
+   },
+   "Hips/lower edge of waist wrap | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.586391,
+    "max_at": 287
+   },
+   "Hips/left pouch loop | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.555076,
+    "max_at": 240
+   },
+   "Hips/left pouch upper fold | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.50891,
+    "max_at": 240
+   },
+   "Hips/left pouch main | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.603688,
+    "max_at": 240
+   },
+   "Hips/left pouch corner | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      73,
+      105
+     ],
+     [
+      354,
+      393
+     ]
+    ],
+    "volume_overlap": [
+     [
+      73,
+      105
+     ],
+     [
+      354,
+      392
+     ]
+    ],
+    "max_penetration_BB": 0.080287,
+    "max_at": 372
+   },
+   "Hips/pouch tie | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.355328,
+    "max_at": 240
+   },
+   "Hips/dark hip underlayer | SkirtL/indigo front hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.493715,
+    "max_at": 0
+   },
+   "Hips/left pouch upper fold | SkirtL/front pale edge L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      203,
+      269
+     ]
+    ],
+    "volume_overlap": [
+     [
+      203,
+      269
+     ]
+    ],
+    "max_penetration_BB": 0.163152,
+    "max_at": 240
+   },
+   "Hips/left pouch main | SkirtL/front pale edge L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      39,
+      433
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      433
+     ]
+    ],
+    "max_penetration_BB": 0.746958,
+    "max_at": 240
+   },
+   "Hips/left pouch corner | SkirtL/front pale edge L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      50,
+      153
+     ],
+     [
+      310,
+      420
+     ]
+    ],
+    "volume_overlap": [
+     [
+      50,
+      153
+     ],
+     [
+      310,
+      420
+     ]
+    ],
+    "max_penetration_BB": 0.217738,
+    "max_at": 363
+   },
+   "SkirtL/plain rear hem L | SkirtL/plain rear hem seam L": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.36,
+    "max_at": 325
+   },
+   "Hips/simple brown waist wrap | SkirtL/plain rear hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      205
+     ],
+     [
+      268,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      204
+     ],
+     [
+      269,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.717601,
+    "max_at": 0
+   },
+   "Hips/lower edge of waist wrap | SkirtL/plain rear hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.546778,
+    "max_at": 38
+   },
+   "Hips/dark hip underlayer | SkirtL/plain rear hem L": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.445078,
+    "max_at": 240
+   },
+   "FootR/grey shoe vamp R | FootR/grey sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.03,
+    "max_at": 270
+   },
+   "FootR/grey sole R | FootR/toe step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 230
+   },
+   "FootR/dark heel block R | FootR/grey sole R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 302
+   },
+   "FootR/grey sole R | FootR/sole stepped toe shoulder R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 12
+   },
+   "FootR/grey sole R | FootR/sole rear step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 278
+   },
+   "FootR/grey shoe vamp R | FootR/toe step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.69,
+    "max_at": 233
+   },
+   "FootR/front topline R | FootR/grey shoe vamp R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.57,
+    "max_at": 271
+   },
+   "FootR/dark heel block R | FootR/grey shoe vamp R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 173
+   },
+   "FootR/grey shoe vamp R | FootR/sole rear step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.02,
+    "max_at": 247
+   },
+   "FootR/grey shoe vamp R | FootR/shoe mouth outer edge R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.4,
+    "max_at": 0
+   },
+   "FootR/grey shoe vamp R | FootR/shoe mouth inner edge R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 0
+   },
+   "FootR/grey shoe vamp R | FootR/shoe mouth rear rim R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 270
+   },
+   "FootR/grey shoe vamp R | ShinR/bound cloth leg R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.420786,
+    "max_at": 308
+   },
+   "FootR/grey shoe vamp R | ShinR/lower linen band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.428702,
+    "max_at": 308
+   },
+   "FootR/sole stepped toe shoulder R | FootR/toe step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 267
+   },
+   "FootR/inset nose step R | FootR/toe step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 13
+   },
+   "FootR/dark heel block R | FootR/sole rear step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.06,
+    "max_at": 247
+   },
+   "FootR/sole stepped toe shoulder R | FootR/sole toe tip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 468
+   },
+   "FootR/inset nose step R | FootR/sole stepped toe shoulder R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 207
+   },
+   "FootR/inset nose step R | FootR/sole toe tip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 273
+   },
+   "FootR/sole heel tip R | FootR/sole rear step R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 252
+   },
+   "FootR/shoe mouth outer edge R | FootR/shoe mouth rear rim R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.16,
+    "max_at": 270
+   },
+   "FootR/shoe mouth outer edge R | ShinR/bound cloth leg R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 35
+   },
+   "FootR/shoe mouth outer edge R | ShinR/lower linen band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 49
+   },
+   "FootR/shoe mouth inner edge R | FootR/shoe mouth rear rim R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 234
+   },
+   "FootR/shoe mouth inner edge R | ShinR/bound cloth leg R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 67
+   },
+   "FootR/shoe mouth inner edge R | ShinR/lower linen band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 76
+   },
+   "FootR/shoe mouth rear rim R | ShinR/bound cloth leg R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.318506,
+    "max_at": 93
+   },
+   "FootR/shoe mouth rear rim R | ShinR/lower linen band R": {
+    "category": "same_shin_boot",
+    "contact": [
+     [
+      0,
+      305
+     ],
+     [
+      310,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      305
+     ],
+     [
+      310,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.312059,
+    "max_at": 93
+   },
+   "ShinR/bound cloth leg R | ShinR/lower linen band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.95,
+    "max_at": 257
+   },
+   "ShinR/bound cloth leg R | ShinR/middle linen band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.07,
+    "max_at": 229
+   },
+   "ShinR/bound cloth leg R | ShinR/upper linen band R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 2.18,
+    "max_at": 4
+   },
+   "ShinR/bound cloth leg R | ShinR/seam under pant cuff R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.19,
+    "max_at": 49
+   },
+   "ShinR/bound cloth leg R | ThighR/lowered dark trousers R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.887046,
+    "max_at": 309
+   },
+   "ShinR/bound cloth leg R | ThighR/cuffed trouser hem R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.067046,
+    "max_at": 309
+   },
+   "ShinR/bound cloth leg R | ThighR/wide turned trouser lip R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      273,
+      404
+     ]
+    ],
+    "volume_overlap": [
+     [
+      273,
+      404
+     ]
+    ],
+    "max_penetration_BB": 0.107046,
+    "max_at": 309
+   },
+   "ShinR/bound cloth leg R | ThighR/raised fold outside turned lip R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      289,
+      390
+     ]
+    ],
+    "volume_overlap": [
+     [
+      289,
+      389
+     ]
+    ],
+    "max_penetration_BB": 0.057046,
+    "max_at": 309
+   },
+   "ShinR/upper linen band R | ThighR/lowered dark trousers R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      308,
+      313
+     ]
+    ],
+    "volume_overlap": [
+     [
+      308,
+      313
+     ]
+    ],
+    "max_penetration_BB": 0.007591,
+    "max_at": 309
+   },
+   "ShinR/upper linen band R | ThighR/cuffed trouser hem R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      287,
+      391
+     ]
+    ],
+    "volume_overlap": [
+     [
+      287,
+      391
+     ]
+    ],
+    "max_penetration_BB": 0.121364,
+    "max_at": 309
+   },
+   "ShinR/seam under pant cuff R | ThighR/lowered dark trousers R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      248,
+      433
+     ],
+     [
+      455,
+      468
+     ]
+    ],
+    "volume_overlap": [
+     [
+      248,
+      433
+     ],
+     [
+      455,
+      468
+     ]
+    ],
+    "max_penetration_BB": 0.512086,
+    "max_at": 309
+   },
+   "ShinR/seam under pant cuff R | ThighR/cuffed trouser hem R": {
+    "category": "same_knee_layers",
+    "contact": [
+     [
+      189,
+      473
+     ]
+    ],
+    "volume_overlap": [
+     [
+      189,
+      473
+     ]
+    ],
+    "max_penetration_BB": 0.692086,
+    "max_at": 309
+   },
+   "ThighR/lowered dark trousers R | ThighR/outer trouser break R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.99,
+    "max_at": 2
+   },
+   "ThighR/cuffed trouser hem R | ThighR/lowered dark trousers R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.83,
+    "max_at": 172
+   },
+   "ThighR/lowered dark trousers R | ThighR/outer baggy trouser panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.77,
+    "max_at": 2
+   },
+   "ThighR/front trouser fold R | ThighR/lowered dark trousers R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.22,
+    "max_at": 228
+   },
+   "ThighR/lowered dark trousers R | ThighR/rear trouser fold R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 19
+   },
+   "ThighR/lowered dark trousers R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.71,
+    "max_at": 94
+   },
+   "ThighR/lowered dark trousers R | ThighR/raised fold outside turned lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.58,
+    "max_at": 2
+   },
+   "SkirtR/indigo front hem R | ThighR/lowered dark trousers R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.543134,
+    "max_at": 464
+   },
+   "SkirtR/front pale edge R | ThighR/lowered dark trousers R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.611715,
+    "max_at": 464
+   },
+   "SkirtR/plain rear hem R | ThighR/lowered dark trousers R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      272
+     ],
+     [
+      328,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      272
+     ],
+     [
+      328,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.20669,
+    "max_at": 240
+   },
+   "SkirtR/plain rear hem seam R | ThighR/lowered dark trousers R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      92,
+      93
+     ],
+     [
+      179,
+      250
+     ]
+    ],
+    "volume_overlap": [
+     [
+      92,
+      93
+     ],
+     [
+      179,
+      250
+     ]
+    ],
+    "max_penetration_BB": 0.123942,
+    "max_at": 240
+   },
+   "Hips/lower edge of waist wrap | ThighR/lowered dark trousers R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      457,
+      475
+     ]
+    ],
+    "volume_overlap": [
+     [
+      457,
+      475
+     ]
+    ],
+    "max_penetration_BB": 0.098226,
+    "max_at": 466
+   },
+   "Hips/dark hip underlayer | ThighR/lowered dark trousers R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.288947,
+    "max_at": 466
+   },
+   "ThighR/outer baggy trouser panel R | ThighR/outer trouser break R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 2
+   },
+   "ThighR/front trouser fold R | ThighR/outer trouser break R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.34,
+    "max_at": 474
+   },
+   "ThighR/outer trouser break R | ThighR/rear trouser fold R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 224
+   },
+   "ThighR/outer trouser break R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 87
+   },
+   "ThighR/outer trouser break R | ThighR/raised fold outside turned lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 172
+   },
+   "SkirtR/indigo front hem R | ThighR/outer trouser break R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      27
+     ],
+     [
+      375,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      27
+     ],
+     [
+      375,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.376048,
+    "max_at": 465
+   },
+   "SkirtR/front pale edge R | ThighR/outer trouser break R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      0,
+      74
+     ],
+     [
+      96,
+      116
+     ],
+     [
+      292,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      74
+     ],
+     [
+      96,
+      116
+     ],
+     [
+      292,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.471183,
+    "max_at": 465
+   },
+   "SkirtR/plain rear hem R | ThighR/outer trouser break R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      92,
+      93
+     ],
+     [
+      154,
+      252
+     ]
+    ],
+    "volume_overlap": [
+     [
+      93,
+      93
+     ],
+     [
+      154,
+      252
+     ]
+    ],
+    "max_penetration_BB": 0.128963,
+    "max_at": 240
+   },
+   "SkirtR/plain rear hem seam R | ThighR/outer trouser break R": {
+    "category": "coat_over_leg_same_side",
+    "contact": [
+     [
+      232,
+      245
+     ]
+    ],
+    "volume_overlap": [
+     [
+      232,
+      245
+     ]
+    ],
+    "max_penetration_BB": 0.046215,
+    "max_at": 240
+   },
+   "Hips/dark hip underlayer | ThighR/outer trouser break R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      462,
+      470
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 468
+   },
+   "ThighR/cuffed trouser hem R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 321
+   },
+   "ThighR/cuffed trouser hem R | ThighR/raised fold outside turned lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [],
+    "max_penetration_BB": 0.0,
+    "max_at": 391
+   },
+   "ThighR/front trouser fold R | ThighR/outer baggy trouser panel R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 7
+   },
+   "ThighR/outer baggy trouser panel R | ThighR/rear trouser fold R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.3,
+    "max_at": 245
+   },
+   "ThighR/outer baggy trouser panel R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.47,
+    "max_at": 104
+   },
+   "ThighR/outer baggy trouser panel R | ThighR/raised fold outside turned lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.39,
+    "max_at": 188
+   },
+   "ThighR/front trouser fold R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.06,
+    "max_at": 25
+   },
+   "ThighR/rear trouser fold R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.04,
+    "max_at": 142
+   },
+   "ThighR/raised fold outside turned lip R | ThighR/wide turned trouser lip R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.85,
+    "max_at": 54
+   },
+   "SkirtR/front pale edge R | SkirtR/indigo front hem R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.24,
+    "max_at": 450
+   },
+   "Hips/simple brown waist wrap | SkirtR/indigo front hem R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.857366,
+    "max_at": 0
+   },
+   "Hips/lower edge of waist wrap | SkirtR/indigo front hem R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.586391,
+    "max_at": 47
+   },
+   "Hips/dark hip underlayer | SkirtR/indigo front hem R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.493715,
+    "max_at": 240
+   },
+   "SkirtR/plain rear hem R | SkirtR/plain rear hem seam R": {
+    "category": "same_bone_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.36,
+    "max_at": 317
+   },
+   "Hips/simple brown waist wrap | SkirtR/plain rear hem R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      28,
+      445
+     ]
+    ],
+    "volume_overlap": [
+     [
+      29,
+      444
+     ]
+    ],
+    "max_penetration_BB": 0.717601,
+    "max_at": 240
+   },
+   "Hips/lower edge of waist wrap | SkirtR/plain rear hem R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.546778,
+    "max_at": 278
+   },
+   "Hips/dark hip underlayer | SkirtR/plain rear hem R": {
+    "category": "waist_coat_or_hip_root",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.445078,
+    "max_at": 0
+   }
+  }
+ },
+ "metrics": {
+  "Walk": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {}
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "enm001_head",
+ "version": "2",
+ "author": "zzzbhhh",
+ "slot": "head",
+ "layer": 0,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "compatible_body": "yc-boy-1",
+ "covers": [],
+ "retain": [
+  "Neck.neck"
+ ],
+ "requires": [
+  "body"
+ ],
+ "replacements": {}
+}

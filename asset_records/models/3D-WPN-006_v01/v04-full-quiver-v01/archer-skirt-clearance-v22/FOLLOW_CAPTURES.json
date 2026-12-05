@@ -1,0 +1,414 @@
+{
+  "same_pose": {
+    "BEND_FRONT": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001192,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 3110,
+      "box": [
+        560,
+        343,
+        625,
+        435
+      ]
+    },
+    "DEEP_FRONT": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 213,
+      "box": [
+        520,
+        332,
+        548,
+        362
+      ]
+    },
+    "DEEP_R": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "DEEP_RETURN": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.750001729,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 3314,
+      "box": [
+        484,
+        333,
+        553,
+        439
+      ]
+    },
+    "IDLE_FRONT": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.3025738,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 2059,
+      "box": [
+        562,
+        349,
+        625,
+        450
+      ]
+    },
+    "IDLE_LEFT": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000745,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 1671,
+      "box": [
+        706,
+        346,
+        747,
+        437
+      ]
+    },
+    "IDLE_LEFT3Q": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 3018,
+      "box": [
+        676,
+        349,
+        732,
+        454
+      ]
+    },
+    "IDLE_REAR": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250013769,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "IDLE_RIGHT": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 1117,
+      "box": [
+        542,
+        339,
+        573,
+        427
+      ]
+    },
+    "WALK_BACK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 1005,
+      "box": [
+        718,
+        396,
+        747,
+        452
+      ]
+    },
+    "WALK_FORWARD": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 401,
+      "box": [
+        537,
+        400,
+        561,
+        434
+      ]
+    }
+  },
+  "native_frames": {
+    "IDLE_FRONT_OLD": {
+      "clock": 0.3699054,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "fe27ee6bd57fa267ecc9cf92bb264109c3709c6274b882445705516619c265d7"
+    },
+    "IDLE_FRONT_NEW": {
+      "clock": 0.5365246,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "96b81d82162c5cdd9ec9821ce6589367946773a7b87817e5cab375738a563a75"
+    },
+    "IDLE_RIGHT_OLD": {
+      "clock": 0.9532027,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e2f90686d45c805973bd4ce4e78bf14d3b681a6d1e4b639b04c06c77bfd8a98f"
+    },
+    "IDLE_RIGHT_NEW": {
+      "clock": 1.1199205,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "36d35c8a74dd2043e4222030e6d5482d68b71079f8ed12e9d463dd980b505aab"
+    },
+    "IDLE_LEFT_OLD": {
+      "clock": 1.5365267,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e79885755d2b9f7c632edf9575a3a7435300a59b3bb657659b9feb17844818e4"
+    },
+    "IDLE_LEFT_NEW": {
+      "clock": 1.7032105,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "237f52028b45a9c4c57dacb773652d7d566b34b1edfd34109bec72fc6fb87136"
+    },
+    "IDLE_REAR_OLD": {
+      "clock": 2.1032593,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "fd78924fbf5495a2d76023b271010c7e12f63d8d42c41ea83532640614eaf946"
+    },
+    "IDLE_REAR_NEW": {
+      "clock": 2.2699399,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "fd78924fbf5495a2d76023b271010c7e12f63d8d42c41ea83532640614eaf946"
+    },
+    "IDLE_LEFT3Q_OLD": {
+      "clock": 2.6865409,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "7b433ad1262deadffdee791192b1c0667dc53d61d763144e538ca2f579a8aae9"
+    },
+    "IDLE_LEFT3Q_NEW": {
+      "clock": 2.8532178,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "9d23a6a5131a5ee514735fa99620e62f732fe5497c19d9ad16fead5d9be59af8"
+    },
+    "WALK_FORWARD_OLD": {
+      "clock": 3.0702055,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "009b6ec8ada35c75aea32a453149ae4522259b6779361c364ba12ae2e31f54d7"
+    },
+    "WALK_FORWARD_NEW": {
+      "clock": 3.2366083,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "3b694de28f3181f26d2dbd86997f030dac44c70e28e90315521e6768c5f6a233"
+    },
+    "WALK_BACK_OLD": {
+      "clock": 3.9032866,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "0eb26d9b2269f8849b4fb5b10a95b9182c57269198909c5f17d58ae0316aa9c0"
+    },
+    "WALK_BACK_NEW": {
+      "clock": 4.069973,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d279997cb3258fb1fd45f95c5169754cc8b89185223346364f499908645ee6ea"
+    },
+    "BEND_FRONT_OLD": {
+      "clock": 4.7532998,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "b9ba23a68b2d6366a1946786070f111c2b7ca5df3332625d499578d39062fec4"
+    },
+    "BEND_FRONT_NEW": {
+      "clock": 4.9199421,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e4ef74a725c8db88c1d07e09b6764012dd1bb78dc57e867d43869dc72ecdf5fb"
+    },
+    "DEEP_R_OLD": {
+      "clock": 5.5868125,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "439e8aeb44b5eb217a36d5155fbb1e8218ce30a20ae18a0da5961fe538b6fd2d"
+    },
+    "DEEP_R_NEW": {
+      "clock": 5.753267,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "439e8aeb44b5eb217a36d5155fbb1e8218ce30a20ae18a0da5961fe538b6fd2d"
+    },
+    "DEEP_FRONT_OLD": {
+      "clock": 6.4199316,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "5c3585f41ce5c9d32741baf309d22c48f9b797f2009b7795bd3c0b70544edc3d"
+    },
+    "DEEP_FRONT_NEW": {
+      "clock": 6.5868778,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "edf8387d0ca7c7649197354363e34577912e1d2ebdb1b44cfb6fa344cb2e884f"
+    },
+    "DEEP_RETURN_OLD": {
+      "clock": 7.5032489,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "f83533a9db86cd1676530f47f4441213483aa78c5ccee80335fd3777b9f12133"
+    },
+    "DEEP_RETURN_NEW": {
+      "clock": 7.669898,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "cf6fe2aac6b1453f3553d13ae57369b9bfe5fb2645d03bcc8acfb839c7bb309b"
+    }
+  }
+}

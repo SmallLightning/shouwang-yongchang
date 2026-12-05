@@ -1,0 +1,273 @@
+{
+  "published_head": "5094230a73f653a0e32413176f2a62206837d970",
+  "sample_track_hz": 240,
+  "scabbard_rear_shift_glb": 0.08,
+  "scabbard_out_shift_glb": 0.06,
+  "cases": {
+    "3D-SOL-001": {
+      "baseline_sha256": "db7aeb12f960ab88364adaf9e9357b53459eac5c9c514aed5009b1b57c8989ea",
+      "candidate_sha256": "a1f5e72d9afd3f5c2723e58f30ea1cc30d3a9a9bfe90148ccf8f359ea6ae4c56",
+      "props": {
+        "bow": {
+          "source": "3D-WPN-004_v01/3D-WPN-004_bow_DRAFT_v01.glb",
+          "bone": "HandL",
+          "groups": [
+            "bow_stepped_body",
+            "bow_grip",
+            "bow_visual_string"
+          ],
+          "asset_pivot": [
+            -0.001875,
+            1.00625,
+            0
+          ],
+          "offset": [
+            -0.035,
+            -0.103,
+            -0.055
+          ],
+          "angle": [
+            12,
+            -45,
+            0
+          ],
+          "scale": 0.69,
+          "check_points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              -0.23,
+              0.52,
+              0.03
+            ],
+            [
+              0.02,
+              -0.55,
+              -0.02
+            ]
+          ],
+          "original_sha256": "f862626acc67bc5e50d952bbadcd5689d0121675dcacebfc5a37f4f0bf34cb5e",
+          "isolated_sha256": "ac2466aedb166e501cb748d07f958cdc3aa6688949d6d4ac75165610cf20c519"
+        },
+        "quiver": {
+          "source": "3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.glb",
+          "bone": "Chest",
+          "groups": [
+            "quiver_body",
+            "visible_tail_markers"
+          ],
+          "asset_pivot": [
+            0,
+            0.355,
+            0
+          ],
+          "offset": [
+            0.065,
+            -0.035,
+            0.23
+          ],
+          "angle": [
+            0,
+            -4,
+            28
+          ],
+          "scale": 0.92,
+          "check_points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.04,
+              0.33,
+              0.06
+            ],
+            [
+              -0.04,
+              -0.31,
+              -0.035
+            ]
+          ],
+          "original_sha256": "36e943fd00c9544a404d2539185bfee131480dc337574e9d4dd265b7208b942b",
+          "isolated_sha256": "66b23ed3662eb292fea64e8e69fc6af8201c834dbfd48a64f7b9025e1d1efb79"
+        },
+        "scabbard": {
+          "source": "3D-WPN-002_v01/3D-WPN-002_saber_DRAFT_v01.glb",
+          "bone": "Hips",
+          "groups": [
+            "saber_scabbard"
+          ],
+          "asset_pivot": [
+            0.63875,
+            1.403125,
+            0
+          ],
+          "offset": [
+            0.36,
+            -0.02,
+            0.202
+          ],
+          "angle": [
+            -10,
+            -9,
+            20
+          ],
+          "scale": 0.59,
+          "check_points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              -0.12,
+              -1.18,
+              -0.035
+            ],
+            [
+              0.1,
+              -0.31,
+              0.02
+            ]
+          ],
+          "original_sha256": "5c0cba9151010ccf38efd11ee137aa54460aa949ed56727e9e400c3e29e3b71b",
+          "isolated_sha256": "7bdf5d76ae0881c17e226b563b82c47048eb5ae407b9d1069637a492582885a9"
+        }
+      },
+      "track_sha256": "19e6f204800fee611b219a039019e338fd65ee3670dea6676d2912b34b651767",
+      "channels": {
+        "bow": {
+          "Idle": 1,
+          "Walk": 3
+        },
+        "quiver": {
+          "Idle": 1,
+          "Walk": 1
+        },
+        "scabbard": {
+          "Idle": 0,
+          "Walk": 1
+        }
+      }
+    },
+    "3D-SOL-002": {
+      "baseline_sha256": "9588a2c30d081760ee17528688df96a357aa14fe6d554727e81818d72716db6e",
+      "candidate_sha256": "549f7e0367bf926b7ecc7270f95575bd7b37d940532eba91f0daff714ac46129",
+      "props": {
+        "spear": {
+          "source": "3D-WPN-003_v01/3D-WPN-003_spear_DRAFT_v01.glb",
+          "bone": "HandR",
+          "groups": [
+            "spear_pole",
+            "spear_end_marker",
+            "spear_butt"
+          ],
+          "asset_pivot": [
+            0,
+            1.02,
+            0
+          ],
+          "offset": [
+            0.039,
+            -0.095,
+            -0.034
+          ],
+          "angle": [
+            6,
+            -38,
+            -10
+          ],
+          "scale": 0.64,
+          "check_points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2.59875,
+              0
+            ],
+            [
+              0,
+              -1.02,
+              0
+            ]
+          ],
+          "original_sha256": "71a2aa8bf85bf0e0bf79707b321ea9c979cd70a96f7a6c46373dd4cd3cb1aed5",
+          "isolated_sha256": "c21b13cc706ecea0dcb6bd416a32642c9366f6e3b655e072adcb91465f9ba63c"
+        }
+      },
+      "track_sha256": "de622fb168bf7d65b3e476a706fa480ec5b09e3413e8eca42197d361431c4253",
+      "channels": {
+        "spear": {
+          "Idle": 1,
+          "Walk": 3
+        }
+      }
+    },
+    "3D-SOL-003": {
+      "baseline_sha256": "0e5dd65ed457018bfd917a22e64ed2a433b6a528e1206330a42449e043422a13",
+      "candidate_sha256": "535be55c787c7f4d2a787f86a6f368b40e80818ffb9894baf631cab1bf7490c6",
+      "props": {
+        "shield": {
+          "source": "3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.glb",
+          "bone": "HandL",
+          "groups": [
+            "shield_face",
+            "dark_rim",
+            "rear_straps",
+            "rear_grip"
+          ],
+          "asset_pivot": [
+            0.000625,
+            0.42401875,
+            0.090625
+          ],
+          "offset": [
+            -0.045,
+            -0.098,
+            -0.042
+          ],
+          "angle": [
+            68,
+            -7,
+            -6
+          ],
+          "scale": 0.96,
+          "check_points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.396875,
+              -0.015,
+              -0.125
+            ],
+            [
+              -0.04,
+              0.322,
+              -0.13
+            ]
+          ],
+          "original_sha256": "6585031c0d5704b52afdcec22ab60054d70d32e3f2291b607730745634b92641",
+          "isolated_sha256": "b777c510fa8b33822b0ca8346cf07b9f29f0fc076b0535683fdf1e5d89f9ff1d"
+        }
+      },
+      "track_sha256": "fb9421422772d7ea985c392aee4b8132039e6076cff10ce1eefbba0088889b2c",
+      "channels": {
+        "shield": {
+          "Idle": 1,
+          "Walk": 3
+        }
+      }
+    }
+  }
+}

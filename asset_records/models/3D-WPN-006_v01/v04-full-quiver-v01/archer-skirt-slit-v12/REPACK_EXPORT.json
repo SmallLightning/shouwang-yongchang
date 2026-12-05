@@ -1,0 +1,40 @@
+{
+  "base_native_sha256": "360dd2b55fa19ab558f79e30d9331bbd8c0472424c7fd0fcffc84abab2974dc6",
+  "source_sha256": "8aa82a4da05ca1fb0b67a6165d14977466b9bf1d21d4c96244e9d208a4bc9beb",
+  "runtime_sha256": "9ebb6b562f68b2d34f1e088a1ebb0420e609bd0cfdef14d387933adc79f4efde",
+  "patch_scope": {
+    "front skirt panel L": {
+      "baseline_box_bounds_error_BB": 4.7683715642676816e-08,
+      "new_triangles": 108
+    },
+    "front skirt panel R": {
+      "baseline_box_bounds_error_BB": 4.7683715642676816e-08,
+      "new_triangles": 108
+    },
+    "back skirt panel L": {
+      "baseline_box_bounds_error_BB": 8.583068833445395e-08,
+      "new_triangles": 108
+    },
+    "back skirt panel R": {
+      "baseline_box_bounds_error_BB": 8.583068833445395e-08,
+      "new_triangles": 108
+    },
+    "outer skirt turn L": {
+      "baseline_box_bounds_error_BB": 7.152557657263969e-09,
+      "new_triangles": 32
+    },
+    "outer skirt turn R": {
+      "baseline_box_bounds_error_BB": 7.152557657263969e-09,
+      "new_triangles": 32
+    },
+    "short sash tab": {
+      "baseline_box_bounds_error_BB": 4.7683716530855236e-08,
+      "new_triangles": 36
+    },
+    "tall sash tab": {
+      "baseline_box_bounds_error_BB": 5.7220459481754915e-08,
+      "new_triangles": 36
+    }
+  },
+  "route": "v11 runtime fixture + six v12 skirt meshes and two sash tabs; native v12 full export pending"
+}

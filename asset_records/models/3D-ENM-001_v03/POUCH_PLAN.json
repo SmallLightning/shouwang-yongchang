@@ -1,0 +1,148 @@
+{
+ "base": "3D-ENM-001_v02",
+ "source_front": "-Z",
+ "variants": [
+  "body",
+  "enm001_head",
+  "enm001_hair",
+  "enm001_outfit@3",
+  "enm001_shoes"
+ ],
+ "target_size": {
+  "blockbench_units": [
+   12.44,
+   34.55,
+   7.46
+  ],
+  "fit_policy": "keep the existing R1 rig and body extents"
+ },
+ "transforms_bb": {
+  "left tool loop belt strap": [
+   0.04,
+   0,
+   0
+  ],
+  "left plain loop side": [
+   0.04,
+   0.1,
+   0.14
+  ],
+  "left tool tag two": [
+   0.04,
+   0,
+   0.04
+  ]
+ },
+ "before": {
+  "left tool loop belt strap": {
+   "from": [
+    -3.94,
+    15.31,
+    1.09
+   ],
+   "to": [
+    -2.88,
+    15.78,
+    1.57
+   ],
+   "origin": [
+    -3.41,
+    15.545,
+    1.33
+   ]
+  },
+  "left plain loop side": {
+   "from": [
+    -3.96,
+    13.16,
+    0.98
+   ],
+   "to": [
+    -3.67,
+    15.61,
+    1.81
+   ],
+   "origin": [
+    -3.815,
+    14.385,
+    1.395
+   ]
+  },
+  "left tool tag two": {
+   "from": [
+    -3.93,
+    13.03,
+    0.81
+   ],
+   "to": [
+    -3.68,
+    14.52,
+    1.13
+   ],
+   "origin": [
+    -3.805,
+    13.775,
+    0.97
+   ]
+  }
+ },
+ "cubes": [
+  {
+   "name": "left plain loop side",
+   "from": [
+    -3.92,
+    13.26,
+    1.12
+   ],
+   "to": [
+    -3.63,
+    15.71,
+    1.95
+   ],
+   "origin": [
+    -3.775,
+    14.485,
+    1.535
+   ],
+   "rotation": null
+  },
+  {
+   "name": "left tool tag two",
+   "from": [
+    -3.89,
+    13.03,
+    0.85
+   ],
+   "to": [
+    -3.64,
+    14.52,
+    1.17
+   ],
+   "origin": [
+    -3.765,
+    13.775,
+    1.01
+   ],
+   "rotation": null
+  },
+  {
+   "name": "left tool loop belt strap",
+   "from": [
+    -3.9,
+    15.31,
+    1.09
+   ],
+   "to": [
+    -2.84,
+    15.78,
+    1.57
+   ],
+   "origin": [
+    -3.37,
+    15.545,
+    1.33
+   ],
+   "rotation": null
+  }
+ ]
+}
