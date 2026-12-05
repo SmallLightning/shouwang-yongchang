@@ -1,0 +1,81 @@
+{
+  "version": "5.2.2",
+  "source": "D:/赵奔昊/游戏/shouwang-yongchang/asset_records/models/3D-WPN-006_v01/v04-full-quiver-v01/archer-deep-fold-v25/3D-SOL-001_v25_PEAK_EDITABLE.bbmodel",
+  "format": "free",
+  "cubes": 89,
+  "meshes": 33,
+  "groups": 72,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "archer-v03.png",
+      "width": 512,
+      "height": 512,
+      "naturalWidth": 512
+    },
+    {
+      "name": "woven-hemp.png",
+      "width": 256,
+      "height": 256,
+      "naturalWidth": 256
+    },
+    {
+      "name": "quiver-material-0.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    },
+    {
+      "name": "quiver-material-1.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    },
+    {
+      "name": "bow-material-0.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 661540,
+  "runtime_sha256": "6b0a4e9be38393dc5b6ba5f4bc410dba89f917036f2f71f7868bfd207dea6ca5",
+  "source_sha256": "9bb95377b5c47e2c171070736284de9ffc3704d4495186a97e9f8af6b80e6a52"
+}

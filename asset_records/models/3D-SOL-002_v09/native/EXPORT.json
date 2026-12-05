@@ -1,0 +1,57 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol002-face-v09-polished/assembly/model.bbmodel",
+  "format": "free",
+  "cubes": 234,
+  "meshes": 0,
+  "groups": 62,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "albedo.png",
+      "width": 256,
+      "height": 512,
+      "naturalWidth": 256
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 518812,
+  "source_sha256": "452c54ad56769f0381ce6abdb764326c593ae0bcb71fd3e05405574562351f26",
+  "glb_sha256": "d6e70d2e477e8b8936534695415cc7e7ec92cd2f30de34a0ce4212095f6524b5"
+}

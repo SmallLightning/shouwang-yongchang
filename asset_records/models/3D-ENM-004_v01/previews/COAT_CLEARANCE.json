@@ -1,0 +1,137 @@
+{
+  "method": "Independent separation-axis test on skinned skirt and Thigh, Shin and Foot surfaces",
+  "sha256_character_glb": "af5120fe360a4c5db5e02012d6f13dbeb6ebe0a64b20c8c8304a0f1c8ecc26f2",
+  "sides_order": [
+    "left",
+    "right"
+  ],
+  "times_seconds": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "DeepBend": {
+    "baseline_sample_total": 6005,
+    "updated_sample_total": 368,
+    "baseline_peak_left_right": [
+      653,
+      552
+    ],
+    "updated_left_right": [
+      [
+        9,
+        9
+      ],
+      [
+        32,
+        57
+      ],
+      [
+        39,
+        20
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        39,
+        20
+      ],
+      [
+        32,
+        57
+      ],
+      [
+        9,
+        9
+      ]
+    ],
+    "peak_remaining_surface": "ThighR"
+  },
+  "Walk": {
+    "baseline_sample_total": 3841,
+    "updated_sample_total": 183,
+    "updated_left_right": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        47,
+        21
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        23,
+        0
+      ],
+      [
+        22,
+        39
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "foot_surface_pairs_at_sampled_times": 0,
+  "authored_modified_cubes": [
+    "front L main panel",
+    "front R main panel",
+    "overlapping front split lining",
+    "overlapping rear split lining",
+    "rear L main panel",
+    "rear R main panel",
+    "side long cloth L",
+    "side long cloth R"
+  ],
+  "authored_modified_tracks": [
+    [
+      "DeepBend",
+      "SkirtL"
+    ],
+    [
+      "DeepBend",
+      "SkirtR"
+    ],
+    [
+      "Walk",
+      "SkirtL"
+    ],
+    [
+      "Walk",
+      "SkirtR"
+    ]
+  ]
+}

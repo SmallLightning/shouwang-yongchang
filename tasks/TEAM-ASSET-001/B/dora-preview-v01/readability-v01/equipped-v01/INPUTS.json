@@ -1,0 +1,183 @@
+{
+  "published_head": "5094230a73f653a0e32413176f2a62206837d970",
+  "ground_sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958",
+  "roles": {
+    "3D-SOL-001": {
+      "actor_repo_path": "asset_records/models/3D-SOL-001_v01/assembly/character.glb",
+      "actor_sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266",
+      "gear": "bow",
+      "geometry_from_repo": "asset_records/models/3D-WPN-004_v01/3D-WPN-004_bow_DRAFT_v01.glb",
+      "gear_sha256": "f862626acc67bc5e50d952bbadcd5689d0121675dcacebfc5a37f4f0bf34cb5e",
+      "isolated_sha256": "ac2466aedb166e501cb748d07f958cdc3aa6688949d6d4ac75165610cf20c519",
+      "track_sha256": "6f73a849509f51d0679e011402759fdfc30b389a8e10131eddc5d51c471f6a5c",
+      "mount": {
+        "source": "3D-WPN-004_v01/3D-WPN-004_bow_DRAFT_v01.glb",
+        "bone": "HandL",
+        "groups": [
+          "bow_stepped_body",
+          "bow_grip",
+          "bow_visual_string"
+        ],
+        "asset_pivot": [
+          -0.001875,
+          1.00625,
+          0
+        ],
+        "offset": [
+          -0.035,
+          -0.103,
+          -0.055
+        ],
+        "angle": [
+          12,
+          -45,
+          0
+        ],
+        "scale": 0.69,
+        "check_points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            -0.23,
+            0.52,
+            0.03
+          ],
+          [
+            0.02,
+            -0.55,
+            -0.02
+          ]
+        ]
+      },
+      "channels": {
+        "bow": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    },
+    "3D-SOL-002": {
+      "actor_repo_path": "asset_records/models/3D-SOL-002_v01/assembly/character.glb",
+      "actor_sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3",
+      "gear": "spear",
+      "geometry_from_repo": "asset_records/models/3D-WPN-003_v01/3D-WPN-003_spear_DRAFT_v01.glb",
+      "gear_sha256": "71a2aa8bf85bf0e0bf79707b321ea9c979cd70a96f7a6c46373dd4cd3cb1aed5",
+      "isolated_sha256": "c21b13cc706ecea0dcb6bd416a32642c9366f6e3b655e072adcb91465f9ba63c",
+      "track_sha256": "cd75c1f06605cca4599e6ef2cdd5c32c850d5e9131495440272548f9bda67401",
+      "mount": {
+        "source": "3D-WPN-003_v01/3D-WPN-003_spear_DRAFT_v01.glb",
+        "bone": "HandR",
+        "groups": [
+          "spear_pole",
+          "spear_end_marker",
+          "spear_butt"
+        ],
+        "asset_pivot": [
+          0,
+          1.02,
+          0
+        ],
+        "offset": [
+          0.039,
+          -0.095,
+          -0.034
+        ],
+        "angle": [
+          6,
+          -38,
+          -10
+        ],
+        "scale": 0.64,
+        "check_points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2.59875,
+            0
+          ],
+          [
+            0,
+            -1.02,
+            0
+          ]
+        ]
+      },
+      "channels": {
+        "spear": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    },
+    "3D-SOL-003": {
+      "actor_repo_path": "asset_records/models/3D-SOL-003_v01/assembly/character.glb",
+      "actor_sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a",
+      "gear": "shield",
+      "geometry_from_repo": "asset_records/models/3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.glb",
+      "gear_sha256": "6585031c0d5704b52afdcec22ab60054d70d32e3f2291b607730745634b92641",
+      "isolated_sha256": "b777c510fa8b33822b0ca8346cf07b9f29f0fc076b0535683fdf1e5d89f9ff1d",
+      "track_sha256": "a53ef3e29c9c8838a86c8cf9780ac7355b8db3b14a1c91198eed84ea146a7ea2",
+      "mount": {
+        "source": "3D-WPN-007_v01/3D-WPN-007_shield_DRAFT_v01.glb",
+        "bone": "HandL",
+        "groups": [
+          "shield_face",
+          "dark_rim",
+          "rear_straps",
+          "rear_grip"
+        ],
+        "asset_pivot": [
+          0.000625,
+          0.42401875,
+          0.090625
+        ],
+        "offset": [
+          -0.045,
+          -0.098,
+          -0.042
+        ],
+        "angle": [
+          68,
+          -7,
+          -6
+        ],
+        "scale": 0.96,
+        "check_points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0.396875,
+            -0.015,
+            -0.125
+          ],
+          [
+            -0.04,
+            0.322,
+            -0.13
+          ]
+        ]
+      },
+      "channels": {
+        "shield": {
+          "Idle": 1,
+          "Walk": 2
+        }
+      }
+    },
+    "3D-ENM-001": {
+      "actor_repo_path": "asset_records/models/3D-ENM-001_v01/assembly/character.glb",
+      "actor_sha256": "f9508979aca6a7a5a64d6e60e80a87c967fb863957133a11ba4f4721fe4cb3e9"
+    }
+  },
+  "preview_mounts_only": true
+}

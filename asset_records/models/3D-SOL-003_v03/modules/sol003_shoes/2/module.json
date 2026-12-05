@@ -1,0 +1,29 @@
+{
+ "id": "sol003_shoes",
+ "version": "2",
+ "author": "zzzbhhh",
+ "slot": "shoes",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "compatible_body": "yc-boy-1",
+ "covers": [
+  "FootL.foot",
+  "FootR.foot"
+ ],
+ "retain": [],
+ "requires": [
+  "body"
+ ],
+ "replacements": {
+  "FootL.foot": "boot vamp L",
+  "FootR.foot": "boot vamp R"
+ }
+}

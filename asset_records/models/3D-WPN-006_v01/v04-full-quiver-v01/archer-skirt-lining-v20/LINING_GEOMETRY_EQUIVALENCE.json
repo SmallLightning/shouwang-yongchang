@@ -1,0 +1,37 @@
+{
+  "previous_sha256": "e0875aa812260c0dd98640f84f0aec288d2c23fa4823fc36bb2e04deee0b4c10",
+  "new_sha256": "39f56478ee691a8237bd4d840cf0b38e00bd77ab30088da8f0636fcd5087d750",
+  "source_elements_changed": [
+    "pelvic cloth"
+  ],
+  "GLB_fields_changed": [
+    "meshes[pelvic cloth].primitives[0].attributes.TEXCOORD_0",
+    "append UV stream"
+  ],
+  "unchanged_original_geometry_meshes": 122,
+  "same_animations": 7,
+  "alpha_min_per_face_with_one_pixel_margin": {
+    "old": {
+      "north": 255,
+      "east": 255,
+      "south": 255,
+      "west": 255,
+      "up": 255,
+      "down": 255
+    },
+    "new": {
+      "north": 255,
+      "east": 255,
+      "south": 255,
+      "west": 255,
+      "up": 255,
+      "down": 255
+    }
+  },
+  "transferred_geometric_coverage": {
+    "motion_count": 7,
+    "samples_per_clip": 481,
+    "tests_per_clip": 159,
+    "source_report_sha256": "daa96cb67d4ffacb3a92129faa3de580af5b86b17653ccec0fc3506c99b2aad7"
+  }
+}

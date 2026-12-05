@@ -1,0 +1,734 @@
+{
+  "actual_packed_sha256": "e43b419e24fa9a237832096b8d3ec8d871764f9bbd2c8a5fbdfcde77c290978e",
+  "actual_native_sha256": "c5914581f61a6c56251374be98242fae5d443866ba6168ccbb29efa3847096b7",
+  "actual_editable_sha256": "0dcb353abf33fa9ece0feaa2a8b5f593debf3422be49e7cbbac865c484fcba0f",
+  "baseline_and_candidate_part_count": 208,
+  "tested_segment": "1.0 second inclusive, 481 poses each",
+  "pairs_each_pose": 5697,
+  "categories": {
+    "own_arm_join": {
+      "template": {
+        "pairs": 36,
+        "max_depth_BB": 1.11706
+      },
+      "candidate": {
+        "pairs": 25,
+        "max_depth_BB": 1.127067
+      }
+    },
+    "upper_arm_shoulder_or_torso": {
+      "template": {
+        "pairs": 37,
+        "max_depth_BB": 1.414738
+      },
+      "candidate": {
+        "pairs": 24,
+        "max_depth_BB": 1.547858
+      }
+    },
+    "arms_lower": {
+      "template": {
+        "pairs": 0,
+        "max_depth_BB": 0
+      },
+      "candidate": {
+        "pairs": 0,
+        "max_depth_BB": 0
+      }
+    },
+    "opposite_arms": {
+      "template": {
+        "pairs": 0,
+        "max_depth_BB": 0
+      },
+      "candidate": {
+        "pairs": 0,
+        "max_depth_BB": 0
+      }
+    },
+    "distal_arm_upper_body": {
+      "template": {
+        "pairs": 24,
+        "max_depth_BB": 0.425364
+      },
+      "candidate": {
+        "pairs": 0,
+        "max_depth_BB": 0
+      }
+    }
+  },
+  "new_colliding_pairs": [],
+  "existing_pairs_at_additional_phases": [
+    "ForearmL/forearm volume L | UpperArmL/sleeve outer hem L",
+    "ForearmL/protective brown sleeve flap L | UpperArmL/upper short sleeve L",
+    "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve outer hem L",
+    "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve underfold L",
+    "ForearmL/linen wrap two L | UpperArmL/sleeve folded edge L",
+    "ForearmL/linen wrap upper L | UpperArmL/upper short sleeve L",
+    "ForearmL/linen wrap upper L | UpperArmL/sleeve outer hem L",
+    "ForearmL/linen wrap upper L | UpperArmL/sleeve underfold L",
+    "Chest/upper shoulder drape | UpperArmL/upper short sleeve L",
+    "Chest/upper shoulder drape | UpperArmL/sleeve side fold L",
+    "Chest/shoulder join left | UpperArmL/sleeve outer hem L",
+    "ForearmR/forearm volume R | UpperArmR/upper short sleeve R",
+    "ForearmR/protective brown sleeve flap R | UpperArmR/sleeve folded edge R",
+    "ForearmR/linen wrap upper R | UpperArmR/sleeve folded edge R",
+    "Chest/upper shoulder drape | UpperArmR/sleeve side fold R"
+  ],
+  "existing_pairs_with_increased_maximum_depth_BB": [
+    [
+      "Chest/upper shoulder drape | UpperArmL/sleeve side fold L",
+      0.454864,
+      1.229286
+    ],
+    [
+      "Chest/upper shoulder drape | UpperArmL/upper short sleeve L",
+      0.524942,
+      1.258849
+    ],
+    [
+      "Chest/upper shoulder drape | UpperArmR/sleeve shoulder cap R",
+      0.701961,
+      1.31905
+    ],
+    [
+      "Chest/upper shoulder drape | UpperArmR/sleeve side fold R",
+      0.454864,
+      1.065585
+    ],
+    [
+      "Chest/upper shoulder drape | UpperArmR/upper short sleeve R",
+      0.524942,
+      1.0062
+    ],
+    [
+      "Chest/upper shoulder drape | UpperArmL/sleeve shoulder cap L",
+      0.701961,
+      1.182431
+    ],
+    [
+      "Chest/shoulder join right | UpperArmR/upper short sleeve R",
+      1.177808,
+      1.547858
+    ],
+    [
+      "Chest/shoulder join right | UpperArmR/sleeve side fold R",
+      1.10773,
+      1.427858
+    ],
+    [
+      "Chest/shoulder join left | UpperArmL/sleeve side fold L",
+      1.167641,
+      1.38887
+    ],
+    [
+      "Chest/shoulder join left | UpperArmL/upper short sleeve L",
+      1.237719,
+      1.43887
+    ],
+    [
+      "Chest/main chest wrap | UpperArmR/sleeve side fold R",
+      1.064264,
+      1.220387
+    ],
+    [
+      "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve underfold L",
+      0.327667,
+      0.481353
+    ],
+    [
+      "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve outer hem L",
+      0.179789,
+      0.319606
+    ],
+    [
+      "ForearmL/protective brown sleeve flap L | UpperArmL/upper short sleeve L",
+      0.414752,
+      0.549606
+    ],
+    [
+      "ForearmL/linen wrap upper L | UpperArmL/sleeve outer hem L",
+      0.078232,
+      0.206748
+    ],
+    [
+      "ForearmL/forearm volume L | UpperArmL/sleeve folded edge L",
+      0.932361,
+      1.056122
+    ],
+    [
+      "ForearmL/linen wrap upper L | UpperArmL/upper short sleeve L",
+      0.313196,
+      0.43571
+    ],
+    [
+      "ForearmL/forearm volume L | UpperArmL/sleeve outer hem L",
+      0.004547,
+      0.087687
+    ],
+    [
+      "ForearmL/forearm volume L | UpperArmL/upper short sleeve L",
+      0.234547,
+      0.317687
+    ],
+    [
+      "ForearmL/forearm volume L | UpperArmL/sleeve underfold L",
+      0.174547,
+      0.257687
+    ],
+    [
+      "ForearmL/linen wrap upper L | UpperArmL/sleeve underfold L",
+      0.22611,
+      0.303664
+    ],
+    [
+      "Chest/shoulder join right | UpperArmR/sleeve shoulder cap R",
+      1.354827,
+      1.423122
+    ],
+    [
+      "ForearmL/protective brown sleeve flap L | UpperArmL/sleeve folded edge L",
+      1.085878,
+      1.127067
+    ],
+    [
+      "Chest/shoulder join left | UpperArmL/sleeve outer hem L",
+      0.006263,
+      0.043169
+    ]
+  ],
+  "template_wrist": {
+    "HandL": {
+      "peak_BB": [
+        -3.7641494856926934,
+        22.34983623434653,
+        -6.887312028129908
+      ],
+      "neutral_BB": [
+        -4.98,
+        14.0,
+        -0.35
+      ],
+      "at_quarters_BB": [
+        [
+          -4.98,
+          14.0,
+          -0.35
+        ],
+        [
+          -3.427409882595012,
+          16.78383500167595,
+          -5.725783533471519
+        ],
+        [
+          -3.7641494856926934,
+          22.34983623434653,
+          -6.887312028129908
+        ],
+        [
+          -3.427409882595012,
+          16.78383500167595,
+          -5.725783533471519
+        ],
+        [
+          -4.98,
+          14.0,
+          -0.35
+        ]
+      ],
+      "max_step_BB": 0.05497312800684551,
+      "final_matches_start": true
+    },
+    "HandR": {
+      "peak_BB": [
+        3.841689144921427,
+        22.547486040727772,
+        -6.716627112657335
+      ],
+      "neutral_BB": [
+        4.98,
+        14.0,
+        -0.35
+      ],
+      "at_quarters_BB": [
+        [
+          4.98,
+          14.0,
+          -0.35
+        ],
+        [
+          3.4389657230775383,
+          16.90708959867109,
+          -5.782396454167099
+        ],
+        [
+          3.841689144921427,
+          22.547486040727772,
+          -6.716627112657335
+        ],
+        [
+          3.4389657230775383,
+          16.90708959867109,
+          -5.782396454167099
+        ],
+        [
+          4.98,
+          14.0,
+          -0.35
+        ]
+      ],
+      "max_step_BB": 0.05608541919046428,
+      "final_matches_start": true
+    },
+    "ForearmL": {
+      "peak_BB": [
+        -3.539079406810806,
+        19.960526470472455,
+        -3.800899497075754
+      ],
+      "neutral_BB": [
+        -4.75,
+        17.9,
+        -0.2
+      ],
+      "at_quarters_BB": [
+        [
+          -4.75,
+          17.9,
+          -0.2
+        ],
+        [
+          -3.9176289131087465,
+          18.426902558919615,
+          -2.2121793576350464
+        ],
+        [
+          -3.539079406810806,
+          19.960526470472455,
+          -3.800899497075754
+        ],
+        [
+          -3.9176289131087465,
+          18.426902558919615,
+          -2.2121793576350464
+        ],
+        [
+          -4.75,
+          17.9,
+          -0.2
+        ]
+      ],
+      "max_step_BB": 0.018893752184256873,
+      "final_matches_start": true
+    },
+    "ForearmR": {
+      "peak_BB": [
+        3.539079406810806,
+        19.960526470472455,
+        -3.800899497075754
+      ],
+      "neutral_BB": [
+        4.75,
+        17.9,
+        -0.2
+      ],
+      "at_quarters_BB": [
+        [
+          4.75,
+          17.9,
+          -0.2
+        ],
+        [
+          3.9176289131087465,
+          18.426902558919615,
+          -2.2121793576350464
+        ],
+        [
+          3.539079406810806,
+          19.960526470472455,
+          -3.800899497075754
+        ],
+        [
+          3.9176289131087465,
+          18.426902558919615,
+          -2.2121793576350464
+        ],
+        [
+          4.75,
+          17.9,
+          -0.2
+        ]
+      ],
+      "max_step_BB": 0.018893752184256873,
+      "final_matches_start": true
+    },
+    "UpperArmL": {
+      "peak_BB": [
+        -4.1,
+        22.4,
+        0.0
+      ],
+      "neutral_BB": [
+        -4.1,
+        22.4,
+        0.0
+      ],
+      "at_quarters_BB": [
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ]
+      ],
+      "max_step_BB": 0.0,
+      "final_matches_start": true
+    },
+    "UpperArmR": {
+      "peak_BB": [
+        4.1,
+        22.4,
+        0.0
+      ],
+      "neutral_BB": [
+        4.1,
+        22.4,
+        0.0
+      ],
+      "at_quarters_BB": [
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ]
+      ],
+      "max_step_BB": 0.0,
+      "final_matches_start": true
+    }
+  },
+  "candidate_wrist": {
+    "HandL": {
+      "peak_BB": [
+        0.31907961202946344,
+        22.39809075390443,
+        -5.104530057295067
+      ],
+      "neutral_BB": [
+        -4.98,
+        14.0,
+        -0.35
+      ],
+      "at_quarters_BB": [
+        [
+          -4.98,
+          14.0,
+          -0.35
+        ],
+        [
+          -3.1733321103070504,
+          18.50712261883917,
+          -7.044359479434442
+        ],
+        [
+          0.31907961202946344,
+          22.39809075390443,
+          -5.104530057295067
+        ],
+        [
+          -3.1733322137943225,
+          18.507122518030886,
+          -7.044359458935042
+        ],
+        [
+          -4.98,
+          14.0,
+          -0.35
+        ]
+      ],
+      "max_step_BB": 0.09855274804719792,
+      "final_matches_start": true
+    },
+    "HandR": {
+      "peak_BB": [
+        0.08444121915585878,
+        19.014451242783757,
+        -5.7841007211468725
+      ],
+      "neutral_BB": [
+        4.98,
+        14.0,
+        -0.35
+      ],
+      "at_quarters_BB": [
+        [
+          4.98,
+          14.0,
+          -0.35
+        ],
+        [
+          3.2376335567804055,
+          16.98993399873045,
+          -5.8907796059965545
+        ],
+        [
+          0.08444121915585878,
+          19.014451242783757,
+          -5.7841007211468725
+        ],
+        [
+          3.237633634963804,
+          16.989933952848748,
+          -5.890779584633999
+        ],
+        [
+          4.98,
+          14.0,
+          -0.35
+        ]
+      ],
+      "max_step_BB": 0.06714657030096582,
+      "final_matches_start": true
+    },
+    "ForearmL": {
+      "peak_BB": [
+        -3.1944270039471245,
+        20.933719728642572,
+        -4.212179924296659
+      ],
+      "neutral_BB": [
+        -4.75,
+        17.9,
+        -0.2
+      ],
+      "at_quarters_BB": [
+        [
+          -4.75,
+          17.9,
+          -0.2
+        ],
+        [
+          -4.717856101747106,
+          19.831278497512386,
+          -3.7057284952073397
+        ],
+        [
+          -3.1944270039471245,
+          20.933719728642572,
+          -4.212179924296659
+        ],
+        [
+          -4.7178561314878005,
+          19.831278464887234,
+          -3.705728467633705
+        ],
+        [
+          -4.75,
+          17.9,
+          -0.2
+        ]
+      ],
+      "max_step_BB": 0.039864365487809104,
+      "final_matches_start": true
+    },
+    "ForearmR": {
+      "peak_BB": [
+        3.106057613073167,
+        19.481217751256846,
+        -3.347430165947013
+      ],
+      "neutral_BB": [
+        4.75,
+        17.9,
+        -0.2
+      ],
+      "at_quarters_BB": [
+        [
+          4.75,
+          17.9,
+          -0.2
+        ],
+        [
+          4.677985041989117,
+          18.820749656643578,
+          -2.7508908140491113
+        ],
+        [
+          3.106057613073167,
+          19.481217751256846,
+          -3.347430165947013
+        ],
+        [
+          4.677985071792451,
+          18.820749641963324,
+          -2.7508907886863536
+        ],
+        [
+          4.75,
+          17.9,
+          -0.2
+        ]
+      ],
+      "max_step_BB": 0.027922046814162316,
+      "final_matches_start": true
+    },
+    "UpperArmL": {
+      "peak_BB": [
+        -4.1,
+        22.4,
+        0.0
+      ],
+      "neutral_BB": [
+        -4.1,
+        22.4,
+        0.0
+      ],
+      "at_quarters_BB": [
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ],
+        [
+          -4.1,
+          22.4,
+          0.0
+        ]
+      ],
+      "max_step_BB": 0.0,
+      "final_matches_start": true
+    },
+    "UpperArmR": {
+      "peak_BB": [
+        4.1,
+        22.4,
+        0.0
+      ],
+      "neutral_BB": [
+        4.1,
+        22.4,
+        0.0
+      ],
+      "at_quarters_BB": [
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ],
+        [
+          4.1,
+          22.4,
+          0.0
+        ]
+      ],
+      "max_step_BB": 0.0,
+      "final_matches_start": true
+    }
+  },
+  "palm_centers_BB": {
+    "template": {
+      "HandL/palm": [
+        -3.7805986872750155,
+        22.692882894718686,
+        -7.342777078305095
+      ],
+      "HandR/palm": [
+        3.8694712082766913,
+        22.919938189221277,
+        -7.147797094676687
+      ]
+    },
+    "candidate": {
+      "HandL/palm": [
+        0.8385859209907316,
+        22.59507656896979,
+        -5.233796383028978
+      ],
+      "HandR/palm": [
+        -0.36017874848773573,
+        18.93065958184552,
+        -6.131508322223894
+      ]
+    }
+  },
+  "nine_existing_clips_same_as_v03": true,
+  "public_crossarms_same_as_team_core_template": true,
+  "amended_bones": [
+    "UpperArmL",
+    "UpperArmR",
+    "ForearmL",
+    "ForearmR"
+  ],
+  "candidate_hold_seconds": [
+    0.43,
+    0.57
+  ]
+}

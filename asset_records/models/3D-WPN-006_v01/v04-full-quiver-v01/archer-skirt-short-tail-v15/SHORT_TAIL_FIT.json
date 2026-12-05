@@ -1,0 +1,54 @@
+{
+  "baseline_runtime_sha256": "4257f4063ebc482b566d6b7aad88d9a2196c1a5ec97ed421a87e8c018dd35e3a",
+  "first_half_samples": 25,
+  "tail_root_parent_BB": [
+    -0.003820029570777965,
+    0.029768919849138473,
+    -0.22199610703521305
+  ],
+  "v14_profile_deg_y_BB_z_BB": [
+    41.0272,
+    0.1182,
+    -0.2361
+  ],
+  "pitch_yaw_roll_and_pivot_translation": {
+    "taper_into_clip": {
+      "parameters": [
+        -1.68667,
+        0.50411,
+        -13.85066,
+        0.04224,
+        0.31878,
+        -0.15132
+      ],
+      "hit_phase_counts": {
+        "front skirt panel R": 2,
+        "front fabric knot": 25
+      },
+      "intersecting_triangle_pairs": {
+        "front skirt panel R": 30,
+        "front fabric knot": 180
+      },
+      "missing_knot_phases": 0,
+      "coarse_score": 78.4224621614346
+    },
+    "apply_to_clip_endpoints": {
+      "parameters": [
+        -0.09131,
+        -5.05733,
+        4.05572,
+        -0.0318,
+        0.34,
+        -0.15013
+      ],
+      "hit_phase_counts": {
+        "front fabric knot": 25
+      },
+      "intersecting_triangle_pairs": {
+        "front fabric knot": 190
+      },
+      "missing_knot_phases": 0,
+      "coarse_score": 7.015167555169583
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+ "reference_sha256": "b8727ae104f1a5313f0cefcb5bba5116498c5a55dcf0593595f8f41dc482b943",
+ "source_sha256": "6a836adc63d5b4fe9f6f55b328afa9b811938d220467b67f4587b4a20642d5e4",
+ "result_sha256": "499f8afb2c30779009457b392d6ae80df984cc4c1bc4ca07553c54c97c29b7f7",
+ "original_animations_unchanged": 9,
+ "cuboids": [
+  {
+   "name": "linen square knot",
+   "group": "Hips",
+   "origin": [
+    -1.51,
+    15.55,
+    -2.47
+   ],
+   "rotation": [
+    5,
+    -3,
+    -2
+   ],
+   "bounds": [
+    [
+     -2.25,
+     14.935,
+     -2.74
+    ],
+    [
+     -0.77,
+     16.165,
+     -2.2
+    ]
+   ],
+   "material_template": "belt face pipe"
+  },
+  {
+   "name": "sash knot turn",
+   "group": "Hips",
+   "origin": [
+    -2.21,
+    15.44,
+    -2.22
+   ],
+   "rotation": [
+    -7,
+    -11,
+    5
+   ],
+   "bounds": [
+    [
+     -2.455,
+     15.025,
+     -2.49
+    ],
+    [
+     -1.965,
+     15.855,
+     -1.95
+    ]
+   ],
+   "material_template": "sash long tag"
+  },
+  {
+   "name": "sash tie fold",
+   "group": "Hips",
+   "origin": [
+    -0.84,
+    15.43,
+    -2.28
+   ],
+   "rotation": [
+    4,
+    12,
+    8
+   ],
+   "bounds": [
+    [
+     -1.095,
+     14.975,
+     -2.52
+    ],
+    [
+     -0.585,
+     15.885,
+     -2.04
+    ]
+   ],
+   "material_template": "sash short tag"
+  },
+  {
+   "name": "sash tucked anchor",
+   "group": "SkirtR",
+   "origin": [
+    1.135,
+    15.195,
+    -1.815
+   ],
+   "rotation": [
+    81.6098957,
+    0,
+    -3.0127875
+   ],
+   "bounds": [
+    [
+     0.925,
+     14.5105222,
+     -1.95
+    ],
+    [
+     1.345,
+     15.8794778,
+     -1.68
+    ]
+   ],
+   "material_template": "main waist belt"
+  },
+  {
+   "name": "sash tucked tab",
+   "group": "SkirtR",
+   "origin": [
+    1.185,
+    14.86,
+    -2.535
+   ],
+   "rotation": [
+    24.6467709,
+    0,
+    8.7974107
+   ],
+   "bounds": [
+    [
+     0.86,
+     14.3598997,
+     -2.66
+    ],
+    [
+     1.51,
+     15.3601003,
+     -2.41
+    ]
+   ],
+   "material_template": "sash long tag"
+  },
+  {
+   "name": "sash long tag",
+   "group": "SkirtL",
+   "origin": [
+    -1.655,
+    13.965,
+    -2.91
+   ],
+   "rotation": [
+    16.5963918,
+    0,
+    -4.8609652
+   ],
+   "bounds": [
+    [
+     -2.2,
+     12.1469609,
+     -3.085
+    ],
+    [
+     -1.11,
+     15.7830391,
+     -2.735
+    ]
+   ],
+   "material_template": "sash long tag"
+  },
+  {
+   "name": "sash lower fall",
+   "group": "SkirtL",
+   "origin": [
+    -1.855,
+    11.07,
+    -3.71
+   ],
+   "rotation": [
+    12.812019,
+    0,
+    -2.5603009
+   ],
+   "bounds": [
+    [
+     -2.42,
+     9.7748342,
+     -3.87
+    ],
+    [
+     -1.29,
+     12.3651658,
+     -3.55
+    ]
+   ],
+   "material_template": "sash long tag"
+  },
+  {
+   "name": "sash folded tip",
+   "group": "SkirtL",
+   "origin": [
+    -1.925,
+    9.5,
+    -4.03
+   ],
+   "rotation": [
+    4.5104903,
+    0,
+    -2.2605019
+   ],
+   "bounds": [
+    [
+     -2.465,
+     9.0860226,
+     -4.185
+    ],
+    [
+     -1.385,
+     9.9139774,
+     -3.875
+    ]
+   ],
+   "material_template": "main waist belt"
+  },
+  {
+   "name": "sash short tag",
+   "group": "SkirtL",
+   "origin": [
+    -0.96,
+    13.82,
+    -2.96
+   ],
+   "rotation": [
+    14.2743951,
+    0,
+    7.6147119
+   ],
+   "bounds": [
+    [
+     -1.38,
+     11.8407591,
+     -3.125
+    ],
+    [
+     -0.54,
+     15.7992409,
+     -2.795
+    ]
+   ],
+   "material_template": "belt face pipe"
+  }
+ ],
+ "long_tail_parts": [
+  "sash long tag",
+  "sash lower fall",
+  "sash folded tip"
+ ],
+ "short_tail_parts": [
+  "sash short tag"
+ ],
+ "units": "Original R1 Blockbench units",
+ "front": "-Z; image right corresponds to local -X. Y and depth fit the existing character, not official game dimensions."
+}

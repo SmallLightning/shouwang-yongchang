@@ -1,0 +1,132 @@
+{
+  "eye_white_outline_BB": [
+    [
+      0.85,
+      29.016
+    ],
+    [
+      1.021,
+      29.241
+    ],
+    [
+      1.49,
+      29.319
+    ],
+    [
+      2.08,
+      29.333
+    ],
+    [
+      2.38,
+      29.279
+    ],
+    [
+      2.45,
+      29.158
+    ],
+    [
+      2.34,
+      28.912
+    ],
+    [
+      2.135,
+      28.814
+    ],
+    [
+      1.19,
+      28.824
+    ],
+    [
+      0.955,
+      28.9
+    ]
+  ],
+  "upper_lid_lifts_BB": [
+    0.0,
+    0.099,
+    0.132,
+    0.127,
+    0.094,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "brow_outline_BB": [
+    [
+      0.765,
+      29.687
+    ],
+    [
+      1.25,
+      29.795
+    ],
+    [
+      1.72,
+      29.909
+    ],
+    [
+      2.225,
+      29.96
+    ],
+    [
+      2.46,
+      29.92
+    ],
+    [
+      2.48,
+      29.79
+    ],
+    [
+      2.2,
+      29.698
+    ],
+    [
+      1.735,
+      29.665
+    ],
+    [
+      1.265,
+      29.535
+    ],
+    [
+      0.795,
+      29.512
+    ]
+  ],
+  "color_uv_sources": {
+    "white_and_glint": "eye white L",
+    "pupil_and_lid": "eye iris L",
+    "upper_iris": "guard upper rim L",
+    "lower_iris": "mouth"
+  },
+  "mesh_stats": {
+    "eye white L": {
+      "vertices": 24,
+      "faces": 44
+    },
+    "eye iris L": {
+      "vertices": 60,
+      "faces": 116
+    },
+    "brow L": {
+      "vertices": 20,
+      "faces": 36
+    },
+    "eye white R": {
+      "vertices": 24,
+      "faces": 44
+    },
+    "eye iris R": {
+      "vertices": 60,
+      "faces": 116
+    },
+    "brow R": {
+      "vertices": 20,
+      "faces": 36
+    }
+  },
+  "neutral_source_sha256": "9cf9ffc5cd51a9afa895e9ea4405e67a6c1f8bbb0c5d9b2f548ff7c5a1233c03",
+  "peak_source_sha256": "c8fb100dfc1a379b7e059e78c98c4a614b4e4672e5f0f7ec9a8cd9f99c698f65"
+}

@@ -1,0 +1,492 @@
+{
+  "RAMP": {
+    "samples": 421,
+    "any_below_band": 0,
+    "both_above_band": 0,
+    "old_selected_sole_8_of_8": 276,
+    "new_same_sole_8_of_8": 392,
+    "new_closest_sole_8_of_8": 392,
+    "closest_sole_changed": 1,
+    "max_relative_horizontal_outsole_vertex_shift": {
+      "max_dora": 0.022969983999999943,
+      "substep": 13,
+      "foot": "L",
+      "vertex": 2
+    },
+    "remaining_partial_outsole": [
+      {
+        "substep": 1,
+        "source_frame": 129,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 2,
+        "source_frame": 129,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 3,
+        "source_frame": 129,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 4,
+        "source_frame": 129,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 5,
+        "source_frame": 130,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 6,
+        "source_frame": 130,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 7,
+        "source_frame": 130,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 8,
+        "source_frame": 130,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 9,
+        "source_frame": 131,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 10,
+        "source_frame": 131,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 11,
+        "source_frame": 131,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 12,
+        "source_frame": 131,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 13,
+        "source_frame": 132,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 14,
+        "source_frame": 132,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 15,
+        "source_frame": 132,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 16,
+        "source_frame": 132,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 17,
+        "source_frame": 133,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 18,
+        "source_frame": 133,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 19,
+        "source_frame": 133,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 20,
+        "source_frame": 133,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 21,
+        "source_frame": 134,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 22,
+        "source_frame": 134,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 23,
+        "source_frame": 134,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 24,
+        "source_frame": 134,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 25,
+        "source_frame": 135,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 26,
+        "source_frame": 135,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 27,
+        "source_frame": 135,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 28,
+        "source_frame": 135,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 29,
+        "source_frame": 136,
+        "source_clip": "Walk_Stop_A_DRAFT",
+        "points_within_band": 4
+      }
+    ],
+    "mean_points_in_band_same_sole_before_after": [
+      5.961995249406176,
+      7.59144893111639
+    ],
+    "original_critical_frame": 151,
+    "critical_frame": {
+      "FootL": {
+        "minimum": 0.000143636,
+        "maximum": 0.077537917
+      },
+      "SoleL": {
+        "minimum": 0.000143636,
+        "maximum": 0.004147197,
+        "within_band": 8
+      },
+      "OldSoleL": {
+        "minimum": -4e-09,
+        "maximum": 0.033035244,
+        "within_band": 2
+      },
+      "FootR": {
+        "minimum": 0.015996526,
+        "maximum": 0.094144372
+      },
+      "SoleR": {
+        "minimum": 0.015996526,
+        "maximum": 0.020807005,
+        "within_band": 0
+      },
+      "OldSoleR": {
+        "minimum": 0.016377606,
+        "maximum": 0.049413361,
+        "within_band": 0
+      }
+    },
+    "native_play_samples": 105,
+    "rotation_adjustments": {
+      "L": {
+        "max_abs_degrees": 17.489799313791984,
+        "peak_pitch_step_v40_v41_degrees": [
+          5.500067845493501,
+          5.500068629531999
+        ],
+        "largest_step_in_added_rotation_degrees": 5.128479618617725
+      },
+      "R": {
+        "max_abs_degrees": 11.981215658616462,
+        "peak_pitch_step_v40_v41_degrees": [
+          4.3101314281228245,
+          4.310131784517415
+        ],
+        "largest_step_in_added_rotation_degrees": 3.347609690501315
+      }
+    }
+  },
+  "RAMP_RESTART": {
+    "samples": 869,
+    "any_below_band": 0,
+    "both_above_band": 0,
+    "old_selected_sole_8_of_8": 347,
+    "new_same_sole_8_of_8": 840,
+    "new_closest_sole_8_of_8": 840,
+    "closest_sole_changed": 5,
+    "max_relative_horizontal_outsole_vertex_shift": {
+      "max_dora": 0.05940209699999999,
+      "substep": 509,
+      "foot": "L",
+      "vertex": 2
+    },
+    "remaining_partial_outsole": [
+      {
+        "substep": 1,
+        "source_frame": 101,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 2,
+        "source_frame": 101,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 3,
+        "source_frame": 101,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 4,
+        "source_frame": 101,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 5,
+        "source_frame": 102,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 6,
+        "source_frame": 102,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 7,
+        "source_frame": 102,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 8,
+        "source_frame": 102,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 9,
+        "source_frame": 103,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 10,
+        "source_frame": 103,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 11,
+        "source_frame": 103,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 12,
+        "source_frame": 103,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 13,
+        "source_frame": 104,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 14,
+        "source_frame": 104,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 15,
+        "source_frame": 104,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 16,
+        "source_frame": 104,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 17,
+        "source_frame": 105,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 18,
+        "source_frame": 105,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 19,
+        "source_frame": 105,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 20,
+        "source_frame": 105,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 21,
+        "source_frame": 106,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 22,
+        "source_frame": 106,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 23,
+        "source_frame": 106,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 24,
+        "source_frame": 106,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 25,
+        "source_frame": 107,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 26,
+        "source_frame": 107,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 2
+      },
+      {
+        "substep": 27,
+        "source_frame": 107,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 6
+      },
+      {
+        "substep": 36,
+        "source_frame": 109,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 6
+      },
+      {
+        "substep": 37,
+        "source_frame": 110,
+        "source_clip": "Walk_Stop_B_DRAFT",
+        "points_within_band": 6
+      }
+    ],
+    "mean_points_in_band_same_sole_before_after": [
+      4.718066743383199,
+      7.8135788262370545
+    ],
+    "original_critical_frame": 199,
+    "critical_frame": {
+      "FootL": {
+        "minimum": 0.095160401,
+        "maximum": 0.237030004
+      },
+      "SoleL": {
+        "minimum": 0.095160401,
+        "maximum": 0.187059328,
+        "within_band": 0
+      },
+      "OldSoleL": {
+        "minimum": 0.09918324,
+        "maximum": 0.191082167,
+        "within_band": 0
+      },
+      "FootR": {
+        "minimum": 0.000335682,
+        "maximum": 0.074275163
+      },
+      "SoleR": {
+        "minimum": 0.000335682,
+        "maximum": 0.000859966,
+        "within_band": 8
+      },
+      "OldSoleR": {
+        "minimum": 1.4e-08,
+        "maximum": 0.014927383,
+        "within_band": 6
+      }
+    },
+    "native_play_samples": 217,
+    "rotation_adjustments": {
+      "L": {
+        "max_abs_degrees": 41.957674485653314,
+        "peak_pitch_step_v40_v41_degrees": [
+          5.500013840674097,
+          5.500014357171932
+        ],
+        "largest_step_in_added_rotation_degrees": 5.100010506306315
+      },
+      "R": {
+        "max_abs_degrees": 29.98043845013941,
+        "peak_pitch_step_v40_v41_degrees": [
+          5.56515113373117,
+          5.5651508030702095
+        ],
+        "largest_step_in_added_rotation_degrees": 5.847146894624691
+      }
+    }
+  }
+}

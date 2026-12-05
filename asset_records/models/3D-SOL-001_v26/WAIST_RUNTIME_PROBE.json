@@ -1,0 +1,183 @@
+{
+  "runtime_sha256": "2415234fe8fa5a8b96085087c81a5f5bdec9ba56a136f397f4f62249991aaf54",
+  "reference_sha256": "68524c79c8388714366967a9c6d10609695b3445254c9c44163eb0ecfde95ed9",
+  "samples_per_clip": 481,
+  "pairs_per_clip": 1,
+  "fixed_local_top": {
+    "front skirt panel L": {
+      "fixed_top_render_vertices": 78
+    },
+    "front skirt panel R": {
+      "fixed_top_render_vertices": 78
+    },
+    "back skirt panel L": {
+      "fixed_top_render_vertices": 78
+    },
+    "back skirt panel R": {
+      "fixed_top_render_vertices": 78
+    },
+    "outer skirt turn L": {
+      "fixed_top_render_vertices": 30
+    },
+    "outer skirt turn R": {
+      "fixed_top_render_vertices": 30
+    }
+  },
+  "actions": {
+    "DeepBend": {
+      "pairs": {
+        "front skirt panel L | front waist fold": {
+          "previous": 40,
+          "candidate": 40,
+          "added": 0,
+          "added_indices": [],
+          "known_join": true,
+          "old_phases": [
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262
+          ],
+          "new_phases": [
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262
+          ]
+        }
+      },
+      "self_crossings": {
+        "front skirt panel L": [],
+        "front skirt panel R": [],
+        "back skirt panel L": [],
+        "back skirt panel R": [],
+        "outer skirt turn L": [],
+        "outer skirt turn R": [],
+        "short sash tab": [],
+        "tall sash tab": []
+      }
+    }
+  },
+  "max_pose_matrix_component_delta": {
+    "DeepBend": 0.0
+  },
+  "max_mesh_component_delta": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "TEXCOORD_0": 0
+  },
+  "decoded_textures_RGBA_sha256": {
+    "archer-v03.png": [
+      [
+        512,
+        512
+      ],
+      "354bbcb033cae352249b4791a9088a0d8077457b968716f371f5056c395f24c6",
+      255
+    ],
+    "bow-material-0.png": [
+      [
+        128,
+        128
+      ],
+      "ad9337ea0d466959fba38e992f1d8830d82d1d0130199640934f94f2e88e7724",
+      255
+    ],
+    "woven-hemp.png": [
+      [
+        256,
+        256
+      ],
+      "5dffc2eb800e6c8cb8f25f80b006c5b6214abcc3ac2c76b8e9318f428b003bf5",
+      255
+    ],
+    "quiver-material-0.png": [
+      [
+        128,
+        128
+      ],
+      "bd1baf0f85de4c60c5e0dc321b7d6a703ab5dbcd395fcf1e35fbe9236680031a",
+      255
+    ],
+    "quiver-material-1.png": [
+      [
+        128,
+        128
+      ],
+      "0efd06b4c06726440b819c98b2a0a7a36670ed0e45f13285433d69fb0dc1082b",
+      255
+    ]
+  }
+}

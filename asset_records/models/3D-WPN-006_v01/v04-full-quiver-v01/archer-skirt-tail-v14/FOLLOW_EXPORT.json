@@ -1,0 +1,51 @@
+{
+  "source_sha256": "6f196308ec6366d8b83b3cc3a2e8c2b5ed634b3128a68c0cf3e4821932178acc",
+  "runtime_sha256": "4257f4063ebc482b566d6b7aad88d9a2196c1a5ec97ed421a87e8c018dd35e3a",
+  "v12_source_sha256": "8aa82a4da05ca1fb0b67a6165d14977466b9bf1d21d4c96244e9d208a4bc9beb",
+  "v12_glb_sha256": "9ebb6b562f68b2d34f1e088a1ebb0420e609bd0cfdef14d387933adc79f4efde",
+  "added_render_groups": {
+    "front skirt panel L": "front skirt follow L",
+    "front skirt panel R": "front skirt follow R",
+    "back skirt panel R": "back skirt follow R",
+    "short sash tab": "short sash follow",
+    "tall sash tab": "tall sash follow"
+  },
+  "added_tracks": [
+    {
+      "clip": "BendKnee",
+      "node": "front skirt follow R",
+      "keyframe_count_per_channel": 3
+    },
+    {
+      "clip": "BendKnee",
+      "node": "short sash follow",
+      "keyframe_count_per_channel": 3
+    },
+    {
+      "clip": "BendKnee",
+      "node": "tall sash follow",
+      "keyframe_count_per_channel": 3
+    },
+    {
+      "clip": "Walk",
+      "node": "back skirt follow R",
+      "keyframe_count_per_channel": 25
+    },
+    {
+      "clip": "Walk",
+      "node": "tall sash follow",
+      "keyframe_count_per_channel": 25
+    },
+    {
+      "clip": "DeepBend",
+      "node": "short sash follow",
+      "keyframe_count_per_channel": 25
+    },
+    {
+      "clip": "DeepBend",
+      "node": "tall sash follow",
+      "keyframe_count_per_channel": 25
+    }
+  ],
+  "route": "v12 Dora GLB fixture with auxiliary cloth channels; original settled rig and GLB streams retained"
+}

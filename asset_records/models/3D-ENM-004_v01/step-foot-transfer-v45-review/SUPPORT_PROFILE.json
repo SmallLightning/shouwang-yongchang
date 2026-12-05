@@ -1,0 +1,1057 @@
+{
+  "asset_sha256": "06af03c725c1b4cd7300949d9b6f352cfdde4a0475caffe00960610cffbb4900",
+  "rays": 89056,
+  "cases": {
+    "LOW_STEP": {
+      "clip": "Low_Step_Transfer_Trace_DRAFT",
+      "duration": 0.5000010132789612,
+      "first_frame": 60,
+      "last_frame": 90,
+      "frame_count": 31,
+      "substeps": 121,
+      "hip_world_y_by_frame": [
+        0.5490779491186207,
+        0.5498631919549166,
+        0.5501795021774599,
+        0.5498633553169503,
+        0.5487209184139943,
+        0.5465944939101802,
+        0.5433997328901518,
+        0.5391412483173101,
+        0.5339316012595635,
+        0.5280367342962753,
+        0.5219716129369131,
+        0.5167267368564283,
+        0.5143287553519025,
+        0.5192673143668568,
+        0.5387596163113803,
+        0.5753693095672554,
+        0.6148376008282174,
+        0.6419496271798649,
+        0.655405948081784,
+        0.6589708695468515,
+        0.6575422837062502,
+        0.654324707558388,
+        0.6513136910801413,
+        0.6497448281470231,
+        0.6497777261388963,
+        0.6511946629216521,
+        0.6536791743887432,
+        0.6569266915028718,
+        0.6606859062032224,
+        0.6647723790239787,
+        0.6690778707959825
+      ],
+      "drape_offsets_degrees": {
+        "SkirtL": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            8.0,
+            0.0,
+            -0.0
+          ],
+          [
+            12.0,
+            8.0,
+            -0.0
+          ],
+          [
+            12.0,
+            8.0,
+            -0.0
+          ],
+          [
+            16.0,
+            8.0,
+            -0.0
+          ],
+          [
+            16.0,
+            12.0,
+            -0.0
+          ],
+          [
+            20.0,
+            12.0,
+            -0.0
+          ],
+          [
+            24.0,
+            12.0,
+            -4.0
+          ],
+          [
+            24.0,
+            12.0,
+            -0.0
+          ],
+          [
+            24.0,
+            8.0,
+            -0.0
+          ],
+          [
+            16.0,
+            8.0,
+            -0.0
+          ],
+          [
+            8.0,
+            0.0,
+            -0.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -4.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -4.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            4.0,
+            0.0,
+            -4.0
+          ],
+          [
+            8.0,
+            0.0,
+            -4.0
+          ],
+          [
+            8.0,
+            0.0,
+            -4.0
+          ],
+          [
+            8.0,
+            0.0,
+            -4.0
+          ],
+          [
+            4.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "SkirtR": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            8.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "sampled_skirt_clearance_bb": {
+        "SkirtL": [
+          0.27104629277958897,
+          0.2402258490408146,
+          0.3156949702532672,
+          0.31354968789623827,
+          0.31208677793110584,
+          0.278311103280853,
+          0.17050678092760765,
+          0.31793951061607384,
+          0.31139957129698037,
+          0.19990630454027367,
+          0.2863990110682091,
+          0.2197171356960972,
+          0.1589255114805468,
+          0.1562011843936113,
+          0.19464272271363647,
+          0.13639174721505043,
+          0.16161898885881243,
+          0.14985144048029042,
+          0.231504770283965,
+          0.27321957339728065,
+          0.1876448470230997,
+          0.21369764008646236,
+          0.2720528212059996,
+          0.3040917420445144,
+          0.26951475251790225,
+          0.24016625302714445,
+          0.20427390749842278,
+          0.2292182046797182,
+          0.24572119565138562,
+          0.34435982588338665,
+          0.21946321471708696
+        ],
+        "SkirtR": [
+          0.36487468122408373,
+          0.3041692918039185,
+          0.38195647081289974,
+          0.32937889411459187,
+          0.2825662251009333,
+          0.2642558288900654,
+          0.26544347059043893,
+          0.2597683694604678,
+          0.2538941078670027,
+          0.23855742269522384,
+          0.23892230293454753,
+          0.22862474102688135,
+          0.3088192153390974,
+          0.23003459716743424,
+          0.16008597978201322,
+          0.23812945067739788,
+          0.17507264200125783,
+          0.20822930863935785,
+          0.18080980787160494,
+          0.2465591726891454,
+          0.2157445553269004,
+          0.22761987436148523,
+          0.21517783495542986,
+          0.1661735667262525,
+          0.14116366710939077,
+          0.13867171421623126,
+          0.1509137904831055,
+          0.17211474474819366,
+          0.20049327137704442,
+          0.23742723683552525,
+          0.28347413065392146
+        ]
+      },
+      "arm_tracks": {
+        "L": [
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.7182806490454517,
+            "leg_gap_bb": 0.3784092961146462,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7182806490454554
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "skirt_gap_bb": -0.7585117809089047,
+            "leg_gap_bb": 0.3220228425157527,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7585117809089046
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.7753237308086808,
+            "leg_gap_bb": 0.38515909977289436,
+            "source_narrowest_skirt_gap_threshold_bb": -0.8057760369118997
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.8008398598449658,
+            "leg_gap_bb": 0.38521914529894,
+            "source_narrowest_skirt_gap_threshold_bb": -0.8779352222569293
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.8482639723837104,
+            "leg_gap_bb": 0.3857183951033565,
+            "source_narrowest_skirt_gap_threshold_bb": -0.9905458976356012
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.8888132091345082,
+            "leg_gap_bb": 0.3870027085678097,
+            "source_narrowest_skirt_gap_threshold_bb": -1.033187776060489
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.9224275834375779,
+            "leg_gap_bb": 0.3900749892346465,
+            "source_narrowest_skirt_gap_threshold_bb": -1.0688109207075804
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.9502158534522813,
+            "leg_gap_bb": 0.39942870783404233,
+            "source_narrowest_skirt_gap_threshold_bb": -1.0966824545746126
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.9423595567955265,
+            "leg_gap_bb": 0.5030655399592481,
+            "source_narrowest_skirt_gap_threshold_bb": -1.04983403639271
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.98171504341388,
+            "leg_gap_bb": 0.5030823429649693,
+            "source_narrowest_skirt_gap_threshold_bb": -0.9991310585770552
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.9533904116314493,
+            "leg_gap_bb": 0.5028022163716077,
+            "source_narrowest_skirt_gap_threshold_bb": -1.0934645828892418
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -1.0340966310419275,
+            "leg_gap_bb": 0.37290710365472446,
+            "source_narrowest_skirt_gap_threshold_bb": -1.0365281093716054
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -3.0
+            ],
+            "skirt_gap_bb": -0.8185257303075842,
+            "leg_gap_bb": 0.38145238228490697,
+            "source_narrowest_skirt_gap_threshold_bb": -0.9768820868330376
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -4.0
+            ],
+            "skirt_gap_bb": -0.775157064428298,
+            "leg_gap_bb": 0.32806099863627425,
+            "source_narrowest_skirt_gap_threshold_bb": -0.9146323731127346
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -3.0
+            ],
+            "skirt_gap_bb": -0.6308624892086853,
+            "leg_gap_bb": 0.22946589336618572,
+            "source_narrowest_skirt_gap_threshold_bb": -0.8503091043976009
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.6293328573974049,
+            "leg_gap_bb": 0.1921478623953483,
+            "source_narrowest_skirt_gap_threshold_bb": -0.8143369533874675
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.7704362690325611,
+            "leg_gap_bb": 0.31963902855446447,
+            "source_narrowest_skirt_gap_threshold_bb": -0.8145436570938545
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.6580137096291205,
+            "leg_gap_bb": 0.3739135553332793,
+            "source_narrowest_skirt_gap_threshold_bb": -0.823587556359753
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.6059152401370393,
+            "leg_gap_bb": 0.3744601227038076,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7711721574843381
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.552896869007259,
+            "leg_gap_bb": 0.4148486782506584,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7159217303845647
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.499497741320586,
+            "leg_gap_bb": 0.4496571274742568,
+            "source_narrowest_skirt_gap_threshold_bb": -0.658358488457252
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.4556388119232344,
+            "leg_gap_bb": 0.4874747821819251,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5986832247210652
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.43137466992060597,
+            "leg_gap_bb": 0.5228086716030445,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5374056863508622
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.43561357319646415,
+            "leg_gap_bb": 0.5153422379842205,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5420565223631101
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.43095068592697927,
+            "leg_gap_bb": 0.5135285704020491,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5441871722523002
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.4256891788467315,
+            "leg_gap_bb": 0.5117624830281464,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5438347814470207
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.4198359197753445,
+            "leg_gap_bb": 0.5102312069177949,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5409922272887249
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.4179985336245986,
+            "leg_gap_bb": 0.509183852220056,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5357147891514107
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "skirt_gap_bb": -0.4134936486048716,
+            "leg_gap_bb": 0.5081995548757747,
+            "source_narrowest_skirt_gap_threshold_bb": -0.527933282314556
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "skirt_gap_bb": -0.3711008968991815,
+            "leg_gap_bb": 0.37286822374318884,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5241144628624571
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.5570951754424726,
+            "leg_gap_bb": 0.37840929611464796,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5570951754424721
+          }
+        ],
+        "R": [
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.5570908580014259,
+            "leg_gap_bb": 0.37840929611464674,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5570908580014279
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.6175567346872177,
+            "leg_gap_bb": 0.3784092961146472,
+            "source_narrowest_skirt_gap_threshold_bb": -0.6175567346872187
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.6728994593390728,
+            "leg_gap_bb": 0.3784092961146474,
+            "source_narrowest_skirt_gap_threshold_bb": -0.6762555719161758
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.7297906604277572,
+            "leg_gap_bb": 0.37840929611465063,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7321531185591651
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.7740381591881488,
+            "leg_gap_bb": 0.37840929611466045,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7753962628712342
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.7803226847060613,
+            "leg_gap_bb": 0.37840929611464696,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7803596722438866
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.5969698366947297,
+            "leg_gap_bb": 0.3932308371546272,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7386890006476002
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.5871565566046546,
+            "leg_gap_bb": 0.3899057189208118,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7279240570554922
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.607842817808234,
+            "leg_gap_bb": 0.38658291491197383,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7463023718790626
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.6238140534147758,
+            "leg_gap_bb": 0.3857757184626781,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7598281297547987
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.6202737289184604,
+            "leg_gap_bb": 0.3855125570069961,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7543844128130383
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.6210865647557555,
+            "leg_gap_bb": 0.38539049833843575,
+            "source_narrowest_skirt_gap_threshold_bb": -0.6997785971856466
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.6049305261229824,
+            "leg_gap_bb": 0.3852765379566504,
+            "source_narrowest_skirt_gap_threshold_bb": -0.6903420415969815
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.5813043291059291,
+            "leg_gap_bb": 0.3853681365670725,
+            "source_narrowest_skirt_gap_threshold_bb": -0.6551377488483062
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.4938447443213808,
+            "leg_gap_bb": 0.4820054468469111,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5292705499615132
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.46080693658932187,
+            "leg_gap_bb": 0.48156206775761634,
+            "source_narrowest_skirt_gap_threshold_bb": -0.48485127373341586
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.4357659463587268,
+            "leg_gap_bb": 0.4464169685608993,
+            "source_narrowest_skirt_gap_threshold_bb": -0.44253693702251296
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "skirt_gap_bb": -0.31619651127829124,
+            "leg_gap_bb": 0.5344478168483735,
+            "source_narrowest_skirt_gap_threshold_bb": -0.40329477969128313
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.38119518591167023,
+            "leg_gap_bb": 0.5603790363924926,
+            "source_narrowest_skirt_gap_threshold_bb": -0.38119518591167156
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.3530337884597494,
+            "leg_gap_bb": 0.833582764213685,
+            "source_narrowest_skirt_gap_threshold_bb": -0.35303378845975053
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.29099074686107396,
+            "leg_gap_bb": 1.0630307730747524,
+            "source_narrowest_skirt_gap_threshold_bb": -0.2909907468610729
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.2953943938051289,
+            "leg_gap_bb": 1.2202227029661348,
+            "source_narrowest_skirt_gap_threshold_bb": -0.2953943938051289
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.2580307047600183,
+            "leg_gap_bb": 1.3945574080768344,
+            "source_narrowest_skirt_gap_threshold_bb": -0.25803070476001677
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.31255396945822944,
+            "leg_gap_bb": 1.1608548477020344,
+            "source_narrowest_skirt_gap_threshold_bb": -0.3125539694582278
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.3600087095605997,
+            "leg_gap_bb": 0.9775145409431065,
+            "source_narrowest_skirt_gap_threshold_bb": -0.3600087095605997
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.4221663468719603,
+            "leg_gap_bb": 0.7358144238480394,
+            "source_narrowest_skirt_gap_threshold_bb": -0.4221663468719612
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.4659251696825404,
+            "leg_gap_bb": 0.5030226245284706,
+            "source_narrowest_skirt_gap_threshold_bb": -0.46592516968253794
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.548330349331767,
+            "leg_gap_bb": 0.3883165107754763,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5483303493317677
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.5998640250462337,
+            "leg_gap_bb": 0.37840929611464713,
+            "source_narrowest_skirt_gap_threshold_bb": -0.5998640250462346
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.6644316544554124,
+            "leg_gap_bb": 0.37840929611464696,
+            "source_narrowest_skirt_gap_threshold_bb": -0.6644316544554099
+          },
+          {
+            "rotation_offset_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skirt_gap_bb": -0.7182839930282394,
+            "leg_gap_bb": 0.37840929611464685,
+            "source_narrowest_skirt_gap_threshold_bb": -0.7182839930282431
+          }
+        ]
+      }
+    }
+  }
+}

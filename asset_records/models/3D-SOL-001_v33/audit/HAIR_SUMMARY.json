@@ -1,0 +1,1551 @@
+{
+  "geometry_source": "HAIR_GEOMETRY.json",
+  "runtime_sha256": "4c2dd9ee9137bc54b0fe45563678374e71eadcfa4a173027d1b5114d88fff5d2",
+  "samples_per_clip": 481,
+  "pairs_per_clip": 2387,
+  "total_meshes": 120,
+  "edited_meshes": 22,
+  "unchanged_other_meshes": 96,
+  "existing_animation_tracks": 78,
+  "existing_pixel_identical_atlases": 5,
+  "changed_mesh_names": [
+    "crown inner",
+    "crown ridge",
+    "crown uplift",
+    "fringe left crown",
+    "fringe left run",
+    "fringe left tip",
+    "fringe right crown",
+    "fringe right run",
+    "fringe right tip",
+    "left side taper",
+    "left side temple",
+    "left swept lock",
+    "left upper contour",
+    "occiput",
+    "occiput middle",
+    "part left crest",
+    "part right crest",
+    "rear crown cap",
+    "right side taper",
+    "right side temple",
+    "right swept lock",
+    "right upper contour"
+  ],
+  "separate_restrictions": "Anatomical roots and hair/hair layers require visual inspection. Transverse crossings omit coplanar inter-shell contact and do not measure screen-space occlusion.",
+  "all_edited_closed_without_detected_self_crossing": true,
+  "actions": {
+    "Idle": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 2,
+        "added_contacts": {}
+      }
+    },
+    "RaiseHand": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 2,
+        "added_contacts": {}
+      }
+    },
+    "BendKnee": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 2,
+        "added_contacts": {}
+      }
+    },
+    "TurnHead": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 2,
+        "added_contacts": {}
+      }
+    },
+    "Walk": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 2,
+        "added_contacts": {}
+      }
+    },
+    "CrossArms": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 7,
+        "positive_pairs_new": 7,
+        "added_contacts": {}
+      }
+    },
+    "DeepBend": {
+      "hair_to_hair": {
+        "positive_pairs_old": 38,
+        "positive_pairs_new": 66,
+        "added_contacts": {
+          "crown inner | crown ridge": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe left tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | fringe right tip": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown inner | occiput middle": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe left run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | fringe right run": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left crown | fringe right crown": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left run | part left crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | left upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | part right crest": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right run | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side taper": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right swept lock": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left side temple | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "left upper contour | occiput": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right side temple": [
+            [
+              0,
+              480
+            ]
+          ],
+          "occiput | right upper contour": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "forehead_root": {
+        "positive_pairs_old": 27,
+        "positive_pairs_new": 31,
+        "added_contacts": {
+          "crown inner | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "crown uplift | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe left tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ],
+          "fringe right tip | scalp inset": [
+            [
+              0,
+              480
+            ]
+          ]
+        }
+      },
+      "eyes_or_brows": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 0,
+        "added_contacts": {}
+      },
+      "external": {
+        "positive_pairs_old": 2,
+        "positive_pairs_new": 2,
+        "added_contacts": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+ "native": "character.glb",
+ "packed_sha256": "fadf3a3f6870427c48ec3acabebce5c37f927f4847579b776d903810983690d8",
+ "units": "BB and BB^2. Cuboids validated from packed vertices. Rigid single-joint assignments preserve each foot network for every clip. Point/edge-only contacts do not join the graph.",
+ "feet": {
+  "L": {
+   "anchor": "FootL/thick rough sole L",
+   "pieces": [
+    "FootL/boot vamp L",
+    "FootL/heel sole step L",
+    "FootL/instep side welt L",
+    "FootL/instep sole step L",
+    "FootL/stepped block heel L",
+    "FootL/thick rough sole L",
+    "FootL/toe band L",
+    "FootL/toe crown L",
+    "FootL/toe end L",
+    "FootL/toe expansion L",
+    "FootL/toe sole step L"
+   ],
+   "verified_connections": {
+    "FootL/thick rough sole L | FootL/boot vamp L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.039999961853027566,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/thick rough sole L | FootL/toe expansion L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.019999980926513894,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/thick rough sole L | FootL/toe sole step L": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 1.9740000865459426
+    },
+    "FootL/thick rough sole L | FootL/instep sole step L": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 1.9176001368999493
+    },
+    "FootL/thick rough sole L | FootL/instep side welt L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.019999980926513894,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/toe expansion L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.44999998807907104,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/toe band L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.2500000000000002,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/stepped block heel L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.07999992370605447,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/instep sole step L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.039999961853027566,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/heel sole step L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.039999961853027566,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/toe crown L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.5699999332427979,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/boot vamp L | FootL/instep side welt L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.12000000476837136,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/toe expansion L | FootL/toe sole step L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.009999990463256503,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/toe expansion L | FootL/toe end L": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 2.5285000623911627
+    },
+    "FootL/toe expansion L | FootL/toe crown L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.020000003278255463,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/toe expansion L | FootL/instep side welt L": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 0.3250000767409803
+    },
+    "FootL/toe band L | FootL/toe crown L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.03999999165534973,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/stepped block heel L | FootL/heel sole step L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.06000000238418601,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/toe sole step L | FootL/toe end L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.019999980926513894,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootL/instep sole step L | FootL/heel sole step L": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 1.5745001070499425
+    },
+    "FootL/instep sole step L | FootL/instep side welt L": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.019999980926513894,
+     "opposing_coplanar_face_area_BB2": 0.0
+    }
+   },
+   "not_reachable_from_sole": []
+  },
+  "R": {
+   "anchor": "FootR/thick rough sole R",
+   "pieces": [
+    "FootR/boot vamp R",
+    "FootR/heel sole step R",
+    "FootR/instep side welt R",
+    "FootR/instep sole step R",
+    "FootR/stepped block heel R",
+    "FootR/thick rough sole R",
+    "FootR/toe band R",
+    "FootR/toe crown R",
+    "FootR/toe end R",
+    "FootR/toe expansion R",
+    "FootR/toe sole step R"
+   ],
+   "verified_connections": {
+    "FootR/thick rough sole R | FootR/boot vamp R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.040000018477439836,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/thick rough sole R | FootR/toe expansion R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.020000011324882383,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/thick rough sole R | FootR/toe sole step R": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 1.96695328913421e-08,
+     "opposing_coplanar_face_area_BB2": 1.9739999053478243
+    },
+    "FootR/thick rough sole R | FootR/instep sole step R": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 4.7683716974944446e-09,
+     "opposing_coplanar_face_area_BB2": 1.9175999592781072
+    },
+    "FootR/thick rough sole R | FootR/instep side welt R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.01999998748302456,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/toe expansion R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.44999994277954114,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/toe band R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.2499999582767487,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/stepped block heel R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.07999996364116657,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/instep sole step R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.040000018477439836,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/heel sole step R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.040000018477439836,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/toe crown R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.5699999547004699,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/boot vamp R | FootR/instep side welt R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.12000001430511498,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/toe expansion R | FootR/toe sole step R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.009999988675117644,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/toe expansion R | FootR/toe end R": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 2.528499975442884
+    },
+    "FootR/toe expansion R | FootR/toe crown R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.02000000923872003,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/toe expansion R | FootR/instep side welt R": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 0.3250000000000004
+    },
+    "FootR/toe band R | FootR/toe crown R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.07000000089406955,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/stepped block heel R | FootR/heel sole step R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.059999989867210335,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/toe sole step R | FootR/toe end R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.01999998748302456,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "FootR/instep sole step R | FootR/heel sole step R": {
+     "type": "opposing face area",
+     "overlap_depth_BB": 0.0,
+     "opposing_coplanar_face_area_BB2": 1.574499951183795
+    },
+    "FootR/instep sole step R | FootR/instep side welt R": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.01999998748302456,
+     "opposing_coplanar_face_area_BB2": 0.0
+    }
+   },
+   "not_reachable_from_sole": []
+  }
+ }
+}

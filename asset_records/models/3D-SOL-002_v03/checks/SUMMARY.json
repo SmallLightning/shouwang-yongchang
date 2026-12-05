@@ -1,0 +1,727 @@
+{
+  "sleeve_pairs": 2710,
+  "samples_each": 481,
+  "new_external_pair_or_phase": 0,
+  "actions": {
+    "Idle": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 2,
+      "external_pairs_after": 2,
+      "remaining_external_pairs": {
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        }
+      }
+    },
+    "RaiseHand": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 3,
+      "external_pairs_after": 2,
+      "remaining_external_pairs": {
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.432444,
+          "max_at": 240
+        }
+      }
+    },
+    "BendKnee": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 2,
+      "external_pairs_after": 2,
+      "remaining_external_pairs": {
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        }
+      }
+    },
+    "TurnHead": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 2,
+      "external_pairs_after": 2,
+      "remaining_external_pairs": {
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        }
+      }
+    },
+    "Walk": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 2,
+      "external_pairs_after": 2,
+      "remaining_external_pairs": {
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 94
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 10
+        }
+      }
+    },
+    "CrossArms": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 22,
+      "external_pairs_after": 20,
+      "remaining_external_pairs": {
+        "Chest/indigo chest | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              90,
+              390
+            ]
+          ],
+          "volume_overlap": [
+            [
+              90,
+              390
+            ]
+          ],
+          "max_penetration_BB": 0.733913,
+          "max_at": 240
+        },
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.227746,
+          "max_at": 240
+        },
+        "Chest/front chest fold | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              187,
+              293
+            ]
+          ],
+          "volume_overlap": [
+            [
+              187,
+              293
+            ]
+          ],
+          "max_penetration_BB": 0.397906,
+          "max_at": 240
+        },
+        "Spine/indigo waist panel | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              136,
+              175
+            ],
+            [
+              305,
+              344
+            ]
+          ],
+          "volume_overlap": [
+            [
+              136,
+              175
+            ],
+            [
+              305,
+              344
+            ]
+          ],
+          "max_penetration_BB": 0.108064,
+          "max_at": 154
+        },
+        "Chest/indigo chest | UpperArmL/grey linen lower fold L": {
+          "category": "body",
+          "contact": [
+            [
+              123,
+              357
+            ]
+          ],
+          "volume_overlap": [
+            [
+              123,
+              357
+            ]
+          ],
+          "max_penetration_BB": 0.561991,
+          "max_at": 243
+        },
+        "Chest/front chest fold | UpperArmL/grey linen lower fold L": {
+          "category": "body",
+          "contact": [
+            [
+              215,
+              265
+            ]
+          ],
+          "volume_overlap": [
+            [
+              215,
+              265
+            ]
+          ],
+          "max_penetration_BB": 0.213023,
+          "max_at": 240
+        },
+        "Spine/indigo waist panel | UpperArmL/grey linen lower fold L": {
+          "category": "body",
+          "contact": [
+            [
+              161,
+              214
+            ],
+            [
+              266,
+              319
+            ]
+          ],
+          "volume_overlap": [
+            [
+              161,
+              214
+            ],
+            [
+              266,
+              319
+            ]
+          ],
+          "max_penetration_BB": 0.198193,
+          "max_at": 279
+        },
+        "Chest/indigo chest | UpperArmL/linen hem seam L": {
+          "category": "body",
+          "contact": [
+            [
+              130,
+              236
+            ],
+            [
+              244,
+              350
+            ]
+          ],
+          "volume_overlap": [
+            [
+              130,
+              236
+            ],
+            [
+              244,
+              350
+            ]
+          ],
+          "max_penetration_BB": 0.48474,
+          "max_at": 202
+        },
+        "Spine/indigo waist panel | UpperArmL/linen hem seam L": {
+          "category": "body",
+          "contact": [
+            [
+              169,
+              220
+            ],
+            [
+              260,
+              311
+            ]
+          ],
+          "volume_overlap": [
+            [
+              169,
+              220
+            ],
+            [
+              260,
+              311
+            ]
+          ],
+          "max_penetration_BB": 0.189625,
+          "max_at": 207
+        },
+        "ForearmR/simple dark wrist wrap R | UpperArmR/grey linen lower fold R": {
+          "category": "own_wrist",
+          "contact": [
+            [
+              236,
+              244
+            ]
+          ],
+          "volume_overlap": [
+            [
+              236,
+              244
+            ]
+          ],
+          "max_penetration_BB": 0.021706,
+          "max_at": 240
+        },
+        "ForearmR/simple dark wrist wrap R | UpperArmR/linen hem seam R": {
+          "category": "own_wrist",
+          "contact": [
+            [
+              234,
+              246
+            ]
+          ],
+          "volume_overlap": [
+            [
+              234,
+              246
+            ]
+          ],
+          "max_penetration_BB": 0.034229,
+          "max_at": 240
+        },
+        "Chest/indigo chest | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              90,
+              390
+            ]
+          ],
+          "volume_overlap": [
+            [
+              90,
+              390
+            ]
+          ],
+          "max_penetration_BB": 0.733913,
+          "max_at": 240
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.227746,
+          "max_at": 240
+        },
+        "Chest/front chest fold | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              178,
+              302
+            ]
+          ],
+          "volume_overlap": [
+            [
+              178,
+              302
+            ]
+          ],
+          "max_penetration_BB": 0.466336,
+          "max_at": 240
+        },
+        "Spine/indigo waist panel | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              136,
+              175
+            ],
+            [
+              305,
+              344
+            ]
+          ],
+          "volume_overlap": [
+            [
+              136,
+              175
+            ],
+            [
+              305,
+              344
+            ]
+          ],
+          "max_penetration_BB": 0.108064,
+          "max_at": 154
+        },
+        "Chest/indigo chest | UpperArmR/grey linen lower fold R": {
+          "category": "body",
+          "contact": [
+            [
+              123,
+              357
+            ]
+          ],
+          "volume_overlap": [
+            [
+              123,
+              357
+            ]
+          ],
+          "max_penetration_BB": 0.561991,
+          "max_at": 243
+        },
+        "Chest/front chest fold | UpperArmR/grey linen lower fold R": {
+          "category": "body",
+          "contact": [
+            [
+              207,
+              273
+            ]
+          ],
+          "volume_overlap": [
+            [
+              207,
+              273
+            ]
+          ],
+          "max_penetration_BB": 0.276461,
+          "max_at": 240
+        },
+        "Spine/indigo waist panel | UpperArmR/grey linen lower fold R": {
+          "category": "body",
+          "contact": [
+            [
+              161,
+              214
+            ],
+            [
+              266,
+              319
+            ]
+          ],
+          "volume_overlap": [
+            [
+              161,
+              214
+            ],
+            [
+              266,
+              319
+            ]
+          ],
+          "max_penetration_BB": 0.198193,
+          "max_at": 279
+        },
+        "Chest/indigo chest | UpperArmR/linen hem seam R": {
+          "category": "body",
+          "contact": [
+            [
+              130,
+              236
+            ],
+            [
+              244,
+              350
+            ]
+          ],
+          "volume_overlap": [
+            [
+              130,
+              236
+            ],
+            [
+              244,
+              350
+            ]
+          ],
+          "max_penetration_BB": 0.48474,
+          "max_at": 202
+        },
+        "Spine/indigo waist panel | UpperArmR/linen hem seam R": {
+          "category": "body",
+          "contact": [
+            [
+              169,
+              220
+            ],
+            [
+              260,
+              311
+            ]
+          ],
+          "volume_overlap": [
+            [
+              169,
+              220
+            ],
+            [
+              260,
+              311
+            ]
+          ],
+          "max_penetration_BB": 0.189625,
+          "max_at": 207
+        }
+      }
+    },
+    "DeepBend": {
+      "connected_before_and_after": {
+        "L": [
+          0,
+          481
+        ],
+        "R": [
+          0,
+          481
+        ]
+      },
+      "external_pairs_before": 2,
+      "external_pairs_after": 2,
+      "remaining_external_pairs": {
+        "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        },
+        "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+          "category": "body",
+          "contact": [
+            [
+              0,
+              480
+            ]
+          ],
+          "volume_overlap": [
+            [
+              0,
+              480
+            ]
+          ],
+          "max_penetration_BB": 0.075427,
+          "max_at": 0
+        }
+      }
+    }
+  }
+}

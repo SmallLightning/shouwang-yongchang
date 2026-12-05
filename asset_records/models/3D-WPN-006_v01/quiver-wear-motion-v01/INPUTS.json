@@ -1,0 +1,65 @@
+{
+  "body": "3D-SOL-001_v01/assembly/character.glb",
+  "quiver": "3D-WPN-006_v01/full-quiver-check-v02/quiver-full-spaced.glb",
+  "source_checksums": {
+    "3D-SOL-001_v01/assembly/character.glb": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266",
+    "3D-WPN-006_v01/full-quiver-check-v02/quiver-full-spaced.glb": "2f4a0d694c09f6ee2b0ea0f04497561fca49dd02686a0d25c69fa724f927627d"
+  },
+  "bound_bone": "Chest",
+  "prop_pivot": [
+    0,
+    0.355,
+    0
+  ],
+  "setup": {
+    "offset": [
+      0.065,
+      -0.035,
+      0.25
+    ],
+    "angle": [
+      0,
+      -4,
+      28
+    ],
+    "scale": 0.92
+  },
+  "props": [
+    "quiver_body",
+    "linen_harness",
+    "arrow_slot_1",
+    "arrow_slot_2",
+    "arrow_slot_3",
+    "arrow_slot_4",
+    "arrow_slot_5"
+  ],
+  "controls": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0.4,
+      0.05
+    ],
+    [
+      -0.03,
+      -0.31,
+      -0.06
+    ]
+  ],
+  "rate": 120,
+  "clips": [
+    "Idle",
+    "Walk",
+    "RaiseHand",
+    "CrossArms",
+    "TurnHead"
+  ],
+  "outputs": {
+    "wear-quiver.glb": "f94b971f99203d056a992027eeb5dcaceb97baf145104099b949c5bb4016a658",
+    "wear-track.lua": "b4f445077141ee60446cd06fada0a1734403acb19d11656c2bce9ebb4fd31346"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": "5.2.2",
+  "source": "D:/CodexData/tmp/yongchang-b-dora-v01/yongchang-v22-skirt-drape-final/3D-SOL-001_v22_NEUTRAL_EDITABLE.bbmodel",
+  "format": "free",
+  "cubes": 90,
+  "meshes": 32,
+  "groups": 72,
+  "animation": [
+    {
+      "name": "Idle",
+      "length": 1
+    },
+    {
+      "name": "RaiseHand",
+      "length": 1
+    },
+    {
+      "name": "BendKnee",
+      "length": 1
+    },
+    {
+      "name": "TurnHead",
+      "length": 1
+    },
+    {
+      "name": "Walk",
+      "length": 1
+    },
+    {
+      "name": "CrossArms",
+      "length": 1
+    },
+    {
+      "name": "DeepBend",
+      "length": 1
+    }
+  ],
+  "atlas": [
+    {
+      "name": "archer-v03.png",
+      "width": 512,
+      "height": 512,
+      "naturalWidth": 512
+    },
+    {
+      "name": "woven-hemp.png",
+      "width": 256,
+      "height": 256,
+      "naturalWidth": 256
+    },
+    {
+      "name": "quiver-material-0.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    },
+    {
+      "name": "quiver-material-1.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    },
+    {
+      "name": "bow-material-0.png",
+      "width": 128,
+      "height": 128,
+      "naturalWidth": 128
+    }
+  ],
+  "options": {
+    "encoding": "binary",
+    "scale": 16,
+    "embed_textures": true,
+    "armature": false,
+    "merge_armature": false,
+    "animations": true
+  },
+  "bytes": 647608,
+  "runtime_sha256": "4c633a8a019921d0d141cf7aafbcf00a889a4f72d4d85ce351876fc092ec93c9",
+  "source_sha256": "e28785b4dc7622663b9e024c2eba2c2f164d044a9e3f75b50b4ab39ec55ccb6b"
+}

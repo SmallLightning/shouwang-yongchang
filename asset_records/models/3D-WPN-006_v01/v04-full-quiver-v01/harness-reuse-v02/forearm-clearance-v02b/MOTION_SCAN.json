@@ -1,0 +1,139 @@
+{
+  "samples_per_clip_or_spacing": 481,
+  "solo": {
+    "Idle": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {},
+      "sash_corner_clearance": {
+        "front": {
+          "min": 0.001402724385261539,
+          "max": 0.007648750878062799
+        },
+        "rear": {
+          "min": 0.005982811707002739,
+          "max": 0.012444041371345527
+        }
+      }
+    },
+    "Walk": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {},
+      "sash_corner_clearance": {
+        "front": {
+          "min": 0.001402724385261539,
+          "max": 0.001402724385261539
+        },
+        "rear": {
+          "min": 0.012444041371345527,
+          "max": 0.012444041371345527
+        }
+      }
+    },
+    "RaiseHand": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {},
+      "sash_corner_clearance": {
+        "front": {
+          "min": 0.001402724385261539,
+          "max": 0.001402724385261539
+        },
+        "rear": {
+          "min": 0.012444041371345527,
+          "max": 0.012444041371345527
+        }
+      }
+    },
+    "CrossArms": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {},
+      "sash_corner_clearance": {
+        "front": {
+          "min": 0.001402724385261539,
+          "max": 0.001402724385261539
+        },
+        "rear": {
+          "min": 0.012444041371345527,
+          "max": 0.012444041371345527
+        }
+      }
+    },
+    "TurnHead": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {},
+      "sash_corner_clearance": {
+        "front": {
+          "min": 0.001402724385261539,
+          "max": 0.001402724385261539
+        },
+        "rear": {
+          "min": 0.012444041371345527,
+          "max": 0.012444041371345527
+        }
+      }
+    }
+  },
+  "formation": {
+    "same": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {}
+    },
+    "staggered": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {}
+    }
+  },
+  "extra_crossarms_sampling": {
+    "ranges": [
+      [
+        0.182,
+        0.21
+      ],
+      [
+        0.79,
+        0.818
+      ]
+    ],
+    "per_range": 81,
+    "result": {
+      "problem_samples": 0,
+      "phases": [],
+      "samples_by_pair": {},
+      "peaks": {}
+    }
+  },
+  "pose_hashes": {
+    "actor.glb": "a1f5e72d9afd3f5c2723e58f30ea1cc30d3a9a9bfe90148ccf8f359ea6ae4c56",
+    "baseline-harness.glb": "3a360723f5122d93b1c4e952bcec7b8e162d370fe32a0ff18be0fb0b48a56890",
+    "bow.glb": "ac2466aedb166e501cb748d07f958cdc3aa6688949d6d4ac75165610cf20c519",
+    "exterior-track.lua": "bfc62936bc7901528847bbf118dd8361ba8015bc903c6d91ee235ad5b7205216",
+    "ground.glb": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958",
+    "quiver-baseline.glb": "f94b971f99203d056a992027eeb5dcaceb97baf145104099b949c5bb4016a658",
+    "quiver.glb": "f94b971f99203d056a992027eeb5dcaceb97baf145104099b949c5bb4016a658",
+    "refined-harness.glb": "9371982f1a68b25af2b0798fc2664810abbc15de8e31554344e0f1b416ab5c80",
+    "updated-track.lua": "10fcc9aa63d5cae4cfc7b8ba05bf2f7ccf9f5a95a501d440e1f426100bc8f158"
+  },
+  "groups": [
+    "arrow_slot_1",
+    "arrow_slot_2",
+    "arrow_slot_3",
+    "arrow_slot_4",
+    "arrow_slot_5",
+    "linen_harness",
+    "quiver_body"
+  ],
+  "sash_corner_clearance": "Minimum of distances from four end corners to two exact transformed sash boxes. This is geometric proximity, not attachment proof."
+}

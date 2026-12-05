@@ -1,0 +1,2662 @@
+{
+ "old_audit_sha256": "e0ceced6b4b4395f1ae7ea86454577d63186334c0dff9e1386ef2f23cdf695a4",
+ "new_audit_sha256": "7bb1e782ac3f84a7a0a960f05c7acf2028299762628a0e9b0e39d7ca4ab7b403",
+ "reference_runtime": "b4b7aeccf709e7ebd3bcb9b808363e7582c8ee4d85f42389edecb97156293f20",
+ "candidate_runtime": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+ "pairs_per_new_sample": 12552,
+ "samples_per_clip": 481,
+ "classes": "same_bone_attachment, waist_coat_or_hip_root, coat_over_leg_same_side, same_knee_layers, same_shin_boot describe likely garment overlaps; cross-side legs/boots are distinct; arm_lower_body includes all sleeve/wrist/hand interaction with hips/coat/leg/boot. Additional pairs and phases are shown without substituting a screen-space visibility judgement.",
+ "actions": {
+  "ModerateIdleDraft": {
+   "reference_clip": "ModerateIdleDraft",
+   "categories": {
+    "same_bone_attachment": {
+     "existing_positive_pairs": 26,
+     "new_positive_pairs": 192,
+     "added_sampled_part_pairs": {
+      "FootL/boot vamp L | FootL/heel sole step L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.04
+      },
+      "FootL/boot vamp L | FootL/instep side welt L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.12
+      },
+      "FootL/boot vamp L | FootL/instep sole step L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.04
+      },
+      "FootL/boot vamp L | FootL/toe crown L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.57
+      },
+      "FootL/heel sole step L | FootL/stepped block heel L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.06
+      },
+      "FootL/instep side welt L | FootL/instep sole step L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootL/instep side welt L | FootL/thick rough sole L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootL/toe band L | FootL/toe crown L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.04
+      },
+      "FootL/toe crown L | FootL/toe expansion L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootL/toe end L | FootL/toe sole step L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootL/toe expansion L | FootL/toe sole step L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.01
+      },
+      "FootR/boot vamp R | FootR/heel sole step R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.04
+      },
+      "FootR/boot vamp R | FootR/instep side welt R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.12
+      },
+      "FootR/boot vamp R | FootR/instep sole step R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.04
+      },
+      "FootR/boot vamp R | FootR/toe crown R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.57
+      },
+      "FootR/heel sole step R | FootR/stepped block heel R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.06
+      },
+      "FootR/instep side welt R | FootR/instep sole step R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootR/instep side welt R | FootR/thick rough sole R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootR/toe band R | FootR/toe crown R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.07
+      },
+      "FootR/toe crown R | FootR/toe expansion R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootR/toe end R | FootR/toe sole step R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "FootR/toe expansion R | FootR/toe sole step R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.01
+      },
+      "ShinL/knee wrap ridge L | ShinL/tapered shin L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 1.17
+      },
+      "ShinR/knee wrap ridge R | ShinR/tapered shin R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 1.17
+      },
+      "SkirtL/coat inner side gusset L | SkirtL/rear coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.018902
+      },
+      "SkirtL/coat lateral gore L | SkirtL/coat linen side L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.085777
+      },
+      "SkirtL/coat lateral gore L | SkirtL/coat outer hem return L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.176098
+      },
+      "SkirtL/coat lateral gore L | SkirtL/coat rear hem return L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.08
+      },
+      "SkirtL/coat lateral gore L | SkirtL/front coat middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.298896
+      },
+      "SkirtL/coat lateral gore L | SkirtL/front coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.508765
+      },
+      "SkirtL/coat lateral gore L | SkirtL/front linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.061313
+      },
+      "SkirtL/coat lateral gore L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.060418
+      },
+      "SkirtL/coat lateral gore L | SkirtL/rear coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.29833
+      },
+      "SkirtL/coat lateral gore L | SkirtL/rear linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.200614
+      },
+      "SkirtL/coat linen side L | SkirtL/front coat middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.051957
+      },
+      "SkirtL/coat linen side L | SkirtL/front coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.19072
+      },
+      "SkirtL/coat linen side L | SkirtL/front linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.534804
+      },
+      "SkirtL/coat linen side L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.103647
+      },
+      "SkirtL/coat linen side L | SkirtL/rear linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.342893
+      },
+      "SkirtL/coat linen side L | SkirtL/rear linen margin L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.03
+      },
+      "SkirtL/coat outer hem return L | SkirtL/front coat middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.480599
+      },
+      "SkirtL/coat outer hem return L | SkirtL/front coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.317333
+      },
+      "SkirtL/coat rear hem return L | SkirtL/rear coat lower course L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.212011
+      },
+      "SkirtL/coat rear hem return L | SkirtL/rear coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.305403
+      },
+      "SkirtL/coat rear hem return L | SkirtL/rear short coat panel L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02299
+      },
+      "SkirtL/front coat lower course L | SkirtL/front coat middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.297385
+      },
+      "SkirtL/front coat lower course L | SkirtL/front lower piping L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.061753
+      },
+      "SkirtL/front coat lower course L | SkirtL/front short coat panel L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.460968
+      },
+      "SkirtL/front coat lower course L | SkirtL/lap skirt front seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.551109
+      },
+      "SkirtL/front coat lower course L | SkirtL/lap skirt outer seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.209191
+      },
+      "SkirtL/front coat lower course L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.092049
+      },
+      "SkirtL/front coat middle drape L | SkirtL/front coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.383657
+      },
+      "SkirtL/front coat middle drape L | SkirtL/front linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.085264
+      },
+      "SkirtL/front coat middle drape L | SkirtL/front lower piping L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.085555
+      },
+      "SkirtL/front coat middle drape L | SkirtL/lap skirt front seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.073669
+      },
+      "SkirtL/front coat middle drape L | SkirtL/lap skirt outer seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.086584
+      },
+      "SkirtL/front coat middle drape L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.066749
+      },
+      "SkirtL/front coat outer fold L | SkirtL/front linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.050822
+      },
+      "SkirtL/front coat outer fold L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.111632
+      },
+      "SkirtL/front linen corner L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.328698
+      },
+      "SkirtL/front lower piping L | SkirtL/linen middle drape L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.28838
+      },
+      "SkirtL/front short coat panel L | SkirtL/lap skirt front seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.720397
+      },
+      "SkirtL/front short coat panel L | SkirtL/lap skirt outer seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.716893
+      },
+      "SkirtL/lap skirt front seam L | SkirtL/lap skirt outer seam L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.392531
+      },
+      "SkirtL/rear coat lower course L | SkirtL/rear coat outer fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.228902
+      },
+      "SkirtL/rear coat lower course L | SkirtL/rear linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.063959
+      },
+      "SkirtL/rear coat lower course L | SkirtL/rear linen margin L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.07
+      },
+      "SkirtL/rear coat lower course L | SkirtL/rear short coat panel L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.242515
+      },
+      "SkirtL/rear coat outer fold L | SkirtL/rear linen corner L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.103944
+      },
+      "SkirtL/rear coat outer fold L | SkirtL/rear linen margin L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.105275
+      },
+      "SkirtL/rear linen corner L | SkirtL/rear linen margin L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.5
+      },
+      "SkirtR/coat inner side gusset R | SkirtR/rear coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.018902
+      },
+      "SkirtR/coat lateral gore R | SkirtR/coat linen side R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.085777
+      },
+      "SkirtR/coat lateral gore R | SkirtR/coat outer hem return R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.176098
+      },
+      "SkirtR/coat lateral gore R | SkirtR/coat rear hem return R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.08
+      },
+      "SkirtR/coat lateral gore R | SkirtR/front coat middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.298896
+      },
+      "SkirtR/coat lateral gore R | SkirtR/front coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.508765
+      },
+      "SkirtR/coat lateral gore R | SkirtR/front linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.061313
+      },
+      "SkirtR/coat lateral gore R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.060418
+      },
+      "SkirtR/coat lateral gore R | SkirtR/rear coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.29833
+      },
+      "SkirtR/coat lateral gore R | SkirtR/rear linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.200614
+      },
+      "SkirtR/coat linen side R | SkirtR/front coat middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.051957
+      },
+      "SkirtR/coat linen side R | SkirtR/front coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.19072
+      },
+      "SkirtR/coat linen side R | SkirtR/front linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.534804
+      },
+      "SkirtR/coat linen side R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.103647
+      },
+      "SkirtR/coat linen side R | SkirtR/rear linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.342893
+      },
+      "SkirtR/coat linen side R | SkirtR/rear linen margin R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.03
+      },
+      "SkirtR/coat outer hem return R | SkirtR/front coat middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.480599
+      },
+      "SkirtR/coat outer hem return R | SkirtR/front coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.317333
+      },
+      "SkirtR/coat rear hem return R | SkirtR/rear coat lower course R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.212011
+      },
+      "SkirtR/coat rear hem return R | SkirtR/rear coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.305403
+      },
+      "SkirtR/coat rear hem return R | SkirtR/rear short coat panel R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02299
+      },
+      "SkirtR/front coat lower course R | SkirtR/front coat middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.297385
+      },
+      "SkirtR/front coat lower course R | SkirtR/front lower piping R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.061753
+      },
+      "SkirtR/front coat lower course R | SkirtR/front short coat panel R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.460968
+      },
+      "SkirtR/front coat lower course R | SkirtR/lap skirt front seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.551109
+      },
+      "SkirtR/front coat lower course R | SkirtR/lap skirt outer seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.209191
+      },
+      "SkirtR/front coat lower course R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.092049
+      },
+      "SkirtR/front coat middle drape R | SkirtR/front coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.383657
+      },
+      "SkirtR/front coat middle drape R | SkirtR/front linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.085264
+      },
+      "SkirtR/front coat middle drape R | SkirtR/front lower piping R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.085555
+      },
+      "SkirtR/front coat middle drape R | SkirtR/lap skirt front seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.073669
+      },
+      "SkirtR/front coat middle drape R | SkirtR/lap skirt outer seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.086584
+      },
+      "SkirtR/front coat middle drape R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.066749
+      },
+      "SkirtR/front coat outer fold R | SkirtR/front linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.050822
+      },
+      "SkirtR/front coat outer fold R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.111632
+      },
+      "SkirtR/front linen corner R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.328698
+      },
+      "SkirtR/front lower piping R | SkirtR/linen middle drape R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.28838
+      },
+      "SkirtR/front short coat panel R | SkirtR/lap skirt front seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.720397
+      },
+      "SkirtR/front short coat panel R | SkirtR/lap skirt outer seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.716893
+      },
+      "SkirtR/lap skirt front seam R | SkirtR/lap skirt outer seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.392531
+      },
+      "SkirtR/rear coat lower course R | SkirtR/rear coat outer fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.228902
+      },
+      "SkirtR/rear coat lower course R | SkirtR/rear linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.063959
+      },
+      "SkirtR/rear coat lower course R | SkirtR/rear linen margin R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.07
+      },
+      "SkirtR/rear coat lower course R | SkirtR/rear short coat panel R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.242515
+      },
+      "SkirtR/rear coat outer fold R | SkirtR/rear linen corner R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.103944
+      },
+      "SkirtR/rear coat outer fold R | SkirtR/rear linen margin R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.105275
+      },
+      "SkirtR/rear linen corner R | SkirtR/rear linen margin R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.5
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser front fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.17
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser gather rear L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.814247
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.568923
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser inseam facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.292381
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser outer front roll L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.170613
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 1.133997
+      },
+      "ThighL/dark wide thigh L | ThighL/trouser seat fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.1
+      },
+      "ThighL/trouser front fold L | ThighL/trouser gather facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.17
+      },
+      "ThighL/trouser front fold L | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.09
+      },
+      "ThighL/trouser front fold L | ThighL/trouser inseam facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.34091
+      },
+      "ThighL/trouser front fold L | ThighL/trouser outer front roll L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.413013
+      },
+      "ThighL/trouser front fold L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.21
+      },
+      "ThighL/trouser front fold L | ThighL/trouser side crease L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.08
+      },
+      "ThighL/trouser gather facing L | ThighL/trouser inseam facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.15091
+      },
+      "ThighL/trouser gather facing L | ThighL/trouser outer front roll L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.223013
+      },
+      "ThighL/trouser gather facing L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "ThighL/trouser gather rear L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.05
+      },
+      "ThighL/trouser gather rear L | ThighL/trouser seat fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.25
+      },
+      "ThighL/trouser inner pleat L | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.80107
+      },
+      "ThighL/trouser inner pleat L | ThighL/trouser inseam facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.22091
+      },
+      "ThighL/trouser inner pleat L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.33282
+      },
+      "ThighL/trouser inner upper gore L | ThighL/trouser inseam facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.09091
+      },
+      "ThighL/trouser inseam facing L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.316953
+      },
+      "ThighL/trouser outer front roll L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.413013
+      },
+      "ThighL/trouser outer front roll L | ThighL/trouser side crease L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.283013
+      },
+      "ThighL/trouser outer gather L | ThighL/trouser seat fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.13
+      },
+      "ThighL/trouser outer gather L | ThighL/trouser side crease L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.977476
+      },
+      "ThighL/trouser outer gather L | ThighL/worn hem cuff L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.288177
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser front fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.17
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser gather rear R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.814247
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.568923
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser inseam facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.292381
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser outer front roll R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.170613
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 1.133997
+      },
+      "ThighR/dark wide thigh R | ThighR/trouser seat fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.1
+      },
+      "ThighR/trouser front fold R | ThighR/trouser gather facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.17
+      },
+      "ThighR/trouser front fold R | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.09
+      },
+      "ThighR/trouser front fold R | ThighR/trouser inseam facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.34091
+      },
+      "ThighR/trouser front fold R | ThighR/trouser outer front roll R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.413013
+      },
+      "ThighR/trouser front fold R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.21
+      },
+      "ThighR/trouser front fold R | ThighR/trouser side crease R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.08
+      },
+      "ThighR/trouser gather facing R | ThighR/trouser inseam facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.15091
+      },
+      "ThighR/trouser gather facing R | ThighR/trouser outer front roll R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.223013
+      },
+      "ThighR/trouser gather facing R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.02
+      },
+      "ThighR/trouser gather rear R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.05
+      },
+      "ThighR/trouser gather rear R | ThighR/trouser seat fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.25
+      },
+      "ThighR/trouser inner pleat R | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.80107
+      },
+      "ThighR/trouser inner pleat R | ThighR/trouser inseam facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.22091
+      },
+      "ThighR/trouser inner pleat R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.33282
+      },
+      "ThighR/trouser inner upper gore R | ThighR/trouser inseam facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.09091
+      },
+      "ThighR/trouser inseam facing R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.316953
+      },
+      "ThighR/trouser outer front roll R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.413013
+      },
+      "ThighR/trouser outer front roll R | ThighR/trouser side crease R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.283013
+      },
+      "ThighR/trouser outer gather R | ThighR/trouser seat fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.13
+      },
+      "ThighR/trouser outer gather R | ThighR/trouser side crease R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.977476
+      },
+      "ThighR/trouser outer gather R | ThighR/worn hem cuff R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.288177
+      }
+     },
+     "removed_sampled_part_pairs": {
+      "FootL/stepped block heel L | FootL/thick rough sole L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "FootL/toe band L | FootL/toe expansion L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "FootR/stepped block heel R | FootR/thick rough sole R": [
+       [
+        0,
+        480
+       ]
+      ],
+      "FootR/toe band R | FootR/toe expansion R": [
+       [
+        0,
+        480
+       ]
+      ],
+      "ShinL/ankle band L | ShinL/shin front rolled cloth L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "ShinR/ankle band R | ShinR/shin front rolled cloth R": [
+       [
+        0,
+        480
+       ]
+      ],
+      "SkirtL/front lower piping L | SkirtL/front short coat panel L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "SkirtR/front lower piping R | SkirtR/front short coat panel R": [
+       [
+        0,
+        480
+       ]
+      ],
+      "ThighL/dark wide thigh L | ThighL/worn hem cuff L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "ThighR/dark wide thigh R | ThighR/worn hem cuff R": [
+       [
+        0,
+        480
+       ]
+      ]
+     }
+    },
+    "same_shin_boot": {
+     "existing_positive_pairs": 4,
+     "new_positive_pairs": 4,
+     "added_sampled_part_pairs": {},
+     "removed_sampled_part_pairs": {}
+    },
+    "waist_coat_or_hip_root": {
+     "existing_positive_pairs": 15,
+     "new_positive_pairs": 26,
+     "added_sampled_part_pairs": {
+      "Hips/dark hip lining | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.295391
+      },
+      "Hips/dark hip lining | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.295391
+      },
+      "Hips/sash long tag | SkirtR/front coat lower course R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.001895
+      },
+      "Hips/sash short tag | SkirtR/lap skirt front seam R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.048349
+      },
+      "Hips/trouser crotch rise | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.549404
+      },
+      "Hips/trouser crotch rise | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.521014
+      },
+      "Hips/trouser crotch rise | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.835797
+      },
+      "Hips/trouser crotch rise | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.549404
+      },
+      "Hips/trouser crotch rise | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.521014
+      },
+      "Hips/trouser crotch rise | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.835797
+      },
+      "Hips/trouser crotch tip | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.069257
+      },
+      "Hips/trouser crotch tip | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.069257
+      }
+     },
+     "removed_sampled_part_pairs": {
+      "Hips/sash long tag | SkirtR/front lower piping R": [
+       [
+        0,
+        480
+       ]
+      ]
+     }
+    },
+    "same_knee_layers": {
+     "existing_positive_pairs": 6,
+     "new_positive_pairs": 10,
+     "added_sampled_part_pairs": {
+      "ShinL/knee wrap ridge L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.250902
+      },
+      "ShinL/knee wrap ridge L | ThighL/worn hem cuff L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.742369
+      },
+      "ShinL/tapered shin L | ThighL/trouser outer gather L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.504082
+      },
+      "ShinR/knee wrap ridge R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.250902
+      },
+      "ShinR/knee wrap ridge R | ThighR/worn hem cuff R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.742369
+      },
+      "ShinR/tapered shin R | ThighR/trouser outer gather R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.504082
+      }
+     },
+     "removed_sampled_part_pairs": {
+      "ShinL/shin front rolled cloth L | ThighL/worn hem cuff L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "ShinR/shin front rolled cloth R | ThighR/worn hem cuff R": [
+       [
+        0,
+        480
+       ]
+      ]
+     }
+    },
+    "coat_over_leg_same_side": {
+     "existing_positive_pairs": 10,
+     "new_positive_pairs": 72,
+     "added_sampled_part_pairs": {
+      "SkirtL/coat inner side gusset L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 1.059126
+      },
+      "SkirtL/coat lateral gore L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.506452
+      },
+      "SkirtL/coat linen side L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.309851
+      },
+      "SkirtL/coat linen side L | ThighL/trouser seat fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.201292
+      },
+      "SkirtL/coat linen side L | ThighL/trouser side crease L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.70987
+      },
+      "SkirtL/coat outer hem return L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.83155
+      },
+      "SkirtL/coat rear hem return L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.062244
+      },
+      "SkirtL/front coat lower course L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.590781
+      },
+      "SkirtL/front coat lower course L | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.492829
+      },
+      "SkirtL/front coat lower course L | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.356103
+      },
+      "SkirtL/front coat middle drape L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.83042
+      },
+      "SkirtL/front coat outer fold L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.69346
+      },
+      "SkirtL/front linen corner L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.587057
+      },
+      "SkirtL/front linen corner L | ThighL/trouser front fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.545232
+      },
+      "SkirtL/front linen corner L | ThighL/trouser outer front roll L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.474917
+      },
+      "SkirtL/front linen corner L | ThighL/trouser side crease L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.723388
+      },
+      "SkirtL/front lower piping L | ThighL/trouser front fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.532005
+      },
+      "SkirtL/front lower piping L | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.410303
+      },
+      "SkirtL/front lower piping L | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.275571
+      },
+      "SkirtL/front lower piping L | ThighL/trouser inseam facing L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.416243
+      },
+      "SkirtL/front short coat panel L | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.443763
+      },
+      "SkirtL/front short coat panel L | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.351446
+      },
+      "SkirtL/lap skirt front seam L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.462595
+      },
+      "SkirtL/lap skirt front seam L | ThighL/trouser inner pleat L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.333277
+      },
+      "SkirtL/lap skirt front seam L | ThighL/trouser inner upper gore L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.222581
+      },
+      "SkirtL/lap skirt outer seam L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.690447
+      },
+      "SkirtL/linen middle drape L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.725283
+      },
+      "SkirtL/linen middle drape L | ThighL/trouser front fold L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.710744
+      },
+      "SkirtL/linen middle drape L | ThighL/trouser outer front roll L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.011694
+      },
+      "SkirtL/linen middle drape L | ThighL/trouser side crease L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.578597
+      },
+      "SkirtL/rear coat lower course L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.046346
+      },
+      "SkirtL/rear coat outer fold L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.227502
+      },
+      "SkirtL/rear linen corner L | ThighL/dark wide thigh L": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.208386
+      },
+      "SkirtR/coat inner side gusset R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 1.059126
+      },
+      "SkirtR/coat lateral gore R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.506452
+      },
+      "SkirtR/coat linen side R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.309851
+      },
+      "SkirtR/coat linen side R | ThighR/trouser seat fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.201292
+      },
+      "SkirtR/coat linen side R | ThighR/trouser side crease R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.70987
+      },
+      "SkirtR/coat outer hem return R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.83155
+      },
+      "SkirtR/coat rear hem return R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.062244
+      },
+      "SkirtR/front coat lower course R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.590781
+      },
+      "SkirtR/front coat lower course R | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.492829
+      },
+      "SkirtR/front coat lower course R | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.356103
+      },
+      "SkirtR/front coat middle drape R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.83042
+      },
+      "SkirtR/front coat outer fold R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.69346
+      },
+      "SkirtR/front linen corner R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.587057
+      },
+      "SkirtR/front linen corner R | ThighR/trouser front fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.545232
+      },
+      "SkirtR/front linen corner R | ThighR/trouser outer front roll R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.474917
+      },
+      "SkirtR/front linen corner R | ThighR/trouser side crease R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.723388
+      },
+      "SkirtR/front lower piping R | ThighR/trouser front fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.532005
+      },
+      "SkirtR/front lower piping R | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.410303
+      },
+      "SkirtR/front lower piping R | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.275571
+      },
+      "SkirtR/front lower piping R | ThighR/trouser inseam facing R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.416243
+      },
+      "SkirtR/front short coat panel R | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.443763
+      },
+      "SkirtR/front short coat panel R | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.351446
+      },
+      "SkirtR/lap skirt front seam R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.462595
+      },
+      "SkirtR/lap skirt front seam R | ThighR/trouser inner pleat R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.333277
+      },
+      "SkirtR/lap skirt front seam R | ThighR/trouser inner upper gore R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.222581
+      },
+      "SkirtR/lap skirt outer seam R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.690447
+      },
+      "SkirtR/linen middle drape R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.725283
+      },
+      "SkirtR/linen middle drape R | ThighR/trouser front fold R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.710744
+      },
+      "SkirtR/linen middle drape R | ThighR/trouser outer front roll R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.011694
+      },
+      "SkirtR/linen middle drape R | ThighR/trouser side crease R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.578597
+      },
+      "SkirtR/rear coat lower course R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.046346
+      },
+      "SkirtR/rear coat outer fold R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.227502
+      },
+      "SkirtR/rear linen corner R | ThighR/dark wide thigh R": {
+       "new_only": [
+        [
+         0,
+         480
+        ]
+       ],
+       "peak_candidate_BB": 0.208386
+      }
+     },
+     "removed_sampled_part_pairs": {
+      "SkirtL/front lower piping L | ThighL/trouser side crease L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "SkirtL/front short coat panel L | ThighL/trouser side crease L": [
+       [
+        0,
+        480
+       ]
+      ],
+      "SkirtR/front lower piping R | ThighR/trouser side crease R": [
+       [
+        0,
+        480
+       ]
+      ],
+      "SkirtR/front short coat panel R | ThighR/trouser side crease R": [
+       [
+        0,
+        480
+       ]
+      ]
+     }
+    }
+   },
+   "arm_by_body_region": {}
+  }
+ },
+ "same_bone_attachment": {
+  "ModerateIdleDraft": {
+   "ThighL": {
+    "anchor": [
+     "ThighL/dark wide thigh L"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "ThighL/dark wide thigh L",
+     "ThighL/trouser front fold L",
+     "ThighL/trouser gather facing L",
+     "ThighL/trouser gather rear L",
+     "ThighL/trouser inner pleat L",
+     "ThighL/trouser inner upper gore L",
+     "ThighL/trouser inseam facing L",
+     "ThighL/trouser outer front roll L",
+     "ThighL/trouser outer gather L",
+     "ThighL/trouser seat fold L",
+     "ThighL/trouser side crease L",
+     "ThighL/worn hem cuff L"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "ShinL": {
+    "anchor": [
+     "ShinL/tapered shin L"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "ShinL/ankle band L",
+     "ShinL/knee wrap ridge L",
+     "ShinL/shin front rolled cloth L",
+     "ShinL/tapered shin L"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "SkirtL": {
+    "anchor": [
+     "SkirtL/front short coat panel L",
+     "SkirtL/rear short coat panel L"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "SkirtL/coat inner side gusset L",
+     "SkirtL/coat lateral gore L",
+     "SkirtL/coat linen side L",
+     "SkirtL/coat outer hem return L",
+     "SkirtL/coat rear hem return L",
+     "SkirtL/front coat lower course L",
+     "SkirtL/front coat middle drape L",
+     "SkirtL/front coat outer fold L",
+     "SkirtL/front linen corner L",
+     "SkirtL/front lower piping L",
+     "SkirtL/front short coat panel L",
+     "SkirtL/lap skirt front seam L",
+     "SkirtL/lap skirt outer seam L",
+     "SkirtL/linen middle drape L",
+     "SkirtL/rear coat lower course L",
+     "SkirtL/rear coat outer fold L",
+     "SkirtL/rear linen corner L",
+     "SkirtL/rear linen margin L",
+     "SkirtL/rear short coat panel L"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "FootL": {
+    "anchor": [
+     "FootL/thick rough sole L"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "FootL/boot vamp L",
+     "FootL/heel sole step L",
+     "FootL/instep side welt L",
+     "FootL/instep sole step L",
+     "FootL/stepped block heel L",
+     "FootL/thick rough sole L",
+     "FootL/toe band L",
+     "FootL/toe crown L",
+     "FootL/toe end L",
+     "FootL/toe expansion L",
+     "FootL/toe sole step L"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "ThighR": {
+    "anchor": [
+     "ThighR/dark wide thigh R"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "ThighR/dark wide thigh R",
+     "ThighR/trouser front fold R",
+     "ThighR/trouser gather facing R",
+     "ThighR/trouser gather rear R",
+     "ThighR/trouser inner pleat R",
+     "ThighR/trouser inner upper gore R",
+     "ThighR/trouser inseam facing R",
+     "ThighR/trouser outer front roll R",
+     "ThighR/trouser outer gather R",
+     "ThighR/trouser seat fold R",
+     "ThighR/trouser side crease R",
+     "ThighR/worn hem cuff R"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "ShinR": {
+    "anchor": [
+     "ShinR/tapered shin R"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "ShinR/ankle band R",
+     "ShinR/knee wrap ridge R",
+     "ShinR/shin front rolled cloth R",
+     "ShinR/tapered shin R"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "SkirtR": {
+    "anchor": [
+     "SkirtR/front short coat panel R",
+     "SkirtR/rear short coat panel R"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "SkirtR/coat inner side gusset R",
+     "SkirtR/coat lateral gore R",
+     "SkirtR/coat linen side R",
+     "SkirtR/coat outer hem return R",
+     "SkirtR/coat rear hem return R",
+     "SkirtR/front coat lower course R",
+     "SkirtR/front coat middle drape R",
+     "SkirtR/front coat outer fold R",
+     "SkirtR/front linen corner R",
+     "SkirtR/front lower piping R",
+     "SkirtR/front short coat panel R",
+     "SkirtR/lap skirt front seam R",
+     "SkirtR/lap skirt outer seam R",
+     "SkirtR/linen middle drape R",
+     "SkirtR/rear coat lower course R",
+     "SkirtR/rear coat outer fold R",
+     "SkirtR/rear linen corner R",
+     "SkirtR/rear linen margin R",
+     "SkirtR/rear short coat panel R"
+    ],
+    "not_connected_on_same_bone": []
+   },
+   "FootR": {
+    "anchor": [
+     "FootR/thick rough sole R"
+    ],
+    "full_clip_connected_to_any_anchor": [
+     "FootR/boot vamp R",
+     "FootR/heel sole step R",
+     "FootR/instep side welt R",
+     "FootR/instep sole step R",
+     "FootR/stepped block heel R",
+     "FootR/thick rough sole R",
+     "FootR/toe band R",
+     "FootR/toe crown R",
+     "FootR/toe end R",
+     "FootR/toe expansion R",
+     "FootR/toe sole step R"
+    ],
+    "not_connected_on_same_bone": []
+   }
+  }
+ },
+ "detached_from_every_tested_neighbor": {
+  "ModerateIdleDraft": {}
+ }
+}

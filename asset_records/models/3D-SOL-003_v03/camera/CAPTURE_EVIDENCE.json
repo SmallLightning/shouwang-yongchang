@@ -1,0 +1,3428 @@
+{
+  "same_run_elapsed_seconds": {
+    "BOTH": 0.279414594,
+    "BASE": 0.279414594,
+    "LEGACY": 0.279414594,
+    "CLOTH": 0.279414594,
+    "PANTSPOSE": 0.279414594,
+    "POSE": 0.279414594,
+    "PANTS": 0.279414594
+  },
+  "renderer": "1.10.2.17",
+  "frames": {
+    "FRONT_EMPTY": {
+      "sha256": "96995e4ff8d2209a793f4c8ebe7eb7f7e05f5cdd0f0334977edca620e4121be8",
+      "runtime_capture_s": 0.3297634
+    },
+    "FRONT_BASE": {
+      "sha256": "cac87aef1abf39dc5ba5804f5aea0f627bbb120d2c60122a517ff8a4ed958602",
+      "runtime_capture_s": 0.5184792
+    },
+    "FRONT_POSE": {
+      "sha256": "d573bd749a4737eda4fcb0face9b757d2d3b3e2e15a3eb91a1f9b9736d0dad91",
+      "runtime_capture_s": 0.6685308
+    },
+    "FRONT_CLOTH": {
+      "sha256": "ee92a6358eb76b545bc60c8bbc4081d8450a75a8dfaa4a8b7aa5de8816d4b4c3",
+      "runtime_capture_s": 0.8185373
+    },
+    "FRONT_BOTH": {
+      "sha256": "60afa4fe027e04ae3b4102b2359ea4293544b2f95c62d7a03570e8637a85149c",
+      "runtime_capture_s": 0.9686665
+    },
+    "FRONT_PANTS": {
+      "sha256": "ffb74ce721adb12403c3a376266952de09282f2ca089b41696316c28ea85df0f",
+      "runtime_capture_s": 1.1185187
+    },
+    "FRONT_PANTSPOSE": {
+      "sha256": "6f924e9661eef85ed12790a27d8c4739986a5f502d8c62676c3e4765a1809d7f",
+      "runtime_capture_s": 1.2685776
+    },
+    "FRONT_LEGACY": {
+      "sha256": "cac87aef1abf39dc5ba5804f5aea0f627bbb120d2c60122a517ff8a4ed958602",
+      "runtime_capture_s": 1.4185575
+    },
+    "FRONT_BASE_AGAIN": {
+      "sha256": "cac87aef1abf39dc5ba5804f5aea0f627bbb120d2c60122a517ff8a4ed958602",
+      "runtime_capture_s": 1.5685227
+    },
+    "THREEQ_EMPTY": {
+      "sha256": "6dd2802b37435a5b0cbeba38c939ca69645dc548a565a58358b02ce967e59cd6",
+      "runtime_capture_s": 1.7184437
+    },
+    "THREEQ_BASE": {
+      "sha256": "c2f052c6a441b69d249a37f9aa2562c8e7ebd3911ed7db3ddca15d1b99365b0b",
+      "runtime_capture_s": 1.8685219
+    },
+    "THREEQ_POSE": {
+      "sha256": "0c1579254b2b8d086164c87e89dd1907dd3585f5f6eb544475687d15ecf868de",
+      "runtime_capture_s": 2.0185129
+    },
+    "THREEQ_CLOTH": {
+      "sha256": "fdeccbce0bc84f5236ac72104ecb12f8303e87a6ed76fb455f884c242b93fb6c",
+      "runtime_capture_s": 2.16874
+    },
+    "THREEQ_BOTH": {
+      "sha256": "bbd8cd409899c0eddb4d983ecb13b046f66fdbfd454a3964399a9c08e6f26c26",
+      "runtime_capture_s": 2.3185397
+    },
+    "THREEQ_PANTS": {
+      "sha256": "f8580b5851f254ed229ab84d1442cbf0b65b3fa611cf667140cebc68b6083e65",
+      "runtime_capture_s": 2.4851999
+    },
+    "THREEQ_PANTSPOSE": {
+      "sha256": "ce2682881cb15eaa969edf84b092989e1f0d6c41a665368c08b26554ec29843d",
+      "runtime_capture_s": 2.6519633
+    },
+    "THREEQ_LEGACY": {
+      "sha256": "c2f052c6a441b69d249a37f9aa2562c8e7ebd3911ed7db3ddca15d1b99365b0b",
+      "runtime_capture_s": 2.8192248
+    },
+    "THREEQ_BASE_AGAIN": {
+      "sha256": "c2f052c6a441b69d249a37f9aa2562c8e7ebd3911ed7db3ddca15d1b99365b0b",
+      "runtime_capture_s": 2.9692629
+    },
+    "SIDE_EMPTY": {
+      "sha256": "58f6ded482694b51da2130944961b99768e9017d5cf735680bb4b6d99f83b833",
+      "runtime_capture_s": 3.1202473
+    },
+    "SIDE_BASE": {
+      "sha256": "127737541c2cc13e5effdecf2b1a844ec5f4c5651a6dc2bfea096cb8c3abc435",
+      "runtime_capture_s": 3.2983867
+    },
+    "SIDE_POSE": {
+      "sha256": "d82e5b0d4aea55ab96e930f7eec5e0aa29d29fcce91eff51ce9a0b586120e36c",
+      "runtime_capture_s": 3.4649832
+    },
+    "SIDE_CLOTH": {
+      "sha256": "fa3c27631a61dd2fdf8245dc85bf1e1ae11e5c760aff92b22ca23688ecb7f741",
+      "runtime_capture_s": 3.6149336
+    },
+    "SIDE_BOTH": {
+      "sha256": "c757cf811e831aef7bd217836e6485fd09227c6fc652c74dc3855296ea24f947",
+      "runtime_capture_s": 3.7650874
+    },
+    "SIDE_PANTS": {
+      "sha256": "ebf84b1487a6c17ed8a6674aa37bdeeee0a33f99e37fba7d65754760e5f1d426",
+      "runtime_capture_s": 3.9316767
+    },
+    "SIDE_PANTSPOSE": {
+      "sha256": "101ae040ab7ab1e1082003b04c6c3e72aa9c110cfd367cf8f0195111af5a255d",
+      "runtime_capture_s": 4.0982541
+    },
+    "SIDE_LEGACY": {
+      "sha256": "127737541c2cc13e5effdecf2b1a844ec5f4c5651a6dc2bfea096cb8c3abc435",
+      "runtime_capture_s": 4.2482546
+    },
+    "SIDE_BASE_AGAIN": {
+      "sha256": "127737541c2cc13e5effdecf2b1a844ec5f4c5651a6dc2bfea096cb8c3abc435",
+      "runtime_capture_s": 4.3983136
+    },
+    "REAR_EMPTY": {
+      "sha256": "26b383568745088bbe080b19d55e508ad28be24fbe92d2c7f3615a9979fae8ec",
+      "runtime_capture_s": 4.5482462
+    },
+    "REAR_BASE": {
+      "sha256": "9c470d3c3739d14a233440507532256f1c255a16ddeee38002dbc5a499c90f7e",
+      "runtime_capture_s": 4.6982698
+    },
+    "REAR_POSE": {
+      "sha256": "247c6f3bc17f7345eb98954d4e1c8ce5a59b362ec47c8284c5013f0b3d8ff748",
+      "runtime_capture_s": 4.8482866
+    },
+    "REAR_CLOTH": {
+      "sha256": "544a05cbc60fd70074bd2a0f94362bb613304ffc1330cc2bf8e207c9ed820aa3",
+      "runtime_capture_s": 5.0150083
+    },
+    "REAR_BOTH": {
+      "sha256": "11c7c79256ee69c83c3fd131cd15f496a5d69aa2535a6516ac52df8b3cc2fd15",
+      "runtime_capture_s": 5.1816706
+    },
+    "REAR_PANTS": {
+      "sha256": "eeffb281d4f9bd1ce7c2ffe0ddb9519f1d9110bd8134c2a9451928d9844bae9b",
+      "runtime_capture_s": 5.3483627
+    },
+    "REAR_PANTSPOSE": {
+      "sha256": "e5297243dccda4e03ba1c5de6fcadaefbcdb6b651dc8064053182397175b0430",
+      "runtime_capture_s": 5.4982815
+    },
+    "REAR_LEGACY": {
+      "sha256": "9c470d3c3739d14a233440507532256f1c255a16ddeee38002dbc5a499c90f7e",
+      "runtime_capture_s": 5.6482722
+    },
+    "REAR_BASE_AGAIN": {
+      "sha256": "9c470d3c3739d14a233440507532256f1c255a16ddeee38002dbc5a499c90f7e",
+      "runtime_capture_s": 5.8149425
+    },
+    "HIGH_EMPTY": {
+      "sha256": "d6427b8f2e5f16dac5a077e42a919e62838bc9f7889fb27121f64a431b808d35",
+      "runtime_capture_s": 5.9649712
+    },
+    "HIGH_BASE": {
+      "sha256": "c7bb628a446887adbddb9d77ea10b6ace5752422506b765deb09ad6d7adc52f5",
+      "runtime_capture_s": 6.1149389
+    },
+    "HIGH_POSE": {
+      "sha256": "3fb35822ec01d765cc321a5dc39d0a9f2fdd153d6388293dd818acbfa54ab137",
+      "runtime_capture_s": 6.2649336
+    },
+    "HIGH_CLOTH": {
+      "sha256": "1e726be87ce97463342b87c377949ff57473bb1e776a1258cece3a407222d0ec",
+      "runtime_capture_s": 6.4149716
+    },
+    "HIGH_BOTH": {
+      "sha256": "19818bc051ebe4f516cb8fe7136f02ac0774e427713a1517b887816f10a4e454",
+      "runtime_capture_s": 6.5649512
+    },
+    "HIGH_PANTS": {
+      "sha256": "046ee3ca8117d02a9784b1ac94d0ad59767c59c67e0998dbbb7bd42dda0e6c95",
+      "runtime_capture_s": 6.7315764
+    },
+    "HIGH_PANTSPOSE": {
+      "sha256": "a46de524fa822811600917850735a2a35a84e7da5b47cfab67c695ca3c562e17",
+      "runtime_capture_s": 6.8816864
+    },
+    "HIGH_LEGACY": {
+      "sha256": "c7bb628a446887adbddb9d77ea10b6ace5752422506b765deb09ad6d7adc52f5",
+      "runtime_capture_s": 7.0482858
+    },
+    "HIGH_BASE_AGAIN": {
+      "sha256": "c7bb628a446887adbddb9d77ea10b6ace5752422506b765deb09ad6d7adc52f5",
+      "runtime_capture_s": 7.1982886
+    },
+    "FAR15_EMPTY": {
+      "sha256": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+      "runtime_capture_s": 7.3482682
+    },
+    "FAR15_BASE": {
+      "sha256": "14fcb332f906061f6b3e36efb8c28c456136131fd72755a20e32e43fbbd8b924",
+      "runtime_capture_s": 7.4983895
+    },
+    "FAR15_POSE": {
+      "sha256": "c2b37e611976d61df8134473ec0e6d8e9f2ed74d697fe6312ef43166fe69a828",
+      "runtime_capture_s": 7.6483779
+    },
+    "FAR15_CLOTH": {
+      "sha256": "461a5e53b249c3bfaa9a82cb2a6d50e023849a97457f600bd66611af960621b6",
+      "runtime_capture_s": 7.7984519
+    },
+    "FAR15_BOTH": {
+      "sha256": "77bb14ed4c8c8eecbcd648bedea57bb7feb82a819ae6f52d034aa48f7e614953",
+      "runtime_capture_s": 7.9484905
+    },
+    "FAR15_PANTS": {
+      "sha256": "5d5d1c0eb4bfcf7a5b51d14fa1372fdad9d30532ae55b0b1f7c4915fd303a46e",
+      "runtime_capture_s": 8.0985049
+    },
+    "FAR15_PANTSPOSE": {
+      "sha256": "72b1e7dcbd2c11f9ffd683ad74962dc4c04babc630f1ae8ae8c0d84fa6ff5518",
+      "runtime_capture_s": 8.248393
+    },
+    "FAR15_LEGACY": {
+      "sha256": "14fcb332f906061f6b3e36efb8c28c456136131fd72755a20e32e43fbbd8b924",
+      "runtime_capture_s": 8.4150809
+    },
+    "FAR15_BASE_BARE": {
+      "sha256": "ed5eb7dedf329a088105585eddeb71d4e3bf72c8693888054e8ce21b678b8fab",
+      "runtime_capture_s": 8.581663
+    },
+    "FAR15_POSE_BARE": {
+      "sha256": "150d2e034e64b7fff3b72648a2b2e75796db6ec5bc27225d7ce6d270a2ddb19b",
+      "runtime_capture_s": 8.7483427
+    },
+    "FAR15_CLOTH_BARE": {
+      "sha256": "67aeb16eb7159b2cda8469e4be6e11c03a3733fb5fc4ad01784fb6e60db07b40",
+      "runtime_capture_s": 8.898363
+    },
+    "FAR15_BOTH_BARE": {
+      "sha256": "f2c22b835c9f27a370173b2a7bfb416144005270d69d56b08bfaee123d8a553b",
+      "runtime_capture_s": 9.0483479
+    },
+    "FAR15_PANTS_BARE": {
+      "sha256": "f06b883745b0bc15bdb0329dc359dda0779e91a94be3038ee0037f843cfdbd2c",
+      "runtime_capture_s": 9.1984369
+    },
+    "FAR15_PANTSPOSE_BARE": {
+      "sha256": "cbda619b7f0a31ad5d4d57e741649bef1f1edf5fadbd55ea9a241b00a0b5bd6d",
+      "runtime_capture_s": 9.3483485
+    },
+    "FAR15_EMPTY_AGAIN": {
+      "sha256": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+      "runtime_capture_s": 9.4982808
+    },
+    "FAR15_BASE_AGAIN": {
+      "sha256": "14fcb332f906061f6b3e36efb8c28c456136131fd72755a20e32e43fbbd8b924",
+      "runtime_capture_s": 9.648387
+    },
+    "FAR15_REAR_EMPTY": {
+      "sha256": "41376887eaf8c29002e94faab0fd530f30d356aa8012eee6bd2488285231b97a",
+      "runtime_capture_s": 9.7983001
+    },
+    "FAR15_REAR_BASE": {
+      "sha256": "9b9dd84614897f6e171fd61a15697558c81ca150e3c96549beaba2cd0e9ae03f",
+      "runtime_capture_s": 9.9486788
+    },
+    "FAR15_REAR_POSE": {
+      "sha256": "3891866ca5e108fb10978dccd1ba2157223cfd4d1a9e1da23fcf4e958a391247",
+      "runtime_capture_s": 10.1150922
+    },
+    "FAR15_REAR_CLOTH": {
+      "sha256": "aada31d273eabea3f3ce02d78917ea46c416d3b4a75a89a2ed33ce346bbbb565",
+      "runtime_capture_s": 10.2817646
+    },
+    "FAR15_REAR_BOTH": {
+      "sha256": "4eadff2cd94c64809b068a64941632e9a3ca912d67d6d76a304884f3e9339456",
+      "runtime_capture_s": 10.4317301
+    },
+    "FAR15_REAR_PANTS": {
+      "sha256": "6af4f8ba833a95aaa53a084884f75ecf3ba6a8f1cca17c09a586f5df5b8e15d3",
+      "runtime_capture_s": 10.5817157
+    },
+    "FAR15_REAR_PANTSPOSE": {
+      "sha256": "0bbce2f3873209b4391e4fb2007ff04c3275967457f2df27a10644b8a017e15a",
+      "runtime_capture_s": 10.7317146
+    },
+    "FAR15_REAR_LEGACY": {
+      "sha256": "9b9dd84614897f6e171fd61a15697558c81ca150e3c96549beaba2cd0e9ae03f",
+      "runtime_capture_s": 10.8816893
+    },
+    "FAR15_REAR_BASE_BARE": {
+      "sha256": "7a022a068127a90e67ee36c5d06fe209c706dca259925ad70b52a835ca14d57e",
+      "runtime_capture_s": 11.0316707
+    },
+    "FAR15_REAR_POSE_BARE": {
+      "sha256": "16ffcf5ba110cb2bbc945f3b4b3821fdf6170f56b959d9ab8b8c9c2c6d220032",
+      "runtime_capture_s": 11.1816616
+    },
+    "FAR15_REAR_CLOTH_BARE": {
+      "sha256": "909048a3c2ddbd02953f3270d084f40e96698227cccbe61a329563c349c2d71c",
+      "runtime_capture_s": 11.3316728
+    },
+    "FAR15_REAR_BOTH_BARE": {
+      "sha256": "b2b74f9a3c2942b5c3bbf2e2eb6f22d9ec33fc51a799efbbae3e1c5aa0b91603",
+      "runtime_capture_s": 11.48163
+    },
+    "FAR15_REAR_PANTS_BARE": {
+      "sha256": "b6d804d08503712b4cffca91683c263a79fc4659a7c3ffe4c1e62cbe6ab87165",
+      "runtime_capture_s": 11.6316903
+    },
+    "FAR15_REAR_PANTSPOSE_BARE": {
+      "sha256": "b0262dc9c04782426432ba3fd2b749723cd242efede7db46909e3c2a133904ce",
+      "runtime_capture_s": 11.7816684
+    },
+    "FAR15_REAR_EMPTY_AGAIN": {
+      "sha256": "41376887eaf8c29002e94faab0fd530f30d356aa8012eee6bd2488285231b97a",
+      "runtime_capture_s": 11.9316191
+    },
+    "FAR15_REAR_BASE_AGAIN": {
+      "sha256": "9b9dd84614897f6e171fd61a15697558c81ca150e3c96549beaba2cd0e9ae03f",
+      "runtime_capture_s": 12.081667
+    }
+  },
+  "conditions": {
+    "FRONT_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        71,
+        656,
+        642
+      ],
+      "width_height": [
+        232,
+        571
+      ],
+      "pixels": 73627
+    },
+    "FRONT_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        77,
+        656,
+        644
+      ],
+      "width_height": [
+        232,
+        567
+      ],
+      "pixels": 73756
+    },
+    "FRONT_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        71,
+        656,
+        642
+      ],
+      "width_height": [
+        232,
+        571
+      ],
+      "pixels": 78453
+    },
+    "FRONT_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        77,
+        656,
+        645
+      ],
+      "width_height": [
+        232,
+        568
+      ],
+      "pixels": 78743
+    },
+    "FRONT_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        71,
+        656,
+        642
+      ],
+      "width_height": [
+        232,
+        571
+      ],
+      "pixels": 76677
+    },
+    "FRONT_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        77,
+        656,
+        644
+      ],
+      "width_height": [
+        232,
+        567
+      ],
+      "pixels": 76988
+    },
+    "THREEQ_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        429,
+        65,
+        645,
+        629
+      ],
+      "width_height": [
+        216,
+        564
+      ],
+      "pixels": 76625
+    },
+    "THREEQ_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        429,
+        71,
+        645,
+        638
+      ],
+      "width_height": [
+        216,
+        567
+      ],
+      "pixels": 78193
+    },
+    "THREEQ_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        429,
+        65,
+        645,
+        633
+      ],
+      "width_height": [
+        216,
+        568
+      ],
+      "pixels": 79218
+    },
+    "THREEQ_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        429,
+        71,
+        646,
+        642
+      ],
+      "width_height": [
+        217,
+        571
+      ],
+      "pixels": 80745
+    },
+    "THREEQ_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        429,
+        65,
+        645,
+        629
+      ],
+      "width_height": [
+        216,
+        564
+      ],
+      "pixels": 78087
+    },
+    "THREEQ_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        429,
+        71,
+        645,
+        638
+      ],
+      "width_height": [
+        216,
+        567
+      ],
+      "pixels": 79542
+    },
+    "SIDE_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        487,
+        65,
+        607,
+        646
+      ],
+      "width_height": [
+        120,
+        581
+      ],
+      "pixels": 43049
+    },
+    "SIDE_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        481,
+        71,
+        607,
+        657
+      ],
+      "width_height": [
+        126,
+        586
+      ],
+      "pixels": 43877
+    },
+    "SIDE_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        486,
+        65,
+        607,
+        653
+      ],
+      "width_height": [
+        121,
+        588
+      ],
+      "pixels": 45121
+    },
+    "SIDE_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        481,
+        71,
+        607,
+        665
+      ],
+      "width_height": [
+        126,
+        594
+      ],
+      "pixels": 45909
+    },
+    "SIDE_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        486,
+        65,
+        607,
+        646
+      ],
+      "width_height": [
+        121,
+        581
+      ],
+      "pixels": 44704
+    },
+    "SIDE_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        481,
+        71,
+        607,
+        657
+      ],
+      "width_height": [
+        126,
+        586
+      ],
+      "pixels": 45460
+    },
+    "REAR_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        59,
+        656,
+        634
+      ],
+      "width_height": [
+        232,
+        575
+      ],
+      "pixels": 72944
+    },
+    "REAR_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        65,
+        656,
+        632
+      ],
+      "width_height": [
+        232,
+        567
+      ],
+      "pixels": 72135
+    },
+    "REAR_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        59,
+        656,
+        634
+      ],
+      "width_height": [
+        232,
+        575
+      ],
+      "pixels": 77729
+    },
+    "REAR_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        65,
+        656,
+        632
+      ],
+      "width_height": [
+        232,
+        567
+      ],
+      "pixels": 76664
+    },
+    "REAR_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        59,
+        656,
+        634
+      ],
+      "width_height": [
+        232,
+        575
+      ],
+      "pixels": 76118
+    },
+    "REAR_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        424,
+        65,
+        656,
+        632
+      ],
+      "width_height": [
+        232,
+        567
+      ],
+      "pixels": 75073
+    },
+    "HIGH_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        427,
+        56,
+        646,
+        577
+      ],
+      "width_height": [
+        219,
+        521
+      ],
+      "pixels": 72474
+    },
+    "HIGH_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        428,
+        63,
+        646,
+        593
+      ],
+      "width_height": [
+        218,
+        530
+      ],
+      "pixels": 73682
+    },
+    "HIGH_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        427,
+        56,
+        646,
+        584
+      ],
+      "width_height": [
+        219,
+        528
+      ],
+      "pixels": 74865
+    },
+    "HIGH_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        428,
+        63,
+        646,
+        600
+      ],
+      "width_height": [
+        218,
+        537
+      ],
+      "pixels": 76040
+    },
+    "HIGH_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        427,
+        56,
+        646,
+        577
+      ],
+      "width_height": [
+        219,
+        521
+      ],
+      "pixels": 73603
+    },
+    "HIGH_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        428,
+        63,
+        646,
+        593
+      ],
+      "width_height": [
+        218,
+        530
+      ],
+      "pixels": 74743
+    },
+    "FAR15_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        372
+      ],
+      "width_height": [
+        21,
+        32
+      ],
+      "pixels": 407,
+      "crop_xyxy": [
+        399,
+        328,
+        455,
+        384
+      ]
+    },
+    "FAR15_BASE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        520,
+        372
+      ],
+      "width_height": [
+        26,
+        32
+      ],
+      "pixels": 370,
+      "crop_xyxy": [
+        479,
+        328,
+        535,
+        384
+      ]
+    },
+    "FAR15_BASE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336,
+      "crop_xyxy": [
+        550,
+        327,
+        606,
+        383
+      ]
+    },
+    "FAR15_BASE_spearman": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        663,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 324,
+      "crop_xyxy": [
+        625,
+        328,
+        681,
+        384
+      ]
+    },
+    "FAR15_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        374
+      ],
+      "width_height": [
+        21,
+        34
+      ],
+      "pixels": 408,
+      "crop_xyxy": [
+        399,
+        328,
+        455,
+        384
+      ]
+    },
+    "FAR15_POSE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        520,
+        372
+      ],
+      "width_height": [
+        26,
+        32
+      ],
+      "pixels": 370,
+      "crop_xyxy": [
+        479,
+        328,
+        535,
+        384
+      ]
+    },
+    "FAR15_POSE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336,
+      "crop_xyxy": [
+        550,
+        327,
+        606,
+        383
+      ]
+    },
+    "FAR15_POSE_spearman": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        663,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 324,
+      "crop_xyxy": [
+        625,
+        328,
+        681,
+        384
+      ]
+    },
+    "FAR15_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        373
+      ],
+      "width_height": [
+        21,
+        33
+      ],
+      "pixels": 429,
+      "crop_xyxy": [
+        399,
+        328,
+        455,
+        384
+      ]
+    },
+    "FAR15_CLOTH_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        520,
+        372
+      ],
+      "width_height": [
+        26,
+        32
+      ],
+      "pixels": 370,
+      "crop_xyxy": [
+        479,
+        328,
+        535,
+        384
+      ]
+    },
+    "FAR15_CLOTH_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336,
+      "crop_xyxy": [
+        550,
+        327,
+        606,
+        383
+      ]
+    },
+    "FAR15_CLOTH_spearman": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        663,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 324,
+      "crop_xyxy": [
+        625,
+        328,
+        681,
+        384
+      ]
+    },
+    "FAR15_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        374
+      ],
+      "width_height": [
+        21,
+        34
+      ],
+      "pixels": 432,
+      "crop_xyxy": [
+        399,
+        328,
+        455,
+        384
+      ]
+    },
+    "FAR15_BOTH_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        520,
+        372
+      ],
+      "width_height": [
+        26,
+        32
+      ],
+      "pixels": 370,
+      "crop_xyxy": [
+        479,
+        328,
+        535,
+        384
+      ]
+    },
+    "FAR15_BOTH_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336,
+      "crop_xyxy": [
+        550,
+        327,
+        606,
+        383
+      ]
+    },
+    "FAR15_BOTH_spearman": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        663,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 324,
+      "crop_xyxy": [
+        625,
+        328,
+        681,
+        384
+      ]
+    },
+    "FAR15_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        372
+      ],
+      "width_height": [
+        21,
+        32
+      ],
+      "pixels": 416,
+      "crop_xyxy": [
+        399,
+        328,
+        455,
+        384
+      ]
+    },
+    "FAR15_PANTS_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        520,
+        372
+      ],
+      "width_height": [
+        26,
+        32
+      ],
+      "pixels": 370,
+      "crop_xyxy": [
+        479,
+        328,
+        535,
+        384
+      ]
+    },
+    "FAR15_PANTS_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336,
+      "crop_xyxy": [
+        550,
+        327,
+        606,
+        383
+      ]
+    },
+    "FAR15_PANTS_spearman": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        663,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 324,
+      "crop_xyxy": [
+        625,
+        328,
+        681,
+        384
+      ]
+    },
+    "FAR15_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        374
+      ],
+      "width_height": [
+        21,
+        34
+      ],
+      "pixels": 420,
+      "crop_xyxy": [
+        399,
+        328,
+        455,
+        384
+      ]
+    },
+    "FAR15_PANTSPOSE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        520,
+        372
+      ],
+      "width_height": [
+        26,
+        32
+      ],
+      "pixels": 370,
+      "crop_xyxy": [
+        479,
+        328,
+        535,
+        384
+      ]
+    },
+    "FAR15_PANTSPOSE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336,
+      "crop_xyxy": [
+        550,
+        327,
+        606,
+        383
+      ]
+    },
+    "FAR15_PANTSPOSE_spearman": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        663,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 324,
+      "crop_xyxy": [
+        625,
+        328,
+        681,
+        384
+      ]
+    },
+    "FAR15_BASE_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        435,
+        372
+      ],
+      "width_height": [
+        18,
+        32
+      ],
+      "pixels": 370
+    },
+    "FAR15_BASE_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 336
+    },
+    "FAR15_BASE_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336
+    },
+    "FAR15_BASE_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        646,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 299
+    },
+    "FAR15_POSE_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        437,
+        374
+      ],
+      "width_height": [
+        20,
+        34
+      ],
+      "pixels": 371
+    },
+    "FAR15_POSE_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 336
+    },
+    "FAR15_POSE_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336
+    },
+    "FAR15_POSE_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        646,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 299
+    },
+    "FAR15_CLOTH_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        436,
+        373
+      ],
+      "width_height": [
+        19,
+        33
+      ],
+      "pixels": 392
+    },
+    "FAR15_CLOTH_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 336
+    },
+    "FAR15_CLOTH_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336
+    },
+    "FAR15_CLOTH_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        646,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 299
+    },
+    "FAR15_BOTH_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        438,
+        374
+      ],
+      "width_height": [
+        21,
+        34
+      ],
+      "pixels": 397
+    },
+    "FAR15_BOTH_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 336
+    },
+    "FAR15_BOTH_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336
+    },
+    "FAR15_BOTH_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        646,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 299
+    },
+    "FAR15_PANTS_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        435,
+        372
+      ],
+      "width_height": [
+        18,
+        32
+      ],
+      "pixels": 379
+    },
+    "FAR15_PANTS_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 336
+    },
+    "FAR15_PANTS_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336
+    },
+    "FAR15_PANTS_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        646,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 299
+    },
+    "FAR15_PANTSPOSE_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        417,
+        340,
+        437,
+        374
+      ],
+      "width_height": [
+        20,
+        34
+      ],
+      "pixels": 384
+    },
+    "FAR15_PANTSPOSE_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 336
+    },
+    "FAR15_PANTSPOSE_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        570,
+        339,
+        586,
+        372
+      ],
+      "width_height": [
+        16,
+        33
+      ],
+      "pixels": 336
+    },
+    "FAR15_PANTSPOSE_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        646,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        16,
+        32
+      ],
+      "pixels": 299
+    },
+    "FAR15_REAR_BASE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        325,
+        437,
+        371
+      ],
+      "width_height": [
+        19,
+        46
+      ],
+      "pixels": 367,
+      "crop_xyxy": [
+        399,
+        320,
+        455,
+        376
+      ]
+    },
+    "FAR15_REAR_BASE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317,
+      "crop_xyxy": [
+        474,
+        327,
+        530,
+        383
+      ]
+    },
+    "FAR15_REAR_BASE_archer": {
+      "bbox_xyxy_exclusive": [
+        560,
+        340,
+        586,
+        376
+      ],
+      "width_height": [
+        26,
+        36
+      ],
+      "pixels": 363,
+      "crop_xyxy": [
+        545,
+        330,
+        601,
+        386
+      ]
+    },
+    "FAR15_REAR_BASE_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        663,
+        371
+      ],
+      "width_height": [
+        21,
+        31
+      ],
+      "pixels": 353,
+      "crop_xyxy": [
+        624,
+        327,
+        680,
+        383
+      ]
+    },
+    "FAR15_REAR_POSE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        325,
+        437,
+        371
+      ],
+      "width_height": [
+        19,
+        46
+      ],
+      "pixels": 367,
+      "crop_xyxy": [
+        399,
+        320,
+        455,
+        376
+      ]
+    },
+    "FAR15_REAR_POSE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317,
+      "crop_xyxy": [
+        474,
+        327,
+        530,
+        383
+      ]
+    },
+    "FAR15_REAR_POSE_archer": {
+      "bbox_xyxy_exclusive": [
+        560,
+        340,
+        586,
+        376
+      ],
+      "width_height": [
+        26,
+        36
+      ],
+      "pixels": 363,
+      "crop_xyxy": [
+        545,
+        330,
+        601,
+        386
+      ]
+    },
+    "FAR15_REAR_POSE_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        662,
+        371
+      ],
+      "width_height": [
+        20,
+        31
+      ],
+      "pixels": 343,
+      "crop_xyxy": [
+        624,
+        327,
+        680,
+        383
+      ]
+    },
+    "FAR15_REAR_CLOTH_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        325,
+        437,
+        371
+      ],
+      "width_height": [
+        19,
+        46
+      ],
+      "pixels": 367,
+      "crop_xyxy": [
+        399,
+        320,
+        455,
+        376
+      ]
+    },
+    "FAR15_REAR_CLOTH_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317,
+      "crop_xyxy": [
+        474,
+        327,
+        530,
+        383
+      ]
+    },
+    "FAR15_REAR_CLOTH_archer": {
+      "bbox_xyxy_exclusive": [
+        560,
+        340,
+        586,
+        376
+      ],
+      "width_height": [
+        26,
+        36
+      ],
+      "pixels": 363,
+      "crop_xyxy": [
+        545,
+        330,
+        601,
+        386
+      ]
+    },
+    "FAR15_REAR_CLOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        663,
+        371
+      ],
+      "width_height": [
+        21,
+        31
+      ],
+      "pixels": 357,
+      "crop_xyxy": [
+        624,
+        327,
+        680,
+        383
+      ]
+    },
+    "FAR15_REAR_BOTH_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        325,
+        437,
+        371
+      ],
+      "width_height": [
+        19,
+        46
+      ],
+      "pixels": 367,
+      "crop_xyxy": [
+        399,
+        320,
+        455,
+        376
+      ]
+    },
+    "FAR15_REAR_BOTH_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317,
+      "crop_xyxy": [
+        474,
+        327,
+        530,
+        383
+      ]
+    },
+    "FAR15_REAR_BOTH_archer": {
+      "bbox_xyxy_exclusive": [
+        560,
+        340,
+        586,
+        376
+      ],
+      "width_height": [
+        26,
+        36
+      ],
+      "pixels": 363,
+      "crop_xyxy": [
+        545,
+        330,
+        601,
+        386
+      ]
+    },
+    "FAR15_REAR_BOTH_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 348,
+      "crop_xyxy": [
+        624,
+        327,
+        680,
+        383
+      ]
+    },
+    "FAR15_REAR_PANTS_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        325,
+        437,
+        371
+      ],
+      "width_height": [
+        19,
+        46
+      ],
+      "pixels": 367,
+      "crop_xyxy": [
+        399,
+        320,
+        455,
+        376
+      ]
+    },
+    "FAR15_REAR_PANTS_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317,
+      "crop_xyxy": [
+        474,
+        327,
+        530,
+        383
+      ]
+    },
+    "FAR15_REAR_PANTS_archer": {
+      "bbox_xyxy_exclusive": [
+        560,
+        340,
+        586,
+        376
+      ],
+      "width_height": [
+        26,
+        36
+      ],
+      "pixels": 363,
+      "crop_xyxy": [
+        545,
+        330,
+        601,
+        386
+      ]
+    },
+    "FAR15_REAR_PANTS_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        663,
+        371
+      ],
+      "width_height": [
+        21,
+        31
+      ],
+      "pixels": 355,
+      "crop_xyxy": [
+        624,
+        327,
+        680,
+        383
+      ]
+    },
+    "FAR15_REAR_PANTSPOSE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        325,
+        437,
+        371
+      ],
+      "width_height": [
+        19,
+        46
+      ],
+      "pixels": 367,
+      "crop_xyxy": [
+        399,
+        320,
+        455,
+        376
+      ]
+    },
+    "FAR15_REAR_PANTSPOSE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317,
+      "crop_xyxy": [
+        474,
+        327,
+        530,
+        383
+      ]
+    },
+    "FAR15_REAR_PANTSPOSE_archer": {
+      "bbox_xyxy_exclusive": [
+        560,
+        340,
+        586,
+        376
+      ],
+      "width_height": [
+        26,
+        36
+      ],
+      "pixels": 363,
+      "crop_xyxy": [
+        545,
+        330,
+        601,
+        386
+      ]
+    },
+    "FAR15_REAR_PANTSPOSE_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        662,
+        371
+      ],
+      "width_height": [
+        20,
+        31
+      ],
+      "pixels": 344,
+      "crop_xyxy": [
+        624,
+        327,
+        680,
+        383
+      ]
+    },
+    "FAR15_REAR_BASE_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        340,
+        434,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 310
+    },
+    "FAR15_REAR_BASE_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317
+    },
+    "FAR15_REAR_BASE_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        570,
+        340,
+        586,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 304
+    },
+    "FAR15_REAR_BASE_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        645,
+        340,
+        663,
+        371
+      ],
+      "width_height": [
+        18,
+        31
+      ],
+      "pixels": 309
+    },
+    "FAR15_REAR_POSE_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        340,
+        434,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 310
+    },
+    "FAR15_REAR_POSE_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317
+    },
+    "FAR15_REAR_POSE_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        570,
+        340,
+        586,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 304
+    },
+    "FAR15_REAR_POSE_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        662,
+        371
+      ],
+      "width_height": [
+        19,
+        31
+      ],
+      "pixels": 312
+    },
+    "FAR15_REAR_CLOTH_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        340,
+        434,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 310
+    },
+    "FAR15_REAR_CLOTH_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317
+    },
+    "FAR15_REAR_CLOTH_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        570,
+        340,
+        586,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 304
+    },
+    "FAR15_REAR_CLOTH_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        644,
+        340,
+        663,
+        371
+      ],
+      "width_height": [
+        19,
+        31
+      ],
+      "pixels": 318
+    },
+    "FAR15_REAR_BOTH_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        340,
+        434,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 310
+    },
+    "FAR15_REAR_BOTH_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317
+    },
+    "FAR15_REAR_BOTH_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        570,
+        340,
+        586,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 304
+    },
+    "FAR15_REAR_BOTH_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        642,
+        340,
+        662,
+        372
+      ],
+      "width_height": [
+        20,
+        32
+      ],
+      "pixels": 318
+    },
+    "FAR15_REAR_PANTS_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        340,
+        434,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 310
+    },
+    "FAR15_REAR_PANTS_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317
+    },
+    "FAR15_REAR_PANTS_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        570,
+        340,
+        586,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 304
+    },
+    "FAR15_REAR_PANTS_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        645,
+        340,
+        663,
+        371
+      ],
+      "width_height": [
+        18,
+        31
+      ],
+      "pixels": 313
+    },
+    "FAR15_REAR_PANTSPOSE_BARE_spearman": {
+      "bbox_xyxy_exclusive": [
+        418,
+        340,
+        434,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 310
+    },
+    "FAR15_REAR_PANTSPOSE_BARE_enemy": {
+      "bbox_xyxy_exclusive": [
+        494,
+        340,
+        510,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 317
+    },
+    "FAR15_REAR_PANTSPOSE_BARE_archer": {
+      "bbox_xyxy_exclusive": [
+        570,
+        340,
+        586,
+        371
+      ],
+      "width_height": [
+        16,
+        31
+      ],
+      "pixels": 304
+    },
+    "FAR15_REAR_PANTSPOSE_BARE_guard": {
+      "bbox_xyxy_exclusive": [
+        643,
+        340,
+        662,
+        371
+      ],
+      "width_height": [
+        19,
+        31
+      ],
+      "pixels": 314
+    }
+  },
+  "pair_differences": {
+    "FRONT_BASE_to_POSE": {
+      "different": 48234,
+      "delta_ge16": 38809,
+      "bounds": [
+        424,
+        71,
+        656,
+        644
+      ]
+    },
+    "FRONT_BASE_to_CLOTH": {
+      "different": 16061,
+      "delta_ge16": 14430,
+      "bounds": [
+        461,
+        392,
+        623,
+        642
+      ]
+    },
+    "FRONT_POSE_to_BOTH": {
+      "different": 16343,
+      "delta_ge16": 14520,
+      "bounds": [
+        431,
+        398,
+        654,
+        645
+      ]
+    },
+    "FRONT_CLOTH_to_BOTH": {
+      "different": 49868,
+      "delta_ge16": 40553,
+      "bounds": [
+        424,
+        71,
+        656,
+        645
+      ]
+    },
+    "FRONT_BASE_to_BOTH": {
+      "different": 53158,
+      "delta_ge16": 46144,
+      "bounds": [
+        424,
+        71,
+        656,
+        645
+      ]
+    },
+    "FRONT_BASE_to_PANTS": {
+      "different": 12799,
+      "delta_ge16": 11395,
+      "bounds": [
+        462,
+        392,
+        618,
+        582
+      ]
+    },
+    "FRONT_POSE_to_PANTSPOSE": {
+      "different": 12928,
+      "delta_ge16": 11501,
+      "bounds": [
+        447,
+        398,
+        633,
+        595
+      ]
+    },
+    "FRONT_PANTS_to_CLOTH": {
+      "different": 3262,
+      "delta_ge16": 3035,
+      "bounds": [
+        461,
+        583,
+        623,
+        642
+      ]
+    },
+    "FRONT_PANTSPOSE_to_BOTH": {
+      "different": 3415,
+      "delta_ge16": 3019,
+      "bounds": [
+        431,
+        585,
+        654,
+        645
+      ]
+    },
+    "FRONT_PANTS_to_PANTSPOSE": {
+      "different": 48719,
+      "delta_ge16": 39530,
+      "bounds": [
+        424,
+        71,
+        656,
+        644
+      ]
+    },
+    "THREEQ_BASE_to_POSE": {
+      "different": 49679,
+      "delta_ge16": 39056,
+      "bounds": [
+        429,
+        65,
+        645,
+        638
+      ]
+    },
+    "THREEQ_BASE_to_CLOTH": {
+      "different": 16743,
+      "delta_ge16": 13627,
+      "bounds": [
+        464,
+        392,
+        621,
+        633
+      ]
+    },
+    "THREEQ_POSE_to_BOTH": {
+      "different": 18218,
+      "delta_ge16": 14922,
+      "bounds": [
+        457,
+        398,
+        646,
+        642
+      ]
+    },
+    "THREEQ_CLOTH_to_BOTH": {
+      "different": 49916,
+      "delta_ge16": 40680,
+      "bounds": [
+        429,
+        65,
+        646,
+        642
+      ]
+    },
+    "THREEQ_BASE_to_BOTH": {
+      "different": 52974,
+      "delta_ge16": 46270,
+      "bounds": [
+        429,
+        65,
+        646,
+        642
+      ]
+    },
+    "THREEQ_BASE_to_PANTS": {
+      "different": 13521,
+      "delta_ge16": 10801,
+      "bounds": [
+        464,
+        392,
+        618,
+        573
+      ]
+    },
+    "THREEQ_POSE_to_PANTSPOSE": {
+      "different": 14739,
+      "delta_ge16": 11931,
+      "bounds": [
+        460,
+        398,
+        635,
+        583
+      ]
+    },
+    "THREEQ_PANTS_to_CLOTH": {
+      "different": 3224,
+      "delta_ge16": 2828,
+      "bounds": [
+        479,
+        560,
+        621,
+        633
+      ]
+    },
+    "THREEQ_PANTSPOSE_to_BOTH": {
+      "different": 3479,
+      "delta_ge16": 2991,
+      "bounds": [
+        457,
+        557,
+        646,
+        642
+      ]
+    },
+    "THREEQ_PANTS_to_PANTSPOSE": {
+      "different": 48939,
+      "delta_ge16": 39880,
+      "bounds": [
+        429,
+        65,
+        645,
+        638
+      ]
+    },
+    "SIDE_BASE_to_POSE": {
+      "different": 28403,
+      "delta_ge16": 19352,
+      "bounds": [
+        481,
+        65,
+        607,
+        657
+      ]
+    },
+    "SIDE_BASE_to_CLOTH": {
+      "different": 12077,
+      "delta_ge16": 7386,
+      "bounds": [
+        486,
+        393,
+        577,
+        653
+      ]
+    },
+    "SIDE_POSE_to_BOTH": {
+      "different": 12212,
+      "delta_ge16": 6705,
+      "bounds": [
+        481,
+        398,
+        577,
+        665
+      ]
+    },
+    "SIDE_CLOTH_to_BOTH": {
+      "different": 29615,
+      "delta_ge16": 21447,
+      "bounds": [
+        481,
+        65,
+        607,
+        665
+      ]
+    },
+    "SIDE_BASE_to_BOTH": {
+      "different": 30225,
+      "delta_ge16": 22580,
+      "bounds": [
+        481,
+        65,
+        607,
+        665
+      ]
+    },
+    "SIDE_BASE_to_PANTS": {
+      "different": 9933,
+      "delta_ge16": 5499,
+      "bounds": [
+        486,
+        393,
+        577,
+        590
+      ]
+    },
+    "SIDE_POSE_to_PANTSPOSE": {
+      "different": 10010,
+      "delta_ge16": 4754,
+      "bounds": [
+        484,
+        398,
+        577,
+        599
+      ]
+    },
+    "SIDE_PANTS_to_CLOTH": {
+      "different": 2156,
+      "delta_ge16": 1895,
+      "bounds": [
+        491,
+        576,
+        568,
+        653
+      ]
+    },
+    "SIDE_PANTSPOSE_to_BOTH": {
+      "different": 2227,
+      "delta_ge16": 1972,
+      "bounds": [
+        481,
+        579,
+        562,
+        665
+      ]
+    },
+    "SIDE_PANTS_to_PANTSPOSE": {
+      "different": 28968,
+      "delta_ge16": 20849,
+      "bounds": [
+        481,
+        65,
+        607,
+        657
+      ]
+    },
+    "REAR_BASE_to_POSE": {
+      "different": 44822,
+      "delta_ge16": 29221,
+      "bounds": [
+        424,
+        59,
+        656,
+        634
+      ]
+    },
+    "REAR_BASE_to_CLOTH": {
+      "different": 11637,
+      "delta_ge16": 9939,
+      "bounds": [
+        462,
+        406,
+        618,
+        634
+      ]
+    },
+    "REAR_POSE_to_BOTH": {
+      "different": 10848,
+      "delta_ge16": 9142,
+      "bounds": [
+        435,
+        404,
+        642,
+        632
+      ]
+    },
+    "REAR_CLOTH_to_BOTH": {
+      "different": 46506,
+      "delta_ge16": 31273,
+      "bounds": [
+        424,
+        59,
+        656,
+        634
+      ]
+    },
+    "REAR_BASE_to_BOTH": {
+      "different": 48342,
+      "delta_ge16": 35170,
+      "bounds": [
+        424,
+        59,
+        656,
+        634
+      ]
+    },
+    "REAR_BASE_to_PANTS": {
+      "different": 9230,
+      "delta_ge16": 7746,
+      "bounds": [
+        462,
+        406,
+        618,
+        579
+      ]
+    },
+    "REAR_POSE_to_PANTSPOSE": {
+      "different": 8448,
+      "delta_ge16": 6954,
+      "bounds": [
+        450,
+        404,
+        630,
+        577
+      ]
+    },
+    "REAR_PANTS_to_CLOTH": {
+      "different": 2407,
+      "delta_ge16": 2193,
+      "bounds": [
+        462,
+        582,
+        614,
+        634
+      ]
+    },
+    "REAR_PANTSPOSE_to_BOTH": {
+      "different": 2400,
+      "delta_ge16": 2188,
+      "bounds": [
+        435,
+        581,
+        642,
+        632
+      ]
+    },
+    "REAR_PANTS_to_PANTSPOSE": {
+      "different": 45564,
+      "delta_ge16": 30459,
+      "bounds": [
+        424,
+        59,
+        656,
+        634
+      ]
+    },
+    "HIGH_BASE_to_POSE": {
+      "different": 45317,
+      "delta_ge16": 38100,
+      "bounds": [
+        427,
+        56,
+        646,
+        593
+      ]
+    },
+    "HIGH_BASE_to_CLOTH": {
+      "different": 13069,
+      "delta_ge16": 11557,
+      "bounds": [
+        468,
+        393,
+        616,
+        584
+      ]
+    },
+    "HIGH_POSE_to_BOTH": {
+      "different": 14735,
+      "delta_ge16": 12857,
+      "bounds": [
+        466,
+        384,
+        637,
+        600
+      ]
+    },
+    "HIGH_CLOTH_to_BOTH": {
+      "different": 45756,
+      "delta_ge16": 39670,
+      "bounds": [
+        427,
+        56,
+        646,
+        600
+      ]
+    },
+    "HIGH_BASE_to_BOTH": {
+      "different": 48199,
+      "delta_ge16": 43241,
+      "bounds": [
+        427,
+        56,
+        646,
+        600
+      ]
+    },
+    "HIGH_BASE_to_PANTS": {
+      "different": 9659,
+      "delta_ge16": 8393,
+      "bounds": [
+        468,
+        393,
+        616,
+        533
+      ]
+    },
+    "HIGH_POSE_to_PANTSPOSE": {
+      "different": 11175,
+      "delta_ge16": 9582,
+      "bounds": [
+        467,
+        384,
+        630,
+        548
+      ]
+    },
+    "HIGH_PANTS_to_CLOTH": {
+      "different": 3414,
+      "delta_ge16": 3168,
+      "bounds": [
+        485,
+        495,
+        614,
+        584
+      ]
+    },
+    "HIGH_PANTSPOSE_to_BOTH": {
+      "different": 3561,
+      "delta_ge16": 3276,
+      "bounds": [
+        466,
+        488,
+        637,
+        600
+      ]
+    },
+    "HIGH_PANTS_to_PANTSPOSE": {
+      "different": 44524,
+      "delta_ge16": 38483,
+      "bounds": [
+        427,
+        56,
+        646,
+        593
+      ]
+    },
+    "FAR15_BASE_to_POSE": {
+      "different": 249,
+      "delta_ge16": 212,
+      "bounds": [
+        417,
+        340,
+        438,
+        374
+      ]
+    },
+    "FAR15_BASE_to_CLOTH": {
+      "different": 82,
+      "delta_ge16": 75,
+      "bounds": [
+        422,
+        358,
+        436,
+        373
+      ]
+    },
+    "FAR15_POSE_to_BOTH": {
+      "different": 97,
+      "delta_ge16": 87,
+      "bounds": [
+        421,
+        358,
+        438,
+        374
+      ]
+    },
+    "FAR15_CLOTH_to_BOTH": {
+      "different": 257,
+      "delta_ge16": 217,
+      "bounds": [
+        417,
+        340,
+        438,
+        374
+      ]
+    },
+    "FAR15_BASE_to_BOTH": {
+      "different": 276,
+      "delta_ge16": 247,
+      "bounds": [
+        417,
+        340,
+        438,
+        374
+      ]
+    },
+    "FAR15_BASE_to_PANTS": {
+      "different": 55,
+      "delta_ge16": 48,
+      "bounds": [
+        422,
+        358,
+        434,
+        369
+      ]
+    },
+    "FAR15_POSE_to_PANTSPOSE": {
+      "different": 68,
+      "delta_ge16": 58,
+      "bounds": [
+        421,
+        358,
+        435,
+        370
+      ]
+    },
+    "FAR15_PANTS_to_CLOTH": {
+      "different": 27,
+      "delta_ge16": 27,
+      "bounds": [
+        424,
+        365,
+        436,
+        373
+      ]
+    },
+    "FAR15_PANTSPOSE_to_BOTH": {
+      "different": 29,
+      "delta_ge16": 29,
+      "bounds": [
+        422,
+        364,
+        438,
+        374
+      ]
+    },
+    "FAR15_PANTS_to_PANTSPOSE": {
+      "different": 246,
+      "delta_ge16": 207,
+      "bounds": [
+        417,
+        340,
+        438,
+        374
+      ]
+    },
+    "FAR15_BARE_BASE_to_POSE": {
+      "different": 238,
+      "delta_ge16": 206,
+      "bounds": [
+        417,
+        340,
+        437,
+        374
+      ]
+    },
+    "FAR15_BARE_BASE_to_CLOTH": {
+      "different": 82,
+      "delta_ge16": 75,
+      "bounds": [
+        422,
+        358,
+        436,
+        373
+      ]
+    },
+    "FAR15_BARE_POSE_to_BOTH": {
+      "different": 99,
+      "delta_ge16": 89,
+      "bounds": [
+        421,
+        358,
+        438,
+        374
+      ]
+    },
+    "FAR15_BARE_CLOTH_to_BOTH": {
+      "different": 248,
+      "delta_ge16": 213,
+      "bounds": [
+        417,
+        340,
+        438,
+        374
+      ]
+    },
+    "FAR15_BARE_BASE_to_BOTH": {
+      "different": 267,
+      "delta_ge16": 243,
+      "bounds": [
+        417,
+        340,
+        438,
+        374
+      ]
+    },
+    "FAR15_BARE_BASE_to_PANTS": {
+      "different": 55,
+      "delta_ge16": 48,
+      "bounds": [
+        422,
+        358,
+        434,
+        369
+      ]
+    },
+    "FAR15_BARE_POSE_to_PANTSPOSE": {
+      "different": 69,
+      "delta_ge16": 59,
+      "bounds": [
+        421,
+        358,
+        436,
+        370
+      ]
+    },
+    "FAR15_BARE_PANTS_to_CLOTH": {
+      "different": 27,
+      "delta_ge16": 27,
+      "bounds": [
+        424,
+        365,
+        436,
+        373
+      ]
+    },
+    "FAR15_BARE_PANTSPOSE_to_BOTH": {
+      "different": 30,
+      "delta_ge16": 30,
+      "bounds": [
+        422,
+        364,
+        438,
+        374
+      ]
+    },
+    "FAR15_BARE_PANTS_to_PANTSPOSE": {
+      "different": 236,
+      "delta_ge16": 202,
+      "bounds": [
+        417,
+        340,
+        437,
+        374
+      ]
+    },
+    "FAR15_REAR_BASE_to_POSE": {
+      "different": 205,
+      "delta_ge16": 171,
+      "bounds": [
+        642,
+        342,
+        663,
+        371
+      ]
+    },
+    "FAR15_REAR_BASE_to_CLOTH": {
+      "different": 49,
+      "delta_ge16": 36,
+      "bounds": [
+        644,
+        359,
+        658,
+        371
+      ]
+    },
+    "FAR15_REAR_POSE_to_BOTH": {
+      "different": 42,
+      "delta_ge16": 34,
+      "bounds": [
+        642,
+        360,
+        658,
+        372
+      ]
+    },
+    "FAR15_REAR_CLOTH_to_BOTH": {
+      "different": 208,
+      "delta_ge16": 178,
+      "bounds": [
+        642,
+        342,
+        663,
+        372
+      ]
+    },
+    "FAR15_REAR_BASE_to_BOTH": {
+      "different": 211,
+      "delta_ge16": 181,
+      "bounds": [
+        642,
+        342,
+        663,
+        372
+      ]
+    },
+    "FAR15_REAR_BASE_to_PANTS": {
+      "different": 39,
+      "delta_ge16": 27,
+      "bounds": [
+        647,
+        359,
+        658,
+        369
+      ]
+    },
+    "FAR15_REAR_POSE_to_PANTSPOSE": {
+      "different": 27,
+      "delta_ge16": 20,
+      "bounds": [
+        647,
+        360,
+        658,
+        369
+      ]
+    },
+    "FAR15_REAR_PANTS_to_CLOTH": {
+      "different": 10,
+      "delta_ge16": 9,
+      "bounds": [
+        644,
+        366,
+        656,
+        371
+      ]
+    },
+    "FAR15_REAR_PANTSPOSE_to_BOTH": {
+      "different": 15,
+      "delta_ge16": 14,
+      "bounds": [
+        642,
+        364,
+        654,
+        372
+      ]
+    },
+    "FAR15_REAR_PANTS_to_PANTSPOSE": {
+      "different": 203,
+      "delta_ge16": 172,
+      "bounds": [
+        642,
+        342,
+        663,
+        371
+      ]
+    },
+    "FAR15_REAR_BARE_BASE_to_POSE": {
+      "different": 197,
+      "delta_ge16": 165,
+      "bounds": [
+        643,
+        342,
+        663,
+        371
+      ]
+    },
+    "FAR15_REAR_BARE_BASE_to_CLOTH": {
+      "different": 57,
+      "delta_ge16": 44,
+      "bounds": [
+        644,
+        359,
+        658,
+        371
+      ]
+    },
+    "FAR15_REAR_BARE_POSE_to_BOTH": {
+      "different": 59,
+      "delta_ge16": 42,
+      "bounds": [
+        642,
+        360,
+        658,
+        372
+      ]
+    },
+    "FAR15_REAR_BARE_CLOTH_to_BOTH": {
+      "different": 201,
+      "delta_ge16": 171,
+      "bounds": [
+        642,
+        342,
+        663,
+        372
+      ]
+    },
+    "FAR15_REAR_BARE_BASE_to_BOTH": {
+      "different": 204,
+      "delta_ge16": 176,
+      "bounds": [
+        642,
+        342,
+        663,
+        372
+      ]
+    },
+    "FAR15_REAR_BARE_BASE_to_PANTS": {
+      "different": 41,
+      "delta_ge16": 29,
+      "bounds": [
+        646,
+        359,
+        658,
+        369
+      ]
+    },
+    "FAR15_REAR_BARE_POSE_to_PANTSPOSE": {
+      "different": 39,
+      "delta_ge16": 26,
+      "bounds": [
+        644,
+        360,
+        658,
+        369
+      ]
+    },
+    "FAR15_REAR_BARE_PANTS_to_CLOTH": {
+      "different": 16,
+      "delta_ge16": 15,
+      "bounds": [
+        644,
+        366,
+        656,
+        371
+      ]
+    },
+    "FAR15_REAR_BARE_PANTSPOSE_to_BOTH": {
+      "different": 20,
+      "delta_ge16": 16,
+      "bounds": [
+        642,
+        364,
+        654,
+        372
+      ]
+    },
+    "FAR15_REAR_BARE_PANTS_to_PANTSPOSE": {
+      "different": 196,
+      "delta_ge16": 165,
+      "bounds": [
+        643,
+        342,
+        663,
+        371
+      ]
+    }
+  },
+  "front_lower_body": {
+    "BASE": {
+      "body_height": 571,
+      "top": 71,
+      "bottom": 641,
+      "rows": {
+        "thigh": {
+          "y": 493,
+          "spans": [
+            [
+              478,
+              533
+            ],
+            [
+              547,
+              602
+            ]
+          ],
+          "full_width": 124,
+          "relative_total_span": 0.2171628721541156,
+          "interval_widths": [
+            55,
+            55
+          ],
+          "gap_between_legs": 14
+        },
+        "shoe": {
+          "y": 618,
+          "spans": [
+            [
+              484,
+              533
+            ],
+            [
+              544,
+              602
+            ]
+          ],
+          "full_width": 118,
+          "relative_total_span": 0.20665499124343256,
+          "interval_widths": [
+            49,
+            58
+          ],
+          "gap_between_legs": 11
+        }
+      }
+    },
+    "POSE": {
+      "body_height": 567,
+      "top": 77,
+      "bottom": 643,
+      "rows": {
+        "thigh": {
+          "y": 496,
+          "spans": [
+            [
+              466,
+              522
+            ],
+            [
+              558,
+              614
+            ]
+          ],
+          "full_width": 148,
+          "relative_total_span": 0.26102292768959434,
+          "interval_widths": [
+            56,
+            56
+          ],
+          "gap_between_legs": 36
+        },
+        "shoe": {
+          "y": 620,
+          "spans": [
+            [
+              453,
+              504
+            ],
+            [
+              572,
+              633
+            ]
+          ],
+          "full_width": 180,
+          "relative_total_span": 0.31746031746031744,
+          "interval_widths": [
+            51,
+            61
+          ],
+          "gap_between_legs": 68
+        }
+      }
+    },
+    "CLOTH": {
+      "body_height": 571,
+      "top": 71,
+      "bottom": 641,
+      "rows": {
+        "thigh": {
+          "y": 493,
+          "spans": [
+            [
+              465,
+              615
+            ]
+          ],
+          "full_width": 150,
+          "relative_total_span": 0.2626970227670753,
+          "interval_widths": [
+            150
+          ],
+          "gap_between_legs": null
+        },
+        "shoe": {
+          "y": 618,
+          "spans": [
+            [
+              465,
+              534
+            ],
+            [
+              545,
+              620
+            ]
+          ],
+          "full_width": 155,
+          "relative_total_span": 0.2714535901926445,
+          "interval_widths": [
+            69,
+            75
+          ],
+          "gap_between_legs": 11
+        }
+      }
+    },
+    "BOTH": {
+      "body_height": 568,
+      "top": 77,
+      "bottom": 644,
+      "rows": {
+        "thigh": {
+          "y": 497,
+          "spans": [
+            [
+              451,
+              529
+            ],
+            [
+              551,
+              629
+            ]
+          ],
+          "full_width": 178,
+          "relative_total_span": 0.31338028169014087,
+          "interval_widths": [
+            78,
+            78
+          ],
+          "gap_between_legs": 22
+        },
+        "shoe": {
+          "y": 621,
+          "spans": [
+            [
+              434,
+              505
+            ],
+            [
+              574,
+              651
+            ]
+          ],
+          "full_width": 217,
+          "relative_total_span": 0.38204225352112675,
+          "interval_widths": [
+            71,
+            77
+          ],
+          "gap_between_legs": 69
+        }
+      }
+    },
+    "PANTS": {
+      "body_height": 571,
+      "top": 71,
+      "bottom": 641,
+      "rows": {
+        "thigh": {
+          "y": 493,
+          "spans": [
+            [
+              465,
+              615
+            ]
+          ],
+          "full_width": 150,
+          "relative_total_span": 0.2626970227670753,
+          "interval_widths": [
+            150
+          ],
+          "gap_between_legs": null
+        },
+        "shoe": {
+          "y": 618,
+          "spans": [
+            [
+              484,
+              533
+            ],
+            [
+              544,
+              602
+            ]
+          ],
+          "full_width": 118,
+          "relative_total_span": 0.20665499124343256,
+          "interval_widths": [
+            49,
+            58
+          ],
+          "gap_between_legs": 11
+        }
+      }
+    },
+    "PANTSPOSE": {
+      "body_height": 567,
+      "top": 77,
+      "bottom": 643,
+      "rows": {
+        "thigh": {
+          "y": 496,
+          "spans": [
+            [
+              451,
+              529
+            ],
+            [
+              551,
+              629
+            ]
+          ],
+          "full_width": 178,
+          "relative_total_span": 0.31393298059964725,
+          "interval_widths": [
+            78,
+            78
+          ],
+          "gap_between_legs": 22
+        },
+        "shoe": {
+          "y": 620,
+          "spans": [
+            [
+              453,
+              504
+            ],
+            [
+              572,
+              633
+            ]
+          ],
+          "full_width": 180,
+          "relative_total_span": 0.31746031746031744,
+          "interval_widths": [
+            51,
+            61
+          ],
+          "gap_between_legs": 68
+        }
+      }
+    }
+  },
+  "scene_inputs_sha256": "18bfd394d7056d68fbb7d884ff5a66e05a7a6f3b33c054658870e0a590affb4a",
+  "reference_input_sha256": "b8727ae104f1a5313f0cefcb5bba5116498c5a55dcf0593595f8f41dc482b943"
+}

@@ -1,0 +1,118 @@
+{
+  "scope": "static project art fixture, BB editor units, rigid shell and five separate models",
+  "before": [
+    [
+      -0.78,
+      5.48,
+      -0.42
+    ],
+    [
+      -0.38,
+      5.82,
+      0.31
+    ],
+    [
+      0.11,
+      5.68,
+      -0.2
+    ],
+    [
+      0.49,
+      5.9,
+      0.38
+    ],
+    [
+      0.84,
+      5.54,
+      -0.35
+    ]
+  ],
+  "after": [
+    [
+      -0.78,
+      5.48,
+      -0.42
+    ],
+    [
+      -0.43,
+      5.82,
+      0.235
+    ],
+    [
+      0.16,
+      5.68,
+      -0.125
+    ],
+    [
+      0.49,
+      5.9,
+      0.48
+    ],
+    [
+      0.84,
+      5.54,
+      -0.425
+    ]
+  ],
+  "translations": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.05,
+      0.0,
+      -0.075
+    ],
+    [
+      0.05,
+      0.0,
+      0.075
+    ],
+    [
+      0.0,
+      0.0,
+      0.1
+    ],
+    [
+      0.0,
+      0.0,
+      -0.075
+    ]
+  ],
+  "scale": 0.28,
+  "lattice_step": 0.025,
+  "clearance_requirement": 0.025,
+  "search_radius": 0.1,
+  "movement_cost_grid_squared": 51,
+  "before_overlap": [
+    {
+      "slots": [
+        2,
+        4
+      ],
+      "pairs": 9
+    },
+    {
+      "slots": [
+        3,
+        5
+      ],
+      "pairs": 18
+    }
+  ],
+  "after_overlap": [],
+  "after_body_overlap": [],
+  "minimum_clearance": {
+    "between_arrows": 0.037799999999999945,
+    "arrow_to_body": 0.09919999999999995
+  },
+  "sha256_baseline": "7dacf49a29903bf90845a80089e8c3d3ae71e05eb559f684347c663d5c7fd627",
+  "inputs_sha256": {
+    "asset_records/models/3D-WPN-005_v01/3D-WPN-005_arrow_DRAFT_v01.bbmodel": "71b49fcea4c71ce7e5e27b58caba3d7d2728dca6a945b89feba05fd5c16315cf",
+    "asset_records/models/3D-WPN-005_v01/3D-WPN-005_arrow_DRAFT_v01.glb": "6c2470979157693adf93d181120d53de220397665db2e580cb734343944e61ce",
+    "asset_records/models/3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.bbmodel": "4fcebc9b08a1fdfaae19c010d599f08e8c9314e73d8efee7d0ca1c25728faf09",
+    "asset_records/models/3D-WPN-006_v01/3D-WPN-006_quiver_DRAFT_v01.glb": "36e943fd00c9544a404d2539185bfee131480dc337574e9d4dd265b7208b942b"
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "same_pose": {
+    "AFTER_BEND": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 13842,
+      "box": [
+        521,
+        331,
+        759,
+        435
+      ]
+    },
+    "AFTER_IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 8971,
+      "box": [
+        620,
+        352,
+        755,
+        454
+      ]
+    },
+    "AFTER_WALK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 14782,
+      "box": [
+        521,
+        348,
+        758,
+        459
+      ]
+    },
+    "BOOT": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.265749693,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "DEEP_LEFT": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "DEEP_RIGHT": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "PRE_BEND": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "PRE_IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "PRE_WALK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "REPEAT_IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250731766,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 8971,
+      "box": [
+        620,
+        352,
+        755,
+        454
+      ]
+    },
+    "REPEAT_WALK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 14782,
+      "box": [
+        521,
+        348,
+        758,
+        459
+      ]
+    }
+  },
+  "native_frames": {
+    "BOOT_OLD": {
+      "clock": 0.3331026,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "cbb10abf8b4c2a8d3c098b7bc8b8e1dbe73b19a0e479f87eb1f47c3f2f9767c3"
+    },
+    "BOOT_NEW": {
+      "clock": 0.4996334,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "cbb10abf8b4c2a8d3c098b7bc8b8e1dbe73b19a0e479f87eb1f47c3f2f9767c3"
+    },
+    "PRE_IDLE_OLD": {
+      "clock": 0.9163092,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "44350da1673991cab7a0ef8a0af45dae5e34cbefa0b157ee8d2cdbd71f9bbce7"
+    },
+    "PRE_IDLE_NEW": {
+      "clock": 1.0829701,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "44350da1673991cab7a0ef8a0af45dae5e34cbefa0b157ee8d2cdbd71f9bbce7"
+    },
+    "PRE_WALK_OLD": {
+      "clock": 1.2996986,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "b2604c41b16acb2654dfeecaacd9b97390644d05705fe9e818443572db8612dc"
+    },
+    "PRE_WALK_NEW": {
+      "clock": 1.4663677,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "b2604c41b16acb2654dfeecaacd9b97390644d05705fe9e818443572db8612dc"
+    },
+    "PRE_BEND_OLD": {
+      "clock": 2.1330351,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "955fbd70ae6cfc99c91993a4981e923b55b4cb42a361f618c0768ccd6fa4c525"
+    },
+    "PRE_BEND_NEW": {
+      "clock": 2.2996618,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "955fbd70ae6cfc99c91993a4981e923b55b4cb42a361f618c0768ccd6fa4c525"
+    },
+    "DEEP_LEFT_OLD": {
+      "clock": 2.9663521,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "61572ff806a60dfac2d4c64b9433002c7df7d8ec71521ac356eee67e00ef0e8a"
+    },
+    "DEEP_LEFT_NEW": {
+      "clock": 3.1329828,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "61572ff806a60dfac2d4c64b9433002c7df7d8ec71521ac356eee67e00ef0e8a"
+    },
+    "AFTER_IDLE_OLD": {
+      "clock": 3.5498072,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "6fafec126f7ba4f26c1291342a6c61fdbcdded4500b787d754991b796cbf91b5"
+    },
+    "AFTER_IDLE_NEW": {
+      "clock": 3.7164612,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "44350da1673991cab7a0ef8a0af45dae5e34cbefa0b157ee8d2cdbd71f9bbce7"
+    },
+    "AFTER_WALK_OLD": {
+      "clock": 3.9331246,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d9a3ed5cbd95f2e5d579878c2070002a099fbb48048e92123422b0e8a6f45732"
+    },
+    "AFTER_WALK_NEW": {
+      "clock": 4.0999245,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "b2604c41b16acb2654dfeecaacd9b97390644d05705fe9e818443572db8612dc"
+    },
+    "AFTER_BEND_OLD": {
+      "clock": 4.7663917,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e2fa1a4c91f252d1ec96328749e02f947434f52d806d5169a8c4fc30af44ddba"
+    },
+    "AFTER_BEND_NEW": {
+      "clock": 4.933074,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "955fbd70ae6cfc99c91993a4981e923b55b4cb42a361f618c0768ccd6fa4c525"
+    },
+    "DEEP_RIGHT_OLD": {
+      "clock": 5.6164732,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e2501401602fb6c3c139cfe79439249c17f07bfde569eaa143f70c2b379eb71e"
+    },
+    "DEEP_RIGHT_NEW": {
+      "clock": 5.783052,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "e2501401602fb6c3c139cfe79439249c17f07bfde569eaa143f70c2b379eb71e"
+    },
+    "REPEAT_IDLE_OLD": {
+      "clock": 6.2004856,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "6f8782c5c1b49269d734297f1d0363335abefb898a661b663e56d7a2e2ad2f7b"
+    },
+    "REPEAT_IDLE_NEW": {
+      "clock": 6.3670505,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "27981a3767298a8a4214a34cf569ab8861a0f1d424d1f1a330dfe7c0704d66b2"
+    },
+    "REPEAT_WALK_OLD": {
+      "clock": 6.5838235,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "d9a3ed5cbd95f2e5d579878c2070002a099fbb48048e92123422b0e8a6f45732"
+    },
+    "REPEAT_WALK_NEW": {
+      "clock": 6.7504571,
+      "viewport_size": [
+        1920,
+        1080
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "b2604c41b16acb2654dfeecaacd9b97390644d05705fe9e818443572db8612dc"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "enm004_outfit",
+ "version": "1",
+ "author": "zzzbhhh",
+ "slot": "outfit",
+ "layer": 1,
+ "model": "model.bbmodel",
+ "textures": [
+  {
+   "id": "albedo",
+   "file": "albedo.png",
+   "mode": "opaque"
+  }
+ ],
+ "skeleton": "yc-core-1",
+ "compatible_body": "yc-boy-1",
+ "covers": [
+  "Hips.pelvis",
+  "Spine.abdomen",
+  "Chest.ribs",
+  "Chest.shoulder yoke",
+  "UpperArmL.upper sleeve",
+  "ForearmL.lower sleeve",
+  "ThighL.upper leg",
+  "ShinL.calf",
+  "UpperArmR.upper sleeve",
+  "ForearmR.lower sleeve",
+  "ThighR.upper leg",
+  "ShinR.calf"
+ ],
+ "retain": [
+  "Neck.neck",
+  "HandL.palm",
+  "HandL.thumb",
+  "HandR.palm",
+  "HandR.thumb"
+ ],
+ "requires": [
+  "body"
+ ],
+ "replacements": {
+  "Hips.pelvis": "dark hip lining",
+  "Spine.abdomen": "waist coat base",
+  "Chest.ribs": "main chest wrap",
+  "Chest.shoulder yoke": "upper shoulder drape",
+  "UpperArmL.upper sleeve": "upper short sleeve L",
+  "ForearmL.lower sleeve": "forearm volume L",
+  "ThighL.upper leg": "dark wide thigh L",
+  "ShinL.calf": "tapered shin L",
+  "UpperArmR.upper sleeve": "upper short sleeve R",
+  "ForearmR.lower sleeve": "forearm volume R",
+  "ThighR.upper leg": "dark wide thigh R",
+  "ShinR.calf": "tapered shin R"
+ }
+}

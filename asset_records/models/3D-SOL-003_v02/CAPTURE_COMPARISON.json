@@ -1,0 +1,110 @@
+{
+  "design_inputs_sha256": {
+    "REFERENCE_MAIN_DRAFT_v01.png": "b8727ae104f1a5313f0cefcb5bba5116498c5a55dcf0593595f8f41dc482b943",
+    "REFERENCE_DETAIL_CLOTH_CAPE_DRAFT_v01.png": "efa875015aafbc065b4d685b25c57ab037acf27059a63e298447b492904b2e5e"
+  },
+  "camera_parameters_and_time_verified": true,
+  "source_asset_sha256": [
+    "c02ac154ffc7ea78a93d5247b136fd8b13ec39c2affc65a6a97ab9ae2ae5bb01",
+    "ebe244d974631538aba5a14a3ebde71efee3962319c8e04083136f8462d3c0b6"
+  ],
+  "views": {
+    "FRONT": {
+      "BASE": "0d5698a0d63392b48afc486d3601eebfff1f41cc8a8285f2eec334b970b3826f",
+      "NEW": "2bbbc0e349c11ece5a4debaffb124951d8bc504fe213cb3b3aeffbd639a36329",
+      "different_px_ge8": 23911,
+      "diff_bbox_ge8_xyxy": [
+        410,
+        443,
+        925,
+        620
+      ],
+      "native_crop_xyxy": [
+        393,
+        424,
+        944,
+        647
+      ],
+      "ref_crop_xyxy": [
+        105,
+        141,
+        389,
+        258
+      ]
+    },
+    "THREEQ": {
+      "BASE": "133db0c2a2cde1a6a0447a628d0c400b7d41b2503e3f9bcfe8cb7b3cde0c28bc",
+      "NEW": "2ebe7a39a077c0ee845d4b0846f726b6673783927984d0298966fbef3c677dd6",
+      "different_px_ge8": 23145,
+      "diff_bbox_ge8_xyxy": [
+        443,
+        433,
+        868,
+        638
+      ],
+      "native_crop_xyxy": [
+        425,
+        421,
+        883,
+        652
+      ],
+      "ref_crop_xyxy": [
+        1393,
+        152,
+        1627,
+        272
+      ]
+    },
+    "REAR": {
+      "BASE": "a16b9a36a7ab685a87034829260e506e14eae22f08a586158ad964eec5285434",
+      "NEW": "8eed13336b5a2d5a2763dc1145261dd2681d85f03ad652917779d6e88df4e382",
+      "different_px_ge8": 24231,
+      "diff_bbox_ge8_xyxy": [
+        411,
+        445,
+        924,
+        624
+      ],
+      "native_crop_xyxy": [
+        400,
+        432,
+        933,
+        634
+      ],
+      "ref_crop_xyxy": [
+        1072,
+        149,
+        1351,
+        265
+      ]
+    },
+    "SIDE": {
+      "BASE": "6b6effb130e4960d52be7d9937d10b23d232f8e02d8e53a3354475b297f092bd",
+      "NEW": "13e407c23ca0e9c0e9856bc3642d8c65b5df2d3cdcaa8e33e5c149b00e951f45",
+      "different_px_ge8": 22121,
+      "diff_bbox_ge8_xyxy": [
+        607,
+        461,
+        787,
+        674
+      ],
+      "native_crop_xyxy": [
+        568,
+        428,
+        810,
+        695
+      ],
+      "ref_crop_xyxy": [
+        339,
+        548,
+        589,
+        818
+      ]
+    }
+  },
+  "silhouette_at_row_548_native_px": [
+    459,
+    509
+  ],
+  "board_sha256": "739256da61dcfa56eb3a3d664e3fadefc455469cf73e829cb1f16f1d117beeb0"
+}

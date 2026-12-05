@@ -1,0 +1,229 @@
+{
+  "engine": "Dora SSR 1.10.2.17 Windows OpenGL",
+  "formation_is_candidate": true,
+  "scale": 0.4764031561709096,
+  "yaw": 180,
+  "inputs": [
+    {
+      "asset": "3D-SOL-001",
+      "repo_path": "asset_records/models/3D-SOL-001_v01/assembly/character.glb",
+      "sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266"
+    },
+    {
+      "asset": "3D-SOL-002",
+      "repo_path": "asset_records/models/3D-SOL-002_v01/assembly/character.glb",
+      "sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3"
+    },
+    {
+      "asset": "3D-SOL-003",
+      "repo_path": "asset_records/models/3D-SOL-003_v01/assembly/character.glb",
+      "sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a"
+    }
+  ],
+  "members": [
+    {
+      "asset": "3D-SOL-001",
+      "row": 1,
+      "column": 1,
+      "xyz": [
+        -1.87,
+        0.0,
+        0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-001",
+      "row": 1,
+      "column": 2,
+      "xyz": [
+        -1.37,
+        0.0,
+        0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-001",
+      "row": 2,
+      "column": 1,
+      "xyz": [
+        -1.87,
+        0.0,
+        -0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-001",
+      "row": 2,
+      "column": 2,
+      "xyz": [
+        -1.37,
+        0.0,
+        -0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-002",
+      "row": 1,
+      "column": 1,
+      "xyz": [
+        -0.25,
+        0.0,
+        0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-002",
+      "row": 1,
+      "column": 2,
+      "xyz": [
+        0.25,
+        0.0,
+        0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-002",
+      "row": 2,
+      "column": 1,
+      "xyz": [
+        -0.25,
+        0.0,
+        -0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-002",
+      "row": 2,
+      "column": 2,
+      "xyz": [
+        0.25,
+        0.0,
+        -0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-003",
+      "row": 1,
+      "column": 1,
+      "xyz": [
+        1.37,
+        -0.0,
+        0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-003",
+      "row": 1,
+      "column": 2,
+      "xyz": [
+        1.87,
+        -0.0,
+        0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-003",
+      "row": 2,
+      "column": 1,
+      "xyz": [
+        1.37,
+        -0.0,
+        -0.37
+      ],
+      "materials": 1
+    },
+    {
+      "asset": "3D-SOL-003",
+      "row": 2,
+      "column": 2,
+      "xyz": [
+        1.87,
+        -0.0,
+        -0.37
+      ],
+      "materials": 1
+    }
+  ],
+  "frames": [
+    {
+      "file": "FRONT.png",
+      "sha256": "5b62dc1bcda67611b1e6e2c47dc2ac6cdd09a7be46e5aa61c3b7fd290ec09ef6",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 0.145477
+    },
+    {
+      "file": "LEFT.png",
+      "sha256": "a245b8c9f0721cbcf0101c3f38314cd5ef043b33c08640d5e7e9b519b3b25583",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 0.360597
+    },
+    {
+      "file": "RIGHT.png",
+      "sha256": "9a1c961d8ea9b3ccfa96029e483828487a50b231496cada8950827f9495d867e",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 0.493908
+    },
+    {
+      "file": "REAR.png",
+      "sha256": "09a77fe3dc3441a2fc2a32839958a7e0158638b1dd58ff6d82e0e260ff3b5f76",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 0.627222
+    },
+    {
+      "file": "TOP.png",
+      "sha256": "f36d653ce7058ef3059058e23f5be4891c44a318c879aa317cdeab4712b6b89c",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 0.760603
+    },
+    {
+      "file": "HIGH.png",
+      "sha256": "e11ad459a2de4f37a8d90b9641a2c23828493e7c8c05dc2223d84b711dfcd1c0",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 0.893895
+    },
+    {
+      "file": "FAR15.png",
+      "sha256": "9645f5d800575089c9b5012cea80bea4a73677a661042cd0d64febd0a1574e03",
+      "clip": "Idle",
+      "actual_elapsed": 0.145133,
+      "capture_clock": 1.043918
+    },
+    {
+      "file": "WALK.png",
+      "sha256": "ceedb3b11e09b5dcd2c52903e1e8908664d8bd0fd591cf3df15cb9c667901280",
+      "clip": "Walk",
+      "actual_elapsed": 0.500001,
+      "capture_clock": 1.660728
+    }
+  ],
+  "support": [
+    {
+      "file": "reserve-formation.lua",
+      "sha256": "46b8f7a14aa06e5ed6c81268545b062b127509d3781ff10d6fec34263d03ec64"
+    },
+    {
+      "file": "ground.glb",
+      "sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958"
+    },
+    {
+      "file": "engine.txt",
+      "sha256": "c45d44a956f93a5dba9627581f08cfad7e97c1ac6b433e9f4d0913ec9fc8e3c7"
+    }
+  ]
+}

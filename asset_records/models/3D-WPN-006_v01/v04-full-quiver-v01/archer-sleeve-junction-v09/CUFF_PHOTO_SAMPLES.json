@@ -1,0 +1,53 @@
+{
+  "rule": "Green G-R>=8 and G-B>=9; warm skin R-G>=18, G-B>=12, R>=125, B<=182.",
+  "captures": {
+    "CROSS_R": {
+      "pixel_crop_xyxy": [
+        695,
+        353,
+        750,
+        418
+      ],
+      "OLD": {
+        "green_pixels": 1576,
+        "warm_skin_pixels": 216
+      },
+      "NEW": {
+        "green_pixels": 716,
+        "warm_skin_pixels": 1552
+      }
+    },
+    "CROSS_L": {
+      "pixel_crop_xyxy": [
+        517,
+        394,
+        577,
+        438
+      ],
+      "OLD": {
+        "green_pixels": 568,
+        "warm_skin_pixels": 0
+      },
+      "NEW": {
+        "green_pixels": 93,
+        "warm_skin_pixels": 929
+      }
+    },
+    "CROSS_LOW": {
+      "pixel_crop_xyxy": [
+        687,
+        281,
+        737,
+        344
+      ],
+      "OLD": {
+        "green_pixels": 1874,
+        "warm_skin_pixels": 0
+      },
+      "NEW": {
+        "green_pixels": 705,
+        "warm_skin_pixels": 1058
+      }
+    }
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "engine": "Dora",
+  "version": "1.10.2.17",
+  "fixture_only": true,
+  "input_table_sha256": "93e139ffeafc00adc42b54e4e4418fb290ca8f54ae7215d4869de03b39753453",
+  "material_entries": {
+    "bow": 3,
+    "quiver": 2,
+    "scabbard": 1
+  },
+  "point_observations": 54,
+  "maximum_attachment_transform_error": 9e-08,
+  "same_pose_pixel_differences": {
+    "equipped_to_removed": 28064,
+    "equipped_to_reequipped": 0
+  },
+  "screenshots": {
+    "REST_REAR": {
+      "clip": "Idle",
+      "time": 0.259894,
+      "yaw": 180.0,
+      "world_horizontal_position": [
+        0.0,
+        0.0
+      ],
+      "capture_seconds": 0.260468,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "0be6023a4eb666df4fa45a055cead475ed56449e1f8afe955750b96efdb1d6f6"
+    },
+    "WALK_FRONT": {
+      "clip": "Walk",
+      "time": 0.183334,
+      "yaw": 180.0,
+      "world_horizontal_position": [
+        0.0,
+        0.0
+      ],
+      "capture_seconds": 0.543455,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "08bd636389daa0d5cd5b358a24e5c3714c87aa50c07563e03755df8cb9b1189d"
+    },
+    "WALK_SIDE": {
+      "clip": "Walk",
+      "time": 0.400001,
+      "yaw": 180.0,
+      "world_horizontal_position": [
+        0.0,
+        0.0
+      ],
+      "capture_seconds": 0.843503,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "af3abbc29b68032bf5f03962a2071bd7493b6bcb17d928dadc9943d25b07624b"
+    },
+    "WALK_HIGH": {
+      "clip": "Walk",
+      "time": 0.533334,
+      "yaw": 180.0,
+      "world_horizontal_position": [
+        0.0,
+        0.0
+      ],
+      "capture_seconds": 1.06023,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "e70154a7e6bfb8be2dc583be90a8d3a2e26956819bbe7ea485233244108d822e"
+    },
+    "TURN_EQUIPPED": {
+      "clip": "Walk",
+      "time": 0.633335,
+      "yaw": 135.0,
+      "world_horizontal_position": [
+        0.23,
+        -0.19
+      ],
+      "capture_seconds": 1.260132,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "9df0a55a3176d273bcfd09e37c6a35c8f4197cee2ee627beb867fbfaaf2b0c13"
+    },
+    "TURN_REMOVED": {
+      "clip": "Walk",
+      "time": 0.633335,
+      "yaw": 135.0,
+      "world_horizontal_position": [
+        0.23,
+        -0.19
+      ],
+      "capture_seconds": 1.360051,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "e9e0493dcce1c4d65387c68a70a62a85ee41138491c671e0692c6edf4a59b77c"
+    },
+    "TURN_REEQUIPPED": {
+      "clip": "Walk",
+      "time": 0.633335,
+      "yaw": 135.0,
+      "world_horizontal_position": [
+        0.23,
+        -0.19
+      ],
+      "capture_seconds": 1.460216,
+      "size": [
+        960,
+        720
+      ],
+      "sha256": "9df0a55a3176d273bcfd09e37c6a35c8f4197cee2ee627beb867fbfaaf2b0c13"
+    }
+  },
+  "points": {
+    "REST_REAR": {
+      "bow": [
+        {
+          "i": 1,
+          "position": [
+            0.34625,
+            0.7734611,
+            0.084174
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.5511881,
+            1.045408,
+            0.2801251
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 3,
+          "position": [
+            0.2789879,
+            0.4908648,
+            -0.1608082
+          ],
+          "world_error": 4e-08
+        }
+      ],
+      "quiver": [
+        {
+          "i": 1,
+          "position": [
+            -0.065,
+            1.1358329,
+            -0.2293271
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.0450391,
+            1.4236424,
+            -0.2697168
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.1664008,
+            0.8654358,
+            -0.2110677
+          ],
+          "world_error": 6e-08
+        }
+      ],
+      "scabbard": [
+        {
+          "i": 1,
+          "position": [
+            -0.3,
+            0.905,
+            -0.122
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            -0.4540899,
+            0.2316932,
+            -0.2362266
+          ],
+          "world_error": 6e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.4100603,
+            0.7570229,
+            -0.1773368
+          ],
+          "world_error": 7e-08
+        }
+      ]
+    },
+    "WALK_FRONT": {
+      "bow": [
+        {
+          "i": 1,
+          "position": [
+            0.34625,
+            0.8211046,
+            0.2198474
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.5511881,
+            1.1442373,
+            0.3089393
+          ],
+          "world_error": 8e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.2789879,
+            0.470929,
+            0.0884931
+          ],
+          "world_error": 6e-08
+        }
+      ],
+      "quiver": [
+        {
+          "i": 1,
+          "position": [
+            -0.065,
+            1.14,
+            -0.23
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.0450391,
+            1.4284949,
+            -0.2651613
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.1664008,
+            0.8693161,
+            -0.2166494
+          ],
+          "world_error": 6e-08
+        }
+      ],
+      "scabbard": [
+        {
+          "i": 1,
+          "position": [
+            -0.3,
+            0.905,
+            -0.122
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            -0.4540899,
+            0.2316932,
+            -0.2362266
+          ],
+          "world_error": 6e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.4100603,
+            0.7570229,
+            -0.1773368
+          ],
+          "world_error": 7e-08
+        }
+      ]
+    },
+    "WALK_SIDE": {
+      "bow": [
+        {
+          "i": 1,
+          "position": [
+            0.34625,
+            0.7768539,
+            0.0442594
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.5511881,
+            1.0533761,
+            0.2336993
+          ],
+          "world_error": 1e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.2789879,
+            0.4885212,
+            -0.1939448
+          ],
+          "world_error": 5e-08
+        }
+      ],
+      "quiver": [
+        {
+          "i": 1,
+          "position": [
+            -0.065,
+            1.14,
+            -0.23
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.0450391,
+            1.4284949,
+            -0.2651613
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.1664008,
+            0.8693161,
+            -0.2166494
+          ],
+          "world_error": 6e-08
+        }
+      ],
+      "scabbard": [
+        {
+          "i": 1,
+          "position": [
+            -0.3,
+            0.905,
+            -0.122
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            -0.4540899,
+            0.2316932,
+            -0.2362266
+          ],
+          "world_error": 6e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.4100603,
+            0.7570229,
+            -0.1773368
+          ],
+          "world_error": 7e-08
+        }
+      ]
+    },
+    "WALK_HIGH": {
+      "bow": [
+        {
+          "i": 1,
+          "position": [
+            0.34625,
+            0.7741481,
+            -0.0103502
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.5511881,
+            1.0308652,
+            0.2051687
+          ],
+          "world_error": 1e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.2789879,
+            0.5104355,
+            -0.275553
+          ],
+          "world_error": 7e-08
+        }
+      ],
+      "quiver": [
+        {
+          "i": 1,
+          "position": [
+            -0.065,
+            1.14,
+            -0.23
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.0450391,
+            1.4284949,
+            -0.2651613
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.1664008,
+            0.8693161,
+            -0.2166494
+          ],
+          "world_error": 6e-08
+        }
+      ],
+      "scabbard": [
+        {
+          "i": 1,
+          "position": [
+            -0.3,
+            0.905,
+            -0.122
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            -0.4540899,
+            0.2316932,
+            -0.2362266
+          ],
+          "world_error": 6e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            -0.4100603,
+            0.7570229,
+            -0.1773368
+          ],
+          "world_error": 7e-08
+        }
+      ]
+    },
+    "TURN_EQUIPPED": {
+      "bow": [
+        {
+          "i": 1,
+          "position": [
+            0.4243597,
+            0.7800222,
+            0.1053117
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.4450308,
+            1.065469,
+            0.3744668
+          ],
+          "world_error": 7e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.5350727,
+            0.4803968,
+            -0.1005242
+          ],
+          "world_error": 8e-08
+        }
+      ],
+      "quiver": [
+        {
+          "i": 1,
+          "position": [
+            0.3466727,
+            1.14,
+            -0.3985965
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.4493448,
+            1.4284949,
+            -0.3456499
+          ],
+          "world_error": 3e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.2655312,
+            0.8693161,
+            -0.4608574
+          ],
+          "world_error": 7e-08
+        }
+      ],
+      "scabbard": [
+        {
+          "i": 1,
+          "position": [
+            0.104135,
+            0.905,
+            -0.4883991
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.0759475,
+            0.2316932,
+            -0.6781275
+          ],
+          "world_error": 6e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.0654397,
+            0.7570229,
+            -0.6053525
+          ],
+          "world_error": 9e-08
+        }
+      ]
+    },
+    "TURN_REEQUIPPED": {
+      "bow": [
+        {
+          "i": 1,
+          "position": [
+            0.4243597,
+            0.7800222,
+            0.1053117
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.4450308,
+            1.065469,
+            0.3744668
+          ],
+          "world_error": 7e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.5350727,
+            0.4803968,
+            -0.1005242
+          ],
+          "world_error": 8e-08
+        }
+      ],
+      "quiver": [
+        {
+          "i": 1,
+          "position": [
+            0.3466727,
+            1.14,
+            -0.3985965
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.4493448,
+            1.4284949,
+            -0.3456499
+          ],
+          "world_error": 3e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.2655312,
+            0.8693161,
+            -0.4608574
+          ],
+          "world_error": 7e-08
+        }
+      ],
+      "scabbard": [
+        {
+          "i": 1,
+          "position": [
+            0.104135,
+            0.905,
+            -0.4883991
+          ],
+          "world_error": 0.0
+        },
+        {
+          "i": 2,
+          "position": [
+            0.0759475,
+            0.2316932,
+            -0.6781275
+          ],
+          "world_error": 6e-08
+        },
+        {
+          "i": 3,
+          "position": [
+            0.0654397,
+            0.7570229,
+            -0.6053525
+          ],
+          "world_error": 9e-08
+        }
+      ]
+    }
+  },
+  "lowest_prop_y": 0.0856632,
+  "lowest_bow_y": 0.1500543
+}
