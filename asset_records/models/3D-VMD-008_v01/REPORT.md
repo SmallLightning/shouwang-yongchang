@@ -24,3 +24,12 @@
 
 [通用挂点 3D-SHR-016](../../../docs/3D_ASSET_CATALOG.md)仍由游戏线登记。手／背／腰的运行节点名、位置与旋转在本页均保留 TBD。当前预览为独立装备与既有箭囊试装证据。VMD-008 的正侧背顶、步行跟随及卸装，仍须在获批源和正式挂点到位后取证。成品审批沿用[团队审图入口](https://github.com/SmallLightning/shouwang-yongchang/issues/2#issuecomment-7335457184)。
 
+Dora 1.10.2.17 的[挂接运行探针](runtime-attachment-v01/REPORT.md)已对四个 R1 装配稿取证。手、胸、髋和脚节点可识别且调用返回成功，数值探针和弓箭手可见标记均未呈现随动作跟随。正式装备接入仍需验证实际挂载路径和偏移。
+
+[实体装备试景](runtime-attachment-v01/equipment-follow/REPORT.md)已在 R1 弓箭手上复验弓、箭囊和刀鞘。三个外置节点覆盖手、背、腰。Dora 同帧卸下与装回的截图逐像素复核，候选局部偏移与正式挂点仍分开记。
+
+[长枪、盾牌实装](runtime-attachment-v01/spear-shield-follow/REPORT.md)补查两个实际角色、同姿卸装和源模型离散相交。正式双持、盾上举、同步刀盾和游戏线接入仍待确认。
+
+[完整盾与破盾同一挂点切换](runtime-attachment-v01/shield-damage-swap/REPORT.md)以同版刀盾兵在 Dora 跑完五个机位的完整、破损、卸下和装回。候选挂点的控制点和展示包围盒重合。步行后斜视一组仍无法识别盾缺口，正式镜头下需复验。
+
+[v04 三兵种直行持具与刀鞘复验](runtime-attachment-v01/equipped-walk-v04/REPORT.md)找到原刀鞘挂位与右臂横穿。只后移会与箭囊横穿，外移加后移的试景挂位在 v03、v04 各 481 个姿态中未检出非握持表面横穿。正式挂扣、离腰距离和动作覆盖待复验。

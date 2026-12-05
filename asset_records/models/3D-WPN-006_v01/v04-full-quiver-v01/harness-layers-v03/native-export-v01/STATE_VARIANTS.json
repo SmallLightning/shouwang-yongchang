@@ -1,0 +1,85 @@
+{
+  "native-one-out": {
+    "sha256": "79de56ed4f59313e4dd73c79c2f23a6823d581813b2ea058da0680cd09f479f0",
+    "remaining_nodes": 186,
+    "removed": [
+      "arrow_slot_3"
+    ],
+    "clips_unchanged": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "payload_unchanged": true
+  },
+  "native-empty": {
+    "sha256": "ab0d8c0417169456ff90afc22124d77b66df0ad216d59039e14a641fbab2bbe3",
+    "remaining_nodes": 182,
+    "removed": [
+      "arrow_slot_1",
+      "arrow_slot_2",
+      "arrow_slot_3",
+      "arrow_slot_4",
+      "arrow_slot_5"
+    ],
+    "clips_unchanged": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "payload_unchanged": true
+  },
+  "native-worn": {
+    "sha256": "5c1deefb28b69e9b5380e2079a152c2fc94fc70fbf9fd1c680447c96ef2bc9bb",
+    "remaining_nodes": 183,
+    "removed": [
+      "bow_stepped_body",
+      "bow_grip",
+      "bow_visual_string",
+      "C4 bow"
+    ],
+    "clips_unchanged": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "payload_unchanged": true
+  },
+  "native-worn-empty": {
+    "sha256": "5f0e3b2ce7f2f2aa0c65b456e6ca80de87b7087335e2b68ac893270b2bf560f7",
+    "remaining_nodes": 178,
+    "removed": [
+      "bow_stepped_body",
+      "bow_grip",
+      "bow_visual_string",
+      "C4 bow",
+      "arrow_slot_1",
+      "arrow_slot_2",
+      "arrow_slot_3",
+      "arrow_slot_4",
+      "arrow_slot_5"
+    ],
+    "clips_unchanged": [
+      "Idle",
+      "RaiseHand",
+      "BendKnee",
+      "TurnHead",
+      "Walk",
+      "CrossArms",
+      "DeepBend"
+    ],
+    "payload_unchanged": true
+  }
+}

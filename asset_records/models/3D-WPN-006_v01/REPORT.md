@@ -40,3 +40,11 @@ Dora SSR 1.10.2.17 实际加载本版 [3D-WPN-006_quiver_DRAFT_v01.glb](3D-WPN-0
 | [3D-WPN-006_FIT_WALK_DRAFT_v01.png](previews/3D-WPN-006_FIT_WALK_DRAFT_v01.png) | `ee449aecf6ead08bf52eea5db68f76fdc53bff8476d7d70432b10f15735a132d` |
 | [3D-WPN-006_FULL_DRAFT_v01.png](previews/3D-WPN-006_FULL_DRAFT_v01.png) | `862f8f1e128f670f1c44903e40ec76af9a898481ec586df1f7bdf9f157a18665` |
 | [3D-WPN-006_REAR_DRAFT_v01.png](previews/3D-WPN-006_REAR_DRAFT_v01.png) | `a09c8eebd4295e26418f851459d0ed96bcc685005dfae387ce65d20261ba07c2` |
+
+[空满对照与五件换用试景](full-quiver-check-v01/REPORT.md)保留本版原占位外观，并记录五件独立候选模型在原占位位置发生的两组尾羽交叠。
+
+[五箭满囊试装 v02](full-quiver-check-v02/REPORT.md)微调平面槽位，消除了前一试景的两组尾羽交叠，并保留原箭囊和五支箭的高低关系。
+
+[满载动态佩戴试景](quiver-wear-motion-v01/REPORT.md)在原弓箭手上复验五支箭、囊体和背带，覆盖抬臂、屈臂、转头、同相位转身与步行取样。
+
+[v04 满囊与 C4 弓联检](v04-full-quiver-v01/REPORT.md)补查同载步态、原编队和同姿空满。0.250 挂位的取样穿插筛查通过，正面图仍缺候选图的跨胸带视觉，佩戴外观预审未通过。

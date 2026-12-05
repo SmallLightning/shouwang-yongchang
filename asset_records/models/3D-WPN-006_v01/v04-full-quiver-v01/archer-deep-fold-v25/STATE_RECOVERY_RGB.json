@@ -1,0 +1,232 @@
+{
+  "pre_and_post_Phases": {
+    "AFTER_IDLE": {
+      "seconds": [
+        0.250000447,
+        0.250000447
+      ],
+      "unreset": {
+        "count": 8971,
+        "bbox": [
+          620,
+          352,
+          755,
+          454
+        ]
+      },
+      "explicit_zero": {
+        "count": 0,
+        "bbox": []
+      }
+    },
+    "REPEAT_IDLE": {
+      "seconds": [
+        0.250000447,
+        0.250731766
+      ],
+      "unreset": {
+        "count": 9101,
+        "bbox": [
+          480,
+          0,
+          761,
+          454
+        ]
+      },
+      "explicit_zero": {
+        "count": 130,
+        "bbox": [
+          480,
+          0,
+          761,
+          451
+        ]
+      }
+    },
+    "AFTER_WALK": {
+      "seconds": [
+        0.050000098,
+        0.050000098
+      ],
+      "unreset": {
+        "count": 14782,
+        "bbox": [
+          521,
+          348,
+          758,
+          459
+        ]
+      },
+      "explicit_zero": {
+        "count": 0,
+        "bbox": []
+      }
+    },
+    "REPEAT_WALK": {
+      "seconds": [
+        0.050000098,
+        0.050000098
+      ],
+      "unreset": {
+        "count": 14782,
+        "bbox": [
+          521,
+          348,
+          758,
+          459
+        ]
+      },
+      "explicit_zero": {
+        "count": 0,
+        "bbox": []
+      }
+    },
+    "AFTER_BEND": {
+      "seconds": [
+        0.500001073,
+        0.500001073
+      ],
+      "unreset": {
+        "count": 13842,
+        "bbox": [
+          521,
+          331,
+          759,
+          435
+        ]
+      },
+      "explicit_zero": {
+        "count": 0,
+        "bbox": []
+      }
+    }
+  },
+  "before_input_sha256": "d4acf7083bd385d9c3440cde9e3c0ac05fa4da0f7fc3bd72ff4f767796479232",
+  "reset_input_sha256": "68524c79c8388714366967a9c6d10609695b3445254c9c44163eb0ecfde95ed9",
+  "same_frame_pairs": {
+    "AFTER_BEND": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 13842,
+      "box": [
+        521,
+        331,
+        759,
+        435
+      ]
+    },
+    "AFTER_IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 8971,
+      "box": [
+        620,
+        352,
+        755,
+        454
+      ]
+    },
+    "AFTER_WALK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 14782,
+      "box": [
+        521,
+        348,
+        758,
+        459
+      ]
+    },
+    "BOOT": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.265749693,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "DEEP_LEFT": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "DEEP_RIGHT": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "PRE_BEND": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "PRE_IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "PRE_WALK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 0,
+      "box": []
+    },
+    "REPEAT_IDLE": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250731766,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 8971,
+      "box": [
+        620,
+        352,
+        755,
+        454
+      ]
+    },
+    "REPEAT_WALK": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.050000098,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 14782,
+      "box": [
+        521,
+        348,
+        758,
+        459
+      ]
+    }
+  }
+}

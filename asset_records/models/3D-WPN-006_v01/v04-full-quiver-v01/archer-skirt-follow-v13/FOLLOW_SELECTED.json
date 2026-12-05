@@ -1,0 +1,218 @@
+{
+  "local_peak_rx_deg_y_bb_z_bb": {
+    "BendKnee": {
+      "front skirt panel R": {
+        "peak": [
+          1.3412,
+          0.066,
+          0.0426
+        ],
+        "weight": "bend",
+        "base": [
+          239.86,
+          {
+            "short sash tab": 37,
+            "tall sash tab": 37,
+            "upper trouser leg R": 3,
+            "front sash pocket fold": 1
+          }
+        ],
+        "candidate": [
+          182.09819550395568,
+          {
+            "short sash tab": 37,
+            "tall sash tab": 37
+          }
+        ]
+      },
+      "short sash tab": {
+        "peak": [
+          18.3519,
+          0.12,
+          -0.2635
+        ],
+        "weight": "bend",
+        "base": [
+          209.898,
+          {
+            "front skirt panel R": 37,
+            "upper trouser leg R": 3
+          }
+        ],
+        "candidate": [
+          161.4364072854072,
+          {
+            "front skirt panel R": 37
+          }
+        ]
+      },
+      "tall sash tab": {
+        "peak": [
+          24.7273,
+          0.0683,
+          -0.2058
+        ],
+        "weight": "bend",
+        "base": [
+          332.278,
+          {
+            "front skirt panel R": 37,
+            "upper trouser leg R": 11
+          }
+        ],
+        "candidate": [
+          19.157133378650688,
+          {
+            "front skirt panel R": 2
+          }
+        ]
+      }
+    },
+    "DeepBend": {
+      "front skirt panel L": {
+        "peak": [
+          -5.8506,
+          -0.1448,
+          -0.4663
+        ],
+        "weight": "bend",
+        "pivot": [
+          0,
+          0.44,
+          -0.53
+        ],
+        "base": [
+          238.652,
+          {
+            "waist jacket": 5,
+            "front waist fold": 3,
+            "upper trouser leg L": 3
+          }
+        ],
+        "candidate": [
+          76.86010520435103,
+          {
+            "waist jacket": 3
+          }
+        ]
+      },
+      "front skirt panel R": {
+        "peak": [
+          -8,
+          -0.4,
+          -0.49
+        ],
+        "weight": "bend",
+        "pivot": [
+          0,
+          0.44,
+          -0.53
+        ],
+        "candidate": [
+          1545.7483556102982,
+          {
+            "short sash tab": 18,
+            "tall sash tab": 24,
+            "upper trouser leg R": 19,
+            "front sash pocket fold": 16,
+            "v05 continuous crossbody hemp": 15,
+            "front sash pocket facing": 13,
+            "waist jacket": 1,
+            "outer trouser fold R": 1
+          }
+        ]
+      },
+      "short sash tab": {
+        "peak": [
+          41.0272,
+          0.1182,
+          -0.2361
+        ],
+        "weight": "bend",
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "base": [
+          525.532,
+          {
+            "front skirt panel R": 30,
+            "upper trouser leg R": 17
+          }
+        ],
+        "candidate": [
+          198.73079338657197,
+          {
+            "front skirt panel R": 37
+          }
+        ]
+      },
+      "tall sash tab": {
+        "peak": [
+          48.4496,
+          0.0934,
+          -0.2111
+        ],
+        "weight": "bend",
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "base": [
+          649.844,
+          {
+            "front skirt panel R": 37,
+            "upper trouser leg R": 21
+          }
+        ],
+        "candidate": [
+          89.15288759673479,
+          {
+            "front skirt panel R": 7
+          }
+        ]
+      }
+    },
+    "Walk": {
+      "back skirt panel R": {
+        "peak": [
+          -0.1592,
+          0.0013,
+          -0.0665
+        ],
+        "weight": "rear_register",
+        "base": [
+          48.448,
+          {
+            "rear sash pocket fold": 4
+          }
+        ],
+        "candidate": [
+          0.08889624156436204,
+          {}
+        ]
+      },
+      "tall sash tab": {
+        "peak": [
+          2.1597,
+          0.0064,
+          -0.0548
+        ],
+        "weight": "front_register",
+        "base": [
+          61.786,
+          {
+            "front skirt panel R": 11,
+            "upper trouser leg R": 1
+          }
+        ],
+        "candidate": [
+          0.137120404341229,
+          {}
+        ]
+      }
+    }
+  }
+}

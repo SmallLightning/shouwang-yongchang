@@ -1,0 +1,1836 @@
+{
+  "epsilon_model_units": 1e-07,
+  "samples": 481,
+  "cases": {
+    "3D-SOL-001": {
+      "v03": {
+        "body": {
+          "bow": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 481,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          },
+          "quiver": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 0,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          },
+          "scabbard": {
+            "crossing_frames": 130,
+            "allowed_grip_frames": 0,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {
+              "HandR/saber_scabbard": 4606,
+              "ForearmR/saber_scabbard": 9228
+            },
+            "samples": [
+              {
+                "phase": 0.0,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00208333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00416667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00625,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00833333,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.01041667,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.0125,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.01458333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.01666667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.01875,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.02083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.02291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.025,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.02708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.02916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.03125,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.03333333,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.03541667,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 108
+                }
+              },
+              {
+                "phase": 0.0375,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.03958333,
+                "pairs": {
+                  "HandR/saber_scabbard": 71,
+                  "ForearmR/saber_scabbard": 99
+                }
+              },
+              {
+                "phase": 0.04166667,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 95
+                }
+              },
+              {
+                "phase": 0.04375,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 96
+                }
+              },
+              {
+                "phase": 0.04583333,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 92
+                }
+              },
+              {
+                "phase": 0.04791667,
+                "pairs": {
+                  "HandR/saber_scabbard": 68,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.05,
+                "pairs": {
+                  "HandR/saber_scabbard": 64,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.05208333,
+                "pairs": {
+                  "HandR/saber_scabbard": 58,
+                  "ForearmR/saber_scabbard": 89
+                }
+              },
+              {
+                "phase": 0.05416667,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 87
+                }
+              },
+              {
+                "phase": 0.05625,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.05833333,
+                "pairs": {
+                  "HandR/saber_scabbard": 48,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.06041667,
+                "pairs": {
+                  "HandR/saber_scabbard": 44,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.0625,
+                "pairs": {
+                  "HandR/saber_scabbard": 34,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.06458333,
+                "pairs": {
+                  "HandR/saber_scabbard": 32,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.06666667,
+                "pairs": {
+                  "HandR/saber_scabbard": 26,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.06875,
+                "pairs": {
+                  "HandR/saber_scabbard": 24,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.07083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 8,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.07291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.075,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 76
+                }
+              },
+              {
+                "phase": 0.07708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 72
+                }
+              },
+              {
+                "phase": 0.07916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 4,
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.08125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.08333333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 73
+                }
+              },
+              {
+                "phase": 0.08541667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.0875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.08958333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 66
+                }
+              },
+              {
+                "phase": 0.09166667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 60
+                }
+              },
+              {
+                "phase": 0.09375,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.09583333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.09791667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 52
+                }
+              },
+              {
+                "phase": 0.1,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 46
+                }
+              },
+              {
+                "phase": 0.10208333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.10416667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.10625,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 42
+                }
+              },
+              {
+                "phase": 0.10833333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 34
+                }
+              },
+              {
+                "phase": 0.11041667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.1125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.11458333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 27
+                }
+              },
+              {
+                "phase": 0.11666667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 23
+                }
+              },
+              {
+                "phase": 0.11875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.12083333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.12291667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 6
+                }
+              },
+              {
+                "phase": 0.125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.12708333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.12916667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.13125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.13333333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 4
+                }
+              },
+              {
+                "phase": 0.86666667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 4
+                }
+              },
+              {
+                "phase": 0.86875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.87083333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.87291667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.87708333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 6
+                }
+              },
+              {
+                "phase": 0.87916667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.88125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.88333333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 23
+                }
+              },
+              {
+                "phase": 0.88541667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 27
+                }
+              },
+              {
+                "phase": 0.8875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.88958333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.89166667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 34
+                }
+              },
+              {
+                "phase": 0.89375,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 42
+                }
+              },
+              {
+                "phase": 0.89583333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.89791667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.9,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 46
+                }
+              },
+              {
+                "phase": 0.90208333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 52
+                }
+              },
+              {
+                "phase": 0.90416667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.90625,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.90833333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 60
+                }
+              },
+              {
+                "phase": 0.91041667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 66
+                }
+              },
+              {
+                "phase": 0.9125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.91458333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.91666667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 73
+                }
+              },
+              {
+                "phase": 0.91875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.92083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 4,
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.92291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 72
+                }
+              },
+              {
+                "phase": 0.925,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 76
+                }
+              },
+              {
+                "phase": 0.92708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.92916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 8,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.93125,
+                "pairs": {
+                  "HandR/saber_scabbard": 24,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.93333333,
+                "pairs": {
+                  "HandR/saber_scabbard": 26,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.93541667,
+                "pairs": {
+                  "HandR/saber_scabbard": 32,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.9375,
+                "pairs": {
+                  "HandR/saber_scabbard": 34,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.93958333,
+                "pairs": {
+                  "HandR/saber_scabbard": 44,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.94166667,
+                "pairs": {
+                  "HandR/saber_scabbard": 48,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.94375,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.94583333,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 87
+                }
+              },
+              {
+                "phase": 0.94791667,
+                "pairs": {
+                  "HandR/saber_scabbard": 58,
+                  "ForearmR/saber_scabbard": 89
+                }
+              },
+              {
+                "phase": 0.95,
+                "pairs": {
+                  "HandR/saber_scabbard": 64,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.95208333,
+                "pairs": {
+                  "HandR/saber_scabbard": 68,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.95416667,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 92
+                }
+              },
+              {
+                "phase": 0.95625,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 96
+                }
+              },
+              {
+                "phase": 0.95833333,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 95
+                }
+              },
+              {
+                "phase": 0.96041667,
+                "pairs": {
+                  "HandR/saber_scabbard": 71,
+                  "ForearmR/saber_scabbard": 99
+                }
+              },
+              {
+                "phase": 0.9625,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.96458333,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 108
+                }
+              },
+              {
+                "phase": 0.96666667,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.96875,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.97083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.97291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.975,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.97708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.97916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.98125,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.98333333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.98541667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.9875,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.98958333,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99166667,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99375,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99583333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99791667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 1.0,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              }
+            ]
+          }
+        },
+        "prop_prop_crossing_phases": {}
+      },
+      "v04": {
+        "body": {
+          "bow": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 481,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          },
+          "quiver": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 0,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          },
+          "scabbard": {
+            "crossing_frames": 130,
+            "allowed_grip_frames": 0,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {
+              "HandR/saber_scabbard": 4606,
+              "ForearmR/saber_scabbard": 9228
+            },
+            "samples": [
+              {
+                "phase": 0.0,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00208333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00416667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00625,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.00833333,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.01041667,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.0125,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.01458333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.01666667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.01875,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.02083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.02291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.025,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.02708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.02916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.03125,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.03333333,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.03541667,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 108
+                }
+              },
+              {
+                "phase": 0.0375,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.03958333,
+                "pairs": {
+                  "HandR/saber_scabbard": 71,
+                  "ForearmR/saber_scabbard": 99
+                }
+              },
+              {
+                "phase": 0.04166667,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 95
+                }
+              },
+              {
+                "phase": 0.04375,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 96
+                }
+              },
+              {
+                "phase": 0.04583333,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 92
+                }
+              },
+              {
+                "phase": 0.04791667,
+                "pairs": {
+                  "HandR/saber_scabbard": 68,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.05,
+                "pairs": {
+                  "HandR/saber_scabbard": 64,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.05208333,
+                "pairs": {
+                  "HandR/saber_scabbard": 58,
+                  "ForearmR/saber_scabbard": 89
+                }
+              },
+              {
+                "phase": 0.05416667,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 87
+                }
+              },
+              {
+                "phase": 0.05625,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.05833333,
+                "pairs": {
+                  "HandR/saber_scabbard": 48,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.06041667,
+                "pairs": {
+                  "HandR/saber_scabbard": 44,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.0625,
+                "pairs": {
+                  "HandR/saber_scabbard": 34,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.06458333,
+                "pairs": {
+                  "HandR/saber_scabbard": 32,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.06666667,
+                "pairs": {
+                  "HandR/saber_scabbard": 26,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.06875,
+                "pairs": {
+                  "HandR/saber_scabbard": 24,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.07083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 8,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.07291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.075,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 76
+                }
+              },
+              {
+                "phase": 0.07708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 72
+                }
+              },
+              {
+                "phase": 0.07916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 4,
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.08125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.08333333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 73
+                }
+              },
+              {
+                "phase": 0.08541667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.0875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.08958333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 66
+                }
+              },
+              {
+                "phase": 0.09166667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 60
+                }
+              },
+              {
+                "phase": 0.09375,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.09583333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.09791667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 52
+                }
+              },
+              {
+                "phase": 0.1,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 46
+                }
+              },
+              {
+                "phase": 0.10208333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.10416667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.10625,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 42
+                }
+              },
+              {
+                "phase": 0.10833333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 34
+                }
+              },
+              {
+                "phase": 0.11041667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.1125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.11458333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 27
+                }
+              },
+              {
+                "phase": 0.11666667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 23
+                }
+              },
+              {
+                "phase": 0.11875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.12083333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.12291667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 6
+                }
+              },
+              {
+                "phase": 0.125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.12708333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.12916667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.13125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.13333333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 4
+                }
+              },
+              {
+                "phase": 0.86666667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 4
+                }
+              },
+              {
+                "phase": 0.86875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.87083333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.87291667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 8
+                }
+              },
+              {
+                "phase": 0.87708333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 6
+                }
+              },
+              {
+                "phase": 0.87916667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.88125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 12
+                }
+              },
+              {
+                "phase": 0.88333333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 23
+                }
+              },
+              {
+                "phase": 0.88541667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 27
+                }
+              },
+              {
+                "phase": 0.8875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.88958333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 29
+                }
+              },
+              {
+                "phase": 0.89166667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 34
+                }
+              },
+              {
+                "phase": 0.89375,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 42
+                }
+              },
+              {
+                "phase": 0.89583333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.89791667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 44
+                }
+              },
+              {
+                "phase": 0.9,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 46
+                }
+              },
+              {
+                "phase": 0.90208333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 52
+                }
+              },
+              {
+                "phase": 0.90416667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.90625,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 56
+                }
+              },
+              {
+                "phase": 0.90833333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 60
+                }
+              },
+              {
+                "phase": 0.91041667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 66
+                }
+              },
+              {
+                "phase": 0.9125,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.91458333,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 68
+                }
+              },
+              {
+                "phase": 0.91666667,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 73
+                }
+              },
+              {
+                "phase": 0.91875,
+                "pairs": {
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.92083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 4,
+                  "ForearmR/saber_scabbard": 71
+                }
+              },
+              {
+                "phase": 0.92291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 72
+                }
+              },
+              {
+                "phase": 0.925,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 76
+                }
+              },
+              {
+                "phase": 0.92708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 6,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.92916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 8,
+                  "ForearmR/saber_scabbard": 77
+                }
+              },
+              {
+                "phase": 0.93125,
+                "pairs": {
+                  "HandR/saber_scabbard": 24,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.93333333,
+                "pairs": {
+                  "HandR/saber_scabbard": 26,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.93541667,
+                "pairs": {
+                  "HandR/saber_scabbard": 32,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.9375,
+                "pairs": {
+                  "HandR/saber_scabbard": 34,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.93958333,
+                "pairs": {
+                  "HandR/saber_scabbard": 44,
+                  "ForearmR/saber_scabbard": 81
+                }
+              },
+              {
+                "phase": 0.94166667,
+                "pairs": {
+                  "HandR/saber_scabbard": 48,
+                  "ForearmR/saber_scabbard": 79
+                }
+              },
+              {
+                "phase": 0.94375,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 85
+                }
+              },
+              {
+                "phase": 0.94583333,
+                "pairs": {
+                  "HandR/saber_scabbard": 54,
+                  "ForearmR/saber_scabbard": 87
+                }
+              },
+              {
+                "phase": 0.94791667,
+                "pairs": {
+                  "HandR/saber_scabbard": 58,
+                  "ForearmR/saber_scabbard": 89
+                }
+              },
+              {
+                "phase": 0.95,
+                "pairs": {
+                  "HandR/saber_scabbard": 64,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.95208333,
+                "pairs": {
+                  "HandR/saber_scabbard": 68,
+                  "ForearmR/saber_scabbard": 86
+                }
+              },
+              {
+                "phase": 0.95416667,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 92
+                }
+              },
+              {
+                "phase": 0.95625,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 96
+                }
+              },
+              {
+                "phase": 0.95833333,
+                "pairs": {
+                  "HandR/saber_scabbard": 69,
+                  "ForearmR/saber_scabbard": 95
+                }
+              },
+              {
+                "phase": 0.96041667,
+                "pairs": {
+                  "HandR/saber_scabbard": 71,
+                  "ForearmR/saber_scabbard": 99
+                }
+              },
+              {
+                "phase": 0.9625,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.96458333,
+                "pairs": {
+                  "HandR/saber_scabbard": 73,
+                  "ForearmR/saber_scabbard": 108
+                }
+              },
+              {
+                "phase": 0.96666667,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.96875,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.97083333,
+                "pairs": {
+                  "HandR/saber_scabbard": 77,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.97291667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.975,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.97708333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.97916667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 105
+                }
+              },
+              {
+                "phase": 0.98125,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 107
+                }
+              },
+              {
+                "phase": 0.98333333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.98541667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 104
+                }
+              },
+              {
+                "phase": 0.9875,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.98958333,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99166667,
+                "pairs": {
+                  "HandR/saber_scabbard": 81,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99375,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99583333,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 0.99791667,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              },
+              {
+                "phase": 1.0,
+                "pairs": {
+                  "HandR/saber_scabbard": 79,
+                  "ForearmR/saber_scabbard": 103
+                }
+              }
+            ]
+          }
+        },
+        "prop_prop_crossing_phases": {}
+      }
+    },
+    "3D-SOL-002": {
+      "v03": {
+        "body": {
+          "spear": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 481,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          }
+        },
+        "prop_prop_crossing_phases": {}
+      },
+      "v04": {
+        "body": {
+          "spear": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 481,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          }
+        },
+        "prop_prop_crossing_phases": {}
+      }
+    },
+    "3D-SOL-003": {
+      "v03": {
+        "body": {
+          "shield": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 481,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          }
+        },
+        "prop_prop_crossing_phases": {}
+      },
+      "v04": {
+        "body": {
+          "shield": {
+            "crossing_frames": 0,
+            "allowed_grip_frames": 481,
+            "non_transverse_frames": 0,
+            "crossings_by_bone_and_group": {},
+            "samples": []
+          }
+        },
+        "prop_prop_crossing_phases": {}
+      }
+    }
+  }
+}

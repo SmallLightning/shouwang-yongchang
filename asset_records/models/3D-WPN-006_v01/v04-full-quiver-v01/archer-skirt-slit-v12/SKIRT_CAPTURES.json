@@ -1,0 +1,248 @@
+{
+  "same_pose": {
+    "BEND_R": {
+      "pose": {
+        "clip": "BendKnee",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 8990,
+      "box": [
+        523,
+        314,
+        750,
+        424
+      ]
+    },
+    "CROSS": {
+      "pose": {
+        "clip": "CrossArms",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 18621,
+      "box": [
+        509,
+        313,
+        769,
+        422
+      ]
+    },
+    "DEEP_L": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 5589,
+      "box": [
+        550,
+        294,
+        757,
+        453
+      ]
+    },
+    "DEEP_R": {
+      "pose": {
+        "clip": "DeepBend",
+        "t": 0.500001073,
+        "variant": "newnobow"
+      },
+      "changed_pixels": 6675,
+      "box": [
+        523,
+        293,
+        730,
+        451
+      ]
+    },
+    "STAND_FRONT": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.272911787,
+        "variant": "new"
+      },
+      "changed_pixels": 15624,
+      "box": [
+        521,
+        325,
+        758,
+        430
+      ]
+    },
+    "STAND_R": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "new"
+      },
+      "changed_pixels": 6534,
+      "box": [
+        533,
+        326,
+        750,
+        422
+      ]
+    },
+    "STAND_REAR": {
+      "pose": {
+        "clip": "Idle",
+        "t": 0.250000447,
+        "variant": "new"
+      },
+      "changed_pixels": 16344,
+      "box": [
+        523,
+        326,
+        759,
+        419
+      ]
+    },
+    "WALK_FRONT": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.500001073,
+        "variant": "new"
+      },
+      "changed_pixels": 16194,
+      "box": [
+        523,
+        328,
+        759,
+        447
+      ]
+    },
+    "WALK_L": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.500001073,
+        "variant": "new"
+      },
+      "changed_pixels": 13421,
+      "box": [
+        517,
+        337,
+        734,
+        454
+      ]
+    },
+    "WALK_R": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.233333752,
+        "variant": "new"
+      },
+      "changed_pixels": 6248,
+      "box": [
+        538,
+        315,
+        749,
+        411
+      ]
+    },
+    "WALK_REAR": {
+      "pose": {
+        "clip": "Walk",
+        "t": 0.733335018,
+        "variant": "new"
+      },
+      "changed_pixels": 16036,
+      "box": [
+        523,
+        315,
+        759,
+        409
+      ]
+    }
+  },
+  "native_frames": {
+    "STAND_FRONT_OLD": {
+      "clock": 0.3402219,
+      "sha256": "285f780274f6c0460965c5b8187adce860d8c891f8243d1b7ba992e9d97d7f98"
+    },
+    "STAND_FRONT_NEW": {
+      "clock": 0.5068375,
+      "sha256": "e4bb9a7361e46fa0ff59370ae60bf6fe5d6453db4832b4e7317265f080e9fcbd"
+    },
+    "STAND_REAR_OLD": {
+      "clock": 0.9234614,
+      "sha256": "ccb3166933779a1beb3df09a875c49659e657f815d66abbbbcaff79816b73562"
+    },
+    "STAND_REAR_NEW": {
+      "clock": 1.0901091,
+      "sha256": "efa4cbcd535a4de0321c0d8f5d23eee9177ceb30f0eb44ca90adcf2acf62239a"
+    },
+    "STAND_R_OLD": {
+      "clock": 1.5068161,
+      "sha256": "c06ab4002d5930789cbc9ab88939b28bee1bac5bc14a4da8f5b0adfc582f32df"
+    },
+    "STAND_R_NEW": {
+      "clock": 1.6734654,
+      "sha256": "f7e2b9277c0fe3c9fd73287d76b59ccd09eea459fd67d9b473289fbef3d54f53"
+    },
+    "WALK_R_OLD": {
+      "clock": 2.0734833,
+      "sha256": "e31213b83014165071ae40cf33e484cc15ea8dc3c48329af531f63cc635fcc9d"
+    },
+    "WALK_R_NEW": {
+      "clock": 2.2401418,
+      "sha256": "930534ea4cdb0c8ab08e2844237a04abc3f467c32a69815e094b3520a5ba9cfb"
+    },
+    "WALK_L_OLD": {
+      "clock": 2.9067816,
+      "sha256": "8ed65ee0303e21c9b51cc872b78aae3b2715a3999b3b78f75c2bb13b9c05202e"
+    },
+    "WALK_L_NEW": {
+      "clock": 3.0734856,
+      "sha256": "a4533df4ea7a827bb3cd152286b1c65b8a05243528f2de9af0d1041813b5753b"
+    },
+    "WALK_FRONT_OLD": {
+      "clock": 3.7402052,
+      "sha256": "f5b2b33f0ec20878a080778606f8166b0ae2117b5c8c71156b0a551408afe15f"
+    },
+    "WALK_FRONT_NEW": {
+      "clock": 3.9068117,
+      "sha256": "8069508ff566120ee7f60920914a000fbb378f4c62a5465d06b1d6abd079d289"
+    },
+    "WALK_REAR_OLD": {
+      "clock": 4.8068661,
+      "sha256": "f3dc320fd3d2515876f46a92179e010b4b3684e614109b5ad102ca1be0a30216"
+    },
+    "WALK_REAR_NEW": {
+      "clock": 4.9735121,
+      "sha256": "3e229126fed14a3ca0448f524b8e82b9598cd64f53c464e57b871dd7118c80fb"
+    },
+    "BEND_R_OLD": {
+      "clock": 5.6568398,
+      "sha256": "3cabdf7e165374c47651240545b43fc09862d5d1d7c52f814413efaa8fb0627d"
+    },
+    "BEND_R_NEW": {
+      "clock": 5.8235162,
+      "sha256": "7cf06bc369bcdca747af8f2096d0fbab8054eb6a198ffce681d0215ef218511e"
+    },
+    "DEEP_R_OLD": {
+      "clock": 6.4901369,
+      "sha256": "0b18735cb02efe28f2ff418c6cbcf20d1cc1222734a098a7090a1daec9be933c"
+    },
+    "DEEP_R_NEW": {
+      "clock": 6.6568311,
+      "sha256": "66d6325dc4b1d89edb7eab0fb15d5bd36e9a5e8218f03381c24765a5b8607e7a"
+    },
+    "DEEP_L_OLD": {
+      "clock": 7.3234886,
+      "sha256": "0d076a49665aaecbbad3448aca2ab44cd484bbb17a0caac9adc58aa2cb7818d8"
+    },
+    "DEEP_L_NEW": {
+      "clock": 7.5067846,
+      "sha256": "d6bb0c80aa7ba56704943147d38723abdc050e7b315a34ea0c2823b7f11f678e"
+    },
+    "CROSS_OLD": {
+      "clock": 8.1734695,
+      "sha256": "fbd9672ccdb0fce476d0b681d0f1667694153509b57992b4b602c88a785a2a69"
+    },
+    "CROSS_NEW": {
+      "clock": 8.3401954,
+      "sha256": "45e63662cc1d98faad1885e4a9caaf09a64daa193974857afa51466dfb919e93"
+    }
+  }
+}

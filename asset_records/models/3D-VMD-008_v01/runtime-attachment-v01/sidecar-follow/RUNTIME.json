@@ -1,0 +1,135 @@
+{
+  "engine": "Dora SSR 1.10.2.17 Windows OpenGL",
+  "source_character": "3D-SOL-001 R1",
+  "sample_rate_hz": 120,
+  "runtime_clip": "Walk",
+  "reference_bone": "HandR",
+  "scene_lateral_offset": -0.2,
+  "frames": [
+    {
+      "file": "FOLLOW_01.png",
+      "sha256": "1dd41f90e107cf83004ae7108aa9500d225cb18c49d6ba7090a82033669a2b0d",
+      "animation_elapsed": 0.145993,
+      "capture_clock": 0.14623,
+      "external_center_px": [
+        336.529,
+        447.553
+      ],
+      "embedded_center_px": [
+        392.354,
+        447.711
+      ],
+      "external_world_position": [
+        -0.51125,
+        0.7447709,
+        0.0856702
+      ],
+      "horizontal_separation_px": 55.825,
+      "expected_separation_px": 55.881
+    },
+    {
+      "file": "FOLLOW_02.png",
+      "sha256": "2b4e439802ed7496979b678db4a109baa366e8a493684d0938ad8a197fb89387",
+      "animation_elapsed": 0.31266,
+      "capture_clock": 0.476009,
+      "external_center_px": [
+        331.483,
+        438.992
+      ],
+      "embedded_center_px": [
+        389.445,
+        439.014
+      ],
+      "external_world_position": [
+        -0.51125,
+        0.7851853,
+        0.229846
+      ],
+      "horizontal_separation_px": 57.962,
+      "expected_separation_px": 57.861
+    },
+    {
+      "file": "FOLLOW_03.png",
+      "sha256": "908cee08338c86d66c27ccffba641d397383816c37fa2f62a99590a2cd05f076",
+      "animation_elapsed": 0.56266,
+      "capture_clock": 0.809371,
+      "external_center_px": [
+        327.61,
+        424.643
+      ],
+      "embedded_center_px": [
+        387.079,
+        424.713
+      ],
+      "external_world_position": [
+        -0.51125,
+        0.8406428,
+        0.3335636
+      ],
+      "horizontal_separation_px": 59.469,
+      "expected_separation_px": 59.374
+    },
+    {
+      "file": "FOLLOW_04.png",
+      "sha256": "f556ed896d126cde96430510de872f36ae3f84a8b24d1b28466ef53baf8e9175",
+      "animation_elapsed": 0.795994,
+      "capture_clock": 1.126071,
+      "external_center_px": [
+        334.814,
+        445.948
+      ],
+      "embedded_center_px": [
+        391.385,
+        445.966
+      ],
+      "external_world_position": [
+        -0.51125,
+        0.7543989,
+        0.1353206
+      ],
+      "horizontal_separation_px": 56.571,
+      "expected_separation_px": 56.547
+    },
+    {
+      "file": "DETACHED.png",
+      "sha256": "125a377ef561ab7eb8257ed6976ebd7d0e9954f2d0910b291772b68a06e4eed6",
+      "animation_elapsed": 0.795994,
+      "capture_clock": 1.226121,
+      "external_center_px": null,
+      "embedded_center_px": [
+        391.385,
+        445.966
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "../../../3D-SOL-001_v01/assembly/character.glb",
+      "sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266"
+    },
+    {
+      "file": "../hand_right.glb",
+      "sha256": "48921b82613f1048dd42a9db061529074da7e579eba7c7a29c8cd185fac451a8"
+    },
+    {
+      "file": "archer-skinned-control.glb",
+      "sha256": "d084692d569264013c2b21e86f8f563287e96b2dc8337cb99d2a52c54c564018"
+    },
+    {
+      "file": "hand_track.lua",
+      "sha256": "67910411011648744abdf7748eec746a872fe7452a6a8f3b111e2b889f4e4b3a"
+    },
+    {
+      "file": "build-follow-fixture.py",
+      "sha256": "bf5e6c3e226fc7efb632acb05ab7628af1cf62d3937ddb35bb26494b99f5f32f"
+    },
+    {
+      "file": "sidecar-follow.lua",
+      "sha256": "c8698b392a13db576f23fcae3dbce08e18a5b7e6cf7ed7abbbf1b21739f1d540"
+    },
+    {
+      "file": "sidecar-follow.engine.txt",
+      "sha256": "b3b878ab1b476f99859cd3248114f63fac79d5eaef76b3afd9343fd69053b821"
+    }
+  ]
+}

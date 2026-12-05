@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-03",
+  "engine": "Dora SSR 1.10.2.17 Windows OpenGL",
+  "inputs": [
+    {
+      "asset_id": "3D-SOL-001",
+      "source_path": "asset_records/models/3D-SOL-001_v01/assembly/character.glb",
+      "sha256": "f3d68c1eb52d947a9318e439860015f4c4fcedbb517bedbd92eca8c806a94266"
+    },
+    {
+      "asset_id": "3D-SOL-002",
+      "source_path": "asset_records/models/3D-SOL-002_v01/assembly/character.glb",
+      "sha256": "10f8c487c39194b034620553673e596e10790225e6fe494266dd44ad4cf91af3"
+    },
+    {
+      "asset_id": "3D-SOL-003",
+      "source_path": "asset_records/models/3D-SOL-003_v01/assembly/character.glb",
+      "sha256": "1974a6731e1a61bb7dcfab0a6b93e71e34356cfabcc4663763b8a73607d7759a"
+    },
+    {
+      "asset_id": "3D-ENM-001",
+      "source_path": "asset_records/models/3D-ENM-001_v01/assembly/character.glb",
+      "sha256": "f9508979aca6a7a5a64d6e60e80a87c967fb863957133a11ba4f4721fe4cb3e9"
+    }
+  ],
+  "node_targets": [
+    "HandL",
+    "HandR",
+    "Chest",
+    "Hips",
+    "FootL",
+    "FootR",
+    "character"
+  ],
+  "negative_control": "__yongchang_missing_probe__",
+  "positive_returns": 28,
+  "negative_returns": 4,
+  "numeric_probe": {
+    "clips": [
+      "Idle",
+      "Walk"
+    ],
+    "samples_per_target_per_clip": 6,
+    "samples_total": 336,
+    "returned_world_position": [
+      0,
+      0,
+      0
+    ],
+    "actual_times_seconds": {
+      "3D-SOL-001:Idle": [
+        0.145484,
+        0.260894,
+        0.410895,
+        0.560895,
+        0.727562,
+        0.894229
+      ],
+      "3D-SOL-001:Walk": [
+        0.083333,
+        0.25,
+        0.400001,
+        0.566668,
+        0.733335,
+        0.883335
+      ],
+      "3D-SOL-002:Idle": [
+        0.145484,
+        0.260894,
+        0.410895,
+        0.560895,
+        0.727562,
+        0.894229
+      ],
+      "3D-SOL-002:Walk": [
+        0.083333,
+        0.25,
+        0.400001,
+        0.566668,
+        0.733335,
+        0.883335
+      ],
+      "3D-SOL-003:Idle": [
+        0.145484,
+        0.260894,
+        0.410895,
+        0.560895,
+        0.727562,
+        0.894229
+      ],
+      "3D-SOL-003:Walk": [
+        0.083333,
+        0.25,
+        0.400001,
+        0.566668,
+        0.733335,
+        0.883335
+      ],
+      "3D-ENM-001:Idle": [
+        0.145484,
+        0.260894,
+        0.410895,
+        0.560895,
+        0.727562,
+        0.894229
+      ],
+      "3D-ENM-001:Walk": [
+        0.083333,
+        0.25,
+        0.400001,
+        0.566668,
+        0.733335,
+        0.883335
+      ]
+    }
+  },
+  "visual_probe": {
+    "asset_id": "3D-SOL-001",
+    "world_positions_returned_all_frames": {
+      "control": [
+        -0.82,
+        1.12,
+        0.22
+      ],
+      "HandL": [
+        0,
+        0,
+        -0.14
+      ],
+      "HandR": [
+        0,
+        0,
+        -0.14
+      ],
+      "Chest": [
+        0,
+        0,
+        -0.14
+      ],
+      "Hips": [
+        0,
+        0,
+        -0.14
+      ]
+    },
+    "captures": [
+      {
+        "file": "FRONT_A.png",
+        "animation_elapsed": 0.144688,
+        "capture_clock": 0.145091,
+        "sha256": "4dcd82fa33d879cf83115082e003543dcac8c2c2729f3c9864f30aa927f1e838"
+      },
+      {
+        "file": "FRONT_B.png",
+        "animation_elapsed": 0.378022,
+        "capture_clock": 0.542694,
+        "sha256": "a168aaf7a56244a83e40005d08bfae8dd472c1b7a819d508ec0e7a4bb607c00b"
+      },
+      {
+        "file": "SIDE_A.png",
+        "animation_elapsed": 0.611356,
+        "capture_clock": 0.859345,
+        "sha256": "631b89adec4786d003ab364203c26d7cb1d1faafb2fe884338ef74a30c66d4e8"
+      },
+      {
+        "file": "SIDE_B.png",
+        "animation_elapsed": 0.84469,
+        "capture_clock": 1.176047,
+        "sha256": "46ae99b8cd87ef8abab0ef9c1a7703ac9bf2e7dd607b7bc422e2125cbfdbdf04"
+      }
+    ]
+  },
+  "support_files": [
+    {
+      "file": "chest.glb",
+      "sha256": "1c49064800883e39f9d9579583036dd4ca809fb674624a647c1069ea4eda5bc7"
+    },
+    {
+      "file": "control.glb",
+      "sha256": "3e94c3b534aaea7c21b04ec0a6c1100be99e1f23d6e84fb42c0dde645971e03f"
+    },
+    {
+      "file": "hand_left.glb",
+      "sha256": "a91973246e6727f25e700a0ad693d7a95df9ee4e6255d14471bb5feaf7cba789"
+    },
+    {
+      "file": "hand_right.glb",
+      "sha256": "48921b82613f1048dd42a9db061529074da7e579eba7c7a29c8cd185fac451a8"
+    },
+    {
+      "file": "hips.glb",
+      "sha256": "361f15054b7efe5bafa014e6c6fe95933c6f1210888263eb9ab805bcf8d4eeb7"
+    },
+    {
+      "file": "attachment-probe.lua",
+      "sha256": "09ae8d90aad2e35da31f4bc306492c389f4a53ef4b1e3aa95e7b639e1caa22af"
+    },
+    {
+      "file": "attachment-visual.lua",
+      "sha256": "1fc7aa7658a38f8d0ede37cf55e2fd8017f0aeeabd00917c808a8fe51d3856fb"
+    },
+    {
+      "file": "attachment-probe.log",
+      "sha256": "9dfd22b7795ceec5405c48060bd92a799b695c129c7d862fb48d9a9de776b606"
+    },
+    {
+      "file": "attachment-visual.log",
+      "sha256": "c0edd1a5de527fe01519598cf5f2f89ec14926b03dbeb04bbd4d726a7f7c3bfd"
+    }
+  ],
+  "following_verified": false
+}

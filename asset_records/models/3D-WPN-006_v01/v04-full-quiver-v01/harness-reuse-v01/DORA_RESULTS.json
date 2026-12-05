@@ -1,0 +1,186 @@
+{
+  "engine": "1.10.2.17",
+  "native_points": 90,
+  "largest_point_error": 1.2e-07,
+  "poses": {
+    "FRONT_BASE": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "FRONT_RAW": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "FRONT_TRIAL": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "SIDE_TRIAL": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "REAR_BASE": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "REAR_TRIAL": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "HIGH_TRIAL": {
+      "clip": "Idle",
+      "time": 0.26861259,
+      "heading": 180
+    },
+    "WALK_FRONT": {
+      "clip": "Walk",
+      "time": 0.50000107,
+      "heading": 180
+    },
+    "RAISE_FRONT": {
+      "clip": "RaiseHand",
+      "time": 0.50000107,
+      "heading": 180
+    },
+    "CROSS_FRONT": {
+      "clip": "CrossArms",
+      "time": 0.50000107,
+      "heading": 180
+    },
+    "CROSS_SIDE": {
+      "clip": "CrossArms",
+      "time": 0.50000107,
+      "heading": 180
+    },
+    "TURN_REAR": {
+      "clip": "TurnHead",
+      "time": 0.50000107,
+      "heading": 180
+    }
+  },
+  "frames": {
+    "FRONT_BASE": {
+      "capture_time": 0.3356006,
+      "recorded_size": "1280x720",
+      "sha256": "6a8dc34cb98cb9edf3109606b34430cfa74db38ac22bb905695e102657b89ad4"
+    },
+    "FRONT_RAW": {
+      "capture_time": 0.5021775,
+      "recorded_size": "1280x720",
+      "sha256": "0700d13cc69aa3fbba99598bf61643a9517b900ccc6d8443492c27189144e0ca"
+    },
+    "FRONT_TRIAL": {
+      "capture_time": 0.6521398,
+      "recorded_size": "1280x720",
+      "sha256": "d4dbeb1ac82b5796f6343ae7b57d7b839609ff7b8c0968b2485bc6861ed03b71"
+    },
+    "SIDE_TRIAL": {
+      "capture_time": 0.8021459,
+      "recorded_size": "1280x720",
+      "sha256": "bdb32333f1f2b5861776f46484197a9f0169f1fcb46595b7a5885e242c103b04"
+    },
+    "REAR_BASE": {
+      "capture_time": 0.9687936,
+      "recorded_size": "1280x720",
+      "sha256": "d1ccf9150598dc00d641a1556178bfd337beb920f32569d567d4c5de7a98cbec"
+    },
+    "REAR_TRIAL": {
+      "capture_time": 1.1354877,
+      "recorded_size": "1280x720",
+      "sha256": "18cd1c4e8b886a09252563602fd10b1b86d01c14030cb18a1b4ef5a72c090e72"
+    },
+    "HIGH_TRIAL": {
+      "capture_time": 1.302199,
+      "recorded_size": "1280x720",
+      "sha256": "9065ddbf1ee7115e63a7ad05ca509758d2fa1ae6b98ee4e42e3db2490d597ef8"
+    },
+    "WALK_FRONT": {
+      "capture_time": 1.9687773,
+      "recorded_size": "1280x720",
+      "sha256": "139a1447e6942e3ff420b0f43064dbe36e05cdfa7a2350d41dc46513ea816e7f"
+    },
+    "RAISE_FRONT": {
+      "capture_time": 2.6188124,
+      "recorded_size": "1280x720",
+      "sha256": "8be6c6520c4b6b44d5c6078e1b00f67ec49001ca83be5c26391a6e2f3bdbf0d3"
+    },
+    "CROSS_FRONT": {
+      "capture_time": 3.2854601,
+      "recorded_size": "1280x720",
+      "sha256": "2e4014cbf10fddd9fbe86f65ad10693d0207124c66d62658cd1ffd8a614fd2fa"
+    },
+    "CROSS_SIDE": {
+      "capture_time": 3.4354585,
+      "recorded_size": "1280x720",
+      "sha256": "9553ce2f7f91027c6b3b0a5b667c127fc0fc6c63418fb8f554d7286e8d424ee8"
+    },
+    "TURN_REAR": {
+      "capture_time": 4.1021455,
+      "recorded_size": "1280x720",
+      "sha256": "ddf587283db900bc4c7261bafc69cf6dd52f7bc3e1b8a1fc21e979d0d09a1eec"
+    }
+  },
+  "same_pose_pixel_comparisons": {
+    "FRONT_BASE -> FRONT_RAW": {
+      "pixels": 2679,
+      "bounds_xyxy": [
+        592,
+        251,
+        698,
+        410
+      ]
+    },
+    "FRONT_BASE -> FRONT_TRIAL": {
+      "pixels": 2338,
+      "bounds_xyxy": [
+        580,
+        238,
+        694,
+        376
+      ]
+    },
+    "FRONT_RAW -> FRONT_TRIAL": {
+      "pixels": 4582,
+      "bounds_xyxy": [
+        580,
+        238,
+        698,
+        410
+      ]
+    },
+    "REAR_BASE -> REAR_TRIAL": {
+      "pixels": 858,
+      "bounds_xyxy": [
+        577,
+        239,
+        630,
+        278
+      ]
+    }
+  },
+  "intersections_at_dora_times": {
+    "FRONT_RAW": {
+      "body/front diagonal hemp strap/Chest": 25,
+      "body/front diagonal hemp strap/Hips": 9,
+      "body/back diagonal hemp strap/Hips": 11,
+      "body/hemp shoulder bridge/Chest": 46,
+      "body/hip connection/SkirtR": 38,
+      "body/hip connection/Hips": 35
+    },
+    "FRONT_TRIAL": {},
+    "SIDE_TRIAL": {},
+    "REAR_TRIAL": {},
+    "HIGH_TRIAL": {},
+    "WALK_FRONT": {},
+    "RAISE_FRONT": {},
+    "CROSS_FRONT": {},
+    "CROSS_SIDE": {},
+    "TURN_REAR": {}
+  }
+}

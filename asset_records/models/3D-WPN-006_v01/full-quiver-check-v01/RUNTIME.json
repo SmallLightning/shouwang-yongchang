@@ -1,0 +1,103 @@
+{
+  "engine": "Dora SSR 1.10.2.17 Windows OpenGL",
+  "positions": [
+    {
+      "slot": 1,
+      "xyz": [
+        0.02322465,
+        0.16316809,
+        0.01250558
+      ]
+    },
+    {
+      "slot": 2,
+      "xyz": [
+        0.01131457,
+        0.17329165,
+        -0.00923031
+      ]
+    },
+    {
+      "slot": 3,
+      "xyz": [
+        -0.00327527,
+        0.16912311,
+        0.00595504
+      ]
+    },
+    {
+      "slot": 4,
+      "xyz": [
+        -0.01458985,
+        0.17567366,
+        -0.01131457
+      ]
+    },
+    {
+      "slot": 5,
+      "xyz": [
+        -0.02501117,
+        0.16495459,
+        0.01042132
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "file": "EMPTY_TOP.png",
+      "sha256": "a362480e36324121fb70870ffe958d7f8b5a791ac2a35bad6311867fc481ab6c",
+      "capture_clock": 0.146684
+    },
+    {
+      "file": "ORIGINAL_TOP.png",
+      "sha256": "294e856e6a5005eaeaee5d57af6c3d94a8bb6759d70b654c5ef429e2edea9f6a",
+      "capture_clock": 0.345449
+    },
+    {
+      "file": "FIVE_TOP.png",
+      "sha256": "031f6c87cc862caafe904c7c3354e5e6ab9d153e059e371c15dbf7a288ced436",
+      "capture_clock": 0.462111
+    },
+    {
+      "file": "THREE_TOP.png",
+      "sha256": "fb3c471218359c2c28daf77dd9b342516a88ea57bcae4341cec901acacfa5a1b",
+      "capture_clock": 0.578753
+    },
+    {
+      "file": "ORIGINAL_SIDE.png",
+      "sha256": "25f97d2688a05eef9e842ef271965673c65b7ba6f0b7537bb72ca992ae75bf99",
+      "capture_clock": 0.695398
+    },
+    {
+      "file": "FIVE_SIDE.png",
+      "sha256": "a6aa60bef72404d6f0e12e21df8332ce3576d5e1d80d2f1646ed30c9924bd092",
+      "capture_clock": 0.81209
+    }
+  ],
+  "support": [
+    {
+      "file": "FIT.json",
+      "sha256": "7dacf49a29903bf90845a80089e8c3d3ae71e05eb559f684347c663d5c7fd627"
+    },
+    {
+      "file": "slots.lua",
+      "sha256": "d32190b2e4ad95643cb8378d668c9ce7142fd20c0ad41ba2853dd7517ecf8739"
+    },
+    {
+      "file": "quiver-empty.glb",
+      "sha256": "644bf8a440a866001f483f2871bf3a31218c9ea5b903d9df1a1a9e832250dabd"
+    },
+    {
+      "file": "quiver-full.lua",
+      "sha256": "2d7cd7932b003fe689e52a2b2cd6fbb470cdf2ab675b43318f0c4c8f307cba09"
+    },
+    {
+      "file": "quiver-full.py",
+      "sha256": "a40a8096530bdf86afbc1b51c5edf674e308b84c33df2595176eb3bf50ea7ec4"
+    },
+    {
+      "file": "engine.txt",
+      "sha256": "b78cf2bee45c2315dfc0e6fd69373a5c0ee614243d6b2bedf3fc55f98bc13180"
+    }
+  ]
+}
