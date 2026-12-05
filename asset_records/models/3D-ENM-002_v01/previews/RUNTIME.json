@@ -1,0 +1,49 @@
+{
+  "engine": "Dora SSR 1.10.2.17",
+  "scale": 0.4764031561709096,
+  "yaw": 180,
+  "load_floor_y": 0,
+  "glb_sha256": "22fb7ecf61365f4813addb279df511494f26fd51082583469e9476279cd9c441",
+  "vertices": 2928,
+  "bones": 27,
+  "min": [
+    -0.41341254115104675,
+    1.1473894057090206e-10,
+    -0.20819999277591705
+  ],
+  "max": [
+    0.41341254115104675,
+    2.096874952316284,
+    0.23125000298023224
+  ],
+  "atlas_pixels_match": true,
+  "frames": [
+    {
+      "file": "DORA_FRONT.png",
+      "animation": "Idle",
+      "animation_elapsed": 0.161428,
+      "capture_clock": 0.256271
+    },
+    {
+      "file": "DORA_REAR.png",
+      "animation": "Idle",
+      "animation_elapsed": 0.15,
+      "capture_clock": 0.506119
+    },
+    {
+      "file": "DORA_WALK.png",
+      "animation": "Walk",
+      "animation_elapsed": 0.500001,
+      "capture_clock": 1.106044
+    }
+  ],
+  "clips": [
+    "Idle",
+    "RaiseHand",
+    "BendKnee",
+    "TurnHead",
+    "Walk",
+    "CrossArms",
+    "DeepBend"
+  ]
+}

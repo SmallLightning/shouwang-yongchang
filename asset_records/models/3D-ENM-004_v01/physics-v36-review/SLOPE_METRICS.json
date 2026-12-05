@@ -1,0 +1,294 @@
+{
+  "raw_sha256": "0a7cee2bfa3f6d497a2d147d250dd284250cecfc47d6abdf67ea041fa130ec43",
+  "previous_raw_sha256": "6ec94c53b3ba7dac96dafebce17bd2844c527861a1844d2e2be196209d0e0015",
+  "pilot_sha256": "e9af22a64082a5853f86adb347cfbae9d338d3bd355d488f5dc08d1204efd038",
+  "runtime_samples": 2183,
+  "slope_same_input_after_motion_stops": {
+    "v35": {
+      "elapsed": 1.2000201000000001,
+      "forward_z": -0.04605674999999998,
+      "horizontal": 0.04605674999999998,
+      "peak_from_first": 0.04605674999999998,
+      "dz_start": 1.98168206,
+      "finish_z": 1.93562531,
+      "frames": 73
+    },
+    "v36": {
+      "elapsed": 1.2000023999999998,
+      "forward_z": 0.0,
+      "horizontal": 0.0,
+      "peak_from_first": 0.0,
+      "dz_start": 1.98168206,
+      "finish_z": 1.98168206,
+      "frames": 73
+    }
+  },
+  "cases": {
+    "FLAT": {
+      "frames": 185,
+      "grounded": 185,
+      "blocks": 0,
+      "end_xyz": [
+        0.0,
+        2e-08,
+        1.13692272
+      ],
+      "peak_y": 1.9e-07,
+      "hold_correction_frames": 0
+    },
+    "TURN_90": {
+      "frames": 234,
+      "grounded": 230,
+      "blocks": 0,
+      "end_xyz": [
+        0.81316775,
+        -2e-08,
+        0.90647876
+      ],
+      "peak_y": 0.037275,
+      "hold_correction_frames": 0
+    },
+    "WALL_HOLD": {
+      "frames": 216,
+      "grounded": 212,
+      "blocks": 1,
+      "end_xyz": [
+        0.0,
+        2e-08,
+        0.81
+      ],
+      "peak_y": 0.037275,
+      "hold_correction_frames": 0
+    },
+    "WALL_TURN": {
+      "frames": 312,
+      "grounded": 308,
+      "blocks": 1,
+      "end_xyz": [
+        1.13216293,
+        3e-08,
+        0.81
+      ],
+      "peak_y": 0.037275,
+      "hold_correction_frames": 0
+    },
+    "LOW_STEP": {
+      "frames": 240,
+      "grounded": 236,
+      "blocks": 0,
+      "end_xyz": [
+        0.0,
+        0.12,
+        2.10114813
+      ],
+      "peak_y": 0.12054467,
+      "hold_correction_frames": 0
+    },
+    "RAMP": {
+      "frames": 234,
+      "grounded": 230,
+      "blocks": 0,
+      "end_xyz": [
+        0.0,
+        0.36667585,
+        1.98168206
+      ],
+      "peak_y": 0.36667594,
+      "hold_correction_frames": 73
+    },
+    "RAMP_RESTART": {
+      "frames": 318,
+      "grounded": 314,
+      "blocks": 0,
+      "end_xyz": [
+        0.0,
+        0.29668838,
+        1.62682676
+      ],
+      "peak_y": 0.29668838,
+      "hold_correction_frames": 159,
+      "repress_to_forward_point001_seconds": 0.0500001000000001
+    },
+    "REVERSE_IDLE": {
+      "frames": 138,
+      "grounded": 128,
+      "blocks": 0,
+      "end_xyz": [
+        0.0,
+        0.11495473,
+        0.00509768
+      ],
+      "peak_y": 0.277275,
+      "hold_correction_frames": 128,
+      "standing": {
+        "elapsed": 1.7500034999999998,
+        "forward_z": 0.0,
+        "horizontal": 0.0,
+        "peak_from_first": 0.0,
+        "dz_start": 0.00509768,
+        "finish_z": 0.00509768,
+        "frames": 106
+      }
+    },
+    "SIDE_IDLE": {
+      "frames": 138,
+      "grounded": 129,
+      "blocks": 0,
+      "end_xyz": [
+        -0.00205306,
+        0.13758786,
+        -0.00347999
+      ],
+      "peak_y": 0.277275,
+      "hold_correction_frames": 129,
+      "standing": {
+        "elapsed": 1.7500034999999998,
+        "forward_z": 0.0,
+        "horizontal": 0.0,
+        "peak_from_first": 0.0,
+        "dz_start": -0.00347999,
+        "finish_z": -0.00347999,
+        "frames": 106
+      }
+    },
+    "SLOPE_JUMP": {
+      "frames": 168,
+      "grounded": 134,
+      "blocks": 0,
+      "end_xyz": [
+        0.0,
+        0.10790487,
+        -0.00390326
+      ],
+      "peak_y": 0.31581712,
+      "hold_correction_frames": 134,
+      "airborne_after_jump": 24,
+      "airborne_corrections": 0
+    }
+  },
+  "pilot": {
+    "UP_14": {
+      "NONE": {
+        "delta_xyz": [
+          0.0,
+          -0.00956898,
+          -0.03837931
+        ],
+        "normal_xyz": [
+          0.0,
+          0.97029573,
+          -0.2419219
+        ],
+        "horizontal_drift": 0.03837931
+      },
+      "PROJECTED": {
+        "delta_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal_xyz": [
+          0.0,
+          0.97029573,
+          -0.2419219
+        ],
+        "horizontal_drift": 0.0
+      },
+      "UNPROJECTED": {
+        "delta_xyz": [
+          0.0,
+          -0.00055999,
+          -0.0022462
+        ],
+        "normal_xyz": [
+          0.0,
+          0.97029573,
+          -0.2419219
+        ],
+        "horizontal_drift": 0.0022462
+      }
+    },
+    "DOWN_19": {
+      "NONE": {
+        "delta_xyz": [
+          0.0,
+          -0.01761906,
+          0.05116915
+        ],
+        "normal_xyz": [
+          0.0,
+          0.94551861,
+          0.3255682
+        ],
+        "horizontal_drift": 0.05116915
+      },
+      "PROJECTED": {
+        "delta_xyz": [
+          0.0,
+          -1e-07,
+          -3e-08
+        ],
+        "normal_xyz": [
+          0.0,
+          0.94551861,
+          0.3255682
+        ],
+        "horizontal_drift": 3e-08
+      },
+      "UNPROJECTED": {
+        "delta_xyz": [
+          0.0,
+          -0.00183704,
+          0.0053347
+        ],
+        "normal_xyz": [
+          0.0,
+          0.94551855,
+          0.32556817
+        ],
+        "horizontal_drift": 0.0053347
+      }
+    },
+    "DIAGONAL": {
+      "NONE": {
+        "delta_xyz": [
+          -0.03478346,
+          -0.03706203,
+          -0.05895901
+        ],
+        "normal_xyz": [
+          -0.2419219,
+          0.87938654,
+          -0.41006476
+        ],
+        "horizontal_drift": 0.06845475841569891
+      },
+      "PROJECTED": {
+        "delta_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal_xyz": [
+          -0.2419219,
+          0.87938654,
+          -0.41006476
+        ],
+        "horizontal_drift": 0.0
+      },
+      "UNPROJECTED": {
+        "delta_xyz": [
+          -0.00788467,
+          -0.00840134,
+          -0.01336472
+        ],
+        "normal_xyz": [
+          -0.2419219,
+          0.87938654,
+          -0.41006476
+        ],
+        "horizontal_drift": 0.015517208566211256
+      }
+    }
+  }
+}

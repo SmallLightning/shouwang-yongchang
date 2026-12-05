@@ -1,0 +1,88 @@
+{
+  "engine": "Dora",
+  "version": "1.10.2.17",
+  "body_sha256": "f8bdca0455cd34f571227626564ad724990b2127958aa79a89f8c636ed11185c",
+  "static_shoulder_sha256": "b68ef0eed8af28e4192d727717cd90b2cc044271ac09765c4447f9d2bd16068b",
+  "ground_sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958",
+  "rest_floor_y": 0.0,
+  "body_material_count": 1,
+  "frames": {
+    "FRONT": {
+      "animation": "Idle",
+      "animation_seconds": 0.162713,
+      "capture_seconds": 0.265166,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "0251068c58c6182c1fd1da6d0cf8a2eca3e0d3eae282b7253fa56463f639da05",
+      "includes_static_shoulder": false
+    },
+    "REAR": {
+      "animation": "Idle",
+      "animation_seconds": 0.15,
+      "capture_seconds": 0.53179,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "6dcf40188f7b1a4f3a21eac21653ed02def9de19bf7655f46de7caecabc46060",
+      "includes_static_shoulder": false
+    },
+    "WALK": {
+      "animation": "Walk",
+      "animation_seconds": 0.500001,
+      "capture_seconds": 1.131741,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "c8ef6cc6482ded23fa7508e188bafd61283cabc474775e62d1212a025fcbf452",
+      "includes_static_shoulder": false
+    },
+    "STOP_BRAKE": {
+      "animation": "Walk_Stop_DRAFT",
+      "animation_seconds": 0.283334,
+      "capture_seconds": 1.515076,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "f7f7e716e8519eec89be2c96d9f1c62a4ca845095bab2a7f45551fa94302e20c",
+      "includes_static_shoulder": false
+    },
+    "STOP_SETTLED": {
+      "animation": "Walk_Stop_DRAFT",
+      "animation_seconds": 0.800002,
+      "capture_seconds": 2.41504,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "27346b3c9b6fd562c25dfc4f10ccda389f7d97b3ff362715902157a9e092f8b1",
+      "includes_static_shoulder": false
+    },
+    "STOP_END": {
+      "animation": "Walk_Stop_DRAFT",
+      "animation_seconds": 0.866669,
+      "capture_seconds": 3.381774,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "27346b3c9b6fd562c25dfc4f10ccda389f7d97b3ff362715902157a9e092f8b1",
+      "includes_static_shoulder": false
+    },
+    "FIT": {
+      "animation": "Idle",
+      "animation_seconds": 0.033333,
+      "capture_seconds": 3.531714,
+      "size": [
+        900,
+        760
+      ],
+      "sha256": "7dec79f22ee72c19613eb3b35fb30b92dad61ba9f66763e93d9171f689fa7d5e",
+      "includes_static_shoulder": true
+    }
+  }
+}

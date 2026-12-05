@@ -1,0 +1,68 @@
+{
+  "changed_cubes": 42,
+  "new_uv_tiles": 120,
+  "cuff_layer_contacts": {
+    "L": [
+      {
+        "parts": [
+          "deep overlapping cuff",
+          "brown wrist layer"
+        ],
+        "min_projected_overlap": 0.2496
+      },
+      {
+        "parts": [
+          "brown wrist layer",
+          "layered cool cuff"
+        ],
+        "min_projected_overlap": 0.17
+      },
+      {
+        "parts": [
+          "layered cool cuff",
+          "deep lower cuff"
+        ],
+        "min_projected_overlap": 0.11
+      },
+      {
+        "parts": [
+          "deep overlapping cuff",
+          "forearm volume"
+        ],
+        "min_projected_overlap": 1.48
+      }
+    ],
+    "R": [
+      {
+        "parts": [
+          "deep overlapping cuff",
+          "brown wrist layer"
+        ],
+        "min_projected_overlap": 0.2496
+      },
+      {
+        "parts": [
+          "brown wrist layer",
+          "layered cool cuff"
+        ],
+        "min_projected_overlap": 0.17
+      },
+      {
+        "parts": [
+          "layered cool cuff",
+          "deep lower cuff"
+        ],
+        "min_projected_overlap": 0.11
+      },
+      {
+        "parts": [
+          "deep overlapping cuff",
+          "forearm volume"
+        ],
+        "min_projected_overlap": 1.48
+      }
+    ]
+  },
+  "unit": "Blockbench unit",
+  "method": "oriented-box separating axis test on rest pose with matching deeper sleeve layer"
+}

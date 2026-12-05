@@ -1,0 +1,20 @@
+{
+  "engine_version": "1.10.2.17",
+  "inputs": [
+    {
+      "trial_file": "baseline.glb",
+      "archive_source": "../appearance-v22-review/character.glb",
+      "sha256": "be534974a5398fd97587969f46225d7aef04bcc3a8e479a944149cc132d6f8e2"
+    },
+    {
+      "trial_file": "candidate.glb",
+      "archive_source": "character.glb",
+      "sha256": "70ca1b523b7bd3c5e04e937fb3ec13c83124361290be4fd095f2a5c9b363b71f"
+    },
+    {
+      "trial_file": "ground.glb",
+      "archive_source": "../previews/ground.glb",
+      "sha256": "1b8ea93a69b30d51027611d9c1b1964729e8ffdba22c93217ecf2289967d8958"
+    }
+  ]
+}

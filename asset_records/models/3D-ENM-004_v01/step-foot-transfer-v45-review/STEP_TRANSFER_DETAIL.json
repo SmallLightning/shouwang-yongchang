@@ -1,0 +1,34 @@
+{
+  "static_terrain_support": {
+    "FootR": {
+      "first_frame": 67,
+      "last_frame": 73,
+      "samples": 25,
+      "lowest_local_sole_vertex_count": 8,
+      "min_sole_vertices_in_distance_band": 8,
+      "largest_horizontal_vertex_shift_dora": 6.115467505773964e-05
+    },
+    "FootL": {
+      "first_frame": 78,
+      "last_frame": 81,
+      "samples": 13,
+      "lowest_local_sole_vertex_count": 8,
+      "min_sole_vertices_in_distance_band": 8,
+      "largest_horizontal_vertex_shift_dora": 3.67183579882413e-05
+    }
+  },
+  "sampled_arm_margins": {
+    "L": {
+      "target_deficit_max_bb": 4.440892098500626e-16,
+      "skirt_gap_min_bb": -1.0340966310419275,
+      "leg_gap_min_bb": 0.1921478623953483,
+      "max_rotation_offset_degrees": 4.0
+    },
+    "R": {
+      "target_deficit_max_bb": 2.55351295663786e-15,
+      "skirt_gap_min_bb": -0.7803226847060613,
+      "leg_gap_min_bb": 0.37840929611464674,
+      "max_rotation_offset_degrees": 1.0
+    }
+  }
+}

@@ -1,0 +1,1167 @@
+{
+  "glb_sha256": "d532e94a95e0ffd088f36148851dfb1d7fb06de99e12735a33826fe6efe3b066",
+  "raw_log_sha256": "5b3e38aa54f4873d0f0282b9d6a0413a97f9fe6ce70ce958b78104e21db021d7",
+  "engine_frames": 1604,
+  "raw_images": 9,
+  "release_comparison": {
+    "EARLY_RELEASE": {
+      "release_start_elapsed": 0.11666688,
+      "release_to_brake_seconds": 0.10000019999999998,
+      "release_to_idle_seconds": 0.4333343,
+      "additional_travel_dora": 0.02680676,
+      "brake_clip": "Start_Abort_Early_DRAFT"
+    },
+    "MID_RELEASE": {
+      "release_start_elapsed": 0.28333387,
+      "release_to_brake_seconds": 0.15000030000000003,
+      "release_to_idle_seconds": 0.5500011,
+      "additional_travel_dora": 0.08000236,
+      "brake_clip": "Start_Abort_Mid_DRAFT"
+    },
+    "LATE_RELEASE": {
+      "release_start_elapsed": 0.50000107,
+      "release_to_brake_seconds": 0.166667,
+      "release_to_idle_seconds": 0.6500013,
+      "additional_travel_dora": 0.13321458,
+      "brake_clip": "Start_Abort_Late_DRAFT"
+    },
+    "LAST_START_FRAME": {
+      "release_start_elapsed": 0.63333476,
+      "release_to_brake_seconds": 0.03333339999999996,
+      "release_to_idle_seconds": 0.5166677,
+      "additional_travel_dora": 0.020917310000000022,
+      "brake_clip": "Start_Abort_Late_DRAFT"
+    },
+    "V32_EARLY_RELEASE": {
+      "release_start_elapsed": 0.11666688,
+      "release_to_brake_seconds": 0.8666684,
+      "release_to_idle_seconds": 1.500003,
+      "additional_travel_dora": 0.61815981,
+      "brake_clip": "Walk_Stop_A_DRAFT"
+    }
+  },
+  "cases": {
+    "NORMAL_A": {
+      "starts": 1,
+      "stops": 1,
+      "aborts": 0,
+      "cancels": 0,
+      "final_z": 0.6343472,
+      "frames": 125,
+      "max_root_frame_increment": 0.01781851000000001,
+      "phase_errors": [
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1500003,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1500003,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.8000016,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.9500019,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.46883208,
+          "value": 0.13333358
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.9500019,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.48486106,
+          "value": 0.28333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.1333356,
+          "state": "Stop",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.63434722,
+          "value": -0.00047544
+        },
+        {
+          "kind": "STATE",
+          "time": 1.7666702,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.63434722,
+          "value": 0.0
+        }
+      ]
+    },
+    "NORMAL_B": {
+      "starts": 1,
+      "stops": 1,
+      "aborts": 0,
+      "cancels": 0,
+      "final_z": 1.1369251,
+      "frames": 154,
+      "max_root_frame_increment": 0.01785618,
+      "phase_errors": [
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7833349,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.4500029,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.98744007,
+          "value": 0.65000147
+        },
+        {
+          "kind": "TARGET",
+          "time": 1.4500029,
+          "state": "Walk",
+          "action": "Walk_Stop_B_DRAFT",
+          "z": 1.00348367,
+          "value": 0.78333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.6166699,
+          "state": "Stop",
+          "action": "Walk_Stop_B_DRAFT",
+          "z": 1.1369251,
+          "value": -0.00047544
+        },
+        {
+          "kind": "STATE",
+          "time": 2.2500045,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 1.1369251,
+          "value": 0.0
+        }
+      ]
+    },
+    "EARLY_RELEASE": {
+      "starts": 1,
+      "stops": 0,
+      "aborts": 1,
+      "cancels": 0,
+      "final_z": 0.04299417,
+      "frames": 60,
+      "max_root_frame_increment": 0.0061156100000000005,
+      "phase_errors": [
+        -0.00038036
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.2500005,
+          "state": "Start",
+          "action": "RELEASE",
+          "z": 0.01618741,
+          "value": 0.11666688
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.2500005,
+          "state": "Start",
+          "action": "Start_Abort_Early_DRAFT",
+          "z": 0.02093327,
+          "value": 0.18
+        },
+        {
+          "kind": "STATE",
+          "time": 0.3500007,
+          "state": "Abort",
+          "action": "Start_Abort_Early_DRAFT",
+          "z": 0.04299417,
+          "value": -0.00038036
+        },
+        {
+          "kind": "STATE",
+          "time": 0.6833348,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.04299417,
+          "value": 0.0
+        }
+      ]
+    },
+    "MID_RELEASE": {
+      "starts": 1,
+      "stops": 0,
+      "aborts": 1,
+      "cancels": 0,
+      "final_z": 0.16311081,
+      "frames": 77,
+      "max_root_frame_increment": 0.010878599999999988,
+      "phase_errors": [
+        -0.00047543
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.4166675,
+          "state": "Start",
+          "action": "RELEASE",
+          "z": 0.08310845,
+          "value": 0.28333387
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.4166675,
+          "state": "Start",
+          "action": "Start_Abort_Mid_DRAFT",
+          "z": 0.09195152,
+          "value": 0.4
+        },
+        {
+          "kind": "STATE",
+          "time": 0.5666678,
+          "state": "Abort",
+          "action": "Start_Abort_Mid_DRAFT",
+          "z": 0.16311081,
+          "value": -0.00047543
+        },
+        {
+          "kind": "STATE",
+          "time": 0.9666686,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.16311081,
+          "value": 0.0
+        }
+      ]
+    },
+    "LATE_RELEASE": {
+      "starts": 1,
+      "stops": 0,
+      "aborts": 1,
+      "cancels": 0,
+      "final_z": 0.35730538,
+      "frames": 96,
+      "max_root_frame_increment": 0.015028229999999976,
+      "phase_errors": [
+        -0.00066562
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.6333346,
+          "state": "Start",
+          "action": "RELEASE",
+          "z": 0.2240908,
+          "value": 0.50000107
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.6333346,
+          "state": "Start",
+          "action": "Start_Abort_Late_DRAFT",
+          "z": 0.23712685,
+          "value": 0.64
+        },
+        {
+          "kind": "STATE",
+          "time": 0.8000016,
+          "state": "Abort",
+          "action": "Start_Abort_Late_DRAFT",
+          "z": 0.35730538,
+          "value": -0.00066562
+        },
+        {
+          "kind": "STATE",
+          "time": 1.2833359,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.35730538,
+          "value": 0.0
+        }
+      ]
+    },
+    "LAST_START_FRAME": {
+      "starts": 1,
+      "stops": 0,
+      "aborts": 1,
+      "cancels": 0,
+      "final_z": 0.35734579,
+      "frames": 96,
+      "max_root_frame_increment": 0.015302010000000033,
+      "phase_errors": [
+        -0.00062229
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.7666682,
+          "state": "Start",
+          "action": "RELEASE",
+          "z": 0.33642847,
+          "value": 0.63333476
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.7666682,
+          "state": "Start",
+          "action": "Start_Abort_Late_DRAFT",
+          "z": 0.35173048,
+          "value": 0.64
+        },
+        {
+          "kind": "STATE",
+          "time": 0.8000016,
+          "state": "Abort",
+          "action": "Start_Abort_Late_DRAFT",
+          "z": 0.35734578,
+          "value": -0.00062229
+        },
+        {
+          "kind": "STATE",
+          "time": 1.2833359,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.35734578,
+          "value": 0.0
+        }
+      ]
+    },
+    "REPRESS_BEFORE_ABORT": {
+      "starts": 1,
+      "stops": 1,
+      "aborts": 0,
+      "cancels": 1,
+      "final_z": 0.6343472,
+      "frames": 124,
+      "max_root_frame_increment": 0.01781851000000001,
+      "phase_errors": [
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.2000004,
+          "state": "Start",
+          "action": "RELEASE",
+          "z": 0.0050944,
+          "value": 0.0666668
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.2000004,
+          "state": "Start",
+          "action": "Start_Abort_Early_DRAFT",
+          "z": 0.00823147,
+          "value": 0.18
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.2666672,
+          "state": "Start",
+          "action": "PRESS",
+          "z": 0.02093327,
+          "value": 0.13333358
+        },
+        {
+          "kind": "CANCEL",
+          "time": 0.2666672,
+          "state": "Start",
+          "action": "Start_Abort_Early_DRAFT",
+          "z": 0.02615539,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7833349,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.9333352,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.46883208,
+          "value": 0.13333358
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.9333352,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.48486106,
+          "value": 0.28333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.1166689,
+          "state": "Stop",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.63434722,
+          "value": -0.00047544
+        },
+        {
+          "kind": "STATE",
+          "time": 1.7500035,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.63434722,
+          "value": 0.0
+        }
+      ]
+    },
+    "REPRESS_DURING_ABORT": {
+      "starts": 2,
+      "stops": 1,
+      "aborts": 1,
+      "cancels": 0,
+      "final_z": 0.6773414,
+      "frames": 158,
+      "max_root_frame_increment": 0.01781845000000004,
+      "phase_errors": [
+        -0.00038036,
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.2500005,
+          "state": "Start",
+          "action": "RELEASE",
+          "z": 0.01618741,
+          "value": 0.11666688
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.2500005,
+          "state": "Start",
+          "action": "Start_Abort_Early_DRAFT",
+          "z": 0.02093327,
+          "value": 0.18
+        },
+        {
+          "kind": "STATE",
+          "time": 0.3500007,
+          "state": "Abort",
+          "action": "Start_Abort_Early_DRAFT",
+          "z": 0.04299417,
+          "value": -0.00038036
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.4500009,
+          "state": "Abort",
+          "action": "PRESS",
+          "z": 0.04299417,
+          "value": 0.10000019
+        },
+        {
+          "kind": "STATE",
+          "time": 0.6833347,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.04299417,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7000014,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.04299417,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 1.3500027,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.40092022,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.5166697,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.52785522,
+          "value": 0.15000027
+        },
+        {
+          "kind": "TARGET",
+          "time": 1.5166697,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.54389881,
+          "value": 0.28333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.6833367,
+          "state": "Stop",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.67734139,
+          "value": -0.00047544
+        },
+        {
+          "kind": "STATE",
+          "time": 2.3166791,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.67734139,
+          "value": 0.0
+        }
+      ]
+    },
+    "CANCEL_PENDING": {
+      "starts": 1,
+      "stops": 1,
+      "aborts": 0,
+      "cancels": 1,
+      "final_z": 1.1369251,
+      "frames": 154,
+      "max_root_frame_increment": 0.01785618,
+      "phase_errors": [
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7833349,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.8833351,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.4209052,
+          "value": 0.08333349
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.8833351,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.43683938,
+          "value": 0.28333333
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.9500019,
+          "state": "Walk",
+          "action": "PRESS",
+          "z": 0.48486106,
+          "value": 0.15000027
+        },
+        {
+          "kind": "CANCEL",
+          "time": 0.9500019,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.50090464,
+          "value": 0.15000027
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.4500029,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.98744007,
+          "value": 0.65000147
+        },
+        {
+          "kind": "TARGET",
+          "time": 1.4500029,
+          "state": "Walk",
+          "action": "Walk_Stop_B_DRAFT",
+          "z": 1.00348367,
+          "value": 0.78333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.6166699,
+          "state": "Stop",
+          "action": "Walk_Stop_B_DRAFT",
+          "z": 1.1369251,
+          "value": -0.00047544
+        },
+        {
+          "kind": "STATE",
+          "time": 2.2500045,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 1.1369251,
+          "value": 0.0
+        }
+      ]
+    },
+    "PRESS_IN_STOP": {
+      "starts": 2,
+      "stops": 2,
+      "aborts": 0,
+      "cancels": 0,
+      "final_z": 1.7712723,
+      "frames": 252,
+      "max_root_frame_increment": 0.017856239999999968,
+      "phase_errors": [
+        -0.00047544,
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7833349,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.9333352,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.46883208,
+          "value": 0.13333358
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.9333352,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.48486106,
+          "value": 0.28333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.1166689,
+          "state": "Stop",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.63434722,
+          "value": -0.00047544
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.2500025,
+          "state": "Stop",
+          "action": "PRESS",
+          "z": 0.63434722,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 1.7500035,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.63434722,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 1.7666702,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.63434722,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 2.4166715,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.99227326,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 3.1000062,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 1.63783089,
+          "value": 0.66666818
+        },
+        {
+          "kind": "TARGET",
+          "time": 3.1000062,
+          "state": "Walk",
+          "action": "Walk_Stop_B_DRAFT",
+          "z": 1.65397977,
+          "value": 0.78333333
+        },
+        {
+          "kind": "STATE",
+          "time": 3.2500065,
+          "state": "Stop",
+          "action": "Walk_Stop_B_DRAFT",
+          "z": 1.77127232,
+          "value": -0.00047544
+        },
+        {
+          "kind": "STATE",
+          "time": 3.8833411,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 1.77127232,
+          "value": 0.0
+        }
+      ]
+    },
+    "TAP_IN_STOP": {
+      "starts": 1,
+      "stops": 1,
+      "aborts": 0,
+      "cancels": 0,
+      "final_z": 0.6343472,
+      "frames": 124,
+      "max_root_frame_increment": 0.01781851000000001,
+      "phase_errors": [
+        -0.00047544
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7833349,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.9333352,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 0.46883208,
+          "value": 0.13333358
+        },
+        {
+          "kind": "TARGET",
+          "time": 0.9333352,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.48486106,
+          "value": 0.28333333
+        },
+        {
+          "kind": "STATE",
+          "time": 1.1166689,
+          "state": "Stop",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 0.63434722,
+          "value": -0.00047544
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.2500025,
+          "state": "Stop",
+          "action": "PRESS",
+          "z": 0.63434722,
+          "value": 0.13333358
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.333336,
+          "state": "Stop",
+          "action": "RELEASE",
+          "z": 0.63434722,
+          "value": 0.21666706
+        },
+        {
+          "kind": "STATE",
+          "time": 1.7500035,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.63434722,
+          "value": 0.0
+        }
+      ]
+    },
+    "CROSS_WRAP": {
+      "starts": 1,
+      "stops": 1,
+      "aborts": 0,
+      "cancels": 0,
+      "final_z": 1.63950312,
+      "frames": 184,
+      "max_root_frame_increment": 0.01785618,
+      "phase_errors": [
+        -0.00047532
+      ],
+      "events": [
+        {
+          "kind": "STATE",
+          "time": 0.0,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 0.1333336,
+          "state": "Idle",
+          "action": "PRESS",
+          "z": 0.0,
+          "value": 0.13333358
+        },
+        {
+          "kind": "STATE",
+          "time": 0.1333336,
+          "state": "Start",
+          "action": "Walk_Start_DRAFT",
+          "z": 0.0,
+          "value": 0.0
+        },
+        {
+          "kind": "STATE",
+          "time": 0.7833349,
+          "state": "Walk",
+          "action": "Walk",
+          "z": 0.35792605,
+          "value": 0.0
+        },
+        {
+          "kind": "INPUT",
+          "time": 1.7000034,
+          "state": "Walk",
+          "action": "RELEASE",
+          "z": 1.24401249,
+          "value": 0.90000212
+        },
+        {
+          "kind": "TARGET",
+          "time": 1.7000034,
+          "state": "Walk",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 1.26150605,
+          "value": 1.28333333
+        },
+        {
+          "kind": "STATE",
+          "time": 2.1166741,
+          "state": "Stop",
+          "action": "Walk_Stop_A_DRAFT",
+          "z": 1.63950311,
+          "value": -0.00047532
+        },
+        {
+          "kind": "STATE",
+          "time": 2.7500087,
+          "state": "Idle",
+          "action": "Idle",
+          "z": 1.63950311,
+          "value": 0.0
+        }
+      ]
+    }
+  },
+  "abort_contact_reconstruction": {
+    "EARLY_RELEASE": {
+      "adjacent_sample_pairs": 19,
+      "estimated_accumulated_support_drift_dora": 0.0006260149198532685,
+      "lowest_sole_height_dora": -7.365247202527889e-07,
+      "highest_lower_sole_dora": 2.240866675328375e-05
+    },
+    "MID_RELEASE": {
+      "adjacent_sample_pairs": 23,
+      "estimated_accumulated_support_drift_dora": 0.00809166238342408,
+      "lowest_sole_height_dora": -8.638265479978914e-05,
+      "highest_lower_sole_dora": 6.476835904204756e-06
+    },
+    "LATE_RELEASE": {
+      "adjacent_sample_pairs": 28,
+      "estimated_accumulated_support_drift_dora": 0.023712766337211467,
+      "lowest_sole_height_dora": -8.284914410314377e-05,
+      "highest_lower_sole_dora": 2.1656273432937473e-05
+    },
+    "LAST_START_FRAME": {
+      "adjacent_sample_pairs": 28,
+      "estimated_accumulated_support_drift_dora": 0.023712766337211467,
+      "lowest_sole_height_dora": -8.284914410314377e-05,
+      "highest_lower_sole_dora": 2.1656273432937473e-05
+    },
+    "REPRESS_DURING_ABORT": {
+      "adjacent_sample_pairs": 19,
+      "estimated_accumulated_support_drift_dora": 0.0006260149198532685,
+      "lowest_sole_height_dora": -7.365247202527889e-07,
+      "highest_lower_sole_dora": 2.240866675328375e-05
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "step_boundary": {
+    "before_frame": 72,
+    "after_frame": 73,
+    "dt": 0.016666700000000034,
+    "baseline_lowest_y_before_after": [
+      0.07611397,
+      -0.025064778
+    ],
+    "final_lowest_y_before_after": [
+      0.07611397,
+      -0.008398078
+    ],
+    "minimum_step_within_0_01_band_dora": 0.081178748,
+    "minimum_speed_within_0_01_band_dora_per_s": 4.870715138569713
+  },
+  "jump": {
+    "first_airborne_frame": 43,
+    "visual_offset_before_and_at_takeoff": [
+      0.01623943,
+      0.01623943
+    ],
+    "zero_offset_frame": 49,
+    "offset_decay_seconds": 0.10000019999999998,
+    "airborne_rays": 0,
+    "peak_airborne_lift_frame_delta": 0.00390951
+  }
+}

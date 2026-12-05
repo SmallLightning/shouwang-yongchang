@@ -1,0 +1,735 @@
+{
+  "shared_xyz_scale": 0.4764031561709096,
+  "pairs": {
+    "CLOSE": {
+      "ENM003": {
+        "path": "PROPORTION_CLOSE_ENM003.png",
+        "sha256": "6b5eafaefe1f8ceb6701200ec92c707a564efa37c1aa3cbd48717abb7e771bee",
+        "bbox_xyxy_exclusive": [
+          410,
+          45,
+          667,
+          669
+        ],
+        "width_px": 257,
+        "height_px": 624,
+        "aspect_w_over_h": 0.4119,
+        "area_px2": 102135,
+        "median_rgb": [
+          110,
+          96,
+          87
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              410,
+              45,
+              667,
+              669
+            ],
+            "area_px2": 102135
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              410,
+              45,
+              667,
+              669
+            ],
+            "area_px2": 102135
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              410,
+              45,
+              667,
+              669
+            ],
+            "area_px2": 102063
+          }
+        }
+      },
+      "ENM004": {
+        "path": "PROPORTION_CLOSE_ENM004.png",
+        "sha256": "899b9fc41545da5de481263e940cdd62eb5dc4c505326d1d19de263fb2c4baea",
+        "bbox_xyxy_exclusive": [
+          427,
+          89,
+          653,
+          668
+        ],
+        "width_px": 226,
+        "height_px": 579,
+        "aspect_w_over_h": 0.3903,
+        "area_px2": 88589,
+        "median_rgb": [
+          142,
+          106,
+          94
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              427,
+              89,
+              653,
+              668
+            ],
+            "area_px2": 88589
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              427,
+              89,
+              653,
+              668
+            ],
+            "area_px2": 88589
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              427,
+              89,
+              653,
+              668
+            ],
+            "area_px2": 88547
+          }
+        }
+      },
+      "ENM004_V25": {
+        "path": "PROPORTION_CLOSE_ENM004_V25.png",
+        "sha256": "62a317867a078aaf5fa9c88b464ee075f2193ed7c859e01ea0d8f4aa8b256e9c",
+        "bbox_xyxy_exclusive": [
+          426,
+          18,
+          655,
+          668
+        ],
+        "width_px": 229,
+        "height_px": 650,
+        "aspect_w_over_h": 0.3523,
+        "area_px2": 102208,
+        "median_rgb": [
+          142,
+          106,
+          95
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              426,
+              18,
+              655,
+              668
+            ],
+            "area_px2": 102208
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              426,
+              18,
+              655,
+              668
+            ],
+            "area_px2": 102208
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              426,
+              18,
+              655,
+              668
+            ],
+            "area_px2": 102177
+          }
+        }
+      }
+    },
+    "LOW3": {
+      "ENM003": {
+        "path": "PROPORTION_LOW3_ENM003.png",
+        "sha256": "76170443031e5c44c6759a39dcb9d750d5be1d3f7eda5e0a7d4a5aa198f3ede8",
+        "bbox_xyxy_exclusive": [
+          495,
+          234,
+          585,
+          425
+        ],
+        "width_px": 90,
+        "height_px": 191,
+        "aspect_w_over_h": 0.4712,
+        "area_px2": 10634,
+        "median_rgb": [
+          106,
+          92,
+          80
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              495,
+              234,
+              585,
+              425
+            ],
+            "area_px2": 10634
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              495,
+              234,
+              585,
+              425
+            ],
+            "area_px2": 10634
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              495,
+              234,
+              585,
+              425
+            ],
+            "area_px2": 10634
+          }
+        }
+      },
+      "ENM004": {
+        "path": "PROPORTION_LOW3_ENM004.png",
+        "sha256": "f3a2590abc974e8d353af23c1fd7c677a352e3fcafc96286bf4d41fd9d004d82",
+        "bbox_xyxy_exclusive": [
+          500,
+          250,
+          579,
+          424
+        ],
+        "width_px": 79,
+        "height_px": 174,
+        "aspect_w_over_h": 0.454,
+        "area_px2": 9057,
+        "median_rgb": [
+          140,
+          102,
+          91
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              500,
+              250,
+              579,
+              424
+            ],
+            "area_px2": 9057
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              500,
+              250,
+              579,
+              424
+            ],
+            "area_px2": 9057
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              500,
+              250,
+              579,
+              424
+            ],
+            "area_px2": 9057
+          }
+        }
+      },
+      "ENM004_V25": {
+        "path": "PROPORTION_LOW3_ENM004_V25.png",
+        "sha256": "0d5845ee628fd785b9e04246493f6fcf1843216c1b09082b6c2e9a13bfa91ae0",
+        "bbox_xyxy_exclusive": [
+          499,
+          229,
+          580,
+          424
+        ],
+        "width_px": 81,
+        "height_px": 195,
+        "aspect_w_over_h": 0.4154,
+        "area_px2": 10494,
+        "median_rgb": [
+          141,
+          103,
+          91
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              499,
+              229,
+              580,
+              424
+            ],
+            "area_px2": 10494
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              499,
+              229,
+              580,
+              424
+            ],
+            "area_px2": 10494
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              499,
+              229,
+              580,
+              424
+            ],
+            "area_px2": 10494
+          }
+        }
+      }
+    },
+    "HIGH8": {
+      "ENM003": {
+        "path": "PROPORTION_HIGH8_ENM003.png",
+        "sha256": "2f6ad032842f6610ec2f6dfbd6a71fab287920c934688e244ec05ff524ed5e40",
+        "bbox_xyxy_exclusive": [
+          522,
+          319,
+          558,
+          384
+        ],
+        "width_px": 36,
+        "height_px": 65,
+        "aspect_w_over_h": 0.5538,
+        "area_px2": 1418,
+        "median_rgb": [
+          102,
+          75,
+          68
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              522,
+              319,
+              558,
+              384
+            ],
+            "area_px2": 1418
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              522,
+              319,
+              558,
+              384
+            ],
+            "area_px2": 1418
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              522,
+              319,
+              558,
+              384
+            ],
+            "area_px2": 1418
+          }
+        }
+      },
+      "ENM004": {
+        "path": "PROPORTION_HIGH8_ENM004.png",
+        "sha256": "d6916da45134181f1d446a6e406369f084d27ed223ae713c26bfbc93bb3fc9c2",
+        "bbox_xyxy_exclusive": [
+          524,
+          325,
+          556,
+          383
+        ],
+        "width_px": 32,
+        "height_px": 58,
+        "aspect_w_over_h": 0.5517,
+        "area_px2": 1215,
+        "median_rgb": [
+          122,
+          91,
+          82
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              524,
+              325,
+              556,
+              383
+            ],
+            "area_px2": 1215
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              524,
+              325,
+              556,
+              383
+            ],
+            "area_px2": 1215
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              524,
+              325,
+              556,
+              383
+            ],
+            "area_px2": 1215
+          }
+        }
+      },
+      "ENM004_V25": {
+        "path": "PROPORTION_HIGH8_ENM004_V25.png",
+        "sha256": "4322b3056e937c58a5739f788c6e1776acb5b6cfb3222d7c0ba9f7813833195c",
+        "bbox_xyxy_exclusive": [
+          524,
+          319,
+          556,
+          383
+        ],
+        "width_px": 32,
+        "height_px": 64,
+        "aspect_w_over_h": 0.5,
+        "area_px2": 1380,
+        "median_rgb": [
+          128,
+          95,
+          84
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              524,
+              319,
+              556,
+              383
+            ],
+            "area_px2": 1380
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              524,
+              319,
+              556,
+              383
+            ],
+            "area_px2": 1380
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              524,
+              319,
+              556,
+              383
+            ],
+            "area_px2": 1380
+          }
+        }
+      }
+    },
+    "FAR15": {
+      "ENM003": {
+        "path": "PROPORTION_FAR15_ENM003.png",
+        "sha256": "09845aed8afc20c25aea8245e4c18355719fc0c706de727ca339f1e0ad34993b",
+        "bbox_xyxy_exclusive": [
+          531,
+          340,
+          549,
+          372
+        ],
+        "width_px": 18,
+        "height_px": 32,
+        "aspect_w_over_h": 0.5625,
+        "area_px2": 337,
+        "median_rgb": [
+          93,
+          72,
+          64
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              531,
+              340,
+              549,
+              372
+            ],
+            "area_px2": 337
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              531,
+              340,
+              549,
+              372
+            ],
+            "area_px2": 337
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              531,
+              340,
+              549,
+              372
+            ],
+            "area_px2": 337
+          }
+        }
+      },
+      "ENM004": {
+        "path": "PROPORTION_FAR15_ENM004.png",
+        "sha256": "861d6f40a0217b9af43f8a028702c60e17f950b82f8631ea72dbe12e48d3a973",
+        "bbox_xyxy_exclusive": [
+          533,
+          343,
+          548,
+          372
+        ],
+        "width_px": 15,
+        "height_px": 29,
+        "aspect_w_over_h": 0.5172,
+        "area_px2": 290,
+        "median_rgb": [
+          125,
+          92,
+          83
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              533,
+              343,
+              548,
+              372
+            ],
+            "area_px2": 290
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              533,
+              343,
+              548,
+              372
+            ],
+            "area_px2": 290
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              533,
+              343,
+              548,
+              372
+            ],
+            "area_px2": 290
+          }
+        }
+      },
+      "ENM004_V25": {
+        "path": "PROPORTION_FAR15_ENM004_V25.png",
+        "sha256": "06ef034bc89bcbf7f07d53c5394284f3e5dea530ccd4ecad2e16cd8b551e0cdb",
+        "bbox_xyxy_exclusive": [
+          532,
+          340,
+          548,
+          372
+        ],
+        "width_px": 16,
+        "height_px": 32,
+        "aspect_w_over_h": 0.5,
+        "area_px2": 327,
+        "median_rgb": [
+          115,
+          87,
+          76
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              532,
+              340,
+              548,
+              372
+            ],
+            "area_px2": 327
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              532,
+              340,
+              548,
+              372
+            ],
+            "area_px2": 327
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              532,
+              340,
+              548,
+              372
+            ],
+            "area_px2": 327
+          }
+        }
+      }
+    },
+    "MAX45": {
+      "ENM003": {
+        "path": "PROPORTION_MAX45_ENM003.png",
+        "sha256": "5a7a38c77e9015b734d7749d16d11326ad5df8162bcd5c451ad5985ce281c3b6",
+        "bbox_xyxy_exclusive": [
+          537,
+          355,
+          543,
+          363
+        ],
+        "width_px": 6,
+        "height_px": 8,
+        "aspect_w_over_h": 0.75,
+        "area_px2": 30,
+        "median_rgb": [
+          92,
+          70,
+          63
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              537,
+              355,
+              543,
+              363
+            ],
+            "area_px2": 30
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              537,
+              355,
+              543,
+              363
+            ],
+            "area_px2": 30
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              537,
+              355,
+              543,
+              363
+            ],
+            "area_px2": 30
+          }
+        }
+      },
+      "ENM004": {
+        "path": "PROPORTION_MAX45_ENM004.png",
+        "sha256": "701f8a0a135575241462f1a22ed704d7517308c4e2a077a235bbfa3222a03425",
+        "bbox_xyxy_exclusive": [
+          538,
+          356,
+          543,
+          363
+        ],
+        "width_px": 5,
+        "height_px": 7,
+        "aspect_w_over_h": 0.7143,
+        "area_px2": 23,
+        "median_rgb": [
+          124,
+          85,
+          82
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              538,
+              356,
+              543,
+              363
+            ],
+            "area_px2": 23
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              538,
+              356,
+              543,
+              363
+            ],
+            "area_px2": 23
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              538,
+              356,
+              543,
+              363
+            ],
+            "area_px2": 23
+          }
+        }
+      },
+      "ENM004_V25": {
+        "path": "PROPORTION_MAX45_ENM004_V25.png",
+        "sha256": "b070e5894fb6705c5a3bf3c3020d6b72f4b27777af3f6d7cb35da874a16935ca",
+        "bbox_xyxy_exclusive": [
+          537,
+          356,
+          543,
+          363
+        ],
+        "width_px": 6,
+        "height_px": 7,
+        "aspect_w_over_h": 0.8571,
+        "area_px2": 25,
+        "median_rgb": [
+          114,
+          93,
+          84
+        ],
+        "threshold_sensitivity": {
+          "4": {
+            "bbox_xyxy_exclusive": [
+              537,
+              356,
+              543,
+              363
+            ],
+            "area_px2": 25
+          },
+          "8": {
+            "bbox_xyxy_exclusive": [
+              537,
+              356,
+              543,
+              363
+            ],
+            "area_px2": 25
+          },
+          "16": {
+            "bbox_xyxy_exclusive": [
+              537,
+              356,
+              543,
+              363
+            ],
+            "area_px2": 25
+          }
+        }
+      }
+    }
+  }
+}
