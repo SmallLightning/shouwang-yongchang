@@ -1,0 +1,865 @@
+{
+ "ground": "Y=0",
+ "front": "-Z",
+ "body_height_bb": 33.585,
+ "base": "3D-SOL-002_v03",
+ "assembly": [
+  "body",
+  "sol002_head",
+  "sol002_headwrap@2",
+  "sol002_outfit@3",
+  "sol002_shoes@2"
+ ],
+ "references": [
+  "REFERENCE_DETAIL_CLOTH_CAPE_DRAFT_v01.png",
+  "REFERENCE_DETAIL_ACCESSORIES_DRAFT_v01.png"
+ ],
+ "modules": {
+  "sol002_outfit": {
+   "version": "3",
+   "cubes": [
+    {
+     "uuid": "2f6d88a3-f6d9-50dc-bd13-cbedef0f13e7",
+     "name": "outer baggy trouser panel R",
+     "from": [
+      2.7,
+      8.09,
+      -1.67
+     ],
+     "to": [
+      4.0,
+      10.73,
+      1.69
+     ],
+     "origin": [
+      3.35,
+      9.41,
+      0.01
+     ]
+    },
+    {
+     "uuid": "fb321b5d-2da6-5884-a50a-42706ec17c75",
+     "name": "outer baggy trouser panel L",
+     "from": [
+      -4.0,
+      8.09,
+      -1.67
+     ],
+     "to": [
+      -2.7,
+      10.73,
+      1.69
+     ],
+     "origin": [
+      -3.35,
+      9.41,
+      0.01
+     ]
+    },
+    {
+     "uuid": "615efc6f-82ec-51f4-8633-91d59e932d51",
+     "name": "front trouser fold R",
+     "from": [
+      0.77,
+      8.5,
+      -1.91
+     ],
+     "to": [
+      3.86,
+      10.3,
+      -1.46
+     ],
+     "origin": [
+      2.315,
+      9.4,
+      -1.685
+     ]
+    },
+    {
+     "uuid": "b38f2292-b621-5cda-be45-126cefa628d3",
+     "name": "front trouser fold L",
+     "from": [
+      -3.86,
+      8.5,
+      -1.91
+     ],
+     "to": [
+      -0.77,
+      10.3,
+      -1.46
+     ],
+     "origin": [
+      -2.315,
+      9.4,
+      -1.685
+     ]
+    },
+    {
+     "uuid": "b90ffd13-16c5-5ec9-bab8-346e32c30686",
+     "name": "rear trouser fold R",
+     "from": [
+      0.78,
+      8.52,
+      1.39
+     ],
+     "to": [
+      3.85,
+      10.25,
+      1.8
+     ],
+     "origin": [
+      2.315,
+      9.385,
+      1.595
+     ]
+    },
+    {
+     "uuid": "778d51a7-727e-57f1-bf08-1d3db5a13a78",
+     "name": "rear trouser fold L",
+     "from": [
+      -3.85,
+      8.52,
+      1.39
+     ],
+     "to": [
+      -0.78,
+      10.25,
+      1.8
+     ],
+     "origin": [
+      -2.315,
+      9.385,
+      1.595
+     ]
+    },
+    {
+     "uuid": "fa75984d-d4af-53c1-a7b1-bf27d914b228",
+     "name": "wide turned trouser lip R",
+     "from": [
+      0.53,
+      7.63,
+      -1.76
+     ],
+     "to": [
+      3.95,
+      8.56,
+      1.73
+     ],
+     "origin": [
+      2.24,
+      8.095,
+      -0.015
+     ]
+    },
+    {
+     "uuid": "da3a0590-66ac-5a24-85ed-d7c5e4339be5",
+     "name": "wide turned trouser lip L",
+     "from": [
+      -3.95,
+      7.63,
+      -1.76
+     ],
+     "to": [
+      -0.53,
+      8.56,
+      1.73
+     ],
+     "origin": [
+      -2.24,
+      8.095,
+      -0.015
+     ]
+    },
+    {
+     "uuid": "1a9db92d-e5bc-51e5-ac76-6675a2c5799e",
+     "name": "raised fold outside turned lip R",
+     "from": [
+      2.89,
+      7.68,
+      -1.78
+     ],
+     "to": [
+      4.1,
+      8.48,
+      1.6
+     ],
+     "origin": [
+      3.495,
+      8.08,
+      -0.09
+     ]
+    },
+    {
+     "uuid": "3908aa73-fd54-5986-ad7c-660ad011f221",
+     "name": "raised fold outside turned lip L",
+     "from": [
+      -4.1,
+      7.68,
+      -1.78
+     ],
+     "to": [
+      -2.89,
+      8.48,
+      1.6
+     ],
+     "origin": [
+      -3.495,
+      8.08,
+      -0.09
+     ]
+    },
+    {
+     "uuid": "bf71d484-0df0-723e-ad99-1e8691b18a58",
+     "name": "cuffed trouser hem R",
+     "from": [
+      0.78,
+      6.67,
+      -1.63
+     ],
+     "to": [
+      3.29,
+      7.68,
+      1.53
+     ],
+     "origin": [
+      2.035,
+      7.175,
+      -0.05
+     ]
+    },
+    {
+     "uuid": "05da9f46-bac3-d4ab-3bf5-a02c16f2a541",
+     "name": "cuffed trouser hem L",
+     "from": [
+      -3.29,
+      6.67,
+      -1.63
+     ],
+     "to": [
+      -0.78,
+      7.68,
+      1.53
+     ],
+     "origin": [
+      -2.035,
+      7.175,
+      -0.05
+     ]
+    },
+    {
+     "uuid": "1a086693-c6bb-e961-0ebf-feb239d082fc",
+     "name": "upper linen band R",
+     "from": [
+      0.84,
+      4.57,
+      -1.42
+     ],
+     "to": [
+      3.14,
+      5.58,
+      1.28
+     ],
+     "origin": [
+      1.99,
+      5.075,
+      -0.07
+     ]
+    },
+    {
+     "uuid": "1c4dff50-cc3d-7116-ee4e-3d01e5e7b005",
+     "name": "upper linen band L",
+     "from": [
+      -3.14,
+      4.57,
+      -1.42
+     ],
+     "to": [
+      -0.84,
+      5.58,
+      1.28
+     ],
+     "origin": [
+      -1.99,
+      5.075,
+      -0.07
+     ]
+    },
+    {
+     "uuid": "1f2899cb-3e9c-927a-7ef1-b0ec9ef405d2",
+     "name": "middle linen band R",
+     "from": [
+      0.9,
+      3.3,
+      -1.37
+     ],
+     "to": [
+      3.1,
+      4.28,
+      1.27
+     ],
+     "origin": [
+      2.0,
+      3.79,
+      -0.05
+     ]
+    },
+    {
+     "uuid": "a05bdc5d-f745-4a76-e04e-1d9cc11ca376",
+     "name": "middle linen band L",
+     "from": [
+      -3.1,
+      3.3,
+      -1.37
+     ],
+     "to": [
+      -0.9,
+      4.28,
+      1.27
+     ],
+     "origin": [
+      -2.0,
+      3.79,
+      -0.05
+     ]
+    },
+    {
+     "uuid": "47430893-32fa-5686-2afb-a23336beb402",
+     "name": "lower linen band R",
+     "from": [
+      0.91,
+      2.22,
+      -1.41
+     ],
+     "to": [
+      3.09,
+      3.16,
+      1.29
+     ],
+     "origin": [
+      2.0,
+      2.69,
+      -0.06
+     ]
+    },
+    {
+     "uuid": "45703dfd-8b88-078a-6810-8ebaded934e5",
+     "name": "lower linen band L",
+     "from": [
+      -3.09,
+      2.22,
+      -1.41
+     ],
+     "to": [
+      -0.91,
+      3.16,
+      1.29
+     ],
+     "origin": [
+      -2.0,
+      2.69,
+      -0.06
+     ]
+    }
+   ]
+  },
+  "sol002_shoes": {
+   "version": "2",
+   "cubes": [
+    {
+     "uuid": "eed343b5-ea05-7ce6-0833-251d2df34844",
+     "name": "grey sole R",
+     "from": [
+      0.54,
+      0,
+      -2.17
+     ],
+     "to": [
+      3.46,
+      0.53,
+      0.95
+     ],
+     "origin": [
+      2.0,
+      0.265,
+      -0.61
+     ]
+    },
+    {
+     "uuid": "58dff0f2-34f0-8c9b-923f-070b0c8c7c02",
+     "name": "grey sole L",
+     "from": [
+      -3.46,
+      0,
+      -2.17
+     ],
+     "to": [
+      -0.54,
+      0.53,
+      0.95
+     ],
+     "origin": [
+      -2.0,
+      0.265,
+      -0.61
+     ]
+    },
+    {
+     "uuid": "1558851a-565c-5697-b0fc-b1ea81ff4493",
+     "name": "sole stepped toe shoulder R",
+     "from": [
+      0.63,
+      0,
+      -2.6
+     ],
+     "to": [
+      3.37,
+      0.53,
+      -2.17
+     ],
+     "origin": [
+      2.0,
+      0.265,
+      -2.385
+     ]
+    },
+    {
+     "uuid": "65fa42a9-b43e-54a7-ae56-899cb3ac0a1f",
+     "name": "sole stepped toe shoulder L",
+     "from": [
+      -3.37,
+      0,
+      -2.6
+     ],
+     "to": [
+      -0.63,
+      0.53,
+      -2.17
+     ],
+     "origin": [
+      -2.0,
+      0.265,
+      -2.385
+     ]
+    },
+    {
+     "uuid": "2f63a056-a758-535b-b71f-ad6bb926a0ef",
+     "name": "sole toe tip R",
+     "from": [
+      0.83,
+      0,
+      -2.78
+     ],
+     "to": [
+      3.17,
+      0.49,
+      -2.6
+     ],
+     "origin": [
+      2.0,
+      0.245,
+      -2.69
+     ]
+    },
+    {
+     "uuid": "bc40a26b-198e-553a-a1ab-fa46c03c8ad7",
+     "name": "sole toe tip L",
+     "from": [
+      -3.17,
+      0,
+      -2.78
+     ],
+     "to": [
+      -0.83,
+      0.49,
+      -2.6
+     ],
+     "origin": [
+      -2.0,
+      0.245,
+      -2.69
+     ]
+    },
+    {
+     "uuid": "94ca0735-b26c-5ec2-9247-366d3e01918a",
+     "name": "sole rear step R",
+     "from": [
+      0.68,
+      0,
+      0.95
+     ],
+     "to": [
+      3.32,
+      0.52,
+      1.31
+     ],
+     "origin": [
+      2.0,
+      0.26,
+      1.13
+     ]
+    },
+    {
+     "uuid": "84f1ecb4-ee63-57ca-88ca-47851062cb07",
+     "name": "sole rear step L",
+     "from": [
+      -3.32,
+      0,
+      0.95
+     ],
+     "to": [
+      -0.68,
+      0.52,
+      1.31
+     ],
+     "origin": [
+      -2.0,
+      0.26,
+      1.13
+     ]
+    },
+    {
+     "uuid": "7e3d5270-0cd9-5a51-b8cd-ae7d1821cb38",
+     "name": "sole heel tip R",
+     "from": [
+      0.87,
+      0,
+      1.31
+     ],
+     "to": [
+      3.13,
+      0.48,
+      1.43
+     ],
+     "origin": [
+      2.0,
+      0.24,
+      1.37
+     ]
+    },
+    {
+     "uuid": "c798381a-2e0b-5a84-893d-ae399f56f3e8",
+     "name": "sole heel tip L",
+     "from": [
+      -3.13,
+      0,
+      1.31
+     ],
+     "to": [
+      -0.87,
+      0.48,
+      1.43
+     ],
+     "origin": [
+      -2.0,
+      0.24,
+      1.37
+     ]
+    },
+    {
+     "uuid": "7568c8d1-d77a-d0bb-937f-058ef3c6f7b9",
+     "name": "grey shoe vamp R",
+     "from": [
+      0.79,
+      0.5,
+      -1.61
+     ],
+     "to": [
+      3.21,
+      2.34,
+      1.19
+     ],
+     "origin": [
+      2.0,
+      1.42,
+      -0.21
+     ]
+    },
+    {
+     "uuid": "52adf719-a122-acf7-0626-016cfb546f59",
+     "name": "grey shoe vamp L",
+     "from": [
+      -3.21,
+      0.5,
+      -1.61
+     ],
+     "to": [
+      -0.79,
+      2.34,
+      1.19
+     ],
+     "origin": [
+      -2.0,
+      1.42,
+      -0.21
+     ]
+    },
+    {
+     "uuid": "52f3ac38-ec3f-f9d5-e9c6-9716f7f6ea1a",
+     "name": "toe step R",
+     "from": [
+      0.74,
+      0.49,
+      -2.59
+     ],
+     "to": [
+      3.26,
+      1.19,
+      -0.89
+     ],
+     "origin": [
+      2.0,
+      0.84,
+      -1.74
+     ]
+    },
+    {
+     "uuid": "886aeca4-1b75-5a94-5cdd-60b72b6dcea7",
+     "name": "toe step L",
+     "from": [
+      -3.26,
+      0.49,
+      -2.59
+     ],
+     "to": [
+      -0.74,
+      1.19,
+      -0.89
+     ],
+     "origin": [
+      -2.0,
+      0.84,
+      -1.74
+     ]
+    },
+    {
+     "uuid": "250ef4b0-111b-54d0-9249-bc4424643ae7",
+     "name": "inset nose step R",
+     "from": [
+      0.89,
+      0.48,
+      -2.72
+     ],
+     "to": [
+      3.11,
+      0.98,
+      -2.29
+     ],
+     "origin": [
+      2.0,
+      0.73,
+      -2.505
+     ]
+    },
+    {
+     "uuid": "954c1c6d-635b-5e0f-b033-6d2f5375221f",
+     "name": "inset nose step L",
+     "from": [
+      -3.11,
+      0.48,
+      -2.72
+     ],
+     "to": [
+      -0.89,
+      0.98,
+      -2.29
+     ],
+     "origin": [
+      -2.0,
+      0.73,
+      -2.505
+     ]
+    },
+    {
+     "uuid": "4006a595-0bfe-2b64-0a21-e661c9be173f",
+     "name": "front topline R",
+     "from": [
+      1.02,
+      1.34,
+      -1.78
+     ],
+     "to": [
+      2.97,
+      1.73,
+      -1.04
+     ],
+     "origin": [
+      1.995,
+      1.535,
+      -1.41
+     ]
+    },
+    {
+     "uuid": "71d6c1df-81ac-b285-6957-b2b91d6fba97",
+     "name": "front topline L",
+     "from": [
+      -2.97,
+      1.34,
+      -1.78
+     ],
+     "to": [
+      -1.02,
+      1.73,
+      -1.04
+     ],
+     "origin": [
+      -1.995,
+      1.535,
+      -1.41
+     ]
+    },
+    {
+     "uuid": "f79729dc-ad87-6c2d-499c-9b633bfc1a2f",
+     "name": "dark heel block R",
+     "from": [
+      0.79,
+      0.46,
+      0.9
+     ],
+     "to": [
+      3.21,
+      1.61,
+      1.27
+     ],
+     "origin": [
+      2.0,
+      1.035,
+      1.085
+     ]
+    },
+    {
+     "uuid": "cb08f7cc-7a72-3a6d-d03d-2b53342b9a3f",
+     "name": "dark heel block L",
+     "from": [
+      -3.21,
+      0.46,
+      0.9
+     ],
+     "to": [
+      -0.79,
+      1.61,
+      1.27
+     ],
+     "origin": [
+      -2.0,
+      1.035,
+      1.085
+     ]
+    },
+    {
+     "uuid": "5eedbe40-f4da-57f8-8400-4241858c840f",
+     "name": "shoe mouth outer edge R",
+     "from": [
+      2.81,
+      1.68,
+      -0.68
+     ],
+     "to": [
+      3.23,
+      2.42,
+      0.98
+     ],
+     "origin": [
+      3.02,
+      2.05,
+      0.15
+     ]
+    },
+    {
+     "uuid": "e09086a4-8e24-53f8-b274-20fdfd7e51fc",
+     "name": "shoe mouth outer edge L",
+     "from": [
+      -3.23,
+      1.68,
+      -0.68
+     ],
+     "to": [
+      -2.81,
+      2.42,
+      0.98
+     ],
+     "origin": [
+      -3.02,
+      2.05,
+      0.15
+     ]
+    },
+    {
+     "uuid": "ebdd1dd4-ebaa-594d-95f8-6f2a7934ea5a",
+     "name": "shoe mouth inner edge R",
+     "from": [
+      0.77,
+      1.68,
+      -0.66
+     ],
+     "to": [
+      1.18,
+      2.4,
+      0.96
+     ],
+     "origin": [
+      0.975,
+      2.04,
+      0.15
+     ]
+    },
+    {
+     "uuid": "0db578f6-4de9-59fa-9223-e3b2a1d5af08",
+     "name": "shoe mouth inner edge L",
+     "from": [
+      -1.18,
+      1.68,
+      -0.66
+     ],
+     "to": [
+      -0.77,
+      2.4,
+      0.96
+     ],
+     "origin": [
+      -0.975,
+      2.04,
+      0.15
+     ]
+    },
+    {
+     "uuid": "c7692aec-14fa-5e36-b447-e3a0bc3ae9df",
+     "name": "shoe mouth rear rim R",
+     "from": [
+      1.02,
+      1.83,
+      0.82
+     ],
+     "to": [
+      2.98,
+      2.4,
+      1.22
+     ],
+     "origin": [
+      2.0,
+      2.115,
+      1.02
+     ]
+    },
+    {
+     "uuid": "008c3cf3-43da-5b65-9592-1b2be0b3a817",
+     "name": "shoe mouth rear rim L",
+     "from": [
+      -2.98,
+      1.83,
+      0.82
+     ],
+     "to": [
+      -1.02,
+      2.4,
+      1.22
+     ],
+     "origin": [
+      -2.0,
+      2.115,
+      1.02
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,449 @@
+{
+  "final_runtime_sha256": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+  "reference_eight_standard_clips_sha256": "9768dfb8f919a6578379da1e61d9efec4714b0c411eee924d85ee102f3790c9d",
+  "reference_added_moderate_clip_sha256": "b4b7aeccf709e7ebd3bcb9b808363e7582c8ee4d85f42389edecb97156293f20",
+  "sampled_clips": 9,
+  "samples_per_clip": 481,
+  "candidate_pairs_per_sample": 12552,
+  "candidate_part_pair_timepoints": 54337608,
+  "unit": "depth in BB; 1 GLB unit = 16 BB in the art fixture. Gameplay scale/collision unapproved.",
+  "verified_solid_parts": 180,
+  "control_count": 114,
+  "digest": {
+    "BASELINE.json": "a2fba64fac90cf6db78f02ba57e23861294684b626ac8a1ef69ce1b31872281d",
+    "MODERATE_baseline.json": "e0ceced6b4b4395f1ae7ea86454577d63186334c0dff9e1386ef2f23cdf695a4",
+    "FINAL.json": "7bb1e782ac3f84a7a0a960f05c7acf2028299762628a0e9b0e39d7ca4ab7b403",
+    "DIFF_FINAL.json": "b2910443dac69807451002a030c94baaa5f6a1f1685d01b53d5f0b096a4ff654",
+    "DIFF_FINAL_MODERATE.json": "240a0dce0c6a40b85877a5e950966bdf5a834a49f10ca348d3a68ff11a906eda",
+    "FINAL_SHOES.json": "7e8fba5c20b49abf29bd98d822955291dc54141a0689229324558416636b774d",
+    "FINAL_PELVIS.json": "9419622f9a0b9273806c69402b9d49188654ebb97b89cc0bf266e79d1f33b6ff"
+  },
+  "standard_control": "8 v02 original clips compared only to the corresponding v03 clips at identical normalized times.",
+  "pose_control": "ModerateIdleDraft compared to same clip with old clothes and old footwear.",
+  "class_notes": "opposite_legs covers both legs across thigh, shin and shoes; waist_coat_or_hip_root includes torso-attached garments and trouser underlayer. Counts of overlapping component pairs depend on how many facets the art uses, and do not measure visible area.",
+  "actions": {
+    "Idle": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 70,
+        "number_of_component_pairs_with_added_samples": 64
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 2
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 15,
+        "v03_positive_pairs": 30,
+        "number_of_component_pairs_with_added_samples": 16
+      }
+    },
+    "RaiseHand": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 70,
+        "number_of_component_pairs_with_added_samples": 64
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 2
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 15,
+        "v03_positive_pairs": 30,
+        "number_of_component_pairs_with_added_samples": 16
+      }
+    },
+    "BendKnee": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 76,
+        "number_of_component_pairs_with_added_samples": 70
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 6,
+        "v03_positive_pairs": 14,
+        "number_of_component_pairs_with_added_samples": 9
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 22,
+        "v03_positive_pairs": 51,
+        "number_of_component_pairs_with_added_samples": 30
+      }
+    },
+    "TurnHead": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 70,
+        "number_of_component_pairs_with_added_samples": 64
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 2
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 15,
+        "v03_positive_pairs": 30,
+        "number_of_component_pairs_with_added_samples": 16
+      }
+    },
+    "Walk": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 12,
+        "v03_positive_pairs": 96,
+        "number_of_component_pairs_with_added_samples": 90
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 8,
+        "v03_positive_pairs": 14,
+        "number_of_component_pairs_with_added_samples": 8
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 23,
+        "v03_positive_pairs": 64,
+        "number_of_component_pairs_with_added_samples": 44
+      }
+    },
+    "CrossArms": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 32,
+        "v03_positive_pairs": 24,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 70,
+        "number_of_component_pairs_with_added_samples": 64
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 2
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 15,
+        "v03_positive_pairs": 30,
+        "number_of_component_pairs_with_added_samples": 16
+      }
+    },
+    "DeepBend": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 93,
+        "number_of_component_pairs_with_added_samples": 87
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 8,
+        "v03_positive_pairs": 28,
+        "number_of_component_pairs_with_added_samples": 20
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 32,
+        "v03_positive_pairs": 73,
+        "number_of_component_pairs_with_added_samples": 46
+      }
+    },
+    "StanceDraft": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 69,
+        "number_of_component_pairs_with_added_samples": 63
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 8,
+        "number_of_component_pairs_with_added_samples": 6
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 15,
+        "v03_positive_pairs": 30,
+        "number_of_component_pairs_with_added_samples": 16
+      }
+    },
+    "ModerateIdleDraft": {
+      "arm_lower_body": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_legs": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "opposite_coat_halves": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_other_side": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "thigh_boot": {
+        "v02_positive_pairs": 0,
+        "v03_positive_pairs": 0,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "same_shin_boot": {
+        "v02_positive_pairs": 4,
+        "v03_positive_pairs": 4,
+        "number_of_component_pairs_with_added_samples": 0
+      },
+      "coat_over_leg_same_side": {
+        "v02_positive_pairs": 10,
+        "v03_positive_pairs": 72,
+        "number_of_component_pairs_with_added_samples": 66
+      },
+      "same_knee_layers": {
+        "v02_positive_pairs": 6,
+        "v03_positive_pairs": 10,
+        "number_of_component_pairs_with_added_samples": 6
+      },
+      "waist_coat_or_hip_root": {
+        "v02_positive_pairs": 15,
+        "v03_positive_pairs": 26,
+        "number_of_component_pairs_with_added_samples": 12
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "bones": 27,
+  "clips": [
+    "BendKnee",
+    "CrossArms",
+    "DeepBend",
+    "Idle",
+    "RaiseHand",
+    "TurnHead",
+    "Walk"
+  ],
+  "unchanged_nonsleeve_cubes": 126,
+  "changed_or_added_sleeve_cubes": 20,
+  "cubes": [
+    134,
+    146
+  ],
+  "vertices": [
+    3216,
+    3504
+  ],
+  "atlas": "5ba207ffb86d4adac95742ce13b6c8ec263d5c2e9f455699260262e81122e553",
+  "native": {
+    "version": "5.2.2",
+    "source": "D:/CodexData/tmp/yongchang-b-dora-v01/sol002-linen-sleeves-v03-final/assembly/model.bbmodel",
+    "format": "free",
+    "cubes": 146,
+    "meshes": 0,
+    "groups": 62,
+    "animation": [
+      {
+        "name": "Idle",
+        "length": 1
+      },
+      {
+        "name": "RaiseHand",
+        "length": 1
+      },
+      {
+        "name": "BendKnee",
+        "length": 1
+      },
+      {
+        "name": "TurnHead",
+        "length": 1
+      },
+      {
+        "name": "Walk",
+        "length": 1
+      },
+      {
+        "name": "CrossArms",
+        "length": 1
+      },
+      {
+        "name": "DeepBend",
+        "length": 1
+      }
+    ],
+    "atlas": [
+      {
+        "name": "albedo.png",
+        "width": 256,
+        "height": 512,
+        "naturalWidth": 256
+      }
+    ],
+    "options": {
+      "encoding": "binary",
+      "scale": 16,
+      "embed_textures": true,
+      "armature": false,
+      "merge_armature": false,
+      "animations": true
+    },
+    "bytes": 305120,
+    "source_sha256": "def94a86de02b1d701e05df4d88e2de86ab7cdf5f9fe6d30b16c3729721641d9",
+    "glb_sha256": "250115e5fccad50fdc030fe36fdebbbf8d14a15349bab63a87d8658dca56fb66"
+  }
+}

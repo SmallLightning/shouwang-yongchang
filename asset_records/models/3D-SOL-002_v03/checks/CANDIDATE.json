@@ -1,0 +1,8302 @@
+{
+ "packed_sha256": "4f977046b3ec3f28b3c12275932942001e8eb77a40d704e8502c1892a10ae475",
+ "native_sha256": "250115e5fccad50fdc030fe36fdebbbf8d14a15349bab63a87d8658dca56fb66",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 2710,
+ "possible_classes": {
+  "body": 2320,
+  "own_hand": 40,
+  "opposite_arm": 200,
+  "own_arm": 20,
+  "same_sleeve_layer": 42,
+  "own_wrist": 40,
+  "elbow_seam": 48
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/dark lower hair mass",
+  "HairRoot/dark rear hair rounding",
+  "HairRoot/rear lower hair strip",
+  "HairRoot/left hair side",
+  "HairRoot/right hair side",
+  "HairRoot/small left temple lock",
+  "HairRoot/small right temple lock",
+  "HairRoot/main grey cloth mass",
+  "HairRoot/grey outer wrap band",
+  "HairRoot/front elevated band",
+  "HairRoot/raised upper roll",
+  "HairRoot/headwrap crown",
+  "HairRoot/flatter top cloth",
+  "HairRoot/left wedge of wrap",
+  "HairRoot/right wedge of wrap",
+  "HairRoot/rear band crease",
+  "HairRoot/rear knot",
+  "HairRoot/rear left cloth tab",
+  "HairRoot/rear right cloth tab",
+  "HairRoot/front hairline foundation",
+  "HairRoot/central fringe notch",
+  "HairRoot/temple hairlock R",
+  "HairRoot/temple hairlock L",
+  "HairRoot/temple outer hairlock R",
+  "HairRoot/temple outer hairlock L",
+  "HairRoot/front wrap corner R",
+  "HairRoot/front wrap corner L",
+  "HairRoot/long slanted side fold R",
+  "HairRoot/long slanted side fold L",
+  "HairRoot/rear slanted side fold R",
+  "HairRoot/rear slanted side fold L",
+  "HairRoot/back wrap corner R",
+  "HairRoot/back wrap corner L",
+  "HairRoot/wrap behind ear R",
+  "HairRoot/wrap behind ear L",
+  "HairRoot/rear fold into knot R",
+  "HairRoot/rear fold into knot L",
+  "HairRoot/central crown fold",
+  "HairRoot/upper strip side R",
+  "HairRoot/upper strip side L",
+  "HairRoot/rear left folded end",
+  "HairRoot/rear right folded end",
+  "HairRoot/left tail inner crease",
+  "HairRoot/right tail inner crease",
+  "Head/face",
+  "Head/long cheek base",
+  "Head/chin wedge",
+  "Head/crown under wrap",
+  "Head/ear L",
+  "Head/ear R",
+  "Head/nose",
+  "Head/mouth line",
+  "Head/soft stubble centre",
+  "Head/soft stubble L",
+  "Head/soft stubble R",
+  "Head/white L",
+  "Head/white R",
+  "Head/iris L",
+  "Head/iris R",
+  "Head/straight brow L",
+  "Head/straight brow R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/bare forearm L",
+  "ForearmL/linen under-sleeve L",
+  "ForearmL/linen cuff upper fold L",
+  "ForearmL/linen cuff rolled face L",
+  "ForearmL/linen cuff lower return L",
+  "ForearmL/simple dark wrist wrap L",
+  "ForearmL/linen wrist seam L",
+  "UpperArmL/indigo sleeve L",
+  "UpperArmL/sleeve shoulder fold L",
+  "UpperArmL/grey linen lower fold L",
+  "UpperArmL/linen hem seam L",
+  "UpperArmL/slanted shoulder outer panel L",
+  "UpperArmL/indigo roll face L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/bare forearm R",
+  "ForearmR/linen under-sleeve R",
+  "ForearmR/linen cuff upper fold R",
+  "ForearmR/linen cuff rolled face R",
+  "ForearmR/linen cuff lower return R",
+  "ForearmR/simple dark wrist wrap R",
+  "ForearmR/linen wrist seam R",
+  "UpperArmR/indigo sleeve R",
+  "UpperArmR/sleeve shoulder fold R",
+  "UpperArmR/grey linen lower fold R",
+  "UpperArmR/linen hem seam R",
+  "UpperArmR/slanted shoulder outer panel R",
+  "UpperArmR/indigo roll face R",
+  "Chest/indigo chest",
+  "Chest/narrow yoke",
+  "Chest/front chest fold",
+  "Chest/rear shoulder folded edge",
+  "Chest/inner neck shape",
+  "Chest/short fold of collar",
+  "Chest/flat collar front overlap",
+  "Spine/indigo waist panel",
+  "Spine/right hem face",
+  "Spine/left hem face",
+  "Spine/plain rear waist cloth",
+  "FootL/grey sole L",
+  "FootL/grey shoe vamp L",
+  "FootL/toe step L",
+  "FootL/front topline L",
+  "FootL/dark heel block L",
+  "ShinL/bound cloth leg L",
+  "ShinL/lower linen band L",
+  "ShinL/middle linen band L",
+  "ShinL/upper linen band L",
+  "ShinL/seam under pant cuff L",
+  "ThighL/lowered dark trousers L",
+  "ThighL/outer trouser break L",
+  "ThighL/cuffed trouser hem L",
+  "SkirtL/indigo front hem L",
+  "SkirtL/front pale edge L",
+  "SkirtL/plain rear hem L",
+  "SkirtL/plain rear hem seam L",
+  "FootR/grey sole R",
+  "FootR/grey shoe vamp R",
+  "FootR/toe step R",
+  "FootR/front topline R",
+  "FootR/dark heel block R",
+  "ShinR/bound cloth leg R",
+  "ShinR/lower linen band R",
+  "ShinR/middle linen band R",
+  "ShinR/upper linen band R",
+  "ShinR/seam under pant cuff R",
+  "ThighR/lowered dark trousers R",
+  "ThighR/outer trouser break R",
+  "ThighR/cuffed trouser hem R",
+  "SkirtR/indigo front hem R",
+  "SkirtR/front pale edge R",
+  "SkirtR/plain rear hem R",
+  "SkirtR/plain rear hem seam R",
+  "Hips/simple brown waist wrap",
+  "Hips/upper band of waist wrap",
+  "Hips/lower edge of waist wrap",
+  "Hips/left pouch loop",
+  "Hips/left pouch upper fold",
+  "Hips/left pouch main",
+  "Hips/left pouch corner",
+  "Hips/pouch tie",
+  "Hips/dark hip underlayer"
+ ],
+ "actions": {
+  "Idle": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 66
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 102
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 102
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 5
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 105
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 172
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 224
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 120
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 176
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 71
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 76
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 176
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 214
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 208
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 175
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 27
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 175
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 94
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 14
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 152
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 23
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 66
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 102
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 102
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 5
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 105
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 172
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 224
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 120
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 176
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 71
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 76
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 176
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 214
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 208
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 175
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 27
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 175
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 94
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 14
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 152
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 23
+   }
+  },
+  "RaiseHand": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 4
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 4
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 50
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 13
+   },
+   "ForearmR/bare forearm R | UpperArmR/indigo sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      148,
+      332
+     ]
+    ],
+    "volume_overlap": [
+     [
+      148,
+      332
+     ]
+    ],
+    "max_penetration_BB": 0.114539,
+    "max_at": 240
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.764539,
+    "max_at": 240
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.664539,
+    "max_at": 240
+   },
+   "ForearmR/bare forearm R | UpperArmR/indigo roll face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      51,
+      429
+     ]
+    ],
+    "volume_overlap": [
+     [
+      51,
+      429
+     ]
+    ],
+    "max_penetration_BB": 0.373209,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 18
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 46
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      124,
+      356
+     ]
+    ],
+    "volume_overlap": [
+     [
+      124,
+      356
+     ]
+    ],
+    "max_penetration_BB": 0.220957,
+    "max_at": 240
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.870957,
+    "max_at": 240
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.770957,
+    "max_at": 240
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      46,
+      434
+     ]
+    ],
+    "volume_overlap": [
+     [
+      47,
+      433
+     ]
+    ],
+    "max_penetration_BB": 0.488013,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 10
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 2
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      176,
+      304
+     ]
+    ],
+    "volume_overlap": [
+     [
+      176,
+      304
+     ]
+    ],
+    "max_penetration_BB": 0.161197,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      23,
+      457
+     ]
+    ],
+    "volume_overlap": [
+     [
+      23,
+      457
+     ]
+    ],
+    "max_penetration_BB": 0.811197,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      43,
+      437
+     ]
+    ],
+    "volume_overlap": [
+     [
+      43,
+      437
+     ]
+    ],
+    "max_penetration_BB": 0.711197,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      100,
+      380
+     ]
+    ],
+    "volume_overlap": [
+     [
+      100,
+      380
+     ]
+    ],
+    "max_penetration_BB": 0.425929,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 439
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      182,
+      298
+     ]
+    ],
+    "volume_overlap": [
+     [
+      182,
+      298
+     ]
+    ],
+    "max_penetration_BB": 0.210729,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      55,
+      425
+     ]
+    ],
+    "volume_overlap": [
+     [
+      55,
+      425
+     ]
+    ],
+    "max_penetration_BB": 0.860729,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      73,
+      407
+     ]
+    ],
+    "volume_overlap": [
+     [
+      73,
+      407
+     ]
+    ],
+    "max_penetration_BB": 0.760729,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      123,
+      357
+     ]
+    ],
+    "volume_overlap": [
+     [
+      123,
+      357
+     ]
+    ],
+    "max_penetration_BB": 0.471896,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      133,
+      347
+     ]
+    ],
+    "volume_overlap": [
+     [
+      133,
+      347
+     ]
+    ],
+    "max_penetration_BB": 0.513661,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      152,
+      328
+     ]
+    ],
+    "volume_overlap": [
+     [
+      152,
+      328
+     ]
+    ],
+    "max_penetration_BB": 0.413661,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      210,
+      270
+     ]
+    ],
+    "volume_overlap": [
+     [
+      210,
+      270
+     ]
+    ],
+    "max_penetration_BB": 0.128577,
+    "max_at": 240
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 4
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 471
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 239
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 453
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.432444,
+    "max_at": 240
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 80
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 99
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 51
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 8
+   }
+  },
+  "BendKnee": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   }
+  },
+  "TurnHead": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   }
+  },
+  "Walk": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 58
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 86
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 167
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 111
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.51095,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.410503,
+    "max_at": 480
+   },
+   "ForearmL/bare forearm L | UpperArmL/indigo roll face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      180
+     ],
+     [
+      300,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      180
+     ],
+     [
+      300,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.140964,
+    "max_at": 480
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 104
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 187
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.550508,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.450508,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/indigo roll face L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      208
+     ],
+     [
+      272,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      208
+     ],
+     [
+      272,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.186396,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 187
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 228
+   },
+   "ForearmL/linen cuff upper fold L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.339427,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff upper fold L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      229
+     ],
+     [
+      251,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      229
+     ],
+     [
+      251,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.239427,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 128
+   },
+   "ForearmL/linen cuff rolled face L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      157
+     ],
+     [
+      323,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      157
+     ],
+     [
+      323,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.219629,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      78
+     ],
+     [
+      402,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      78
+     ],
+     [
+      402,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.119375,
+    "max_at": 480
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 89
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 142
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 7
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 30
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 94
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 65
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 95
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 215
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 112
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 182
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 69
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 73
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 129
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.51095,
+    "max_at": 240
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.410503,
+    "max_at": 240
+   },
+   "ForearmR/bare forearm R | UpperArmR/indigo roll face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      60,
+      420
+     ]
+    ],
+    "volume_overlap": [
+     [
+      60,
+      420
+     ]
+    ],
+    "max_penetration_BB": 0.140964,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 107
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 53
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.550508,
+    "max_at": 240
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.450508,
+    "max_at": 240
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      32,
+      448
+     ]
+    ],
+    "volume_overlap": [
+     [
+      32,
+      448
+     ]
+    ],
+    "max_penetration_BB": 0.186396,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 53
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 12
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.339427,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      11,
+      469
+     ]
+    ],
+    "volume_overlap": [
+     [
+      11,
+      469
+     ]
+    ],
+    "max_penetration_BB": 0.239427,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 112
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      83,
+      397
+     ]
+    ],
+    "volume_overlap": [
+     [
+      83,
+      397
+     ]
+    ],
+    "max_penetration_BB": 0.219629,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      162,
+      318
+     ]
+    ],
+    "volume_overlap": [
+     [
+      162,
+      318
+     ]
+    ],
+    "max_penetration_BB": 0.119375,
+    "max_at": 240
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 151
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 98
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 16
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 85
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 10
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 70
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 145
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 234
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 128
+   }
+  },
+  "CrossArms": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 62
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 62
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 17
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 41
+   },
+   "ForearmL/bare forearm L | UpperArmL/indigo sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      112,
+      368
+     ]
+    ],
+    "volume_overlap": [
+     [
+      112,
+      368
+     ]
+    ],
+    "max_penetration_BB": 0.129556,
+    "max_at": 200
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.779556,
+    "max_at": 280
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.679556,
+    "max_at": 280
+   },
+   "ForearmL/bare forearm L | UpperArmL/indigo roll face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      46,
+      434
+     ]
+    ],
+    "volume_overlap": [
+     [
+      46,
+      434
+     ]
+    ],
+    "max_penetration_BB": 0.367608,
+    "max_at": 264
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 50
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 16
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/indigo sleeve L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      97,
+      383
+     ]
+    ],
+    "volume_overlap": [
+     [
+      97,
+      383
+     ]
+    ],
+    "max_penetration_BB": 0.236285,
+    "max_at": 212
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.886285,
+    "max_at": 212
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.786285,
+    "max_at": 212
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/indigo roll face L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      42,
+      438
+     ]
+    ],
+    "volume_overlap": [
+     [
+      42,
+      438
+     ]
+    ],
+    "max_penetration_BB": 0.489123,
+    "max_at": 228
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 11
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 6
+   },
+   "ForearmL/linen cuff upper fold L | UpperArmL/indigo sleeve L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      139,
+      341
+     ]
+    ],
+    "volume_overlap": [
+     [
+      139,
+      341
+     ]
+    ],
+    "max_penetration_BB": 0.221008,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff upper fold L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      18,
+      462
+     ]
+    ],
+    "volume_overlap": [
+     [
+      18,
+      462
+     ]
+    ],
+    "max_penetration_BB": 0.871008,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff upper fold L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      34,
+      446
+     ]
+    ],
+    "volume_overlap": [
+     [
+      34,
+      446
+     ]
+    ],
+    "max_penetration_BB": 0.771008,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff upper fold L | UpperArmL/indigo roll face L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      89,
+      391
+     ]
+    ],
+    "volume_overlap": [
+     [
+      89,
+      391
+     ]
+    ],
+    "max_penetration_BB": 0.475751,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 15
+   },
+   "ForearmL/linen cuff rolled face L | UpperArmL/indigo sleeve L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      146,
+      334
+     ]
+    ],
+    "volume_overlap": [
+     [
+      146,
+      334
+     ]
+    ],
+    "max_penetration_BB": 0.325636,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff rolled face L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      44,
+      436
+     ]
+    ],
+    "volume_overlap": [
+     [
+      44,
+      436
+     ]
+    ],
+    "max_penetration_BB": 0.974259,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff rolled face L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      58,
+      422
+     ]
+    ],
+    "volume_overlap": [
+     [
+      58,
+      422
+     ]
+    ],
+    "max_penetration_BB": 0.869512,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff rolled face L | UpperArmL/indigo roll face L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      108,
+      372
+     ]
+    ],
+    "volume_overlap": [
+     [
+      108,
+      372
+     ]
+    ],
+    "max_penetration_BB": 0.569984,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff lower return L | UpperArmL/indigo sleeve L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      230,
+      250
+     ]
+    ],
+    "volume_overlap": [
+     [
+      230,
+      250
+     ]
+    ],
+    "max_penetration_BB": 0.038718,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff lower return L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      107,
+      373
+     ]
+    ],
+    "volume_overlap": [
+     [
+      107,
+      373
+     ]
+    ],
+    "max_penetration_BB": 0.683299,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff lower return L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      124,
+      356
+     ]
+    ],
+    "volume_overlap": [
+     [
+      124,
+      356
+     ]
+    ],
+    "max_penetration_BB": 0.578552,
+    "max_at": 240
+   },
+   "ForearmL/linen cuff lower return L | UpperArmL/indigo roll face L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      181,
+      299
+     ]
+    ],
+    "volume_overlap": [
+     [
+      182,
+      298
+     ]
+    ],
+    "max_penetration_BB": 0.279024,
+    "max_at": 240
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 381
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 49
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 175
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 352
+   },
+   "Chest/indigo chest | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      90,
+      390
+     ]
+    ],
+    "volume_overlap": [
+     [
+      90,
+      390
+     ]
+    ],
+    "max_penetration_BB": 0.733913,
+    "max_at": 240
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.227746,
+    "max_at": 240
+   },
+   "Chest/front chest fold | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      187,
+      293
+     ]
+    ],
+    "volume_overlap": [
+     [
+      187,
+      293
+     ]
+    ],
+    "max_penetration_BB": 0.397906,
+    "max_at": 240
+   },
+   "Spine/indigo waist panel | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      136,
+      175
+     ],
+     [
+      305,
+      344
+     ]
+    ],
+    "volume_overlap": [
+     [
+      136,
+      175
+     ],
+     [
+      305,
+      344
+     ]
+    ],
+    "max_penetration_BB": 0.108064,
+    "max_at": 154
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 100
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 407
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 119
+   },
+   "Chest/indigo chest | UpperArmL/grey linen lower fold L": {
+    "category": "body",
+    "contact": [
+     [
+      123,
+      357
+     ]
+    ],
+    "volume_overlap": [
+     [
+      123,
+      357
+     ]
+    ],
+    "max_penetration_BB": 0.561991,
+    "max_at": 243
+   },
+   "Chest/front chest fold | UpperArmL/grey linen lower fold L": {
+    "category": "body",
+    "contact": [
+     [
+      215,
+      265
+     ]
+    ],
+    "volume_overlap": [
+     [
+      215,
+      265
+     ]
+    ],
+    "max_penetration_BB": 0.213023,
+    "max_at": 240
+   },
+   "Spine/indigo waist panel | UpperArmL/grey linen lower fold L": {
+    "category": "body",
+    "contact": [
+     [
+      161,
+      214
+     ],
+     [
+      266,
+      319
+     ]
+    ],
+    "volume_overlap": [
+     [
+      161,
+      214
+     ],
+     [
+      266,
+      319
+     ]
+    ],
+    "max_penetration_BB": 0.198193,
+    "max_at": 279
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 166
+   },
+   "Chest/indigo chest | UpperArmL/linen hem seam L": {
+    "category": "body",
+    "contact": [
+     [
+      130,
+      236
+     ],
+     [
+      244,
+      350
+     ]
+    ],
+    "volume_overlap": [
+     [
+      130,
+      236
+     ],
+     [
+      244,
+      350
+     ]
+    ],
+    "max_penetration_BB": 0.48474,
+    "max_at": 202
+   },
+   "Spine/indigo waist panel | UpperArmL/linen hem seam L": {
+    "category": "body",
+    "contact": [
+     [
+      169,
+      220
+     ],
+     [
+      260,
+      311
+     ]
+    ],
+    "volume_overlap": [
+     [
+      169,
+      220
+     ],
+     [
+      260,
+      311
+     ]
+    ],
+    "max_penetration_BB": 0.189625,
+    "max_at": 207
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 3
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 16
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 65
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 11
+   },
+   "ForearmR/bare forearm R | UpperArmR/indigo sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      105,
+      375
+     ]
+    ],
+    "volume_overlap": [
+     [
+      105,
+      375
+     ]
+    ],
+    "max_penetration_BB": 0.134444,
+    "max_at": 290
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.784444,
+    "max_at": 290
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.684444,
+    "max_at": 290
+   },
+   "ForearmR/bare forearm R | UpperArmR/indigo roll face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      44,
+      436
+     ]
+    ],
+    "volume_overlap": [
+     [
+      44,
+      436
+     ]
+    ],
+    "max_penetration_BB": 0.365023,
+    "max_at": 204
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 452
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 452
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      91,
+      389
+     ]
+    ],
+    "volume_overlap": [
+     [
+      91,
+      389
+     ]
+    ],
+    "max_penetration_BB": 0.240813,
+    "max_at": 202
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.890813,
+    "max_at": 202
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.790813,
+    "max_at": 278
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      39,
+      441
+     ]
+    ],
+    "volume_overlap": [
+     [
+      39,
+      441
+     ]
+    ],
+    "max_penetration_BB": 0.486229,
+    "max_at": 215
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 16
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 16
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      131,
+      349
+     ]
+    ],
+    "volume_overlap": [
+     [
+      132,
+      348
+     ]
+    ],
+    "max_penetration_BB": 0.230481,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      17,
+      463
+     ]
+    ],
+    "volume_overlap": [
+     [
+      17,
+      463
+     ]
+    ],
+    "max_penetration_BB": 0.880481,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      32,
+      448
+     ]
+    ],
+    "volume_overlap": [
+     [
+      32,
+      448
+     ]
+    ],
+    "max_penetration_BB": 0.780481,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff upper fold R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      84,
+      396
+     ]
+    ],
+    "volume_overlap": [
+     [
+      84,
+      396
+     ]
+    ],
+    "max_penetration_BB": 0.483978,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 427
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      138,
+      342
+     ]
+    ],
+    "volume_overlap": [
+     [
+      138,
+      342
+     ]
+    ],
+    "max_penetration_BB": 0.35292,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      41,
+      439
+     ]
+    ],
+    "volume_overlap": [
+     [
+      41,
+      439
+     ]
+    ],
+    "max_penetration_BB": 1.00292,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      55,
+      425
+     ]
+    ],
+    "volume_overlap": [
+     [
+      55,
+      425
+     ]
+    ],
+    "max_penetration_BB": 0.899107,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff rolled face R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      102,
+      378
+     ]
+    ],
+    "volume_overlap": [
+     [
+      102,
+      378
+     ]
+    ],
+    "max_penetration_BB": 0.595859,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/indigo sleeve R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      216,
+      264
+     ]
+    ],
+    "volume_overlap": [
+     [
+      216,
+      264
+     ]
+    ],
+    "max_penetration_BB": 0.089064,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      101,
+      379
+     ]
+    ],
+    "volume_overlap": [
+     [
+      101,
+      379
+     ]
+    ],
+    "max_penetration_BB": 0.7356,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      117,
+      363
+     ]
+    ],
+    "volume_overlap": [
+     [
+      117,
+      363
+     ]
+    ],
+    "max_penetration_BB": 0.63067,
+    "max_at": 240
+   },
+   "ForearmR/linen cuff lower return R | UpperArmR/indigo roll face R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      172,
+      308
+     ]
+    ],
+    "volume_overlap": [
+     [
+      172,
+      308
+     ]
+    ],
+    "max_penetration_BB": 0.327422,
+    "max_at": 240
+   },
+   "ForearmR/simple dark wrist wrap R | UpperArmR/grey linen lower fold R": {
+    "category": "own_wrist",
+    "contact": [
+     [
+      236,
+      244
+     ]
+    ],
+    "volume_overlap": [
+     [
+      236,
+      244
+     ]
+    ],
+    "max_penetration_BB": 0.021706,
+    "max_at": 240
+   },
+   "ForearmR/simple dark wrist wrap R | UpperArmR/linen hem seam R": {
+    "category": "own_wrist",
+    "contact": [
+     [
+      234,
+      246
+     ]
+    ],
+    "volume_overlap": [
+     [
+      234,
+      246
+     ]
+    ],
+    "max_penetration_BB": 0.034229,
+    "max_at": 240
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 381
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 49
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 175
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 352
+   },
+   "Chest/indigo chest | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      90,
+      390
+     ]
+    ],
+    "volume_overlap": [
+     [
+      90,
+      390
+     ]
+    ],
+    "max_penetration_BB": 0.733913,
+    "max_at": 240
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.227746,
+    "max_at": 240
+   },
+   "Chest/front chest fold | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      178,
+      302
+     ]
+    ],
+    "volume_overlap": [
+     [
+      178,
+      302
+     ]
+    ],
+    "max_penetration_BB": 0.466336,
+    "max_at": 240
+   },
+   "Spine/indigo waist panel | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      136,
+      175
+     ],
+     [
+      305,
+      344
+     ]
+    ],
+    "volume_overlap": [
+     [
+      136,
+      175
+     ],
+     [
+      305,
+      344
+     ]
+    ],
+    "max_penetration_BB": 0.108064,
+    "max_at": 154
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 100
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 407
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 119
+   },
+   "Chest/indigo chest | UpperArmR/grey linen lower fold R": {
+    "category": "body",
+    "contact": [
+     [
+      123,
+      357
+     ]
+    ],
+    "volume_overlap": [
+     [
+      123,
+      357
+     ]
+    ],
+    "max_penetration_BB": 0.561991,
+    "max_at": 243
+   },
+   "Chest/front chest fold | UpperArmR/grey linen lower fold R": {
+    "category": "body",
+    "contact": [
+     [
+      207,
+      273
+     ]
+    ],
+    "volume_overlap": [
+     [
+      207,
+      273
+     ]
+    ],
+    "max_penetration_BB": 0.276461,
+    "max_at": 240
+   },
+   "Spine/indigo waist panel | UpperArmR/grey linen lower fold R": {
+    "category": "body",
+    "contact": [
+     [
+      161,
+      214
+     ],
+     [
+      266,
+      319
+     ]
+    ],
+    "volume_overlap": [
+     [
+      161,
+      214
+     ],
+     [
+      266,
+      319
+     ]
+    ],
+    "max_penetration_BB": 0.198193,
+    "max_at": 279
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 166
+   },
+   "Chest/indigo chest | UpperArmR/linen hem seam R": {
+    "category": "body",
+    "contact": [
+     [
+      130,
+      236
+     ],
+     [
+      244,
+      350
+     ]
+    ],
+    "volume_overlap": [
+     [
+      130,
+      236
+     ],
+     [
+      244,
+      350
+     ]
+    ],
+    "max_penetration_BB": 0.48474,
+    "max_at": 202
+   },
+   "Spine/indigo waist panel | UpperArmR/linen hem seam R": {
+    "category": "body",
+    "contact": [
+     [
+      169,
+      220
+     ],
+     [
+      260,
+      311
+     ]
+    ],
+    "volume_overlap": [
+     [
+      169,
+      220
+     ],
+     [
+      260,
+      311
+     ]
+    ],
+    "max_penetration_BB": 0.189625,
+    "max_at": 207
+   }
+  },
+  "DeepBend": {
+   "ForearmL/bare forearm L | ForearmL/linen under-sleeve L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff upper fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff rolled face L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | ForearmL/linen cuff lower return L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/grey linen lower fold L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmL/bare forearm L | UpperArmL/linen hem seam L": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff upper fold L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen under-sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/grey linen lower fold L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmL/linen under-sleeve L | UpperArmL/linen hem seam L": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff rolled face L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff upper fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmL/linen cuff lower return L | ForearmL/linen cuff rolled face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmL/indigo sleeve L | UpperArmL/slanted shoulder outer panel L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/indigo sleeve L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmL/indigo sleeve L": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmL/slanted shoulder outer panel L | UpperArmL/sleeve shoulder fold L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmL/grey linen lower fold L | UpperArmL/indigo roll face L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmL/indigo roll face L | UpperArmL/linen hem seam L": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen under-sleeve R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.8,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff upper fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.03,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff rolled face R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.15,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | ForearmR/linen cuff lower return R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.33,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | UpperArmR/grey linen lower fold R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.166565,
+    "max_at": 0
+   },
+   "ForearmR/bare forearm R | UpperArmR/linen hem seam R": {
+    "category": "own_arm",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.064774,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff upper fold R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen under-sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/grey linen lower fold R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.151345,
+    "max_at": 0
+   },
+   "ForearmR/linen under-sleeve R | UpperArmR/linen hem seam R": {
+    "category": "elbow_seam",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.051345,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff rolled face R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.54,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff upper fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "ForearmR/linen cuff lower return R | ForearmR/linen cuff rolled face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 1.601733,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.66,
+    "max_at": 0
+   },
+   "UpperArmR/indigo sleeve R | UpperArmR/slanted shoulder outer panel R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.903109,
+    "max_at": 0
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/indigo sleeve R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Chest/narrow yoke | UpperArmR/indigo sleeve R": {
+    "category": "body",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.075427,
+    "max_at": 0
+   },
+   "UpperArmR/slanted shoulder outer panel R | UpperArmR/sleeve shoulder fold R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.015785,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.52,
+    "max_at": 0
+   },
+   "UpperArmR/grey linen lower fold R | UpperArmR/indigo roll face R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.96,
+    "max_at": 0
+   },
+   "UpperArmR/indigo roll face R | UpperArmR/linen hem seam R": {
+    "category": "same_sleeve_layer",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.21,
+    "max_at": 0
+   }
+  }
+ },
+ "metrics": {
+  "Idle": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "RaiseHand": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "BendKnee": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "TurnHead": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "Walk": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "CrossArms": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "DeepBend": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/grey sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/grey shoe vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe step L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/front topline L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/dark heel block L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/bound cloth leg L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/lower linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/middle linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/upper linen band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/seam under pant cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lowered dark trousers L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/outer trouser break L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/cuffed trouser hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/indigo front hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front pale edge L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/plain rear hem seam L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/grey shoe vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe step R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/front topline R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/dark heel block R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/bound cloth leg R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/lower linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/middle linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/upper linen band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/seam under pant cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lowered dark trousers R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/outer trouser break R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/cuffed trouser hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/indigo front hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front pale edge R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/plain rear hem seam R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  }
+ }
+}

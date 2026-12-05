@@ -1,0 +1,79 @@
+{
+ "native": "character.glb",
+ "packed_sha256": "eeeb60daac57bf28fa61ae8d5a29adbde795d60d398ffc1bf56c46fc1d65d6db",
+ "units": "BB and BB^2. Cuboids validated from packed vertices. Rigid single-joint assignments preserve each foot network for every clip. Point/edge-only contacts do not join the graph.",
+ "hips": {
+  "Hips": {
+   "anchor": "Hips/dark hip lining",
+   "pieces": [
+    "Hips/belt face pipe",
+    "Hips/dark hip lining",
+    "Hips/linen square knot",
+    "Hips/main waist belt",
+    "Hips/rear belt line",
+    "Hips/sash long tag",
+    "Hips/sash short tag",
+    "Hips/trouser crotch rise",
+    "Hips/trouser crotch tip"
+   ],
+   "verified_connections": {
+    "Hips/dark hip lining | Hips/main waist belt": {
+     "type": "positive volume",
+     "overlap_depth_BB": 1.6099999403953547,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/dark hip lining | Hips/belt face pipe": {
+     "type": "positive volume",
+     "overlap_depth_BB": 1.0399999457597726,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/dark hip lining | Hips/trouser crotch rise": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.37999996662139957,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/main waist belt | Hips/belt face pipe": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.57999998152256,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/main waist belt | Hips/rear belt line": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.19000000119209304,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/main waist belt | Hips/linen square knot": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.1399999868869779,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/belt face pipe | Hips/linen square knot": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.22999991059303282,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/linen square knot | Hips/sash long tag": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.24880957630947675,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/linen square knot | Hips/sash short tag": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.19941797092636032,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/sash long tag | Hips/sash short tag": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.2528967460836752,
+     "opposing_coplanar_face_area_BB2": 0.0
+    },
+    "Hips/trouser crotch rise | Hips/trouser crotch tip": {
+     "type": "positive volume",
+     "overlap_depth_BB": 0.45000000476837165,
+     "opposing_coplanar_face_area_BB2": 0.0
+    }
+   },
+   "not_reachable_from_hip_lining": []
+  }
+ }
+}

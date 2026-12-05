@@ -1,0 +1,47 @@
+{
+ "baseline_asset": "asset_records\\models\\3D-SOL-003_v01",
+ "baseline_bbmodel_sha256": "c02ac154ffc7ea78a93d5247b136fd8b13ec39c2affc65a6a97ab9ae2ae5bb01",
+ "baseline_module_sha256": "dfc998c1b09764ffdc553682200d5061f27207048862fcad23362dd392081b97",
+ "original_rebuilt_byte_identical": [
+  "model.bbmodel",
+  "atlas.png",
+  "packing.json"
+ ],
+ "module": "c10649f19bbf509de7ec5e336b587e9459b661d711ec2c02ad745abdc49aff25",
+ "new_assembly_sha256": "ebe244d974631538aba5a14a3ebde71efee3962319c8e04083136f8462d3c0b6",
+ "atlas_sha256_unchanged": "43d8fa31e6a256a9f5b70c58b96dbd326172971742c2d912daa3dadc4ca9474a",
+ "actions_unchanged": [
+  "Idle",
+  "RaiseHand",
+  "BendKnee",
+  "TurnHead",
+  "Walk",
+  "CrossArms",
+  "DeepBend",
+  "StanceDraft"
+ ],
+ "unchanged_geometry_elements": 98,
+ "unchanged_group_definitions": 60,
+ "changed": [
+  "upper short sleeve L",
+  "sleeve side fold L",
+  "sleeve folded edge L",
+  "upper short sleeve R",
+  "sleeve side fold R",
+  "sleeve folded edge R"
+ ],
+ "added": [
+  "sleeve shoulder cap L",
+  "sleeve outer hem L",
+  "sleeve hem front L",
+  "sleeve hem rear L",
+  "sleeve underfold L",
+  "sleeve shoulder cap R",
+  "sleeve outer hem R",
+  "sleeve hem front R",
+  "sleeve hem rear R",
+  "sleeve underfold R"
+ ],
+ "team_lint": "passed",
+ "version": "2"
+}

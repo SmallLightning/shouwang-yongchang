@@ -35,6 +35,12 @@ Dora SSR 1.10.2.17 实际加载本版 [assembly/character.glb](assembly/characte
 
 [实机图、运行值与输入哈希](../../../tasks/TEAM-ASSET-001/B/dora-preview-v01/REPORT.md)
 
+## 指挥远景与候选图对照
+
+[角色、衣袖与两侧远景原像素](appearance-review-v01/REPORT.md)显示，上袖外缘、裤腿和双鞋在当前装配中偏窄。31–33 像素的两侧敌我盲辨仍未通过。先以同姿站相分开比较衣裤宽度和足距，表中比例只用于定位差异。
+
+已按上袖判断制作 [v02 可编辑装配与两侧同景复拍](../3D-SOL-003_v02/REPORT.md)。两名读者的首次盲辨没有证实新袖能提高远景敌我辨识。
+
 ## 文件校验
 
 | 文件 | SHA-256 |

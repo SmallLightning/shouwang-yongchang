@@ -1,0 +1,376 @@
+{
+ "target_size": {
+  "fit_policy": "retain original yc-core-1 size, bone locations, scene axes and garment attachment; sleeve tier dimensions in BB only"
+ },
+ "texture": "existing garment local→same assembled RGBA atlas",
+ "cubes": [
+  {
+   "name": "upper short sleeve R",
+   "from": [
+    3.19,
+    19.06,
+    -1.61
+   ],
+   "to": [
+    6.03,
+    22.2,
+    1.5
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "sleeve side fold R",
+   "from": [
+    3.24,
+    20.81,
+    -1.78
+   ],
+   "to": [
+    6.17,
+    22.08,
+    1.66
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "sleeve folded edge R",
+   "from": [
+    3.67,
+    18.3,
+    -1.83
+   ],
+   "to": [
+    6.21,
+    19.26,
+    1.73
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "sleeve shoulder cap R",
+   "from": [
+    3.22,
+    21.65,
+    -1.59
+   ],
+   "to": [
+    5.89,
+    22.81,
+    1.48
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -15
+   ]
+  },
+  {
+   "name": "sleeve outer hem R",
+   "from": [
+    3.24,
+    19.29,
+    -1.72
+   ],
+   "to": [
+    6.65,
+    20.61,
+    1.64
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "sleeve hem front R",
+   "from": [
+    3.42,
+    19.31,
+    -2.0
+   ],
+   "to": [
+    6.37,
+    20.57,
+    -1.72
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "sleeve hem rear R",
+   "from": [
+    3.42,
+    19.31,
+    1.64
+   ],
+   "to": [
+    6.37,
+    20.57,
+    1.88
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "sleeve underfold R",
+   "from": [
+    3.37,
+    19.12,
+    -1.89
+   ],
+   "to": [
+    6.57,
+    19.45,
+    1.78
+   ],
+   "origin": [
+    4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "upper short sleeve L",
+   "from": [
+    -6.03,
+    19.06,
+    -1.61
+   ],
+   "to": [
+    -3.19,
+    22.2,
+    1.5
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "sleeve side fold L",
+   "from": [
+    -6.17,
+    20.81,
+    -1.78
+   ],
+   "to": [
+    -3.24,
+    22.08,
+    1.66
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "sleeve folded edge L",
+   "from": [
+    -6.21,
+    18.3,
+    -1.83
+   ],
+   "to": [
+    -3.67,
+    19.26,
+    1.73
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -8
+   ]
+  },
+  {
+   "name": "sleeve shoulder cap L",
+   "from": [
+    -5.89,
+    21.65,
+    -1.59
+   ],
+   "to": [
+    -3.22,
+    22.81,
+    1.48
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    15
+   ]
+  },
+  {
+   "name": "sleeve outer hem L",
+   "from": [
+    -6.65,
+    19.29,
+    -1.72
+   ],
+   "to": [
+    -3.24,
+    20.61,
+    1.64
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "sleeve hem front L",
+   "from": [
+    -6.37,
+    19.31,
+    -2.0
+   ],
+   "to": [
+    -3.42,
+    20.57,
+    -1.72
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "sleeve hem rear L",
+   "from": [
+    -6.37,
+    19.31,
+    1.64
+   ],
+   "to": [
+    -3.42,
+    20.57,
+    1.88
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "sleeve underfold L",
+   "from": [
+    -6.57,
+    19.12,
+    -1.89
+   ],
+   "to": [
+    -3.37,
+    19.45,
+    1.78
+   ],
+   "origin": [
+    -4.4,
+    22.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  }
+ ]
+}
