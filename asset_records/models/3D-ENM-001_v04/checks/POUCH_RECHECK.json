@@ -1,0 +1,4481 @@
+{
+ "packed_sha256": "eb1196cb1d362a55eb867907d6f4a57366ebd31eaf93bfd77922ee1a16454148",
+ "native_sha256": "763497c2ef232f94cfadfabe50761118ec7627136719f1a70db9aad92d5e4191",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 1305,
+ "possible_classes": {
+  "belt_attachment": 891,
+  "arm_clearance": 180,
+  "leg_clearance": 198,
+  "pouch_stack": 36
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/temple hair L",
+  "HairRoot/ear side edge L",
+  "HairRoot/angular forelock L",
+  "HairRoot/temple hair R",
+  "HairRoot/ear side edge R",
+  "HairRoot/angular forelock R",
+  "HairRoot/inner hair cap",
+  "HairRoot/rear crown mass",
+  "HairRoot/rear crown facet",
+  "HairRoot/upper hair tier",
+  "HairRoot/left raised hair run",
+  "HairRoot/right raised hair run",
+  "HairRoot/single crest tier",
+  "HairRoot/cloth band across brow",
+  "HairRoot/cloth band across nape",
+  "HairRoot/side band left",
+  "HairRoot/side band right",
+  "HairRoot/rear cloth knot",
+  "HairRoot/rear left ribbon",
+  "HairRoot/rear right ribbon",
+  "HairRoot/left rough crown",
+  "HairRoot/right rough crown",
+  "HairRoot/pushed crest ridge",
+  "Head/sculpted face",
+  "Head/lower cheek",
+  "Head/chin block",
+  "Head/crown under hair",
+  "Head/ear left",
+  "Head/ear right",
+  "Head/nose",
+  "Head/mouth",
+  "Head/eye light L",
+  "Head/iris L",
+  "Head/brow L",
+  "Head/eye light R",
+  "Head/iris R",
+  "Head/brow R",
+  "Head/forehead panel",
+  "Head/jaw outside L",
+  "Head/jaw outside R",
+  "Head/jaw bottom facet L",
+  "Head/jaw bottom facet R",
+  "Head/jaw lateral seat L",
+  "Head/jaw lateral seat R",
+  "Head/front cheek plane L",
+  "Head/front cheek plane R",
+  "Head/outer cheek facet L",
+  "Head/outer cheek facet R",
+  "Head/nose root face bridge",
+  "Head/upper lid L",
+  "Head/upper lid R",
+  "Head/outer eye cheek wall L",
+  "Head/outer eye cheek wall R",
+  "Head/brow root L",
+  "Head/brow root R",
+  "Head/iris pupil L",
+  "Head/iris pupil R",
+  "Head/iris glint L",
+  "Head/iris glint R",
+  "Head/nose tip",
+  "Head/nose underside",
+  "Head/lower lip edge",
+  "Head/narrow lip light",
+  "Head/tight mouth corner L",
+  "Head/tight mouth corner R",
+  "Head/ear top rim L",
+  "Head/ear top rim R",
+  "Head/ear rear rim L",
+  "Head/ear rear rim R",
+  "Head/ear lobe L",
+  "Head/ear lobe R",
+  "Head/ear front notch L",
+  "Head/ear front notch R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/forearm volume L",
+  "ForearmL/brown wrist layer L",
+  "ForearmL/wide folded front L",
+  "ForearmL/front fold light L",
+  "UpperArmL/upper short sleeve L",
+  "UpperArmL/sleeve side fold L",
+  "UpperArmL/sleeve folded edge L",
+  "UpperArmL/sloped ochre top L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/forearm volume R",
+  "ForearmR/brown wrist layer R",
+  "ForearmR/wide folded front R",
+  "ForearmR/front fold light R",
+  "UpperArmR/upper short sleeve R",
+  "UpperArmR/sleeve side fold R",
+  "UpperArmR/sleeve folded edge R",
+  "UpperArmR/sloped ochre top R",
+  "Chest/main chest wrap",
+  "Chest/upper shoulder drape",
+  "Chest/shoulder join left",
+  "Chest/shoulder join right",
+  "Chest/inner collar inset",
+  "Chest/short grey collar",
+  "Chest/front crossover collar",
+  "Chest/rear shoulder break",
+  "Chest/broad ochre cloth support",
+  "Chest/ochre chest band top",
+  "Chest/ochre chest band middle",
+  "Chest/ochre chest band base",
+  "Spine/waist coat base",
+  "Spine/rear cloth rise",
+  "Spine/front low cladding",
+  "FootL/thick rough sole L",
+  "FootL/boot vamp L",
+  "FootL/toe expansion L",
+  "FootL/toe band L",
+  "FootL/stepped block heel L",
+  "ShinL/tapered shin L",
+  "ShinL/shin front rolled cloth L",
+  "ShinL/ankle band L",
+  "ThighL/dark wide thigh L",
+  "ThighL/trouser side crease L",
+  "ThighL/worn hem cuff L",
+  "SkirtL/front short coat panel L",
+  "SkirtL/front lower piping L",
+  "SkirtL/rear short coat panel L",
+  "FootR/thick rough sole R",
+  "FootR/boot vamp R",
+  "FootR/toe expansion R",
+  "FootR/toe band R",
+  "FootR/stepped block heel R",
+  "ShinR/tapered shin R",
+  "ShinR/shin front rolled cloth R",
+  "ShinR/ankle band R",
+  "ThighR/dark wide thigh R",
+  "ThighR/trouser side crease R",
+  "ThighR/worn hem cuff R",
+  "SkirtR/front short coat panel R",
+  "SkirtR/front lower piping R",
+  "SkirtR/rear short coat panel R",
+  "Hips/dark hip lining",
+  "Hips/main waist belt",
+  "Hips/belt face pipe",
+  "Hips/rear belt line",
+  "Hips/belt folded wrap at left hip",
+  "Hips/small left pouch core",
+  "Hips/left pouch flap",
+  "Hips/fastening patch",
+  "Hips/left plain loop side",
+  "Hips/left tool tag one",
+  "Hips/left tool tag two",
+  "Hips/left waist fastening dot",
+  "Hips/left tool loop belt strap"
+ ],
+ "actions": {
+  "Idle": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "RaiseHand": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "BendKnee": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "TurnHead": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "Walk": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | SkirtL/front short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      146,
+      315
+     ]
+    ],
+    "volume_overlap": [
+     [
+      146,
+      315
+     ]
+    ],
+    "max_penetration_BB": 0.362482,
+    "max_at": 240
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      219
+     ],
+     [
+      257,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      219
+     ],
+     [
+      257,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.857083,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      90
+     ],
+     [
+      372,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      90
+     ],
+     [
+      372,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.207231,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "CrossArms": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "DeepBend": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.25,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | SkirtL/front short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      42,
+      438
+     ]
+    ],
+    "volume_overlap": [
+     [
+      42,
+      438
+     ]
+    ],
+    "max_penetration_BB": 0.674526,
+    "max_at": 240
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      97
+     ],
+     [
+      383,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      97
+     ],
+     [
+      383,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  },
+  "StanceDraft": {
+   "Hips/belt folded wrap at left hip | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.37,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/waist coat base": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.407115,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Spine/rear cloth rise": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.106647,
+    "max_at": 0
+   },
+   "Hips/small left pouch core | Spine/front low cladding": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.607115,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | SkirtL/rear short coat panel L": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.360625,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/dark hip lining": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Hips/dark hip lining | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.08,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.49,
+    "max_at": 0
+   },
+   "Hips/main waist belt | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.55,
+    "max_at": 0
+   },
+   "Hips/left tool loop belt strap | Hips/main waist belt": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.1,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/belt folded wrap at left hip": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.56,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/small left pouch core": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.6,
+    "max_at": 0
+   },
+   "Hips/belt face pipe | Hips/left tool loop belt strap": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/rear belt line": {
+    "category": "belt_attachment",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.31,
+    "max_at": 0
+   },
+   "Hips/belt folded wrap at left hip | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.29,
+    "max_at": 0
+   },
+   "Hips/left pouch flap | Hips/small left pouch core": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.15,
+    "max_at": 0
+   },
+   "Hips/fastening patch | Hips/left pouch flap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag one": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool tag two": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.05,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left waist fastening dot": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.13,
+    "max_at": 0
+   },
+   "Hips/left plain loop side | Hips/left tool loop belt strap": {
+    "category": "pouch_stack",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   }
+  }
+ },
+ "metrics": {
+  "Idle": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "RaiseHand": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "BendKnee": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "TurnHead": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "Walk": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      145
+     ],
+     [
+      316,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      220,
+      256
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "CrossArms": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "DeepBend": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      41
+     ],
+     [
+      439,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      98,
+      382
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "StanceDraft": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  }
+ }
+}
