@@ -1,0 +1,505 @@
+{
+  "engine": "1.10.2.17",
+  "frozen_idle_seconds": {
+    "3D-SOL-001": 0.27984101,
+    "3D-SOL-002": 0.27984101,
+    "3D-SOL-003": 0.27984101,
+    "3D-ENM-001": 0.27984101
+  },
+  "threshold": 16,
+  "matching_bare_restore_frames": 5,
+  "measurements": {
+    "LOW3": {
+      "params_height_pitch_yaw_fov_step": [
+        3.0,
+        42.0,
+        18.0,
+        48.0,
+        0.84
+      ],
+      "order": [
+        "3D-SOL-001",
+        "3D-SOL-002",
+        "3D-SOL-003",
+        "3D-ENM-001"
+      ],
+      "maximum_preview_mount_error": 1.19e-07,
+      "by_role": {
+        "3D-SOL-001": {
+          "bare_w_h_px": [
+            98,
+            192
+          ],
+          "equipped_w_h_px": [
+            133,
+            192
+          ],
+          "changed_px_ge_16": 607,
+          "additional_silhouette_px_ge_16": 377,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-002": {
+          "bare_w_h_px": [
+            82,
+            191
+          ],
+          "equipped_w_h_px": [
+            161,
+            191
+          ],
+          "changed_px_ge_16": 1027,
+          "additional_silhouette_px_ge_16": 1005,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-003": {
+          "bare_w_h_px": [
+            89,
+            196
+          ],
+          "equipped_w_h_px": [
+            107,
+            196
+          ],
+          "changed_px_ge_16": 1712,
+          "additional_silhouette_px_ge_16": 1600,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-ENM-001": {
+          "bare_w_h_px": [
+            93,
+            193
+          ],
+          "equipped_w_h_px": [
+            93,
+            193
+          ],
+          "changed_px_ge_16": 0,
+          "additional_silhouette_px_ge_16": 0,
+          "changed_over_other_actor_px": 0
+        }
+      }
+    },
+    "HIGH8": {
+      "params_height_pitch_yaw_fov_step": [
+        8.0,
+        56.0,
+        24.0,
+        50.0,
+        1.08
+      ],
+      "order": [
+        "3D-SOL-001",
+        "3D-SOL-002",
+        "3D-SOL-003",
+        "3D-ENM-001"
+      ],
+      "maximum_preview_mount_error": 1.19e-07,
+      "by_role": {
+        "3D-SOL-001": {
+          "bare_w_h_px": [
+            33,
+            65
+          ],
+          "equipped_w_h_px": [
+            48,
+            65
+          ],
+          "changed_px_ge_16": 141,
+          "additional_silhouette_px_ge_16": 88,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-002": {
+          "bare_w_h_px": [
+            32,
+            64
+          ],
+          "equipped_w_h_px": [
+            60,
+            64
+          ],
+          "changed_px_ge_16": 112,
+          "additional_silhouette_px_ge_16": 110,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-003": {
+          "bare_w_h_px": [
+            36,
+            65
+          ],
+          "equipped_w_h_px": [
+            44,
+            65
+          ],
+          "changed_px_ge_16": 253,
+          "additional_silhouette_px_ge_16": 225,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-ENM-001": {
+          "bare_w_h_px": [
+            36,
+            66
+          ],
+          "equipped_w_h_px": [
+            36,
+            66
+          ],
+          "changed_px_ge_16": 0,
+          "additional_silhouette_px_ge_16": 0,
+          "changed_over_other_actor_px": 0
+        }
+      }
+    },
+    "FAR15": {
+      "params_height_pitch_yaw_fov_step": [
+        15.0,
+        56.0,
+        -34.0,
+        52.0,
+        1.8
+      ],
+      "order": [
+        "3D-SOL-003",
+        "3D-SOL-001",
+        "3D-ENM-001",
+        "3D-SOL-002"
+      ],
+      "maximum_preview_mount_error": 2.67e-07,
+      "by_role": {
+        "3D-SOL-003": {
+          "bare_w_h_px": [
+            18,
+            32
+          ],
+          "equipped_w_h_px": [
+            21,
+            32
+          ],
+          "changed_px_ge_16": 38,
+          "additional_silhouette_px_ge_16": 38,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-001": {
+          "bare_w_h_px": [
+            16,
+            32
+          ],
+          "equipped_w_h_px": [
+            26,
+            32
+          ],
+          "changed_px_ge_16": 35,
+          "additional_silhouette_px_ge_16": 34,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-ENM-001": {
+          "bare_w_h_px": [
+            16,
+            33
+          ],
+          "equipped_w_h_px": [
+            16,
+            33
+          ],
+          "changed_px_ge_16": 0,
+          "additional_silhouette_px_ge_16": 0,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-002": {
+          "bare_w_h_px": [
+            16,
+            32
+          ],
+          "equipped_w_h_px": [
+            20,
+            32
+          ],
+          "changed_px_ge_16": 37,
+          "additional_silhouette_px_ge_16": 25,
+          "changed_over_other_actor_px": 0
+        }
+      }
+    },
+    "FAR15_REAR": {
+      "params_height_pitch_yaw_fov_step": [
+        15.0,
+        56.0,
+        146.0,
+        52.0,
+        1.8
+      ],
+      "order": [
+        "3D-SOL-002",
+        "3D-ENM-001",
+        "3D-SOL-001",
+        "3D-SOL-003"
+      ],
+      "maximum_preview_mount_error": 2.67e-07,
+      "by_role": {
+        "3D-SOL-002": {
+          "bare_w_h_px": [
+            16,
+            31
+          ],
+          "equipped_w_h_px": [
+            19,
+            46
+          ],
+          "changed_px_ge_16": 57,
+          "additional_silhouette_px_ge_16": 57,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-ENM-001": {
+          "bare_w_h_px": [
+            16,
+            31
+          ],
+          "equipped_w_h_px": [
+            16,
+            31
+          ],
+          "changed_px_ge_16": 0,
+          "additional_silhouette_px_ge_16": 0,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-001": {
+          "bare_w_h_px": [
+            16,
+            31
+          ],
+          "equipped_w_h_px": [
+            26,
+            36
+          ],
+          "changed_px_ge_16": 74,
+          "additional_silhouette_px_ge_16": 59,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-003": {
+          "bare_w_h_px": [
+            18,
+            31
+          ],
+          "equipped_w_h_px": [
+            21,
+            31
+          ],
+          "changed_px_ge_16": 49,
+          "additional_silhouette_px_ge_16": 44,
+          "changed_over_other_actor_px": 0
+        }
+      }
+    },
+    "MAX45": {
+      "params_height_pitch_yaw_fov_step": [
+        45.0,
+        72.0,
+        -34.0,
+        56.0,
+        3.4
+      ],
+      "order": [
+        "3D-SOL-003",
+        "3D-SOL-001",
+        "3D-ENM-001",
+        "3D-SOL-002"
+      ],
+      "maximum_preview_mount_error": 2.46e-07,
+      "by_role": {
+        "3D-SOL-003": {
+          "bare_w_h_px": [
+            6,
+            8
+          ],
+          "equipped_w_h_px": [
+            7,
+            8
+          ],
+          "changed_px_ge_16": 4,
+          "additional_silhouette_px_ge_16": 4,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-001": {
+          "bare_w_h_px": [
+            5,
+            8
+          ],
+          "equipped_w_h_px": [
+            8,
+            8
+          ],
+          "changed_px_ge_16": 3,
+          "additional_silhouette_px_ge_16": 3,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-ENM-001": {
+          "bare_w_h_px": [
+            5,
+            8
+          ],
+          "equipped_w_h_px": [
+            5,
+            8
+          ],
+          "changed_px_ge_16": 0,
+          "additional_silhouette_px_ge_16": 0,
+          "changed_over_other_actor_px": 0
+        },
+        "3D-SOL-002": {
+          "bare_w_h_px": [
+            5,
+            8
+          ],
+          "equipped_w_h_px": [
+            6,
+            10
+          ],
+          "changed_px_ge_16": 4,
+          "additional_silhouette_px_ge_16": 4,
+          "changed_over_other_actor_px": 0
+        }
+      }
+    }
+  },
+  "frames": {
+    "LOW3_EMPTY": {
+      "sha256": "9c38cf3ef4eb5051f175f6abca40787bf17231bffea79c25b51c6c4385a87612",
+      "capture_clock": 0.3299939
+    },
+    "LOW3_BARE": {
+      "sha256": "3414846fc4fb4881b56f34d29835d2450c9e1e47d3f09e7230260437fa331edf",
+      "capture_clock": 0.4800024
+    },
+    "LOW3_GEAR": {
+      "sha256": "046ecbaf285249afe194df73ca1f1bd2f93ab4e60e257d0314843cdaa2ae8b5a",
+      "capture_clock": 0.6467346
+    },
+    "LOW3_BOW": {
+      "sha256": "155f2c9be45d149d80e0fdbfda2f776fe541c1cfa571a686c3e59e0dbccbb964",
+      "capture_clock": 0.813326
+    },
+    "LOW3_SPEAR": {
+      "sha256": "4560632d1294f6c1a202f07cd49eef2d6fa771e0f0a14e4d20f3da6843e6b513",
+      "capture_clock": 0.9800408
+    },
+    "LOW3_SHIELD": {
+      "sha256": "f63df482a1f35e1cb25e1d6fe4e473e49424b80f75caeb9797d64f230183b97a",
+      "capture_clock": 1.1467317
+    },
+    "LOW3_BARE_AGAIN": {
+      "sha256": "3414846fc4fb4881b56f34d29835d2450c9e1e47d3f09e7230260437fa331edf",
+      "capture_clock": 1.3133003
+    },
+    "HIGH8_EMPTY": {
+      "sha256": "c05fd291cc62e8e65a32c495b3274a81261ce01ab580248cd9968ecc48e7172d",
+      "capture_clock": 1.4800077
+    },
+    "HIGH8_BARE": {
+      "sha256": "f406ed420bc22547782a43110b523b5635edfc6c117516b51eceeed01006f753",
+      "capture_clock": 1.6300062
+    },
+    "HIGH8_GEAR": {
+      "sha256": "2760f51b1997a75bee8bf92f98d5805dbc51fd0349c502a796e885852bb51581",
+      "capture_clock": 1.7800326
+    },
+    "HIGH8_BOW": {
+      "sha256": "3e6521eb32c2e79263732d7fa7727a3e1ae8db2e65f79f1cf87d5985439dc912",
+      "capture_clock": 1.9299924
+    },
+    "HIGH8_SPEAR": {
+      "sha256": "bd883f520d3dda5d852fcb0b92b76c8645e2395c27f81f5cc54a9196b8a39f3b",
+      "capture_clock": 2.0799831
+    },
+    "HIGH8_SHIELD": {
+      "sha256": "fbee5ec38b34af0b33d2a15cf816fba4705c71c4562464ccdd3530f252c709d6",
+      "capture_clock": 2.2299997
+    },
+    "HIGH8_BARE_AGAIN": {
+      "sha256": "f406ed420bc22547782a43110b523b5635edfc6c117516b51eceeed01006f753",
+      "capture_clock": 2.3800206
+    },
+    "FAR15_EMPTY": {
+      "sha256": "43a36ac131015c3b6ef2bb561cfb42fdf8fae6a6102dd20dabc47865d0265985",
+      "capture_clock": 2.5299853
+    },
+    "FAR15_BARE": {
+      "sha256": "81906dc805d833c4ef846807ac4e787dbf545b945507aac7e645587d53010dd3",
+      "capture_clock": 2.6799787
+    },
+    "FAR15_GEAR": {
+      "sha256": "7c6978945e5718ba3f6523c36bb220ab49bf1a15beb04e8bcdc5804390d693db",
+      "capture_clock": 2.8300687
+    },
+    "FAR15_BOW": {
+      "sha256": "d52154a26f8554afba7b3eeb3fa6a63aab9ad0dd7ec34857a524e48e185c570f",
+      "capture_clock": 2.9800099
+    },
+    "FAR15_SPEAR": {
+      "sha256": "513f6515332b35464e5e77dbdda3189a05d70ab0878c83a6656939d4a9f5d450",
+      "capture_clock": 3.1299876
+    },
+    "FAR15_SHIELD": {
+      "sha256": "3e5e9a7242a51ba3e2a10d9cda13f617d089f9e6f922e165330460387c877467",
+      "capture_clock": 3.280117
+    },
+    "FAR15_BARE_AGAIN": {
+      "sha256": "81906dc805d833c4ef846807ac4e787dbf545b945507aac7e645587d53010dd3",
+      "capture_clock": 3.4300125
+    },
+    "FAR15_REAR_EMPTY": {
+      "sha256": "41376887eaf8c29002e94faab0fd530f30d356aa8012eee6bd2488285231b97a",
+      "capture_clock": 3.5799274
+    },
+    "FAR15_REAR_BARE": {
+      "sha256": "6c3c33d3d066d58527bf1db772bd22f9af10d5cd8509ebb536172a9863c4ee75",
+      "capture_clock": 3.7299725
+    },
+    "FAR15_REAR_GEAR": {
+      "sha256": "b445b05a2c0c8089a6912d91454a395c926553528d0c0c1c7752065040aa14e1",
+      "capture_clock": 3.8801092
+    },
+    "FAR15_REAR_BOW": {
+      "sha256": "1e0f7b738c1af9979e5f17b21dcf9ecbc9245a24f03f94c886cb3bf6c777a582",
+      "capture_clock": 4.0300804
+    },
+    "FAR15_REAR_SPEAR": {
+      "sha256": "0c735e49f5bbeebe7391d46f6b42388946adc810bbe986abae3daae689ed7f26",
+      "capture_clock": 4.180017
+    },
+    "FAR15_REAR_SHIELD": {
+      "sha256": "0327b9e65e7bad456bfdbe4436aa93c43fb8c83675e406542023d572758f0a85",
+      "capture_clock": 4.3299975
+    },
+    "FAR15_REAR_BARE_AGAIN": {
+      "sha256": "6c3c33d3d066d58527bf1db772bd22f9af10d5cd8509ebb536172a9863c4ee75",
+      "capture_clock": 4.4799801
+    },
+    "MAX45_EMPTY": {
+      "sha256": "fd95a1b62c03e2d8bf97e2807fd61f3b566b453cd053b81b3512dbe14397fd6a",
+      "capture_clock": 4.6299623
+    },
+    "MAX45_BARE": {
+      "sha256": "87e0a1e6c43a99e74e635b9fa84d768edf7a920661d578774771bec1e11b9ec6",
+      "capture_clock": 4.7799833
+    },
+    "MAX45_GEAR": {
+      "sha256": "3b57c2093106e2c0f9a9a70af6de7795b31240e71e4ddb512b0f1c73b0379bb7",
+      "capture_clock": 4.930031
+    },
+    "MAX45_BOW": {
+      "sha256": "9b2241e66436ca5e5ed901af2d4c691284ad22debe7b1ee056a52f24b25937bc",
+      "capture_clock": 5.080023
+    },
+    "MAX45_SPEAR": {
+      "sha256": "c0a28e01883358787bbe184f263d069188e5b6c5c742d68f62aba855c4dabeda",
+      "capture_clock": 5.2300397
+    },
+    "MAX45_SHIELD": {
+      "sha256": "da7b9efe6561673e004a9d7e612974a3dcec9f7abe934190cced15cc9ef7fc5d",
+      "capture_clock": 5.3800798
+    },
+    "MAX45_BARE_AGAIN": {
+      "sha256": "87e0a1e6c43a99e74e635b9fa84d768edf7a920661d578774771bec1e11b9ec6",
+      "capture_clock": 5.5299764
+    }
+  }
+}

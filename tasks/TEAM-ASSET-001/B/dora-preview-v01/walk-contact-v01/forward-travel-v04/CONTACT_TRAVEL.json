@@ -1,0 +1,126 @@
+{
+  "author_hz": 480,
+  "verify_hz": 958,
+  "source": "loop-v03",
+  "swing_clearance_peak_scene_units": 0.012,
+  "fade_seconds": 0.041666666666666664,
+  "stance": "right first half, left second half",
+  "roles": {
+    "3D-SOL-001": {
+      "comparable_forward_distance": 0.8023801015370249,
+      "smallest_stance_vertex_step_z": 0.0,
+      "max_clamped_negative_step_z": -0.0,
+      "source_intended_foot_max_lift": 0.009283845196171503,
+      "candidate_intended_foot_max_lift": 0.00010297950724804182,
+      "candidate_lowest_sole_y": -1.6848156972813378e-05,
+      "source_lowest_foot_backtracks_share": 0.4144050104384134,
+      "source_lowest_foot_constant_absolute_slip": 0.6046028329113668,
+      "source_scheduled_foot_constant_absolute_slip": 0.07511445169397434,
+      "candidate_intended_foot_constant_absolute_slip": 0.07511458117620151,
+      "candidate_intended_foot_phase_absolute_slip": 0.00011145659288065201,
+      "candidate_intended_foot_phase_max_interval_slip": 1.6944172165078708e-06,
+      "near_ground_swing_seconds": 0.020876826722338135,
+      "near_ground_swing_absolute_slip": 0.01688324904228018,
+      "max_downward_hip_shift": 0.0079006594121819,
+      "hip_60hz_seam_jump_before_after": [
+        0.1462961278191166,
+        0.1462961278191166
+      ],
+      "max_local_leg_angle_change_degrees": 18.380348898356324,
+      "source_sha256": "db7aeb12f960ab88364adaf9e9357b53459eac5c9c514aed5009b1b57c8989ea",
+      "candidate_sha256": "a1f5e72d9afd3f5c2723e58f30ea1cc30d3a9a9bfe90148ccf8f359ea6ae4c56",
+      "editor_sha256": "4e09ee38352a3d38ac2c8f3342f7bbf831942004911dd57c8d5254550b897428",
+      "phase_speed_range_scene_units_per_s": [
+        0.0,
+        1.1252220690392534
+      ]
+    },
+    "3D-SOL-002": {
+      "comparable_forward_distance": 0.8017059221891469,
+      "smallest_stance_vertex_step_z": 0.0,
+      "max_clamped_negative_step_z": -0.0,
+      "source_intended_foot_max_lift": 0.008316075550471659,
+      "candidate_intended_foot_max_lift": 0.00010346671709599272,
+      "candidate_lowest_sole_y": -1.7054987968476648e-05,
+      "source_lowest_foot_backtracks_share": 0.36325678496868474,
+      "source_lowest_foot_constant_absolute_slip": 0.5430997547690308,
+      "source_scheduled_foot_constant_absolute_slip": 0.07447485141860113,
+      "candidate_intended_foot_constant_absolute_slip": 0.07447483594501031,
+      "candidate_intended_foot_phase_absolute_slip": 0.00010668866412896316,
+      "candidate_intended_foot_phase_max_interval_slip": 3.083162519137983e-06,
+      "near_ground_swing_seconds": 0.020876826722338135,
+      "near_ground_swing_absolute_slip": 0.01688319244534118,
+      "max_downward_hip_shift": 0.006926971426254811,
+      "hip_60hz_seam_jump_before_after": [
+        0.09930319331816095,
+        0.09930319331815762
+      ],
+      "max_local_leg_angle_change_degrees": 17.841530599919537,
+      "source_sha256": "9588a2c30d081760ee17528688df96a357aa14fe6d554727e81818d72716db6e",
+      "candidate_sha256": "549f7e0367bf926b7ecc7270f95575bd7b37d940532eba91f0daff714ac46129",
+      "editor_sha256": "e728f81f10a67fb0cfebcd8a6f54decf156427bb45910dd425bcbe80902df3f8",
+      "phase_speed_range_scene_units_per_s": [
+        0.0,
+        1.1224639808998305
+      ]
+    },
+    "3D-SOL-003": {
+      "comparable_forward_distance": 0.8066401709148195,
+      "smallest_stance_vertex_step_z": 0.0,
+      "max_clamped_negative_step_z": -0.0,
+      "source_intended_foot_max_lift": 0.015746505824867158,
+      "candidate_intended_foot_max_lift": 0.00011797158138972586,
+      "candidate_lowest_sole_y": -2.1879494509265227e-05,
+      "source_lowest_foot_backtracks_share": 0.5480167014613778,
+      "source_lowest_foot_constant_absolute_slip": 0.8206331737575597,
+      "source_scheduled_foot_constant_absolute_slip": 0.07743856710272154,
+      "candidate_intended_foot_constant_absolute_slip": 0.07743628485738724,
+      "candidate_intended_foot_phase_absolute_slip": 0.00015466145174773094,
+      "candidate_intended_foot_phase_max_interval_slip": 2.3658318834829384e-06,
+      "near_ground_swing_seconds": 0.020876826722338135,
+      "near_ground_swing_absolute_slip": 0.016991228835183943,
+      "max_downward_hip_shift": 0.014364525945802757,
+      "hip_60hz_seam_jump_before_after": [
+        0.15263748915501418,
+        0.15263748915501418
+      ],
+      "max_local_leg_angle_change_degrees": 23.124151725014602,
+      "source_sha256": "0e5dd65ed457018bfd917a22e64ed2a433b6a528e1206330a42449e043422a13",
+      "candidate_sha256": "535be55c787c7f4d2a787f86a6f368b40e80818ffb9894baf631cab1bf7490c6",
+      "editor_sha256": "98e2119ddd325ed98e65f33e013426b5edbe12c6e1657d884564f8246fad854e",
+      "phase_speed_range_scene_units_per_s": [
+        0.0,
+        1.1436667502439768
+      ]
+    },
+    "3D-ENM-001": {
+      "comparable_forward_distance": 0.8046912544672563,
+      "smallest_stance_vertex_step_z": 0.0,
+      "max_clamped_negative_step_z": -0.0,
+      "source_intended_foot_max_lift": 0.011800060571636968,
+      "candidate_intended_foot_max_lift": 0.00010766970252112332,
+      "candidate_lowest_sole_y": -1.888798422777088e-05,
+      "source_lowest_foot_backtracks_share": 0.4582463465553236,
+      "source_lowest_foot_constant_absolute_slip": 0.6577218408936905,
+      "source_scheduled_foot_constant_absolute_slip": 0.0765604919633887,
+      "candidate_intended_foot_constant_absolute_slip": 0.07656075253601666,
+      "candidate_intended_foot_phase_absolute_slip": 0.00012511118612262612,
+      "candidate_intended_foot_phase_max_interval_slip": 2.411296547960573e-06,
+      "near_ground_swing_seconds": 0.020876826722338135,
+      "near_ground_swing_absolute_slip": 0.016937545225876007,
+      "max_downward_hip_shift": 0.010415497038353098,
+      "hip_60hz_seam_jump_before_after": [
+        0.15610122016412653,
+        0.15610122016412986
+      ],
+      "max_local_leg_angle_change_degrees": 20.27278316747012,
+      "source_sha256": "199e4000f5f4348d42810a5ad7a2842937e18ebd471d8c27ae4abdda1cba7b1b",
+      "candidate_sha256": "a59d41260c21505db920065958acff5cd38a70533120181ba76464ca705b5c7d",
+      "editor_sha256": "cfeeae540bc213df1394ef3e90fd5826091a7bb747ea701b8445aaeb6be82edc",
+      "phase_speed_range_scene_units_per_s": [
+        0.0,
+        1.1324099559252687
+      ]
+    }
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "engine": "1.10.2.17",
+  "scene_slots": {
+    "BOW": [
+      "1:91.0519104,0.0180000,52.1345596,6",
+      "2:71.0792313,0.0180000,83.7090225,6",
+      "3:50.8128395,0.0180000,66.9672089,6",
+      "4:143.7739105,0.0180000,44.2042313,6"
+    ],
+    "SPEAR": [
+      "1:91.0519104,0.0180000,52.1345596,6",
+      "2:71.0792313,0.0180000,83.7090225,6",
+      "3:50.8128395,0.0180000,66.9672089,6",
+      "4:143.7739105,0.0180000,44.2042313,6"
+    ],
+    "SHIELD": [
+      "1:91.0519104,0.0180000,52.1345596,6",
+      "2:71.0792313,0.0180000,83.7090225,6",
+      "3:50.8128395,0.0180000,66.9672089,6",
+      "4:143.7739105,0.0180000,44.2042313,6"
+    ],
+    "OVERVIEW": [
+      "1:91.0519104,0.0180000,52.1345596,6",
+      "2:71.0792313,0.0180000,83.7090225,6",
+      "3:50.8128395,0.0180000,66.9672089,6",
+      "4:143.7739105,0.0180000,44.2042313,6"
+    ],
+    "MARCH": [
+      "1:88.6593857,0.0180000,55.2397537,6",
+      "2:71.0792313,0.0180000,83.7090225,6",
+      "3:50.8128395,0.0180000,66.9672089,6",
+      "4:143.7739105,0.0180000,44.2042313,6"
+    ]
+  },
+  "battle_state": {
+    "BOW": [
+      "部署",
+      "2",
+      "0.000000",
+      "0.000000"
+    ],
+    "SPEAR": [
+      "部署",
+      "2",
+      "0.000000",
+      "0.000000"
+    ],
+    "SHIELD": [
+      "部署",
+      "2",
+      "0.000000",
+      "0.000000"
+    ],
+    "OVERVIEW": [
+      "部署",
+      "2",
+      "0.000000",
+      "0.000000"
+    ],
+    "MARCH": [
+      "交战",
+      "1",
+      "1.600000",
+      "16.967744"
+    ]
+  },
+  "models": {
+    "baseline": {
+      "1": {
+        "world_bounds_extent": [
+          0.336,
+          0.7,
+          0.133
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 0.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ]
+      },
+      "2": {
+        "world_bounds_extent": [
+          0.336,
+          0.7,
+          0.133
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 0.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ]
+      },
+      "3": {
+        "world_bounds_extent": [
+          0.336,
+          0.7,
+          0.133
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 0.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ]
+      },
+      "4": {
+        "world_bounds_extent": [
+          0.336,
+          0.7,
+          0.133
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 0.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ]
+      }
+    },
+    "raw": {
+      "1": {
+        "world_bounds_extent": [
+          0.5685143,
+          1.5203125,
+          0.3740625
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 180.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ],
+        "surface_pairs": {
+          "1-2": 22,
+          "1-3": 0,
+          "2-3": 31
+        }
+      },
+      "2": {
+        "world_bounds_extent": [
+          0.5564199,
+          1.518125,
+          0.3040625
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 180.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ],
+        "surface_pairs": {
+          "1-2": 0,
+          "1-3": 0,
+          "2-3": 0
+        }
+      },
+      "3": {
+        "world_bounds_extent": [
+          0.5985557,
+          1.553125,
+          0.326375
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 180.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ],
+        "surface_pairs": {
+          "1-2": 169,
+          "1-3": 0,
+          "2-3": 171
+        }
+      },
+      "4": {
+        "world_bounds_extent": [
+          0.336,
+          0.7,
+          0.133
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 0.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ]
+      }
+    },
+    "matched": {
+      "1": {
+        "world_bounds_extent": [
+          0.2617621,
+          0.7000002,
+          0.1722303
+        ],
+        "render_scale": 0.3223022,
+        "yaw_degrees": 180.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ],
+        "surface_pairs": {
+          "1-2": 0,
+          "1-3": 0,
+          "2-3": 0
+        }
+      },
+      "2": {
+        "world_bounds_extent": [
+          0.2565625,
+          0.7,
+          0.1402017
+        ],
+        "render_scale": 0.3227666,
+        "yaw_degrees": 180.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ],
+        "surface_pairs": {
+          "1-2": 0,
+          "1-3": 0,
+          "2-3": 0
+        }
+      },
+      "3": {
+        "world_bounds_extent": [
+          0.2697716,
+          0.7000002,
+          0.1470986
+        ],
+        "render_scale": 0.315493,
+        "yaw_degrees": 180.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ],
+        "surface_pairs": {
+          "1-2": 0,
+          "1-3": 0,
+          "2-3": 0
+        }
+      },
+      "4": {
+        "world_bounds_extent": [
+          0.336,
+          0.7,
+          0.133
+        ],
+        "render_scale": 0.7,
+        "yaw_degrees": 0.0,
+        "local_offsets": [
+          [
+            -0.33,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.33,
+            0.0,
+            0.18
+          ]
+        ]
+      }
+    }
+  },
+  "frames": {
+    "BOW_BASELINE": {
+      "clock": 0.2664592,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "e229ce3b437708260327b38d1c3ef87eacfe9eed28467b707220e837cbfbdd57"
+    },
+    "BOW_RAW": {
+      "clock": 0.4330556,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "fe1faadc5a6b769286ab6394fb6b60be75246aa3b7b652c859fd50279874ef00"
+    },
+    "BOW_MATCHED": {
+      "clock": 0.5997576,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6fa7f637d4467c08a6b47cbc3dc8a17e3f8d2a45c4067d9ddb1485576893738f"
+    },
+    "SPEAR_BASELINE": {
+      "clock": 0.766309,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "05ea8be8a914188bfc87a1b22acff566960c9b389dccad5ce17c6e94f48696bc"
+    },
+    "SPEAR_RAW": {
+      "clock": 0.9330966,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "f331f462870d8f7f225eb6cd5cc075d09df2a3507e14e7cad4476d5014ff3a1f"
+    },
+    "SPEAR_MATCHED": {
+      "clock": 1.0997281,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "ef3e028b8538918b4c7b97975d7d4a3cb3e798e075e9e74220ebc04b6d6e9a5a"
+    },
+    "SHIELD_BASELINE": {
+      "clock": 1.2663471,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "47661093c13b73b4a20ce238d43a6cf6249c80727010fd3da181781b5f374c3b"
+    },
+    "SHIELD_RAW": {
+      "clock": 1.4330979,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "a3364605cc063976a9022d460671c1cc2dac41f2fb7df2f93b7114b8072c25c4"
+    },
+    "SHIELD_MATCHED": {
+      "clock": 1.5997308,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "eced9ddea5bc5f4ba62c302ff919ce45d533bc2432620b3837d785a08ca44983"
+    },
+    "OVERVIEW_BASELINE": {
+      "clock": 1.7663877,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "205826224de570c4759c79324a80f3e17078ebf859f287974a28f91ac7017223"
+    },
+    "OVERVIEW_RAW": {
+      "clock": 1.9331497,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "dfb26c777d75fdf13513cc646d19357f6ad9e9ffff44adc64838c5203727360f"
+    },
+    "OVERVIEW_MATCHED": {
+      "clock": 2.0997686,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6712ed3f245bb0ce43c03117718a286ad34c5fc15040fac22550bbb48ea56862"
+    },
+    "MARCH_BASELINE": {
+      "clock": 2.2663374,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "422f6eaa20fecc79ec83a6e26f23186fbc97af1984e35268f4f221f426a1b902"
+    },
+    "MARCH_RAW": {
+      "clock": 2.4330302,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6b22be0437b7a33c790f810e3233f736333fc9ac0e09ea238556207409a375a4"
+    },
+    "MARCH_MATCHED": {
+      "clock": 2.5997004,
+      "callback_dimensions": "1920x1080",
+      "png_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "cad3b37441a1c7e7b8206be9afae7528442b0adc8c462b7052619906dae80cd5"
+    }
+  },
+  "image_differences": {
+    "BOW": {
+      "raw": {
+        "changed_pixels": 1848,
+        "bbox": [
+          615,
+          304,
+          655,
+          372
+        ]
+      },
+      "matched": {
+        "changed_pixels": 617,
+        "bbox": [
+          619,
+          332,
+          650,
+          370
+        ]
+      }
+    },
+    "SPEAR": {
+      "raw": {
+        "changed_pixels": 1822,
+        "bbox": [
+          616,
+          304,
+          654,
+          372
+        ]
+      },
+      "matched": {
+        "changed_pixels": 628,
+        "bbox": [
+          619,
+          332,
+          650,
+          370
+        ]
+      }
+    },
+    "SHIELD": {
+      "raw": {
+        "changed_pixels": 1922,
+        "bbox": [
+          615,
+          304,
+          655,
+          372
+        ]
+      },
+      "matched": {
+        "changed_pixels": 629,
+        "bbox": [
+          619,
+          332,
+          650,
+          370
+        ]
+      }
+    },
+    "OVERVIEW": {
+      "raw": {
+        "changed_pixels": 145,
+        "bbox": [
+          429,
+          247,
+          690,
+          356
+        ]
+      },
+      "matched": {
+        "changed_pixels": 49,
+        "bbox": [
+          430,
+          252,
+          689,
+          355
+        ]
+      }
+    },
+    "MARCH": {
+      "raw": {
+        "changed_pixels": 1670,
+        "bbox": [
+          615,
+          304,
+          655,
+          366
+        ]
+      },
+      "matched": {
+        "changed_pixels": 514,
+        "bbox": [
+          619,
+          332,
+          650,
+          365
+        ]
+      }
+    }
+  }
+}
