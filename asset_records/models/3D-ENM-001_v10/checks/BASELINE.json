@@ -1,0 +1,6326 @@
+{
+ "packed_sha256": "b893da05fd994bea972bdbe3d51bacff5a9f48a7ea1d891dc91f7e6dc9eca368",
+ "native_sha256": "0c978520ddd57318a2c31595a16c3775fda2aa55034bc2bc208c9e0260053ff6",
+ "sample_count": 481,
+ "checked_pairs_per_sample": 1470,
+ "possible_classes": {
+  "protected": 1430,
+  "chest_seat": 5,
+  "neighboring_cloth": 25,
+  "front_laps": 10
+ },
+ "epsilon_in_glb_units": 1e-05,
+ "description": "Positive-volume oriented bounding cuboids validated directly against all six faces of the packed triangles; thresholds exclude tangent contact. Min separating translation in BB uses 1 GLB=16 BB. No equipment, project gameplay collision or continuous-time assertion.",
+ "parts": [
+  "HairRoot/temple hair L",
+  "HairRoot/ear side edge L",
+  "HairRoot/angular forelock L",
+  "HairRoot/temple hair R",
+  "HairRoot/ear side edge R",
+  "HairRoot/angular forelock R",
+  "HairRoot/inner hair cap",
+  "HairRoot/rear crown mass",
+  "HairRoot/rear crown facet",
+  "HairRoot/upper hair tier",
+  "HairRoot/left raised hair run",
+  "HairRoot/right raised hair run",
+  "HairRoot/single crest tier",
+  "HairRoot/cloth band across brow",
+  "HairRoot/cloth band across nape",
+  "HairRoot/side band left",
+  "HairRoot/side band right",
+  "HairRoot/rear cloth knot",
+  "HairRoot/rear left ribbon",
+  "HairRoot/rear right ribbon",
+  "HairRoot/left rough crown",
+  "HairRoot/right rough crown",
+  "HairRoot/pushed crest ridge",
+  "HairRoot/front cropped lock L",
+  "HairRoot/front cropped lock R",
+  "HairRoot/middle cropped lock L",
+  "HairRoot/middle cropped lock R",
+  "HairRoot/sideburn short edge L",
+  "HairRoot/sideburn short edge R",
+  "HairRoot/behind ear upper lock L",
+  "HairRoot/behind ear upper lock R",
+  "HairRoot/behind ear lower lock L",
+  "HairRoot/behind ear lower lock R",
+  "HairRoot/nape short strand 1",
+  "HairRoot/nape short strand 2",
+  "HairRoot/nape short strand 3",
+  "HairRoot/nape short strand 4",
+  "HairRoot/nape short strand 5",
+  "HairRoot/nape short strand 6",
+  "HairRoot/nape upper overlap 1",
+  "HairRoot/nape upper overlap 2",
+  "HairRoot/nape upper overlap 3",
+  "HairRoot/nape upper overlap 4",
+  "HairRoot/nape upper overlap 5",
+  "HairRoot/front band side turn L",
+  "HairRoot/front band side turn R",
+  "HairRoot/rear band side turn L",
+  "HairRoot/rear band side turn R",
+  "HairRoot/forehead wrap lap 1.1",
+  "HairRoot/forehead wrap lap 1.2",
+  "HairRoot/forehead wrap lap 1.3",
+  "HairRoot/forehead wrap lap 1.4",
+  "HairRoot/forehead wrap lap 1.5",
+  "HairRoot/forehead wrap lap 2.1",
+  "HairRoot/forehead wrap lap 2.2",
+  "HairRoot/forehead wrap lap 2.3",
+  "HairRoot/forehead wrap lap 2.4",
+  "HairRoot/forehead wrap lap 2.5",
+  "HairRoot/side wrap lap 1.1 L",
+  "HairRoot/side wrap lap 1.1 R",
+  "HairRoot/side wrap lap 1.2 L",
+  "HairRoot/side wrap lap 1.2 R",
+  "HairRoot/side wrap lap 1.3 L",
+  "HairRoot/side wrap lap 1.3 R",
+  "HairRoot/side wrap lap 2.1 L",
+  "HairRoot/side wrap lap 2.1 R",
+  "HairRoot/side wrap lap 2.2 L",
+  "HairRoot/side wrap lap 2.2 R",
+  "HairRoot/side wrap lap 2.3 L",
+  "HairRoot/side wrap lap 2.3 R",
+  "HairRoot/nape wrap draw in L",
+  "HairRoot/nape wrap draw in R",
+  "HairRoot/forehead hairline backing",
+  "HairRoot/front crown short lock 1",
+  "HairRoot/front crown short lock 2",
+  "HairRoot/front crown short lock 3",
+  "HairRoot/front crown short lock 4",
+  "HairRoot/front crown short lock 5",
+  "HairRoot/front crown short lock 6",
+  "HairRoot/rear crown short lock 1",
+  "HairRoot/rear crown short lock 2",
+  "HairRoot/rear crown short lock 3",
+  "HairRoot/rear crown short lock 4",
+  "HairRoot/rear crown short lock 5",
+  "HairRoot/rear crown short lock 6",
+  "HairRoot/crown high side lock L",
+  "HairRoot/crown high side lock R",
+  "HairRoot/knot raised diagonal",
+  "HairRoot/ribbon lower return L",
+  "HairRoot/ribbon lower return R",
+  "Head/sculpted face",
+  "Head/lower cheek",
+  "Head/chin block",
+  "Head/crown under hair",
+  "Head/ear left",
+  "Head/ear right",
+  "Head/nose",
+  "Head/mouth",
+  "Head/eye light L",
+  "Head/iris L",
+  "Head/brow L",
+  "Head/eye light R",
+  "Head/iris R",
+  "Head/brow R",
+  "Head/forehead panel",
+  "Head/jaw outside L",
+  "Head/jaw outside R",
+  "Head/jaw bottom facet L",
+  "Head/jaw bottom facet R",
+  "Head/jaw lateral seat L",
+  "Head/jaw lateral seat R",
+  "Head/front cheek plane L",
+  "Head/front cheek plane R",
+  "Head/outer cheek facet L",
+  "Head/outer cheek facet R",
+  "Head/nose root face bridge",
+  "Head/upper lid L",
+  "Head/upper lid R",
+  "Head/outer eye cheek wall L",
+  "Head/outer eye cheek wall R",
+  "Head/brow root L",
+  "Head/brow root R",
+  "Head/iris pupil L",
+  "Head/iris pupil R",
+  "Head/iris glint L",
+  "Head/iris glint R",
+  "Head/nose tip",
+  "Head/nose underside",
+  "Head/lower lip edge",
+  "Head/narrow lip light",
+  "Head/tight mouth corner L",
+  "Head/tight mouth corner R",
+  "Head/ear top rim L",
+  "Head/ear top rim R",
+  "Head/ear rear rim L",
+  "Head/ear rear rim R",
+  "Head/ear lobe L",
+  "Head/ear lobe R",
+  "Head/ear front notch L",
+  "Head/ear front notch R",
+  "Neck/neck",
+  "HandL/palm",
+  "HandL/thumb",
+  "ForearmL/forearm volume L",
+  "ForearmL/brown wrist layer L",
+  "ForearmL/wide folded front L",
+  "ForearmL/front fold light L",
+  "ForearmL/mid forearm short lap L",
+  "ForearmL/cuff front turnback L",
+  "ForearmL/cuff rear turnback L",
+  "ForearmL/cuff outer turnback L",
+  "ForearmL/cuff inner turnback L",
+  "ForearmL/thin inner front fold L",
+  "ForearmL/thin inner outer fold L",
+  "UpperArmL/upper short sleeve L",
+  "UpperArmL/sleeve side fold L",
+  "UpperArmL/sleeve folded edge L",
+  "UpperArmL/sloped ochre top L",
+  "UpperArmL/shoulder upper face lap L",
+  "UpperArmL/shoulder upper outer lap L",
+  "UpperArmL/shoulder lower face lap L",
+  "UpperArmL/shoulder rear overlap L",
+  "UpperArmL/sleeve edge narrow ridge L",
+  "HandR/palm",
+  "HandR/thumb",
+  "ForearmR/forearm volume R",
+  "ForearmR/brown wrist layer R",
+  "ForearmR/wide folded front R",
+  "ForearmR/front fold light R",
+  "ForearmR/mid forearm short lap R",
+  "ForearmR/cuff front turnback R",
+  "ForearmR/cuff rear turnback R",
+  "ForearmR/cuff outer turnback R",
+  "ForearmR/cuff inner turnback R",
+  "ForearmR/thin inner front fold R",
+  "ForearmR/thin inner outer fold R",
+  "UpperArmR/upper short sleeve R",
+  "UpperArmR/sleeve side fold R",
+  "UpperArmR/sleeve folded edge R",
+  "UpperArmR/sloped ochre top R",
+  "UpperArmR/shoulder upper face lap R",
+  "UpperArmR/shoulder upper outer lap R",
+  "UpperArmR/shoulder lower face lap R",
+  "UpperArmR/shoulder rear overlap R",
+  "UpperArmR/sleeve edge narrow ridge R",
+  "Chest/main chest wrap",
+  "Chest/upper shoulder drape",
+  "Chest/shoulder join left",
+  "Chest/shoulder join right",
+  "Chest/inner collar inset",
+  "Chest/short grey collar",
+  "Chest/front crossover collar",
+  "Chest/rear shoulder break",
+  "Chest/broad ochre cloth support",
+  "Chest/ochre chest band top",
+  "Chest/ochre chest band middle",
+  "Chest/ochre chest band base",
+  "Spine/waist coat base",
+  "Spine/rear cloth rise",
+  "Spine/front low cladding",
+  "FootL/thick rough sole L",
+  "FootL/boot vamp L",
+  "FootL/toe expansion L",
+  "FootL/toe band L",
+  "FootL/stepped block heel L",
+  "ShinL/tapered shin L",
+  "ShinL/shin front rolled cloth L",
+  "ShinL/ankle band L",
+  "ShinL/shin wrap high turn L",
+  "ShinL/shin wrap middle turn L",
+  "ShinL/shin wrap low turn L",
+  "ShinL/shin wrap end fold L",
+  "ThighL/dark wide thigh L",
+  "ThighL/trouser side crease L",
+  "ThighL/worn hem cuff L",
+  "ThighL/knee front central pleat L",
+  "ThighL/knee inner short pleat L",
+  "ThighL/knee outer billow L",
+  "ThighL/knee rear diagonal volume L",
+  "ThighL/lower trouser gathering L",
+  "ThighL/trouser cuff binding L",
+  "SkirtL/front short coat panel L",
+  "SkirtL/front lower piping L",
+  "SkirtL/rear short coat panel L",
+  "SkirtL/front upper inner lap L",
+  "SkirtL/front upper middle lap L",
+  "SkirtL/front upper outside lap L",
+  "SkirtL/front inner hanging panel L",
+  "SkirtL/front middle hanging panel L",
+  "SkirtL/front outside hanging panel L",
+  "SkirtL/front middle hem lip L",
+  "SkirtL/front outer hem lip L",
+  "SkirtL/rear upper inner lap L",
+  "SkirtL/rear upper middle lap L",
+  "SkirtL/rear upper outer lap L",
+  "SkirtL/rear inner hanging panel L",
+  "SkirtL/rear middle hanging panel L",
+  "SkirtL/rear outside hanging panel L",
+  "SkirtL/rear offset hem lip L",
+  "FootR/thick rough sole R",
+  "FootR/boot vamp R",
+  "FootR/toe expansion R",
+  "FootR/toe band R",
+  "FootR/stepped block heel R",
+  "ShinR/tapered shin R",
+  "ShinR/shin front rolled cloth R",
+  "ShinR/ankle band R",
+  "ShinR/shin wrap high turn R",
+  "ShinR/shin wrap middle turn R",
+  "ShinR/shin wrap low turn R",
+  "ShinR/shin wrap end fold R",
+  "ThighR/dark wide thigh R",
+  "ThighR/trouser side crease R",
+  "ThighR/worn hem cuff R",
+  "ThighR/knee front central pleat R",
+  "ThighR/knee inner short pleat R",
+  "ThighR/knee outer billow R",
+  "ThighR/knee rear diagonal volume R",
+  "ThighR/lower trouser gathering R",
+  "ThighR/trouser cuff binding R",
+  "SkirtR/front short coat panel R",
+  "SkirtR/front lower piping R",
+  "SkirtR/rear short coat panel R",
+  "SkirtR/front upper inner lap R",
+  "SkirtR/front upper middle lap R",
+  "SkirtR/front upper outside lap R",
+  "SkirtR/front inner hanging panel R",
+  "SkirtR/front middle hanging panel R",
+  "SkirtR/front outside hanging panel R",
+  "SkirtR/front middle hem lip R",
+  "SkirtR/front outer hem lip R",
+  "SkirtR/rear upper inner lap R",
+  "SkirtR/rear upper middle lap R",
+  "SkirtR/rear upper outer lap R",
+  "SkirtR/rear inner hanging panel R",
+  "SkirtR/rear middle hanging panel R",
+  "SkirtR/rear outside hanging panel R",
+  "SkirtR/rear offset hem lip R",
+  "Hips/dark hip lining",
+  "Hips/main waist belt",
+  "Hips/belt face pipe",
+  "Hips/rear belt line",
+  "Hips/central front apron upper",
+  "Hips/central front apron top face",
+  "Hips/central front apron middle face",
+  "Hips/central front apron lower",
+  "Hips/central rear apron upper",
+  "Hips/central rear apron lower",
+  "Hips/belt folded wrap at left hip",
+  "Hips/small left pouch core",
+  "Hips/left pouch flap",
+  "Hips/fastening patch",
+  "Hips/left plain loop side",
+  "Hips/left tool tag one",
+  "Hips/left tool tag two",
+  "Hips/left waist fastening dot",
+  "Hips/left tool loop belt strap"
+ ],
+ "actions": {
+  "Idle": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 84
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 28
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 40
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 1
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 220
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 27
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 76
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 83
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 35
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 181
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 75
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 67
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 67
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 8
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      114
+     ],
+     [
+      366,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      112
+     ],
+     [
+      368,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.012411,
+    "max_at": 66
+   }
+  },
+  "RaiseHand": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   }
+  },
+  "BendKnee": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   }
+  },
+  "TurnHead": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   }
+  },
+  "Walk": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   }
+  },
+  "CrossArms": {
+   "Chest/broad ochre cloth support | UpperArmL/upper short sleeve L": {
+    "category": "protected",
+    "contact": [
+     [
+      176,
+      304
+     ]
+    ],
+    "volume_overlap": [
+     [
+      176,
+      304
+     ]
+    ],
+    "max_penetration_BB": 0.500627,
+    "max_at": 240
+   },
+   "Chest/ochre chest band middle | UpperArmL/upper short sleeve L": {
+    "category": "protected",
+    "contact": [
+     [
+      213,
+      267
+     ]
+    ],
+    "volume_overlap": [
+     [
+      213,
+      267
+     ]
+    ],
+    "max_penetration_BB": 0.191394,
+    "max_at": 240
+   },
+   "Chest/ochre chest band base | UpperArmL/upper short sleeve L": {
+    "category": "protected",
+    "contact": [
+     [
+      205,
+      275
+     ]
+    ],
+    "volume_overlap": [
+     [
+      205,
+      275
+     ]
+    ],
+    "max_penetration_BB": 0.287782,
+    "max_at": 240
+   },
+   "Chest/broad ochre cloth support | UpperArmL/sleeve folded edge L": {
+    "category": "protected",
+    "contact": [
+     [
+      221,
+      259
+     ]
+    ],
+    "volume_overlap": [
+     [
+      221,
+      259
+     ]
+    ],
+    "max_penetration_BB": 0.133383,
+    "max_at": 240
+   },
+   "Chest/broad ochre cloth support | UpperArmL/sleeve edge narrow ridge L": {
+    "category": "protected",
+    "contact": [
+     [
+      232,
+      248
+     ]
+    ],
+    "volume_overlap": [
+     [
+      232,
+      248
+     ]
+    ],
+    "max_penetration_BB": 0.056451,
+    "max_at": 240
+   },
+   "Chest/broad ochre cloth support | UpperArmR/upper short sleeve R": {
+    "category": "protected",
+    "contact": [
+     [
+      181,
+      299
+     ]
+    ],
+    "volume_overlap": [
+     [
+      181,
+      299
+     ]
+    ],
+    "max_penetration_BB": 0.460627,
+    "max_at": 240
+   },
+   "Chest/ochre chest band base | UpperArmR/upper short sleeve R": {
+    "category": "protected",
+    "contact": [
+     [
+      199,
+      281
+     ]
+    ],
+    "volume_overlap": [
+     [
+      199,
+      281
+     ]
+    ],
+    "max_penetration_BB": 0.329312,
+    "max_at": 240
+   },
+   "Chest/broad ochre cloth support | UpperArmR/sleeve folded edge R": {
+    "category": "protected",
+    "contact": [
+     [
+      226,
+      254
+     ]
+    ],
+    "volume_overlap": [
+     [
+      226,
+      254
+     ]
+    ],
+    "max_penetration_BB": 0.094341,
+    "max_at": 240
+   },
+   "Chest/broad ochre cloth support | UpperArmR/sleeve edge narrow ridge R": {
+    "category": "protected",
+    "contact": [
+     [
+      238,
+      242
+     ]
+    ],
+    "volume_overlap": [
+     [
+      238,
+      242
+     ]
+    ],
+    "max_penetration_BB": 0.017408,
+    "max_at": 240
+   },
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   }
+  },
+  "DeepBend": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.01,
+    "max_at": 0
+   }
+  },
+  "StanceDraft": {
+   "Chest/broad ochre cloth support | Chest/main chest wrap": {
+    "category": "chest_seat",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.23,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/inner collar inset": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.17,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.45,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.28,
+    "max_at": 0
+   },
+   "Chest/ochre chest band top | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.35,
+    "max_at": 0
+   },
+   "Chest/ochre chest band middle | Chest/short grey collar": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.247785,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/front crossover collar": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.2,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.26,
+    "max_at": 0
+   },
+   "Chest/front crossover collar | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.27,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band top": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band middle": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.09,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Chest/ochre chest band base": {
+    "category": "front_laps",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.14,
+    "max_at": 0
+   },
+   "Chest/broad ochre cloth support | Spine/waist coat base": {
+    "category": "neighboring_cloth",
+    "contact": [
+     [
+      0,
+      480
+     ]
+    ],
+    "volume_overlap": [
+     [
+      0,
+      480
+     ]
+    ],
+    "max_penetration_BB": 0.006263,
+    "max_at": 0
+   }
+  }
+ },
+ "metrics": {
+  "Idle": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "RaiseHand": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "BendKnee": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "TurnHead": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "Walk": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "CrossArms": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "DeepBend": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  },
+  "StanceDraft": {
+   "duration_s": 1.0,
+   "samples": 481,
+   "detached_from_any_tested_part": {
+    "FootL/thick rough sole L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/boot vamp L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe expansion L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/toe band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootL/stepped block heel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/tapered shin L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin front rolled cloth L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/ankle band L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap high turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap middle turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap low turn L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinL/shin wrap end fold L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/dark wide thigh L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser side crease L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/worn hem cuff L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee front central pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee inner short pleat L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee outer billow L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/knee rear diagonal volume L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/lower trouser gathering L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighL/trouser cuff binding L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front lower piping L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear short coat panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front upper outside lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front middle hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/front outer hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper inner lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper middle lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear upper outer lap L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear inner hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear middle hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear outside hanging panel L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtL/rear offset hem lip L": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/thick rough sole R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/boot vamp R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe expansion R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/toe band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "FootR/stepped block heel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/tapered shin R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin front rolled cloth R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/ankle band R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap high turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap middle turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap low turn R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ShinR/shin wrap end fold R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/dark wide thigh R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser side crease R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/worn hem cuff R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee front central pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee inner short pleat R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee outer billow R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/knee rear diagonal volume R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/lower trouser gathering R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "ThighR/trouser cuff binding R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front lower piping R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear short coat panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front upper outside lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front middle hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/front outer hem lip R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper inner lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper middle lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear upper outer lap R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear inner hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear middle hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear outside hanging panel R": [
+     [
+      0,
+      480
+     ]
+    ],
+    "SkirtR/rear offset hem lip R": [
+     [
+      0,
+      480
+     ]
+    ]
+   }
+  }
+ }
+}
