@@ -1,0 +1,92 @@
+{
+  "map/dock": {
+    "bench-before": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 89.0,
+      "triangles_median": 151584.0,
+      "over_33_4_ms": 0
+    },
+    "bench-after": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 89.0,
+      "triangles_median": 154164.0,
+      "over_33_4_ms": 0
+    },
+    "bench-before-repeat": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 89.0,
+      "triangles_median": 151584.0,
+      "over_33_4_ms": 0
+    },
+    "bench-after-repeat": {
+      "samples": 480,
+      "p95_ms": 16.668,
+      "draws_median": 89.0,
+      "triangles_median": 154164.0,
+      "over_33_4_ms": 3
+    }
+  },
+  "map/market": {
+    "bench-before": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 123.0,
+      "triangles_median": 130757.0,
+      "over_33_4_ms": 0
+    },
+    "bench-after": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 123.0,
+      "triangles_median": 133337.0,
+      "over_33_4_ms": 0
+    },
+    "bench-before-repeat": {
+      "samples": 480,
+      "p95_ms": 16.673,
+      "draws_median": 123.0,
+      "triangles_median": 130757.0,
+      "over_33_4_ms": 0
+    },
+    "bench-after-repeat": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 123.0,
+      "triangles_median": 133337.0,
+      "over_33_4_ms": 0
+    }
+  },
+  "map/siege": {
+    "bench-before": {
+      "samples": 555,
+      "p95_ms": 17.919,
+      "draws_median": 242,
+      "triangles_median": 273295,
+      "over_33_4_ms": 0
+    },
+    "bench-after": {
+      "samples": 555,
+      "p95_ms": 18.808,
+      "draws_median": 242,
+      "triangles_median": 275875,
+      "over_33_4_ms": 3
+    },
+    "bench-before-repeat": {
+      "samples": 555,
+      "p95_ms": 28.099,
+      "draws_median": 242,
+      "triangles_median": 273195,
+      "over_33_4_ms": 16
+    },
+    "bench-after-repeat": {
+      "samples": 555,
+      "p95_ms": 20.277,
+      "draws_median": 242,
+      "triangles_median": 275775,
+      "over_33_4_ms": 2
+    }
+  }
+}

@@ -1,0 +1,21 @@
+case	pass	detail
+bridge-bales-alert-1	true	show=true collision=bridge-bales
+bridge-bales-alert-2	true	show=true collision=bridge-bales
+bridge-bales-alert-3	true	show=true collision=bridge-bales
+stone-pile-alert-1	true	show=false collision=-
+bridge-bales-passage-1	true	blocked from each end=true,true; side passage=true
+bridge-bales-rays-1	true	lower=true upper=true above=false
+bridge-bales-passage-2	true	blocked from each end=true,true; side passage=true
+bridge-bales-rays-2	true	lower=true upper=true above=false
+bridge-bales-passage-3	true	blocked from each end=true,true; side passage=true
+bridge-bales-rays-3	true	lower=true upper=true above=false
+bridge-bales-works-1	true	show=false collision=-
+bridge-bales-works-2	true	show=false collision=-
+bridge-bales-works-3	true	show=false collision=-
+stone-pile-works-1	true	show=true collision=stone-pile
+stone-pile-passage-1	true	blocked from each end=true,true; side passage=true
+stone-pile-rays	true	outer rock=true above=false
+bridge-bales-raised-1	true	show=false collision=-
+bridge-bales-raised-2	true	show=false collision=-
+bridge-bales-raised-3	true	show=false collision=-
+stone-pile-raised-1	true	show=false collision=-

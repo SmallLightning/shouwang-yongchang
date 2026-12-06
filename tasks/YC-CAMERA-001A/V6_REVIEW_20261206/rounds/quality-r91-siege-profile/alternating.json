@@ -1,0 +1,50 @@
+{
+  "stress": {
+    "before": {
+      "samples": 185,
+      "ground": {
+        "median_ms": 1.7131,
+        "p95_ms": 2.5192
+      },
+      "combat": {
+        "median_ms": 2.7873,
+        "p95_ms": 5.3294
+      }
+    },
+    "after": {
+      "samples": 185,
+      "ground": {
+        "median_ms": 1.2198,
+        "p95_ms": 1.7992
+      },
+      "combat": {
+        "median_ms": 2.2106,
+        "p95_ms": 4.2715
+      }
+    }
+  },
+  "60-fps-step": {
+    "before": {
+      "samples": 233,
+      "ground": {
+        "median_ms": 0.7838,
+        "p95_ms": 1.3682
+      },
+      "combat": {
+        "median_ms": 1.2578,
+        "p95_ms": 2.9798
+      }
+    },
+    "after": {
+      "samples": 233,
+      "ground": {
+        "median_ms": 0.5657,
+        "p95_ms": 1.0647
+      },
+      "combat": {
+        "median_ms": 1.0547,
+        "p95_ms": 2.159
+      }
+    }
+  }
+}

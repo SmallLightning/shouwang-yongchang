@@ -1,0 +1,132 @@
+{
+  "baseline": {
+    "tabletop_gap_H": 0.16000360000001024,
+    "actor_center_to_nearest_table_edge_H": 0.5019989000000038,
+    "grounded_and_unblocked_fixtures": 9,
+    "lanterns": {
+      "lantern-1": {
+        "tree_clearance_lower_bound_H": 1.5876376577288482,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          70.7200012,
+          0.0,
+          76.4599991
+        ]
+      },
+      "lantern-2": {
+        "tree_clearance_lower_bound_H": 0.08763765772884824,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          72.2200012,
+          0.0,
+          76.4599991
+        ]
+      },
+      "lantern-3": {
+        "tree_clearance_lower_bound_H": 0.0,
+        "intersecting_surface_triangle_pairs": 214,
+        "moved_anchor": [
+          73.7799988,
+          0.0,
+          76.4599991
+        ]
+      },
+      "lantern-4": {
+        "tree_clearance_lower_bound_H": 0.0,
+        "intersecting_surface_triangle_pairs": 147,
+        "moved_anchor": [
+          75.2799988,
+          0.0,
+          76.4599991
+        ]
+      },
+      "lantern-5": {
+        "tree_clearance_lower_bound_H": 3.798353544666791,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          69.25,
+          0.0,
+          79.0400009
+        ]
+      },
+      "lantern-6": {
+        "tree_clearance_lower_bound_H": 2.0005923334913116,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          76.75,
+          0.0,
+          79.0400009
+        ]
+      }
+    }
+  },
+  "after": {
+    "tabletop_gap_H": 0.018005399999992733,
+    "actor_center_to_nearest_table_edge_H": 0.5019989000000038,
+    "grounded_and_unblocked_fixtures": 9,
+    "lanterns": {
+      "lantern-1": {
+        "tree_clearance_lower_bound_H": 1.5876376577288482,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          70.7200012,
+          0.0,
+          76.4599991
+        ]
+      },
+      "lantern-2": {
+        "tree_clearance_lower_bound_H": 0.08763765772884824,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          72.2200012,
+          0.0,
+          76.4599991
+        ]
+      },
+      "lantern-3": {
+        "tree_clearance_lower_bound_H": 0.2853801759803027,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          73.7799988,
+          0.0,
+          75.3499985
+        ]
+      },
+      "lantern-4": {
+        "tree_clearance_lower_bound_H": 0.14198430711461868,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          75.2799988,
+          0.0,
+          75.3499985
+        ]
+      },
+      "lantern-5": {
+        "tree_clearance_lower_bound_H": 3.798353544666791,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          69.25,
+          0.0,
+          79.0400009
+        ]
+      },
+      "lantern-6": {
+        "tree_clearance_lower_bound_H": 2.0005923334913116,
+        "intersecting_surface_triangle_pairs": 0,
+        "moved_anchor": [
+          76.75,
+          0.0,
+          79.0400009
+        ]
+      }
+    }
+  },
+  "motion_check": {
+    "exact_ensemble_frames": 689,
+    "same_banquet_actor_world_poses": true,
+    "minimum_lantern_pole_ground_H": {
+      "baseline": 0.08755,
+      "after": 0.08756
+    }
+  }
+}

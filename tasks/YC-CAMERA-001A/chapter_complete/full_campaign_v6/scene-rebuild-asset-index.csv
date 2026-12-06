@@ -1,15 +1,16 @@
-﻿asset_id,display_name,runtime_model,integration
+asset_id,display_name,runtime_model,integration
 dock-landing,码头装卸棚,models/dock-landing_roof.glb,geometry_in_original_slot
 dock-landing,码头装卸棚,models/dock-landing_front.glb,texture_on_frozen_shell
 dock-landing,码头装卸棚,models/dock-landing_left.glb,texture_on_frozen_shell
 dock-landing,码头装卸棚,models/dock-landing_right.glb,texture_on_frozen_shell
 dock-landing,码头装卸棚,models/dock-landing_rear.glb,texture_on_frozen_shell
+dock-load,码头卸货地面,scene_new/props_r04/dock-load-apron.glb,material_and_relief_in_original_slot
 moored-skiff,低篷木舟,quality_models/moored-skiff.glb,geometry_in_original_slot
 wharf,木泊台,scene_new/03-wharf-color.glb,approved runtime placement
 wharf,木泊台,scene_new/wharf-under-planks.glb,approved runtime placement
 stone-quay-steps,护岸三阶,scene_new/04-stone-quay-steps-color.glb,approved runtime placement
 gangplank,登船板,scene_new/05-gangplank-color.glb,approved runtime placement
-mooring-set,系缆柱,scene_new/06-mooring-set-color.glb,approved runtime placement
+mooring-set,系缆柱,scene_new/echoes/echo-mooring.glb,approved runtime placement
 net-rack,晒网架,scene_new/07-net-rack-color.glb,approved runtime placement
 basket,装卸竹筐,scene_new/08-basket-color.glb,approved runtime placement
 cargo-crate,货箱,v2models/furn-crate.glb,geometry_in_original_slot
@@ -47,8 +48,7 @@ market-stall-03,街市摊棚三,models/market-stall-03_left.glb,texture_on_froze
 market-stall-03,街市摊棚三,models/market-stall-03_right.glb,texture_on_frozen_shell
 market-stall-03,街市摊棚三,models/market-stall-03_rear.glb,texture_on_frozen_shell
 main-bridge,主石桥,scene_new/main-bridge-on-runtime-axis.glb,approved runtime placement
-second-bridge,西侧次桥,quality_models/second_bridge.glb,rebuilt site topology preserving frozen boundaries
-second-bridge,西侧次桥,quality_models/second_bridge-rail.glb,rebuilt site topology preserving frozen boundaries
+west-timber-bridge,西侧木桥,scene_new/props_r04/west-timber-bridge.glb,wooden assembly with a clear navigation bay
 bulletin-board,街市告示牌,v3models/board.glb,geometry_in_original_slot
 counter,商铺柜台,models/market-row-01-counter.glb,geometry_in_original_slot
 counter,商铺柜台,models/market-row-02-counter.glb,geometry_in_original_slot
@@ -63,6 +63,7 @@ north-court-home-02,北岸合院厢房,models/north-court-home-02_front.glb,text
 north-court-home-02,北岸合院厢房,models/north-court-home-02_left.glb,texture_on_frozen_shell
 north-court-home-02,北岸合院厢房,models/north-court-home-02_right.glb,texture_on_frozen_shell
 north-court-home-02,北岸合院厢房,models/north-court-home-02_rear.glb,texture_on_frozen_shell
+north-court-home-boundary,北岸合院低围墙,scene_new/props_r04/north-court-home-boundary.glb,rebuilt on original wall axes and opening
 north-house-01,北岸民居一,models/north-house-01_roof.glb,geometry_in_original_slot
 north-house-01,北岸民居一,models/north-house-01_front.glb,texture_on_frozen_shell
 north-house-01,北岸民居一,models/north-house-01_left.glb,texture_on_frozen_shell
@@ -150,6 +151,15 @@ water-jar,储水陶缸,scene_new/40-water-jar-color.glb,approved runtime placeme
 sack,粮布袋,scene_new/41-sack-color.glb,approved runtime placement
 grain-chest,粮箱,models/market-row-01-chest.glb,geometry_in_original_slot
 grain-chest,粮箱,models/market-row-02-chest.glb,geometry_in_original_slot
+market-display,街市陈列台,models/market-stall-01-display.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/north-house-01-divider-e-front.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/north-house-01-divider-e-rear.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/north-house-01-divider-w-front.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/north-house-01-divider-w-rear.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/south-house-01-divider-e-front.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/south-house-01-divider-e-rear.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/south-house-01-divider-w-front.glb,geometry_in_original_slot
+bamboo-divider,民居竹编隔断,models/south-house-01-divider-w-rear.glb,geometry_in_original_slot
 well,石井,scene_new/43-well-color.glb,approved runtime placement
 cookstove,民居炊灶,v2models/stove.glb,geometry_in_original_slot
 cookstove,民居炊灶,models/north-house-01-cookstove.glb,geometry_in_original_slot
@@ -158,8 +168,9 @@ forge,打铁炉,models/smith-main-forge.glb,geometry_in_original_slot
 anvil,铁砧,scene_new/46-anvil-color.glb,approved runtime placement
 forge-bench,铁匠工台,models/smith-main-workbench.glb,geometry_in_original_slot
 grindstone,石磨,scene_new/48-grindstone-color.glb,approved runtime placement
-chimney,屋顶烟囱,v6models/roof-chimney.glb,geometry_in_original_slot
-cart-frame,粮车,scene_new/50-cart-frame-color.glb,approved runtime placement
+market-roof-flue,街市瓦屋烟囱,scene_new/props_r04/market-roof-flue.glb,open clay masonry flue on surveyed market roof opening
+smith-roof-flue,铁匠铺炉烟囱,scene_new/props_r04/smith-roof-flue.glb,open forge flue fitted to the existing furnace outlet
+cart-frame,粮车,scene_new/props_r04/granary-handcart.glb,fitted twin wheels rest and graded shafts at original mount
 grain-bales,粮草堆,stages/bales.glb,geometry_in_original_slot
 ancestral-main,宗祠正堂,models/ancestral-main_roof.glb,geometry_in_original_slot
 ancestral-main,宗祠正堂,models/ancestral-main_front.glb,texture_on_frozen_shell
@@ -189,57 +200,82 @@ future-gate,序章城门,motion/future-gate-set.glb,rebuilt site topology preser
 future-gate,序章城门,motion/future-gate-leaf.glb,rebuilt site topology preserving frozen boundaries
 land-gate,成堡陆门,stages/fort.glb,rebuilt site topology preserving frozen boundaries
 water-gate,水门,stages/fort.glb,rebuilt site topology preserving frozen boundaries
-fort-wall,成堡石墙,stages/fort.glb,rebuilt site topology preserving frozen boundaries
+fort-wall,成堡石墙,stages/fort.glb,continuous curtain wall with baked stone and preserved crown heights
+gate-stair-works,主堡门勘线期登墙阶梯,stages/works.glb,continuous fitted stone staircase at 0.65 H
+gate-stair-raised,主堡门合拢期登墙阶梯,stages/raised.glb,continuous fitted stone staircase at 1.55 H
+gate-stair-fort,主堡门成堡期登墙阶梯,stages/fort.glb,continuous fitted stone staircase at 2.25 H
+gate-stair-overview,主堡门远景登墙阶梯,scene_new/fort-overview.glb,same walking surface with reduced texture and material cost
 watch-platform,敌台与木望楼,stages/fort.glb,rebuilt site topology preserving frozen boundaries
-works-course,勘线期低层墙段,stages/works.glb,rebuilt site topology preserving frozen boundaries
-raised-course,合拢期半高墙段,stages/raised.glb,rebuilt site topology preserving frozen boundaries
-worksite-scaffold,筑堡脚手架,scene_new/70-worksite-scaffold-color.glb,approved runtime placement
+works-course,勘线期低层墙段,stages/works.glb,continuous masonry with fitted deck junctions and baked stone relief
+raised-course,合拢期半高墙段,stages/raised.glb,continuous masonry with fitted deck junctions and baked stone relief
+worksite-scaffold,筑堡脚手架,scene_new/props_r04/worksite-scaffold.glb,fitted construction frame and ladder on original mount
 paper-lantern,纸灯笼,v6models/lantern.glb,geometry_in_original_slot
 banquet-table,百家宴长桌,stages/table.glb,geometry_in_original_slot
-festival-frame,仪仗装饰段,scene_new/73-festival-frame-color.glb,approved runtime placement
+festival-frame,备用龙灯与竹木托架,scene_new/73-festival-frame-color.glb,original folk-scene placement and r144 fitted rack
 dragon-head,龙灯头段,stages/dragonhead.glb,geometry_in_original_slot
 dragon-link,龙灯身段,stages/dragon.glb,geometry_in_original_slot
 stele,尾声石碑,stages/stele.glb,geometry_in_original_slot
 modern-sign,现代导览牌,scene_new/77-modern-sign-color.glb,approved runtime placement
-exhibit-stand,展陈台,stages/exhibit.glb,geometry_in_original_slot
-estate-villa,家业宅院,v3models/villa.glb,texture_on_frozen_shell
+exhibit-stand,展陈台,stages/exhibit.glb,r04 independently rebuilt
+estate-villa,家业宅院,scene_new/garden/estate-villa-shell.glb,fitted wall openings and independently fading faces
 estate-villa,家业宅院,v3models/villa-roof.glb,geometry_in_original_slot
-estate-restaurant,家业酒楼,v3models/restaurant.glb,texture_on_frozen_shell
+estate-veranda,家业宅院前廊,scene_new/garden/estate-veranda.glb,seated timber posts and continuous canopy with independent fade
+estate-restaurant,家业酒楼,scene_new/garden/estate-riverside-inn.glb,recessed window openings and independent interior presentation
 estate-restaurant,家业酒楼,v3models/restaurant-roof.glb,geometry_in_original_slot
-estate-furniture-shop,家业家具铺,v2models/BLD-FURNITURE-SHOP-01.glb,texture_on_frozen_shell
+estate-furniture-shop,家业家具铺,scene_new/garden/estate-cabinet-shop.glb,smoked timber infill and preserved entrance
 estate-furniture-shop,家业家具铺,v2models/BLD-FURNITURE-SHOP-01-roof.glb,geometry_in_original_slot
 festival-lantern,节庆吊灯,stages/lantern.glb,geometry_in_original_slot
 home-dining-stool,百家宴木凳,v2models/furn-chair.glb,geometry_in_original_slot
 street-paving,街面铺石段,quality_models/streets.glb,rebuilt site topology preserving frozen boundaries
 court-paving,庭院铺地段,quality_models/north-meeting.glb,rebuilt site topology preserving frozen boundaries
 bridge-apron,桥头收口段,quality_models/market-bridge-plaza.glb,rebuilt site topology preserving frozen boundaries
-earth-path,土路段,quality_models/land.glb,rebuilt site topology preserving frozen boundaries
-farm-plot,农田垄面,quality_models/farm-fields-01.glb,texture_on_frozen_shell
-farm-plot,农田垄面,v2models/ENV-FARM-PLOT-01.glb,geometry_in_original_slot
-farm-drain,农田灌排沟,quality_models/farm-fields-02.glb,rebuilt site topology preserving frozen boundaries
-river-tile,河面近景段,quality_models/river.glb,rebuilt site topology preserving frozen boundaries
-distant-water,河面远景层,v6models/river-far.glb,rebuilt site topology preserving frozen boundaries
-shallow-bank,缓坡裸岸段,quality_models/bank.glb,rebuilt site topology preserving frozen boundaries
+earth-path,地面基底与土路,quality_models/land.glb,original plan footprint with two river-mouth corners below the waterline
+farm-plot,外田田埂与稻株,scene_new/props_r04/farm-terraces.glb,baked banks and rice beds on the original open-lot boundaries
+courtyard-bed,庭院木框菜畦,scene_new/garden/courtyard-bed.glb,original plot centers with matched bed collision
+estate-enclosure,家宅院墙与院门,scene_new/garden/estate-enclosure.glb,original gate alignment with mitered coping and phase-bound contacts
+estate-pond,家宅莲池,scene_new/garden/estate-pond.glb,original basin footprint with fitted rim collision
+estate-path,家宅庭院踏石,scene_new/garden/estate-path.glb,ten flagstones at original porch and courtyard floor contacts
+farm-drain,外田浅渠,scene_new/props_r04/farm-terraces.glb,original F1 ditch outside the wall zone
+farm-drain-open,开放期浅渠,scene_new/props_r04/farm-culvert-open.glb,original F1 section through the future wall footprint
+farm-drain-culvert,外田暗涵口,scene_new/props_r04/farm-culvert-covered.glb,fitted inlet and outlet active from construction onward
+river-tile,主河面与东西河口,quality_models/river.glb,continuous UV and water material across unchanged water geometry
+distant-water,河岸水生陈设,v6models/river-far.glb,lotus reeds and shoreline dressing
+shallow-bank,缓坡裸岸段,quality_models/bank.glb,original banks with six obsolete cross-channel cap faces removed
+horizon-fields,远岸地形与田块,landscape.glb,field overlays fitted to original terrain triangles outside river channel
 bank-stone,砌石驳岸段,quality_models/bank-stone-reeds.glb,rebuilt site topology preserving frozen boundaries
 canopy-tree,水乡乔木,scene_new/94-canopy-tree-color.glb,approved runtime placement
 willow-tree,柳树,scene_new/95-willow-tree-color.glb,approved runtime placement
 bamboo-clump,竹丛,scene_new/96-bamboo-clump-color.glb,approved runtime placement
 shrub,岸边灌木,scene_new/97-shrub-color.glb,approved runtime placement
 reed,河岸芦苇,scene_new/98-reed-color.glb,approved runtime placement
-paddy,稻株,v2models/ENV-CROP-STAGE-01.glb,geometry_in_original_slot
-paddy,稻株,v2models/ENV-CROP-STAGE-02.glb,geometry_in_original_slot
-paddy,稻株,v2models/ENV-CROP-STAGE-03.glb,geometry_in_original_slot
+paddy-seedling,庭院稻苗,scene_new/garden/rice-1.glb,estate crop seedling
+paddy-growing,庭院稻株,scene_new/garden/rice-2.glb,estate crop growing
+paddy-ripe,庭院成熟稻穗,scene_new/garden/rice-3.glb,estate crop ripe
+greens-seedling,庭院青菜苗,scene_new/garden/greens-1.glb,estate crop seedling
+greens-growing,庭院青菜叶丛,scene_new/garden/greens-2.glb,estate crop growing
+greens-ripe,庭院可收获青菜,scene_new/garden/greens-3.glb,estate crop ripe
+citrus-seedling,庭院瓯柑苗,scene_new/garden/citrus-1.glb,estate crop seedling
+citrus-growing,庭院瓯柑树冠,scene_new/garden/citrus-2.glb,estate crop growing
+citrus-ripe,庭院结果瓯柑,scene_new/garden/citrus-3.glb,estate crop ripe
 lotus,荷叶与荷花,scene_new/100-lotus-color.glb,approved runtime placement
 far-hills,远山白盒轮廓,scene_new/101-far-hills-color.glb,approved runtime placement
-layout-r02-map,地图 r02 铺地与外围,scene_new/layout_r02/map-batch.glb,layout r02 static rendering batch
-layout-r02-b-awning,后巷布棚,scene_new/layout_r02/B-AWNING.glb,layout r02 editable whitebox and collision
-layout-r02-b-shelf,侧墙货架,scene_new/layout_r02/B-SHELF.glb,layout r02 editable whitebox and collision
-layout-r02-c-screen,东院矮篱,scene_new/layout_r02/C-SCREEN.glb,layout r02 editable whitebox and collision
-layout-r02-c-shed,西院短檐棚,scene_new/layout_r02/C-SHED.glb,layout r02 editable whitebox and collision
-layout-r02-d-rack,校场器械架,scene_new/layout_r02/D-RACK.glb,layout r02 editable whitebox and collision
-layout-r02-e-bench,井院短凳,scene_new/layout_r02/E-BENCH.glb,layout r02 editable whitebox and collision
-layout-r02-f-frame,农具架,scene_new/layout_r02/F-FRAME.glb,layout r02 editable whitebox and collision
+layout-r02-map,地图 r02 铺地与外围,scene_new/layout_r02/map-batch.glb,layout r02 finished terrain and structure batch
+layout-r02-b-awning,后巷布棚,scene_new/layout_r02/B-AWNING.glb,layout r02 baked model and fitted collision
+layout-r02-b-shelf,侧墙货架,scene_new/layout_r02/B-SHELF.glb,layout r02 baked model and fitted collision
+layout-r02-c-screen,东院矮篱,scene_new/layout_r02/C-SCREEN.glb,layout r02 baked model and fitted collision
+layout-r02-c-shed,西院短檐棚,scene_new/layout_r02/C-SHED.glb,layout r02 baked model and fitted collision
+layout-r02-d-rack,校场器械架,scene_new/layout_r02/D-RACK.glb,layout r02 baked model and fitted collision
+layout-r02-e-bench,井院短凳,scene_new/layout_r02/E-BENCH.glb,layout r02 baked model and fitted collision
+layout-r02-f-frame,农具架,scene_new/layout_r02/F-FRAME.glb,layout r02 baked model and fitted collision
 explore-north-homes,北岸民居远景,scene_new/explore-north-homes.glb,distant static atlas batch
 explore-market,街市远景,scene_new/explore-market.glb,distant static atlas batch
 explore-south-homes,南岸民居远景,scene_new/explore-south-homes.glb,distant static atlas batch
 explore-outlying-buildings,宗祠校场与外围建筑远景,scene_new/explore-outlying-buildings.glb,distant static atlas batch
+west-water-gate-junction,西水门墩与翼墙,scene_new/props_r04/west-water-gate-junction.glb,surveyed junction and stone returns
+east-water-gate-junction,东水门墩与翼墙,scene_new/props_r04/east-water-gate-junction.glb,surveyed junction and stone returns
+water-gate-coping,水门压顶石,scene_new/props_r04/water-gate-coping.glb,r04 detail mesh on two existing spans
+water-gate-arch,水门拱券,scene_new/props_r04/water-gate-arch.glb,r04 detail mesh on two existing spans
+fort-torch-support,墙顶火把支座,scene_new/props_r04/fort-torch-support.glb,r04 replaces five in-world supports
+landing-sleeping-mat,序章草席,scene_new/props_r04/landing-sleeping-mat.glb,r04 retains the 0.041 H contact height
+worksite-marker-stakes,工地标杆,scene_new/props_r04/worksite-marker-stakes.glb,r04 replaces three in-world placeholders
+landing-reed-clump,泊位芦苇,scene_new/props_r04/landing-reed-clump.glb,r04 independently rebuilt

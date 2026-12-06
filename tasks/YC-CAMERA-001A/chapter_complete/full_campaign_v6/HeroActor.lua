@@ -55,13 +55,13 @@ function Hero:worldAnchor(name,time,clip)
  local b=self.c.tactics.b
  if b then local h=b.hero;a={x=h.x,z=h.z,heading=h.yaw,floorY=self.c.g.map:elevation(h.x,h.z)} end
  local cs,sn=math.cos(a.heading),math.sin(a.heading)
- return {a.x+x*cs+z*sn,(a.floorY or 0)+mat.lift(a.x,a.z)+.039501042+y+(self.c.air or 0),a.z-x*sn+z*cs}
+ return {a.x+x*cs+z*sn,(a.floorY or 0)+mat.lift(self.c,a.x,a.z)+.039501042+y+(self.c.air or 0),a.z-x*sn+z*cs}
 end
 function Hero:prologueStrikeMark()
  local x,y,z,dx,dy,dz=table.unpack(coatTrack)
  local h=self.c.h.s.hero
  local cs,sn=math.cos(h.heading),math.sin(h.heading)
- local point=D.Vec3(h.x+x*cs+z*sn,(h.floorY or 0)+mat.lift(h.x,h.z)+y,h.z-x*sn+z*cs)
+ local point=D.Vec3(h.x+x*cs+z*sn,(h.floorY or 0)+mat.lift(self.c,h.x,h.z)+y,h.z-x*sn+z*cs)
  return point,D.Vec3(dx*cs+dz*sn,dy,dz*cs-dx*sn)
 end
 function Hero:set(name)
@@ -127,7 +127,7 @@ end
 local acts={fall="Death",breach="Block",wake="Wake",jade="Death",rewind="Rewind",signal="TurnToYard",drill="WangThink",choice="TalkReply",listen="TalkListen",touch="DoorTouch",reveal="Look"}
 function Hero:update(dt)
  local c=self.c;local g,h=c.g,c.h;local a=h.s.hero;local s=g.story
- self.anchor.position=D.Vec3(a.x,(a.floorY or 0)+mat.lift(a.x,a.z),a.z);self.anchor.angleY=math.deg(a.heading)
+ self.anchor.position=D.Vec3(a.x,(a.floorY or 0)+mat.lift(c,a.x,a.z),a.z);self.anchor.angleY=math.deg(a.heading)
  self.anchor.visible=s.page~="声明" and not c.tactics.b
 
  if self.blade then self.blade.visible=c.tactics.b~=nil end
@@ -143,7 +143,7 @@ function Hero:update(dt)
   self.node.visible=false
   self.swordRig.visible=false
   if self.guardBlade then self.guardBlade.visible=false end
-  if c.airAge then self.anchor.y=g:foot().y+mat.lift(a.x,a.z) end
+  if c.airAge then self.anchor.y=g:foot().y+mat.lift(c,a.x,a.z) end
   local visible=layer:update(dt)
   self.clip=visible=="dodge_jade" and "Dodge" or visible=="idle_sword" and "Idle" or visible=="water_walk" and "Idle" or visible
   self.swordPose=visible~="Jump" and visible or nil
@@ -197,7 +197,7 @@ function Hero:update(dt)
  if self.held and wanted~=self.held then self.held=nil end
  if c.airAge then
   wanted="Jump"
-  self.anchor.y=c.tactics.b and ((c.tactics.b.hero.footY or 0)+.03) or (g:foot().y+mat.lift(a.x,a.z))
+  self.anchor.y=c.tactics.b and ((c.tactics.b.hero.footY or 0)+.03) or (g:foot().y+mat.lift(c,a.x,a.z))
  end
  if wanted=="Attack01" then local seq=c.tactics.b.hero.swingSerial;if seq~=self.lastSwing then self.clip=nil;self.lastSwing=seq end end
  if not c.airAge and (g.dashTime or 0)>0 then wanted="Dodge" end

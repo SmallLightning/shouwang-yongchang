@@ -1,4 +1,6 @@
 local D=require("Dora")
+local Cart=require("WorksiteCart")
+local Startup=require("CampaignStartup")
 local V=D.Vec3
 local Courtyard={}
 
@@ -13,16 +15,19 @@ function Courtyard.install(stage)
   node.position=V(x,y,z)
   node.scale=V(scale,scale,scale)
   node.angleY=yaw or 0
+  Startup.checkpoint()
+  return node
  end
 
  prop("motion/future-courtyard.glb",0,0,0,1)
  prop("motion/future-backstreets.glb",0,0,0,1)
  prop("motion/future-horizon.glb",0,0,0,1)
+ prop("motion/future-ground.glb",0,0,0,1)
  -- Supply crates on the left and repair materials on the right.
  prop("v2models/furn-crate.glb",-7.61,.005,6.40,.94,7)
  prop("v2models/furn-crate.glb",-8.21,.005,6.56,.66,-13)
  prop("v2models/furn-crate.glb",-7.61,.631,6.43,.59,-8)
- prop("stages/stonecart.glb",-1.87,.006,7.08,.85,-17)
+ Cart.fit(prop("stages/stonecart.glb",-1.87,.006,7.08,.85,-17))
  prop("v2models/furn-crate.glb",-2.83,.006,6.79,.67,12)
  prop("v6models/torch.glb",-6.90,1.18,6.66,.81)
  prop("v6models/torch.glb",-3.26,1.23,7.18,.81,180)

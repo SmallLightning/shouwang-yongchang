@@ -1,0 +1,33 @@
+{
+  "hall_vertices": 3,
+  "doorways": {
+    "smith-main": {
+      "first_riser_z": 51.85667,
+      "gaps_before": [
+        0.4531700000000001,
+        0.5068300000000008
+      ],
+      "overlap": 0.027000000000001023,
+      "new_width_at_step": 1.66,
+      "moved_vertices": 3
+    },
+    "south-house-01": {
+      "first_riser_z": 85.27044000000001,
+      "gaps_before": [
+        0.19999999999998863,
+        0.19999999999998863
+      ],
+      "overlap": 0.027000000000001023,
+      "new_width_at_step": 1.24,
+      "moved_vertices": 3
+    }
+  },
+  "curbs": {
+    "units": {
+      "smith-main": 2,
+      "south-house-01": 0,
+      "ancestral-main": 12
+    },
+    "removed_triangles_in_each_render_path": 224
+  }
+}

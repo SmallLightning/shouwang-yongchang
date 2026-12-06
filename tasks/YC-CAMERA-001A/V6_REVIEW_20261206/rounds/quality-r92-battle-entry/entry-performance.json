@@ -1,0 +1,530 @@
+{
+  "direct": {
+    "before": {
+      "ready_wall_ms": 283.7642,
+      "ready_frame": 1,
+      "combined_when_ready": true,
+      "final_batch_wall_ms": null,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 284.513,
+          "p95_ms": 284.513,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 82.139,
+          "p95_ms": 36.727,
+          "over_33_4_ms": 2
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "entry",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "none",
+          "ms": "231.87150"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "none",
+          "ms": "34.85900"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "none",
+          "ms": "24.05400"
+        }
+      ]
+    },
+    "candidate": {
+      "ready_wall_ms": 56.1984,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 6869.3786,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 58.837,
+          "p95_ms": 58.837,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 28.975,
+          "p95_ms": 28.561,
+          "over_33_4_ms": 0
+        },
+        "background": {
+          "samples": 288,
+          "max_ms": 31.815,
+          "p95_ms": 25.961,
+          "over_33_4_ms": 0
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.12900"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.15430"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.17060"
+        }
+      ]
+    },
+    "after": {
+      "ready_wall_ms": 49.5913,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 6710.2326,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 52.384,
+          "p95_ms": 52.384,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 23.108,
+          "p95_ms": 22.897,
+          "over_33_4_ms": 0
+        },
+        "background": {
+          "samples": 288,
+          "max_ms": 36.66,
+          "p95_ms": 24.452,
+          "over_33_4_ms": 2
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.13290"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.12480"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.19300"
+        }
+      ]
+    }
+  },
+  "normal": {
+    "before": {
+      "ready_wall_ms": 293.687,
+      "ready_frame": 1,
+      "combined_when_ready": true,
+      "final_batch_wall_ms": null,
+      "phases": {
+        "lead-in": {
+          "samples": 126,
+          "max_ms": 16.699,
+          "p95_ms": 16.667,
+          "over_33_4_ms": 0
+        },
+        "entry": {
+          "samples": 1,
+          "max_ms": 292.158,
+          "p95_ms": 292.158,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 56.12,
+          "p95_ms": 46.114,
+          "over_33_4_ms": 2
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "entry",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "loading",
+          "ms": "246.73810"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "loading",
+          "ms": "33.22120"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.13200"
+        }
+      ]
+    },
+    "candidate": {
+      "ready_wall_ms": 43.7836,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 3699.0001,
+      "phases": {
+        "lead-in": {
+          "samples": 126,
+          "max_ms": 16.708,
+          "p95_ms": 16.667,
+          "over_33_4_ms": 0
+        },
+        "entry": {
+          "samples": 1,
+          "max_ms": 43.779,
+          "p95_ms": 43.779,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 24.285,
+          "p95_ms": 20.681,
+          "over_33_4_ms": 0
+        },
+        "background": {
+          "samples": 162,
+          "max_ms": 30.369,
+          "p95_ms": 22.307,
+          "over_33_4_ms": 0
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.20190"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.10480"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.17810"
+        }
+      ]
+    },
+    "after": {
+      "ready_wall_ms": 45.3308,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 3780.0702,
+      "phases": {
+        "lead-in": {
+          "samples": 126,
+          "max_ms": 16.701,
+          "p95_ms": 16.667,
+          "over_33_4_ms": 0
+        },
+        "entry": {
+          "samples": 1,
+          "max_ms": 45.181,
+          "p95_ms": 45.181,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 19.242,
+          "p95_ms": 16.667,
+          "over_33_4_ms": 0
+        },
+        "background": {
+          "samples": 161,
+          "max_ms": 29.312,
+          "p95_ms": 23.041,
+          "over_33_4_ms": 0
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.11990"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.09310"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.32760"
+        }
+      ]
+    }
+  },
+  "practice": {
+    "before": {
+      "ready_wall_ms": 329.9241,
+      "ready_frame": 1,
+      "combined_when_ready": true,
+      "final_batch_wall_ms": null,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 328.995,
+          "p95_ms": 328.995,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 71.148,
+          "p95_ms": 32.325,
+          "over_33_4_ms": 1
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "entry",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "none",
+          "ms": "228.42950"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "none",
+          "ms": "32.73550"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "none",
+          "ms": "23.48320"
+        }
+      ]
+    },
+    "candidate": {
+      "ready_wall_ms": 65.5864,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 5232.432,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 65.955,
+          "p95_ms": 65.955,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 16.874,
+          "p95_ms": 16.667,
+          "over_33_4_ms": 0
+        },
+        "background": {
+          "samples": 287,
+          "max_ms": 16.739,
+          "p95_ms": 16.667,
+          "over_33_4_ms": 0
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.09570"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.12980"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.08200"
+        }
+      ]
+    },
+    "after": {
+      "ready_wall_ms": 48.7985,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 5398.5974,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 49.141,
+          "p95_ms": 49.141,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 17.842,
+          "p95_ms": 16.734,
+          "over_33_4_ms": 0
+        },
+        "background": {
+          "samples": 287,
+          "max_ms": 101.546,
+          "p95_ms": 16.672,
+          "over_33_4_ms": 2
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.14330"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.19420"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.18570"
+        }
+      ]
+    }
+  },
+  "fast": {
+    "before": {
+      "ready_wall_ms": 264.2758,
+      "ready_frame": 1,
+      "combined_when_ready": true,
+      "final_batch_wall_ms": 748.2656,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 266.131,
+          "p95_ms": 266.131,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 112.81,
+          "p95_ms": 21.843,
+          "over_33_4_ms": 1
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "entry",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "none",
+          "ms": "211.69510"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "none",
+          "ms": "35.53140"
+        },
+        {
+          "phase": "deployment",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "none",
+          "ms": "21.92460"
+        }
+      ],
+      "active_clock_at_full_batch": "0.36667"
+    },
+    "after": {
+      "ready_wall_ms": 53.5774,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": 6021.3647,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 55.746,
+          "p95_ms": 55.746,
+          "over_33_4_ms": 1
+        },
+        "deployment": {
+          "samples": 22,
+          "max_ms": 55.032,
+          "p95_ms": 26.383,
+          "over_33_4_ms": 1
+        },
+        "background": {
+          "samples": 289,
+          "max_ms": 28.39,
+          "p95_ms": 21.444,
+          "over_33_4_ms": 0
+        }
+      },
+      "critical_allocations": [
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-floor.glb",
+          "cache_before": "ready",
+          "ms": "0.14570"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/overview-static-decor.glb",
+          "cache_before": "ready",
+          "ms": "0.06390"
+        },
+        {
+          "phase": "background",
+          "path": "scene_new/tactical-scene.glb",
+          "cache_before": "ready",
+          "ms": "0.03890"
+        }
+      ],
+      "active_clock_at_full_batch": "5.18333"
+    }
+  },
+  "abort": {
+    "after": {
+      "ready_wall_ms": 43.5045,
+      "ready_frame": 1,
+      "combined_when_ready": false,
+      "final_batch_wall_ms": null,
+      "phases": {
+        "entry": {
+          "samples": 1,
+          "max_ms": 46.147,
+          "p95_ms": 46.147,
+          "over_33_4_ms": 1
+        }
+      },
+      "critical_allocations": [],
+      "abort_stayed_inactive": "true"
+    }
+  }
+}

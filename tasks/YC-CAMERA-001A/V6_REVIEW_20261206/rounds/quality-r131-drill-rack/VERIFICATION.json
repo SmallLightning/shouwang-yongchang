@@ -1,0 +1,102 @@
+{
+  "engine": "1.10.2.7 globalVolume=0.0",
+  "collision": {
+    "ground-before": {
+      "rack-base_H": "0.0000",
+      "rack-barrier": "true",
+      "north-end": "true",
+      "south-end": "true",
+      "upright-left": "true",
+      "upright-right": "true",
+      "equipment-holder": "false",
+      "rack-opening": "true",
+      "native-body-count": "4"
+    },
+    "installed": {
+      "rack-base_H": "-0.0118",
+      "rack-barrier": "true",
+      "north-end": "true",
+      "south-end": "true",
+      "upright-left": "true",
+      "upright-right": "true",
+      "equipment-holder": "true",
+      "rack-opening": "true",
+      "native-body-count": "1"
+    }
+  },
+  "frames": {
+    "ground-before": {
+      "front": {
+        "frames": 72,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "long_frames_over_33_4": 0,
+        "scene_static_bodies": 400
+      },
+      "end": {
+        "frames": 72,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6717,
+        "long_frames_over_33_4": 0,
+        "scene_static_bodies": 400
+      },
+      "high": {
+        "frames": 72,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6776,
+        "long_frames_over_33_4": 0,
+        "scene_static_bodies": 400
+      }
+    },
+    "installed": {
+      "front": {
+        "frames": 72,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "long_frames_over_33_4": 0,
+        "scene_static_bodies": 397
+      },
+      "end": {
+        "frames": 72,
+        "p95_ms": 16.666835,
+        "max_ms": 16.689,
+        "long_frames_over_33_4": 0,
+        "scene_static_bodies": 397
+      },
+      "high": {
+        "frames": 72,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "long_frames_over_33_4": 0,
+        "scene_static_bodies": 397
+      }
+    }
+  },
+  "chapter4_wave3_high_1080p": {
+    "before": {
+      "frames": 384,
+      "p95_ms": 22.936024999999997,
+      "max_ms": 25.5853,
+      "long_frames": 0,
+      "draw_calls_p50": 298.0,
+      "triangles_p50": 351882.0
+    },
+    "after": {
+      "frames": 384,
+      "p95_ms": 22.805815,
+      "max_ms": 24.8917,
+      "long_frames": 0,
+      "draw_calls_p50": 298.0,
+      "triangles_p50": 354250.0
+    }
+  },
+  "regression": {
+    "scene_relationships": 31,
+    "campaign_nodes": 32,
+    "battle_waves": 18,
+    "homestead": true,
+    "gate": true,
+    "dock_roundtrip": true
+  },
+  "official_autosave_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802"
+}

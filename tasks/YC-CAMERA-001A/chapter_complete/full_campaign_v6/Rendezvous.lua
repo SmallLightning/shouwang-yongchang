@@ -13,15 +13,19 @@ function R.target(step,id)
  local key=R.key(step,id)
  return key and {point=paths[key].point,name=C.targets[id].name} or C.targets[id]
 end
-function R.guide(map,key)
+function R.guide(map,key,pause)
+ local x,z=map.x,map.y
  local vertices=paths[key].vertices
  local best,cost
  for idx,p in ipairs(vertices) do
-  local dx,dz=p[1]-map.x,p[2]-map.y
+  local dx,dz=p[1]-x,p[2]-z
   local d=math.sqrt(dx*dx+dz*dz)
   if d<14 and (not cost or d+p[3]<cost) then
    local n=math.max(1,math.ceil(d/.14));local clear=true
-   for j=1,n do if not map:clear(map.x+dx*j/n,map.y+dz*j/n) then clear=false;break end end
+   for j=1,n do
+    if pause and j%16==0 then pause() end
+    if not map:clear(x+dx*j/n,z+dz*j/n) then clear=false;break end
+   end
    if clear then best,cost=idx,d+p[3] end
   end
  end

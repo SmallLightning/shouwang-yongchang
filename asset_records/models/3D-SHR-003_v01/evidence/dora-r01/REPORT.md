@@ -4,6 +4,6 @@
 
 ![握杆与端物](frames/DORA_PROPS.png)
 
-[实机录像](DORA_DEMO.mp4) · [实机日志](DORA_ENGINE.txt) · [运行记录](DORA_RUNTIME.json)
+[Dora 手持道具定帧](frames/DORA_PROPS.png) · [实机日志](DORA_ENGINE.txt) · [运行记录](DORA_RUNTIME.json)
 
 启动 Dora 后，用 Dora cli run -p 指向 [scene](scene/) 目录，加载对应入口和五个同版 GLB。

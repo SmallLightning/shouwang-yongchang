@@ -1,20 +1,25 @@
 local UIStyle=require("VoxelStyle")
 local D=require("Dora")
+local Startup=require("CampaignStartup")
 local Book=require("CampaignBook")
 local A=require("APackActors")
 local Rigid=require("RigidLocomotion")
+local FolkProcession=require("FolkProcession")
 local Dialogue=require("DialogueActors")
 local DialogueUI=require("voxel_ui_layer")
 local Story=require("story")
 local audio=require("ChapterAudioRouter")
 local arch=require("StoneArch")
+local Cart=require("WorksiteCart")
 local V=D.Vec3
 local W={}
 local function group(parent)
  local n=D.Node3D();parent:addChild(n);return n
 end
 local function mesh(parent,name,x,y,z)
- local n=assert(D.Model3D("stages/"..name..".glb"),name);parent:addChild(n);n.position=V(x or 0,y or 0,z or 0);return n
+ local n=assert(D.Model3D("stages/"..name..".glb"),name);parent:addChild(n);n.position=V(x or 0,y or 0,z or 0)
+ Startup.checkpoint()
+ return n
 end
 local function person(parent,id,x,z)
  local a=require("QualityVillage").citizen(parent,id);a.root.position=V(x,0,z);return a
@@ -32,6 +37,7 @@ local captions={
  modern={{0,"现代　·　河埠边的石阶仍在。"},{3,"石桥之上，河水穿过旧时的街巷。"},{6,"祠堂里保存着姓名，石墙上还留着修补的痕迹。"},{9,"让一座城成为家园的，是生活在其中的人。"}}
 }
 local durations={sacrifice=16,survey=7,closure=8,patrol=8,folk=23,modern=13}
+local folkLoading={0,"正在准备民俗回忆"}
 function W.install(c)
  local g=c.g;local root=group(g.root);local stageRoots={}
  for _,id in ipairs({"alert","works","raised","fort","modern"}) do stageRoots[id]=group(root);stageRoots[id].visible=false end
@@ -40,18 +46,48 @@ function W.install(c)
  local fortOverview=assert(D.Model3D("scene_new/fort-overview.glb"))
  stageRoots.fort:addChild(fortOverview)
  fortOverview.visible=false
+ Startup.checkpoint()
+ local fortParts={}
+ for _,spec in ipairs(require("LandGateFrames")) do
+  local frame=assert(D.Model3D("scene_new/land_gates/"..spec.id..".glb"),spec.id)
+  stageRoots.fort:addChild(frame)
+  frame.position=V(spec.x,0,spec.z);frame.angleY=spec.yaw
+  fortParts[#fortParts+1]=frame
+  Startup.checkpoint()
+ end
+ for _,spec in ipairs(require("WaterGateJunctions")) do
+  local cap=assert(D.Model3D("scene_new/props_r04/water-gate-coping.glb"))
+  stageRoots.fort:addChild(cap)
+  cap.position=V(spec.x,3.08,spec.z);cap.angleY=spec.yaw;cap.scale=V(1,1,(spec.opening+2.25)/17.13215)
+  Startup.checkpoint()
+  local arch=assert(D.Model3D("scene_new/props_r04/water-gate-arch.glb"))
+  stageRoots.fort:addChild(arch)
+  arch.position=V(spec.x,0,spec.z);arch.angleY=spec.yaw;arch.scale=V(1,1,(spec.opening+.30)/15.18215)
+  Startup.checkpoint()
+  local junction=assert(D.Model3D("scene_new/props_r04/"..spec.id..".glb"),spec.id)
+  stageRoots.fort:addChild(junction)
+  junction.position=V(spec.x,0,spec.z);junction.angleY=spec.yaw
+  fortParts[#fortParts+1]=cap
+  fortParts[#fortParts+1]=arch
+  fortParts[#fortParts+1]=junction
+  Startup.checkpoint()
+ end
  local usingOverview=false
- for _,p in ipairs({{77,72},{89,51},{93,53}}) do mesh(stageRoots.alert,"bales",p[1],0,p[2]);mesh(stageRoots.alert,"standard",p[1]+1,0,p[2]) end
  local patrols={}
  for j=1,3 do patrols[j]=person(stageRoots.alert,"instructor",88,52) end
  local workers={}
+ local worksiteLanes={works={},raised={}}
  for _,id in ipairs({"works","raised"}) do for j=1,5 do
   local lanes={{27.5,84},{29,85.3},{29,90.9},{31,92.2},{38,89.15}}
   local x,z=table.unpack(lanes[j])
-  local a=person(stageRoots[id],j%2==0 and "smith" or "resident",x,z)
-  workers[#workers+1]={a=a,x=x,z=z,stage=id,cart=mesh(stageRoots[id],"stonecart",x,0,z+.7)}
+  local a=Cart.worker(stageRoots[id],j%2==0 and "smith" or "resident",x,z)
+  local nextToBarricade=id=="raised" and j==3
+  local body=mesh(stageRoots[id],"stonecart",x,0,z+.7)
+  body.angleY=90
+  local worker={a=a,x=x,z=z,stage=id,profile=Cart.profile(nextToBarricade),cart=Cart.fit(body)}
+  workers[#workers+1]=worker
+  worksiteLanes[id][#worksiteLanes[id]+1]=worker
  end end
- for _,p in ipairs({{49,64},{78,70},{111,38},{148,27}}) do mesh(stageRoots.modern,"stele",p[1],0,p[2]);mesh(stageRoots.modern,"exhibit",p[1]+1.4,0,p[2]+.2) end
  local kin=A.new(root,"shuguo")
  local guest=A.new(root,"visitor")
  local guard=person(root,"instructor",0,0);guard.root.visible=false;c.worksiteGuard=guard
@@ -59,16 +95,28 @@ function W.install(c)
  for _,a in ipairs(patrols) do c.worldPeople[#c.worldPeople+1]=a end
  for _,w in ipairs(workers) do c.worldPeople[#c.worldPeople+1]=w.a end
  local memory=group(root);memory.visible=false
- local cast,lights={},{};local px,pz=69,71
- for j=1,12 do
-  local a=person(memory,j%2==0 and "vendor" or "resident",px,pz)
-  cast[j]=a
-  lights[j]=mesh(memory,j<=4 and "standard" or j==5 and "dragonhead" or "dragon",px,0,pz)
- end
- local feastX,feastZ=73,78.5
- for j=1,6 do mesh(memory,"lantern",feastX+(j-3.5)*1.13,0,feastZ+2.34) end
- for _,offset in ipairs({-1.68,1.68}) do
-  local tableModel=mesh(memory,"table",feastX+offset,0,feastZ);tableModel.angleY=90
+ -- The hidden set can wait for each GLB without stalling exploration or its dialogue.
+ local folk,folkBuild,folkAsset
+ local function prepareFolk(incremental)
+  if folk then return true end
+  if not folkBuild then
+   if not incremental then folk=FolkProcession.new(memory,g.map);return true end
+   FolkProcession.prepareAssets()
+   folkBuild=coroutine.create(function()
+    return FolkProcession.new(memory,g.map,coroutine.yield)
+   end)
+  end
+  repeat
+   if incremental and folkAsset and FolkProcession.modelPending(folkAsset) then return false end
+   local ok,result=coroutine.resume(folkBuild)
+   assert(ok,result)
+   if coroutine.status(folkBuild)=="dead" then
+    folk,folkBuild,folkAsset=result,nil,nil
+    return true
+   end
+   folkAsset=result
+  until incremental
+  return false
  end
  local mourn=group(root);mourn.visible=false
  local lost={A.new(mourn,"pei"),A.new(mourn,"de")}
@@ -109,17 +157,29 @@ function W.install(c)
  local oldClear=g.map.clear
  local wall=require("FortWallPhysics")
  local function deck(x,z,stage,padding) return wall.deck(stage,x,z,padding) end
- function g.map:stageForWalls() return Book.stage(g.story) end
- g.map.fortDeck=function(_,x,z,padding) return deck(x,z,Book.stage(g.story),padding) end
+ local readingSave=false
+ function g.map:stageForWalls()
+  if readingSave then return Book.stage(g.story) end
+  return c.worldStage or Book.stage(g.story)
+ end
+ function g.map:fortDeck(x,z,padding) return deck(x,z,self:stageForWalls(),padding) end
  local baseHeight=g.map.elevation
- function g.map:elevation(x,z) return deck(x,z,Book.stage(g.story)) or baseHeight(self,x,z) end
- function g.map:clear(x,z,foot,ignoreScene,fromX,fromZ)
+ function g.map:elevation(x,z) return self:fortDeck(x,z) or baseHeight(self,x,z) end
+ local function clearAt(self,x,z,foot,ignoreScene,fromX,fromZ,worker)
   local scene=self.sceneCollision
   local actor=self.data.actor
-  if scene and not ignoreScene and scene:blocker(x,z,foot or self:elevation(x,z),actor.radius,actor.height,nil,fromX,fromZ) then
-   return false
+  if not ignoreScene then
+   local floor=foot or self:elevation(x,z)
+   if c.road and c.road:blocks(x,z,floor,actor.radius,actor.height,fromX,fromZ)
+    or scene and scene:blocker(x,z,floor,actor.radius,actor.height,nil,fromX,fromZ) then return false end
+   local active=not readingSave and worksiteLanes[c.worldStage]
+   if active and not worker then
+    for _,w in ipairs(active) do
+     if w.cart.collider and w.cart:blocks(x,z,floor,actor.radius,actor.height,fromX,fromZ) then return false end
+    end
+   end
   end
-  local id=Book.stage(g.story)
+  local id=self:stageForWalls()
   local h=deck(x,z,id)
   local obstacle=wall.solid(id,x,z)
   if h or obstacle then
@@ -134,10 +194,21 @@ function W.install(c)
   end
   return oldClear(self,x,z)
  end
+ function g.map:clear(x,z,foot,ignoreScene,fromX,fromZ)
+  return clearAt(self,x,z,foot,ignoreScene,fromX,fromZ)
+ end
+ for _,w in ipairs(workers) do
+  -- Follow the existing lane and grip pose. The worker shares the cart's
+  -- transform and pauses before the next step would sweep through the player.
+  w.lane={clear=function(_,x,z)
+   return clearAt(g.map,x,z,nil,false,nil,nil,w)
+    and w.cart:clearsPlayer(x+w.profile.lead,g.map,c.air or 0)
+  end}
+ end
  local groundMove=g.map.move
  function g.map:move(dx,dz,dt)
   if c.wallAscent then return end
-  if not c.airAge and not deck(self.x,self.y,Book.stage(g.story)) then return groundMove(self,dx,dz,dt) end
+  if not c.airAge and not self:fortDeck(self.x,self.y) then return groundMove(self,dx,dz,dt) end
   local len=(dx*dx+dz*dz)^.5;if len==0 then return end
   local distance=self.data.actor.speed*math.min(.15,dt);local steps=math.max(1,math.ceil(distance/.035))
   local function advance(x,z)
@@ -155,27 +226,67 @@ function W.install(c)
   require("CombatPeople").bearing=fortified and {{.32,-.948},{-.83,.55},{.77,-.64}} or {{.88,-.47},{-.64,.77},{-.30,-.954}}
   for j=1,4 do march[j]=fortified and fortMarch[j] or oldMarch[j] end
  end
- function c:prepareBattleRoutes()
-  local id=Book.stage(g.story);routes(id);return id
- end
  local function stage(id)
+  local map=g.map
+  local previousFloor=map:elevation(map.x,map.y)
+  local previous=worksiteLanes[c.worldStage]
+  if previous then
+   for _,w in ipairs(previous) do w.cart:disableCollision(g.native,map.sceneCollision) end
+  end
   for k,n in pairs(stageRoots) do n.visible=k==id or k=="fort" and id=="modern" end
   routes(id)
   if g.daylight then g.daylight.angles=V(id=="alert" and -32 or -55,id=="alert" and 24 or -32,0);g.daylight.intensity=id=="alert" and 1.22 or 1.6 end
-  c.worldStage=id;c.log("world stage "..id)
+  c.worldStage=id
+  if c.v6Scene then c.v6Scene.syncStage() end
+  local floor=map:elevation(map.x,map.y)
+  if floor~=previousFloor then map.z=floor end
+  -- The stage changes under the fully covered view. Start the next shot
+  -- using this stage's clearance instead of recovering from the old geometry.
+  c.h.r.safeDist,c.h.r.foliageDist=nil,nil
+  c.log("world stage "..id)
+ end
+ function c:prepareBattleRoutes()
+  local id=Book.stage(g.story)
+  if self.worldStage~=id then
+   -- The battle uses this surface for its first placements and gate checks.
+   -- Apply it before deployment even if the chapter fade is still running.
+   stage(id)
+   self.stagePending=nil
+  else
+   routes(id)
+  end
+  return id
+ end
+ local restore=g.restore
+ function g:restore()
+  -- Validate the checkpoint against its own stage before touching live scene state.
+  readingSave=true
+  local ok,loaded=pcall(restore,self)
+  readingSave=false
+  if not ok then error(loaded,0) end
+  if loaded then
+   c.stagePending,c.stageFade=nil,0
+   local id=Book.stage(self.story)
+   if c.worldStage~=id then stage(id) end
+  end
+  return loaded
  end
  local function position()
   local t=c.tactics
   local overview=t.b~=nil and t.lod~=nil and t.lod.active==true
   if overview~=usingOverview then
    usingOverview=overview;fortOverview.visible=overview;fortDetail.visible=not overview
+   for _,cap in ipairs(fortParts) do cap.visible=not overview end
   end
-  local s=g.story;local id=s.film=="closure" and (c.filmTime or 0)>3 and "fort" or Book.stage(s);if id~=c.worldStage then
-   if not c.worldStage then stage(id)
-   elseif c.stagePending~=id then c.stagePending=id;c.stageFade=.5 end
+  local s=g.story
+  local wanted=s.film=="closure" and (c.filmTime or 0)>3 and "fort" or Book.stage(s)
+  if wanted~=c.worldStage then
+   if not c.worldStage then stage(wanted)
+   elseif c.stagePending~=wanted then c.stagePending=wanted;c.stageFade=.5 end
   end
-  if c.stagePending and c.stagePending~=id then c.stagePending=nil end
+  if c.stagePending and c.stagePending~=wanted then c.stagePending=nil end
   if c.stagePending and (c.stageFade or 0)<=.25 then stage(c.stagePending);c.stagePending=nil end
+  local id=c.worldStage
   for j,a in ipairs(patrols) do
    if id=="alert" then
     local t=c.h.t
@@ -195,10 +306,12 @@ function W.install(c)
     local t=c.h.t
     if t~=w.lastTime then
      local elapsed=w.lastTime and t-w.lastTime or 0
-     local x=A.pace(w.a,g.map,w.x,w.z,1.4,.72,elapsed,true,nil,t*.72+w.x)
+     local x=A.pace(w.a,w.lane,w.x,w.z,1.4,.72,elapsed,true,nil,t*.72+w.x)
      w.a.root.position=V(x,g.map:elevation(x,w.z),w.z)
-     A.locomotion(w.a,elapsed)
-     w.cart.position=V(x+1.58,0,w.z);w.cart.angleY=90
+     Cart.poseWorker(w.a,w.profile,elapsed)
+     local cartX,cartZ=x+w.profile.lead,w.z+w.profile.side
+     w.cart:move(cartX,g.map:elevation(cartX+.208,cartZ),cartZ,elapsed>0)
+     w.cart:enableCollision(g.native,g.map.sceneCollision)
      w.lastTime=t
     end
    else
@@ -242,12 +355,17 @@ function W.install(c)
   if speaking=="visitor" then guest.root.angleY=math.deg(math.atan(g.map.x-guest.root.x,g.map.y-guest.root.z)) end
   A.play(guest,speaking=="visitor" and "Talk" or "Idle")
  end
+ local function clearFilmPresentation()
+  c.filmTime=nil;memory.visible=false;mourn.visible=false
+  captionsRoot.visible=false;dialogueRoot.visible=false;lastCaption=nil
+  if g.campaignInk then g.campaignInk.visible=true end
+ end
  local function finish()
   local s=g.story;local kind=s.film
   if kind=="folk" then s.optional.folk=true;c:emit("UI_QUEST_COMPLETE") end
   if kind=="closure" then s.optional.completedFort=true end
   if kind=="sacrifice" then s.optional.remembrance=true end
-  s.film=nil;c.filmTime=nil;memory.visible=false;mourn.visible=false;captionsRoot.visible=false;dialogueRoot.visible=false;lastCaption=nil;if g.campaignInk then g.campaignInk.visible=true end
+  s.film=nil;clearFilmPresentation()
   c.h.r:restore(c.filmPose);c.h.ui:flush();s:advance();g:save();position();c.log("film finish "..kind.." -> "..s.step);if c.returnAfterFilm then c:resumeEstate() end
  end
  function c:selectChapter(key)
@@ -264,9 +382,16 @@ function W.install(c)
  end
  local tick=c.tick
  function c:tick(dt,i,draw)
-  if self.memoryReturn and (i.memoryExit or self.replayEnds and g.story.step>=self.replayEnds) then self:resumeEstate();return end
+  if self.memoryReturn and (i.memoryExit or self.replayEnds and g.story.step>=self.replayEnds) then
+   if self.filmTime or g.story.film=="folk" then clearFilmPresentation() end
+   self:resumeEstate();return
+  end
   self.stageFade=math.max(0,(self.stageFade or 0)-dt)
   local s=g.story;position();self:updateEstate(dt)
+  if draw and not folk and not self.tactics.b and (s.page=="探索" or s.page=="交谈") then
+   local soon=s.optional.atHome and s.optional.folk or not s.optional.atHome and s.step>=Book.entries.chapter4 and s.step<=31
+   if soon then prepareFolk(true) end
+  end
   if self.tactics.orderPrompt and i.back then self.tactics:command("cancel");i.back=false;i.interact=false end
   if self.homeMenu and i.back then self.homeMenu=nil;i.back=false;i.interact=false end
   if i.decor and s.optional.atHome and self.estateScene.root.visible and math.abs(g.map.x-self.estateScene.x)<8 and math.abs(g.map.y-self.estateScene.z)<7.1 then self:openEstate("decor") end
@@ -277,13 +402,25 @@ function W.install(c)
   if s.step==32 and s.page=="探索" and not self.calendar.active and self.calendarDay==s.day then s.page="纪事";s.film="modern" end
   if s.page~="纪事" then tick(self,dt,i,draw);position();return end
   local k=s.film
+  if k=="folk" and not folk then
+   if i.skip then
+    self.filmPose=self.h.r:snapshot();finish();return
+   end
+   if not prepareFolk(draw) then
+    if g.campaignInk then g.campaignInk.visible=false end
+    self.h.caption.node.visible=false
+    drawCaption(folkLoading,s)
+    return
+   end
+  end
+  -- The modern establishing shots render the heritage sites without the gameplay avatar.
+  if k=="modern" and self.avatar then self.avatar.anchor.visible=false end
   if not self.filmTime then
    if g.campaignInk then g.campaignInk.visible=false end
    self.filmTime=0;self.filmPose=self.h.r:snapshot();self.filmCue=0;self.h.caption.node.visible=false
    memory.visible=k=="folk";mourn.visible=k=="sacrifice";captionsRoot.visible=true
-   for _,group in ipairs({cast,refugees}) do
-    for _,a in ipairs(group) do a.walkX,a.walkZ=nil,nil end
-   end
+   for _,a in ipairs(refugees) do A.reset(a) end
+   if k=="folk" then folk:reset() end
    audio.dispatch(self,k=="sacrifice" and "MUS_THEME_WATCH" or k=="folk" and "MUS_THEME_WATER_TOWN" or "MUS_THEME_WATCH_SIMPLE")
    self.log("film start "..k)
   end
@@ -293,22 +430,7 @@ function W.install(c)
   drawCaption(captions[k][current],s)
   local shot
   if k=="folk" then
-   for j,a in ipairs(cast) do
-    local p=t*.62-j*.32;local x=px+math.sin(p)*2.55;local z=pz+math.cos(p)*1.28
-    if current==2 and j>=5 then
-     local strokes={{0,-1.65},{-.22,-.63},{0,.15},{0,1.0},{-1.15,.05},{-1.86,.94},{1.02,-.22},{1.75,1.02}}
-     local to=strokes[j-4];local f=math.max(0,math.min(1,(t-10)/2.3))
-     x=(px-2.2+(j-5)*.67)*(1-f)+(px+to[1])*f
-     z=(pz+.65*math.sin(t*1.3-j*.75))*(1-f)+(pz+to[2])*f
-    end
-    if current==3 then x=feastX+((j-1)%6-2.5)*1.04;z=feastZ+(j>6 and 1.20 or -1.20) end
-    a.root.position=V(x,0,z);a.root.angleY=current==3 and (j>6 and 180 or 0) or math.deg(math.atan(math.cos(p)*2.8,-math.sin(p)*1.45))
-    if current==3 and self.filmCue~=3 then A.reset(a,x,z) end
-    local dx,dz=A.locomotion(a,dt,current==3 and "Idle" or nil)
-    if dx then a.root.angleY=math.deg(math.atan(dx,dz)) end
-    lights[j].position=V(x,.16*math.sin(p*2),z);lights[j].angleY=current==2 and -90 or a.root.angleY;lights[j].visible=current<3
-   end
-   local focusX=current==3 and feastX or px;local z=current==3 and feastZ or pz;shot=current==2 and t>10 and {px+1,7.4,z+4,px,.9,z} or (current==3 and {focusX+.8,7.4,z+3.15,focusX,.65,z} or {focusX+6-.1*t,3.3,z+6.4,focusX,.9,z})
+   shot=folk:update(t,current,dt)
   elseif k=="sacrifice" then
    mourn.visible=current<4
    for j,a in ipairs(lost) do

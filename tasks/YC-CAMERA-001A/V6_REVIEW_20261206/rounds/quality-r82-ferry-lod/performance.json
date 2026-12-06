@@ -1,0 +1,44 @@
+{
+  "dock": {
+    "bench-before": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 89.0,
+      "over_33_4_ms": 0
+    },
+    "bench-after": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 89.0,
+      "over_33_4_ms": 0
+    }
+  },
+  "market": {
+    "bench-before": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 123.0,
+      "over_33_4_ms": 0
+    },
+    "bench-after": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "draws_median": 123.0,
+      "over_33_4_ms": 0
+    }
+  },
+  "siege": {
+    "bench-before": {
+      "samples": 555,
+      "p95_ms": 18.664,
+      "draws_median": 237,
+      "over_33_4_ms": 0
+    },
+    "bench-after": {
+      "samples": 555,
+      "p95_ms": 18.552,
+      "draws_median": 237,
+      "over_33_4_ms": 0
+    }
+  }
+}

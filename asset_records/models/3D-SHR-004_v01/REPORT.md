@@ -6,7 +6,7 @@ TEAM-ASSET-001-A · P0 · Issue #1 · **成人与老人样件待复核**。柯�
 
 用已有的 3D-NPC-009 v08 成人男对照样件与 3D-NPC-011 v01 男女老人不持杖装配源补齐老人比例样件。三套保留各自身形、骨架父级和原动作。沿用成人对照的青灰色板，观察衣着外轮廓、躯干分段和骨点。
 
-[同尺度站姿](STAND_COMPARISON.png) · [慢走视频](SLOW_WALK.mp4) · [慢走四相位](SLOW_WALK_PHASES.png) · [侧姿骨点](LANDMARKS.png) · [背面、顶视与鞋底](REST_DETAILS.png)
+[同尺度站姿](STAND_COMPARISON.png) · 慢走视频（旧版归档） · [慢走四相位](SLOW_WALK_PHASES.png) · [侧姿骨点](LANDMARKS.png) · [背面、顶视与鞋底](REST_DETAILS.png)
 
 ## 站姿
 

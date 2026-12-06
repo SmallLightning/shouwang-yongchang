@@ -1,0 +1,48 @@
+{
+  "before": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "median_ms": 16.6667,
+      "median_draw_calls": 96.0,
+      "median_triangles": 117862.0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "median_ms": 16.6667,
+      "median_draw_calls": 125.0,
+      "median_triangles": 104249.0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 24.4304,
+      "median_ms": 19.7484,
+      "median_draw_calls": 291,
+      "median_triangles": 254612
+    }
+  },
+  "after": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "median_ms": 16.6667,
+      "median_draw_calls": 90.0,
+      "median_triangles": 117728.0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "median_ms": 16.6667,
+      "median_draw_calls": 125.0,
+      "median_triangles": 104249.0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 22.2203,
+      "median_ms": 17.4468,
+      "median_draw_calls": 270,
+      "median_triangles": 252062
+    }
+  }
+}

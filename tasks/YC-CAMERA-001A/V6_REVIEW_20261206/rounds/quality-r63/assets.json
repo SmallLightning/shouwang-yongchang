@@ -1,0 +1,122 @@
+{
+  "stone-table-set": {
+    "path": "v2models/furn-stone.glb",
+    "runtime_bytes": 445336,
+    "previous_bytes": 6828,
+    "runtime_sha256": "3a2664a17cdb2cdc55fe0df2a3c883a5de533f0a22ae3fcd0a6acfad0d9ef860",
+    "previous_sha256": "d1b09bc5ec51ac58fa9086e623bd720994c8177758eec11400e721028044d034",
+    "reference_sha256": "a0739ba566a9ec68232ef5ad2c17084b4fef7db95f318d74d13392b89a6a8051",
+    "topology": {
+      "low_triangles": 504,
+      "high_polygons": 126720,
+      "editable_parts": 18,
+      "cage_extrusion_H": 0.011,
+      "max_ray_distance_H": 0.023
+    },
+    "uv": {
+      "density_px_per_H": 142,
+      "occupied_pixels_percent": 27.43,
+      "max_stretch_ratio": 1.0000000000000129,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        384,
+        384
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 28690,
+      "baked_xy_change_gt_2_texels": 5269
+    }
+  },
+  "pomegranate-bonsai": {
+    "path": "v3models/furn-bonsai.glb",
+    "runtime_bytes": 623848,
+    "previous_bytes": 5696,
+    "runtime_sha256": "f605904c320a3d97306a19c147046649368753a1f9940d4c08e21b7ae68b8ff9",
+    "previous_sha256": "e85aaddc419ca5be629549f230b3e57a5d70d06ed588401366a4aa0c85ce9e52",
+    "reference_sha256": "6e73285b3205396e2777ad9bd09312c52347249e261ab6adcdec7c031df3a82b",
+    "topology": {
+      "low_triangles": 1520,
+      "high_polygons": 409824,
+      "editable_parts": 81,
+      "cage_extrusion_H": 0.007,
+      "max_ray_distance_H": 0.014
+    },
+    "uv": {
+      "density_px_per_H": 158,
+      "occupied_pixels_percent": 31.69,
+      "max_stretch_ratio": 1.00000000000023,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        640,
+        640
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 97712,
+      "baked_xy_change_gt_2_texels": 10861
+    }
+  },
+  "celadon-lotus-vat": {
+    "path": "v3models/furn-lotus.glb",
+    "runtime_bytes": 596864,
+    "previous_bytes": 5700,
+    "runtime_sha256": "e1f2e2cb8979cc0ca437e00acb3a6108c135542e87d2f90fe9222f24042a87b9",
+    "previous_sha256": "8aded5a9979a6035ccda869a795d02ec25a2d388e9bd81c612e5ae83429d4408",
+    "reference_sha256": "2f14ec9bc841469bbaed3c936a0f7ecc2b7870acf084c303594340a596c0e4e1",
+    "topology": {
+      "low_triangles": 1352,
+      "high_polygons": 305328,
+      "editable_parts": 25,
+      "cage_extrusion_H": 0.006,
+      "max_ray_distance_H": 0.014
+    },
+    "uv": {
+      "density_px_per_H": 118,
+      "occupied_pixels_percent": 20.07,
+      "max_stretch_ratio": 1.0000000000000915,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        512,
+        512
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 32808,
+      "baked_xy_change_gt_2_texels": 990
+    }
+  },
+  "lotus-palace-lamp": {
+    "path": "v6models/palace-lamp.glb",
+    "runtime_bytes": 416688,
+    "previous_bytes": 11824,
+    "runtime_sha256": "dcc3668b631d3ad3cff51cc50fc21420d4a642e2935fc1c28371beea0fd138c6",
+    "previous_sha256": "54b6a593fb443a9e5aed71e6eac5361178376787742cd41be84eeb8f1baf2e28",
+    "reference_sha256": "a535bd98ec83013872a667c9fda1854f223abba79bfad1b726cb7949630c5d2f",
+    "topology": {
+      "low_triangles": 520,
+      "high_polygons": 136704,
+      "editable_parts": 18,
+      "cage_extrusion_H": 0.007,
+      "max_ray_distance_H": 0.016
+    },
+    "uv": {
+      "density_px_per_H": 124,
+      "occupied_pixels_percent": 27.12,
+      "max_stretch_ratio": 1.0000000000000295,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        384,
+        384
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 27815,
+      "baked_xy_change_gt_2_texels": 1285
+    }
+  }
+}

@@ -20,11 +20,11 @@ function Dressing.contact(root,width,depth)
  return {node=n,mat=n:getMaterial(0)}
 end
 
-function Dressing.placeContact(shade,point,height)
+function Dressing.placeContact(shade,point,height,plane)
  local t=math.max(0,math.min(1,1-height/.16))
  shade.node.visible=t>.01
  if t<=.01 then return end
- shade.node.position=V(point.x-.014,shadeY,point.z-.01)
+ shade.node.position=V(point.x-.014,plane or shadeY,point.z-.01)
  shade.mat.baseColor=D.Color((math.floor(t*t*217)<<24)|0xffffff)
 end
 
@@ -36,13 +36,12 @@ function Dressing.install(stage)
  local corner=model(root,"siege-lane-turn")
  corner.x=90
  dressing.corner=corner
- for i,old in ipairs(stage.fragments) do
+ for i=1,8 do
   local variant=(i-1)%3+1
   local stone=model(root,"siege-rubble-"..variant)
-  local rest=V(old.x,.013,old.z)
+  local rest=V(88+i*.47,.013,-.82+i%3*.22)
   stone.position=rest
-  stone.angleY=old.angleY+((i%3)-1)*11
-  old.visible=false
+  stone.angleY=i*17+((i%3)-1)*11
   stage.fragments[i]=stone
   dressing.rests[i]=rest
   dressing.stones[i]=stone

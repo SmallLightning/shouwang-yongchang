@@ -1,0 +1,26 @@
+test	pass	details
+porter-visible	true	active at the original road event
+porter-authored-prop	true	independent hand or scene model exists
+porter-shoulder	true	anchor world 58.544 / 0.707 / 64.566 near actor 58.547 / 64.420
+sack-visible	true	active at the original road event
+sack-authored-prop	true	independent hand or scene model exists
+sack-offer	true	actual field action exists next to the farmer
+sack-stale	true	an old offer cannot be accepted after leaving
+sack-obstacle	true	a solid object blocks the actual interaction
+sack-rollback	true	checkpoint rejection leaves the sack and the reward available
+sack-reload	true	sack is removed and original grain reward survives reload once
+evacuees-visible	true	active at the original road event
+evacuees-authored-prop	true	independent hand or scene model exists
+evacuees-back	true	pack 95.826 / 0.483 / 47.998 near actor 95.655 / 48.000
+training-visible	true	active at the original road event
+training-authored-prop	true	independent hand or scene model exists
+training-tip	true	practice pole minimum conservatively 0.102 H over the feet
+carter-visible	true	active at the original road event
+carter-authored-prop	true	independent hand or scene model exists
+cart-grip	true	existing wheel rig and worksite grip animation
+cart-footprint	true	visible cart bed blocks player movement
+cart-side-clear	true	player has a route alongside the cart
+cart-guide-detour	true	clear=true/true redirected=true route=- pos=96.2719,47.8995 goal=95.5125,47.3300
+baskets-visible	true	active at the original road event
+baskets-authored-prop	true	independent hand or scene model exists
+baskets-shoulder	true	empty baskets use the resident shoulder at 0.689 H

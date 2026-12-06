@@ -6,7 +6,8 @@ for line in assert(D.Content:load("APackActors.csv"),"A pack NPC bindings"):gmat
 end
 
 local scale=16/33.52
-local loops={Idle=true,Walk=true,Talk=true,MapHeld=true,ApproachWalk=true}
+local loops={Idle=true,Walk=true,Talk=true,MapHeld=true,ApproachWalk=true,
+ CartPush=true,CartPull=true,CartHold=true,CartGuidePush=true,CartGuidePull=true,CartGuideHold=true}
 local gait={Walk=true,WalkStart=true,WalkStop=true,ApproachStart=true,ApproachWalk=true,ApproachStop=true}
 -- Nominal ground speed from each Walk's supporting foot at the runtime scale.
 local walkSpeed={
@@ -25,6 +26,10 @@ function A.reset(actor,x,z)
  actor.walkX,actor.walkZ=x,z
 end
 
+function A.strideRate(actor,distance,dt)
+ return math.min(2.4,distance/(dt*walkSpeed[actor.id]))
+end
+
 -- Sample world movement after terrain has accepted it. An explicit gait also
 -- owns its stationary entry and exit frames, which must finish before Idle.
 function A.locomotion(actor,dt,action,restart,rate)
@@ -35,7 +40,7 @@ function A.locomotion(actor,dt,action,restart,rate)
  if action and gait[action] then
   A.play(actor,action,rate or 1,restart)
  elseif dt>0 and distance>.00015 then
-  A.play(actor,"Walk",math.min(2.4,distance/(dt*walkSpeed[actor.id])))
+  A.play(actor,"Walk",A.strideRate(actor,distance,dt))
  else
   A.play(actor,action or "Idle",1,restart)
  end
@@ -74,7 +79,7 @@ function A.use(actor,id)
  if actor.model then actor.model:stop();actor.model.visible=false end
  local model=actor.models[id]
  if not model then
-  local path=id=="boatman" and "motion/npc/boatman.glb" or assert(A.paths[id],id)
+  local path=actor.modelPath or (id=="boatman" and "motion/npc/boatman.glb" or assert(A.paths[id],id))
   model=assert(D.Model3D(path),path)
   model.scale=D.Vec3(scale,scale,scale);model.angleY=180
   actor.root:addChild(model);actor.models[id]=model
@@ -85,8 +90,8 @@ function A.use(actor,id)
  A.play(actor,"Idle")
 end
 
-function A.new(parent,id)
- local actor={root=D.Node3D(),models={}}
+function A.new(parent,id,modelPath)
+ local actor={root=D.Node3D(),models={},modelPath=modelPath}
  parent:addChild(actor.root)
  A.use(actor,id)
  return actor

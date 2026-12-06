@@ -1,0 +1,17 @@
+test	pass	details
+hidden-before-job	true	no model or pickup before accepting
+letter-walk-up	true	native movement reaches the pickup from the same road
+letter-ground-hint	true	ground corners yield to the close-range pickup prompt
+letter-contact	true	ground=0.0000 min-gap=+0.0020
+letter-road-clear	true	paper must not block the road
+open-letter	true	paper and task action are available on the same reachable ground
+stale-letter	true	old offer cannot pick up from beyond reach
+blocked-letter	true	solid object blocks line of sight
+rejected-pickup	true	rejected checkpoint keeps paper recoverable
+picked-once	true	pickup removes model, route hint and action
+pickup-reload	true	save restore keeps recovered paper out of the world
+recipient	true	family letter reaches the existing boatman handoff
+rejected-handoff	true	rejected checkpoint keeps state and reward unchanged
+reward-reload	true	handoff grants the original reward once
+unchanged-errand-2	true	existing source, recipient and saved branch result
+unchanged-errand-3	true	existing source, recipient and saved branch result

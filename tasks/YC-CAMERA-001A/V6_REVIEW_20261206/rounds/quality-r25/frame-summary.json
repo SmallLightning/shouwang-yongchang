@@ -1,0 +1,54 @@
+{
+  "bench-before": {
+    "dock": {
+      "frames": 480,
+      "P95_ms": 16.667,
+      "draws_median": 89,
+      "triangles_median": 126017,
+      "above_33_4ms": 0,
+      "above_33_4ms_after_first": 0
+    },
+    "market": {
+      "frames": 480,
+      "P95_ms": 16.667,
+      "draws_median": 123,
+      "triangles_median": 108098,
+      "above_33_4ms": 0,
+      "above_33_4ms_after_first": 0
+    },
+    "siege": {
+      "frames": 555,
+      "P95_ms": 24.297,
+      "draws_median": 273,
+      "triangles_median": 260441,
+      "above_33_4ms": 3,
+      "above_33_4ms_after_first": 0
+    }
+  },
+  "bench-after": {
+    "dock": {
+      "frames": 480,
+      "P95_ms": 16.667,
+      "draws_median": 89,
+      "triangles_median": 126401,
+      "above_33_4ms": 0,
+      "above_33_4ms_after_first": 0
+    },
+    "market": {
+      "frames": 480,
+      "P95_ms": 16.667,
+      "draws_median": 123,
+      "triangles_median": 108482,
+      "above_33_4ms": 0,
+      "above_33_4ms_after_first": 0
+    },
+    "siege": {
+      "frames": 555,
+      "P95_ms": 23.295,
+      "draws_median": 273,
+      "triangles_median": 260735,
+      "above_33_4ms": 3,
+      "above_33_4ms_after_first": 0
+    }
+  }
+}

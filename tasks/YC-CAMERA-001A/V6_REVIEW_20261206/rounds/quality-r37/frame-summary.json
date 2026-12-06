@@ -1,0 +1,118 @@
+{
+  "stairs-before": {
+    "works": {
+      "frames": 285,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.68,
+      "over_33_4_ms": 0,
+      "draws": 60,
+      "triangles": 72397
+    },
+    "raised": {
+      "frames": 285,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.67,
+      "over_33_4_ms": 0,
+      "draws": 60,
+      "triangles": 74967
+    },
+    "fort": {
+      "frames": 285,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.69,
+      "over_33_4_ms": 0,
+      "draws": 68,
+      "triangles": 117326
+    }
+  },
+  "stairs-after": {
+    "works": {
+      "frames": 285,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.67,
+      "over_33_4_ms": 0,
+      "draws": 61,
+      "triangles": 72193
+    },
+    "raised": {
+      "frames": 285,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.69,
+      "over_33_4_ms": 0,
+      "draws": 61,
+      "triangles": 74723
+    },
+    "fort": {
+      "frames": 285,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.67,
+      "over_33_4_ms": 0,
+      "draws": 67,
+      "triangles": 116935
+    }
+  },
+  "bench-before": {
+    "dock": {
+      "frames": 480,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.72,
+      "over_33_4_ms": 1,
+      "draws": 88.0,
+      "triangles": 125410.0
+    },
+    "market": {
+      "frames": 480,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.69,
+      "over_33_4_ms": 0,
+      "draws": 122.0,
+      "triangles": 109257.0
+    },
+    "siege": {
+      "frames": 555,
+      "p50_ms": 18.31,
+      "p95_ms": 23.63,
+      "p99_ms": 25.67,
+      "over_33_4_ms": 0,
+      "draws": 268,
+      "triangles": 239951
+    }
+  },
+  "bench-after": {
+    "dock": {
+      "frames": 480,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.67,
+      "over_33_4_ms": 0,
+      "draws": 88.0,
+      "triangles": 125410.0
+    },
+    "market": {
+      "frames": 480,
+      "p50_ms": 16.67,
+      "p95_ms": 16.67,
+      "p99_ms": 16.68,
+      "over_33_4_ms": 0,
+      "draws": 122.0,
+      "triangles": 109257.0
+    },
+    "siege": {
+      "frames": 555,
+      "p50_ms": 18.36,
+      "p95_ms": 23.7,
+      "p99_ms": 25.74,
+      "over_33_4_ms": 0,
+      "draws": 269,
+      "triangles": 239987
+    }
+  }
+}

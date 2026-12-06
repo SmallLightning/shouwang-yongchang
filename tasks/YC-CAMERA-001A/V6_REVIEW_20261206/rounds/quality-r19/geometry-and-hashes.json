@@ -1,0 +1,405 @@
+{
+  "original_centers_preserved": true,
+  "plot_collision_WHD_H": [
+    1.08,
+    0.185,
+    0.94
+  ],
+  "minimum_aisle_width_H": [
+    0.68,
+    0.7
+  ],
+  "actor_footprint_H": 0.54,
+  "assets": {
+    "citrus-1": {
+      "bounds": [
+        [
+          -0.1582833081483841,
+          0.12092918157577515,
+          -0.15628331899642944
+        ],
+        [
+          0.18628332018852234,
+          0.3856213390827179,
+          0.188283309340477
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 570,
+          "occupied_pixels_percent": 23.01,
+          "max_stretch_ratio": 1.0000000000000357,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 0.9950605639396346,
+          "checked_interior_texels": 40288,
+          "baked_xy_change_gt_2_texels": 8820
+        },
+        "topology": {
+          "low_triangles": 348,
+          "high_polygons": 105728,
+          "editable_parts": 13,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "d1d62dac81d8a1d101aa5d9a6a275e829987dc6d213a2475c5a07f7d5db92931"
+    },
+    "citrus-2": {
+      "bounds": [
+        [
+          -0.24978835880756378,
+          0.12321782112121582,
+          -0.23540644347667694
+        ],
+        [
+          0.2927019000053406,
+          0.5193731784820557,
+          0.296853244304657
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 270,
+          "occupied_pixels_percent": 15.67,
+          "max_stretch_ratio": 1.0000000000000682,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 0.9982027493078156,
+          "checked_interior_texels": 20587,
+          "baked_xy_change_gt_2_texels": 3947
+        },
+        "topology": {
+          "low_triangles": 708,
+          "high_polygons": 223712,
+          "editable_parts": 26,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "cc697c8b7cde2a78b78c688e0c1d70a4e31877e2703ace32209a033ac5b57e4d"
+    },
+    "citrus-3": {
+      "bounds": [
+        [
+          -0.3088054656982422,
+          0.12400183081626892,
+          -0.295717716217041
+        ],
+        [
+          0.33680546283721924,
+          0.6310749650001526,
+          0.32771772146224976
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 112,
+          "occupied_pixels_percent": 6.9,
+          "max_stretch_ratio": 1.0000000000001648,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 3276,
+          "baked_xy_change_gt_2_texels": 437
+        },
+        "topology": {
+          "low_triangles": 1492,
+          "high_polygons": 453600,
+          "editable_parts": 47,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "114947d61eac4ce90039bdaf9a67cfe28e5ebbda8b9050c10b9a11e53f41af9d"
+    },
+    "courtyard-bed": {
+      "bounds": [
+        [
+          -0.535423755645752,
+          -0.010999999940395355,
+          -0.4613482356071472
+        ],
+        [
+          0.535423755645752,
+          0.1850000023841858,
+          0.4613482356071472
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 112,
+          "occupied_pixels_percent": 29.23,
+          "max_stretch_ratio": 1.0000000000000229,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 55507,
+          "baked_xy_change_gt_2_texels": 172
+        },
+        "topology": {
+          "low_triangles": 464,
+          "high_polygons": 98064,
+          "editable_parts": 16,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "a42e2ed061f28be4b0e8fd7625fd4d8af8fdad02af5de10af4560106e2aed240"
+    },
+    "greens-1": {
+      "bounds": [
+        [
+          -0.38800927996635437,
+          0.12200000137090683,
+          -0.32700860500335693
+        ],
+        [
+          0.3850128948688507,
+          0.20491831004619598,
+          0.32657650113105774
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 490,
+          "occupied_pixels_percent": 16.86,
+          "max_stretch_ratio": 1.0000000000000375,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 0.9940896016391505,
+          "checked_interior_texels": 25379,
+          "baked_xy_change_gt_2_texels": 7667
+        },
+        "topology": {
+          "low_triangles": 504,
+          "high_polygons": 167904,
+          "editable_parts": 18,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "884da970c83c6d0eedb13833ca5b624a49251e9408f62efe3d427c622de7e874"
+    },
+    "greens-2": {
+      "bounds": [
+        [
+          -0.4189999997615814,
+          0.12200000137090683,
+          -0.35499998927116394
+        ],
+        [
+          0.4184848368167877,
+          0.2452240139245987,
+          0.35448482632637024
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 195,
+          "occupied_pixels_percent": 9.17,
+          "max_stretch_ratio": 1.0000000000000837,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 5640,
+          "baked_xy_change_gt_2_texels": 1219
+        },
+        "topology": {
+          "low_triangles": 864,
+          "high_polygons": 249984,
+          "editable_parts": 24,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "5781a42c1cd5663bf5a81881adae189c349e29a6a2e997b3c2c61e024e4d37d7"
+    },
+    "greens-3": {
+      "bounds": [
+        [
+          -0.4463576078414917,
+          0.12200000137090683,
+          -0.38301143050193787
+        ],
+        [
+          0.44118690490722656,
+          0.2828381061553955,
+          0.3823931813240051
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 112,
+          "occupied_pixels_percent": 6.97,
+          "max_stretch_ratio": 1.0000000000000926,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 1986,
+          "baked_xy_change_gt_2_texels": 601
+        },
+        "topology": {
+          "low_triangles": 1080,
+          "high_polygons": 289344,
+          "editable_parts": 30,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "a2e28d8d2fa72d1ecd050ce5012409c4dff164c03f029c5b2fca77d43e92e5a3"
+    },
+    "rice-1": {
+      "bounds": [
+        [
+          -0.40081775188446045,
+          0.12300000339746475,
+          -0.3254644274711609
+        ],
+        [
+          0.3963150978088379,
+          0.2550460398197174,
+          0.32204529643058777
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 570,
+          "occupied_pixels_percent": 13.31,
+          "max_stretch_ratio": 1.000000000000042,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 13284,
+          "baked_xy_change_gt_2_texels": 2829
+        },
+        "topology": {
+          "low_triangles": 504,
+          "high_polygons": 166464,
+          "editable_parts": 18,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "f87e0ae54428387bda71780701e93cb7e9d3f140426f5a542b7c4459913da029"
+    },
+    "rice-2": {
+      "bounds": [
+        [
+          -0.41923603415489197,
+          0.11699999868869781,
+          -0.4230000078678131
+        ],
+        [
+          0.41388967633247375,
+          0.308912456035614,
+          0.421999990940094
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 195,
+          "occupied_pixels_percent": 10.92,
+          "max_stretch_ratio": 1.0000000000001559,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            512,
+            512
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 9362,
+          "baked_xy_change_gt_2_texels": 720
+        },
+        "topology": {
+          "low_triangles": 624,
+          "high_polygons": 173664,
+          "editable_parts": 20,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "5e7f02f1fef683f611c274fa02894606b88eeef731c08641702c98f441550d99"
+    },
+    "rice-3": {
+      "bounds": [
+        [
+          -0.44777628779411316,
+          0.11699999868869781,
+          -0.4230000078678131
+        ],
+        [
+          0.4477440118789673,
+          0.5356545448303223,
+          0.421999990940094
+        ]
+      ],
+      "proof": {
+        "UV": {
+          "density_px_per_H": 420,
+          "occupied_pixels_percent": 17.17,
+          "max_stretch_ratio": 1.000000000000108,
+          "overlap_pixels": 0
+        },
+        "bake": {
+          "atlas": [
+            1024,
+            1024
+          ],
+          "covered_fraction": 1.0,
+          "checked_interior_texels": 90782,
+          "baked_xy_change_gt_2_texels": 11904
+        },
+        "topology": {
+          "low_triangles": 2064,
+          "high_polygons": 548640,
+          "editable_parts": 104,
+          "cage_extrusion_H": 0.0027,
+          "max_ray_distance_H": 0.0058
+        }
+      },
+      "sha256": "7b390e07b9d803591fa75ef51e72aa32b2104d4ac37be7bb70e404e6a796a787"
+    }
+  }
+}

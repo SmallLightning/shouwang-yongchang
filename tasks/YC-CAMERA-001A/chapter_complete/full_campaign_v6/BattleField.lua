@@ -7,6 +7,23 @@ local V=D.Vec3
 local Field={};Field.__index=Field
 local colors={0x40666d,0x395581,0x746235,0x665372}
 local enemy=0x9d483a
+local entryPaths={
+ "PLACEHOLDER_unit.glb","fx/corners.glb","overview/zone-beacon.glb",
+ "motion/npc/hostile-bow.glb","v6models/beat.glb",
+ "v2models/MIL-ENEMY-BOAT-01.glb","v2models/MIL-SIEGE-LADDER-01.glb",
+ "v3models/water/ferry-oar.glb","v3models/water/ferry-row-seat.glb",
+ "motion/ferry/raider.glb","motion/ferry/raider-overview.glb","motion/ferry/pilot-overview.glb",
+}
+for skin=1,5 do entryPaths[#entryPaths+1]="motion/npc/unit"..skin..".glb" end
+for skin=1,4 do
+ entryPaths[#entryPaths+1]="battle/models/flag"..skin..".glb"
+ entryPaths[#entryPaths+1]="flags/"..require("ArtIcons").units[skin]..".glb"
+end
+for zone=1,3 do entryPaths[#entryPaths+1]="quality_models/rigid-warnings"..zone..".glb" end
+
+function Field.prepareAssets()
+ require("OverviewLOD").prepareAssets(entryPaths)
+end
 local function group(parent)
  local n=D.Node3D();parent:addChild(n);return n
 end
@@ -128,7 +145,7 @@ local function pose(n,a,b,baseX,baseZ,gaits,frameDt)
  local renderDt=elapsed>0 and (frameDt and frameDt>0 and frameDt or elapsed) or 0
  local clockRate=renderDt>0 and elapsed/renderDt or 0
  local dx,dz=Rigid.update(state,n,renderDt,a.x,a.z,special,a.boss and .96 or .68,clockRate)
- n.position=V(a.x-baseX,a.floorY or 0,a.z-baseZ)
+ n.position=V(a.x-baseX,a.bridgeFootY or a.floorY or 0,a.z-baseZ)
  n.angleY=math.deg(not special and dx*dx+dz*dz>.00015^2 and math.atan(dx,dz) or a.yaw)
  local attack=math.max(0,1-(clock-(a.attackAt or -5))/.22)
  local hit=math.max(0,1-(clock-(a.hitAt or -5))/.19)
@@ -136,7 +153,8 @@ local function pose(n,a,b,baseX,baseZ,gaits,frameDt)
 end
 -- Conservative margin covers the entire proxy, equipment, and the current frame of camera motion.
 local function visibleActors(pose)
- if not pose then return function()return true end end
+ -- Field initialization prepares markers before the tactical camera supplies its pose.
+ if not pose then return function()return false end end
  local x,y,z=pose[1],pose[2],pose[3]
  local fx,fy,fz=pose[4]-x,pose[5]-y,pose[6]-z
  local length=math.max(.0001,math.sqrt(fx*fx+fy*fy+fz*fz))
@@ -147,11 +165,33 @@ local function visibleActors(pose)
  local half=math.tan(math.rad(D.View.fieldOfView)*.5)
  local size=D.View.size;local wide=half*size.width/size.height
  return function(a)
-  local dx,dy,dz=a.x-x,(a.floorY or 0)+.7-y,a.z-z
+  local dx,dy,dz=a.x-x,(a.bridgeFootY or a.floorY or 0)+.7-y,a.z-z
   local depth=dx*fx+dy*fy+dz*fz
   return depth> -2 and math.abs(dx*rx+dz*rz)<depth*wide+3 and math.abs(dx*ux+dy*horizontal+dz*uz)<depth*half+3
  end
 end
+local function placeSquad(field,u,i)
+ if not field.squads[i] then squad(field,i,u.skin or u.kind) end
+ local s=field.squads[i]
+ local x,z=pathAt(u)
+ local bearing=require("CombatPeople").bearing[u.zone] or {0,1}
+ local lane=u.lane or 0
+ s.x,s.z=x+lane*bearing[2],z-lane*bearing[1]
+ return s
+end
+
+local function bindEffects(field,b)
+ if field.effects then return end
+ field.effects=require("BattleFX").new(field.root)
+ b.visualHit=function(kind,a)field.effects:emit(kind,a)end
+end
+
+function Field:prepareInput(b)
+ bindEffects(self,b)
+ if b.phase~="交战" then require("CombatPeople").ground(b) end
+ for i,u in ipairs(b.units) do placeSquad(self,u,i) end
+end
+
 function Field:update(b,selectedZone,dt,wallDt)
  self.gaits=self.gaits or {}
  if b.phase~="交战" then require("CombatPeople").ground(b) end
@@ -186,12 +226,12 @@ function Field:update(b,selectedZone,dt,wallDt)
   end
   self.ladderWarning.opacity=.78+.2*math.sin(self.time*3)
  end
- if not self.effects then self.effects=require("BattleFX").new(self.root);b.visualHit=function(kind,a)self.effects:emit(kind,a)end end
+ bindEffects(self,b)
  require("FieldSignals").update(self,b,part,line,group);self.effects:update(dt);require("SiegePlay").draw(self,b)
  for i,u in ipairs(b.units) do
-  if not self.squads[i] then squad(self,i,u.skin or u.kind) end
-  local s=self.squads[i];local x,z=pathAt(u);local bearing=require("CombatPeople").bearing[u.zone] or {0,1};x=x+(u.lane or 0)*bearing[2];z=z-(u.lane or 0)*bearing[1]
-  s.node.visible=true;s.inRoster=true;s.x,s.z=x,z;s.node.position=V(x,0,z);s.sel.visible=not b.heroSelected and i==b.selected
+  local s=placeSquad(self,u,i)
+  local x,z=s.x,s.z
+  s.node.visible=true;s.inRoster=true;s.node.position=V(x,0,z);s.sel.visible=not b.heroSelected and i==b.selected
   local caption=(u.name or (u.militia and "乡勇" or u.detachment and "分队" or i==4 and "预备" or b.types[u.kind])).." · "..u.count..(u.intercepting and u.eta>0 and "　接敌" or u.eta>0 and ("　ETA %.1fs"):format(u.eta) or "")
   if s.caption~=caption then s.text.text=caption;s.caption=caption end
   local preview=b.phase~="结束" and b.selected==i and b.previewZone and March[u.zone][b.previewZone]
@@ -292,8 +332,8 @@ function Field:update(b,selectedZone,dt,wallDt)
     health=part(s.wave,0,1.32,0,.55,.052,.11,0xb85a42);s.health[index]=health
    end
    if health then
-    health.visible=e.hp>0 and e.hp<e.maxhp and b.phase=="交战"
-    if health.visible then health.position=V(e.x-p[1],1.3,e.z-p[2]);health.scale=V(.66*e.hp/e.maxhp,.055,.105) end
+    health.visible=body.visible and e.hp>0 and e.hp<e.maxhp and b.phase=="交战"
+    if health.visible then health.position=V(body.x,body.y+1.3,body.z);health.scale=V(.66*e.hp/e.maxhp,.055,.105) end
    end
    local tell=e.boss and e.tellUntil and b.clock<e.tellUntil
    local flash=tell and "tell" or e.flashUntil and b.clock<e.flashUntil and "hit" or false
@@ -318,9 +358,11 @@ function Field:update(b,selectedZone,dt,wallDt)
    m.scale=V(1,1,fire and 1.9 or 1.4)
    self.shotFire[j]=fire
   end
-  m.position=V(a.x+(a.tx-a.x)*t,1.04+3.3*t*(1-t)+(a.source.floorY or 0)*(1-t)+(a.target.floorY or 0)*t,a.z+(a.tz-a.z)*t)
+  local takeoff=a.source.bridgeFootY or a.source.floorY or 0
+  local landing=a.target.bridgeFootY or a.target.floorY or 0
+  m.position=V(a.x+(a.tx-a.x)*t,1.04+3.3*t*(1-t)+takeoff*(1-t)+landing*t,a.z+(a.tz-a.z)*t)
   m.angleY=math.deg(math.atan(a.tx-a.x,a.tz-a.z))
-  m.angleX=-math.deg(math.atan(3.3*(1-2*t)+(a.target.floorY or 0)-(a.source.floorY or 0),math.max(.05,((a.tx-a.x)^2+(a.tz-a.z)^2)^.5)))
+  m.angleX=-math.deg(math.atan(3.3*(1-2*t)+landing-takeoff,math.max(.05,((a.tx-a.x)^2+(a.tz-a.z)^2)^.5)))
   m.visible=not a.oil
  end
  for j=#b.arrows+1,#self.shotPool do self.shotPool[j].visible=false end

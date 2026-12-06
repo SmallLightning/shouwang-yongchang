@@ -1,0 +1,1313 @@
+{
+  "calendar": {
+    "calendar-before": {
+      "cold": {
+        "calendar": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 16.6667,
+            "max": 16.6909
+          },
+          "lua_ms": {
+            "median": 0.8681,
+            "p95": 1.5297,
+            "max": 8.0736
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "long_frames": 0,
+          "frames": 219
+        },
+        "setup": {
+          "frame_ms": {
+            "median": 49.0518,
+            "p95": 49.0518,
+            "max": 49.0518
+          },
+          "lua_ms": {
+            "median": 37.0527,
+            "p95": 37.0527,
+            "max": 37.0527
+          },
+          "model_ms": {
+            "median": 10.2598,
+            "p95": 10.2598,
+            "max": 10.2598
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 128.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 26.5122,
+            "p95": 26.5122,
+            "max": 26.5122
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "start": {
+          "frame_ms": {
+            "median": 47.9872,
+            "p95": 47.9872,
+            "max": 47.9872
+          },
+          "lua_ms": {
+            "median": 41.827,
+            "p95": 41.827,
+            "max": 41.827
+          },
+          "model_ms": {
+            "median": 18.4621,
+            "p95": 18.4621,
+            "max": 18.4621
+          },
+          "overview_ms": {
+            "median": 11.7903,
+            "p95": 11.7903,
+            "max": 11.7903
+          },
+          "models": {
+            "median": 82.0,
+            "p95": 82.0,
+            "max": 82.0
+          },
+          "overview_models": {
+            "median": 46.0,
+            "p95": 46.0,
+            "max": 46.0
+          },
+          "tactics_ms": {
+            "median": 24.732,
+            "p95": 24.732,
+            "max": 24.732
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "combat": {
+          "frame_ms": {
+            "median": 20.1768,
+            "p95": 22.9702,
+            "max": 22.9702
+          },
+          "lua_ms": {
+            "median": 4.3816,
+            "p95": 5.5429,
+            "max": 5.5429
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 1.38,
+            "max": 1.38
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 1.38,
+            "max": 1.38
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "tactics_ms": {
+            "median": 3.6635,
+            "p95": 4.8817,
+            "max": 4.8817
+          },
+          "long_frames": 0,
+          "frames": 9
+        }
+      },
+      "overview_ready": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "native_loads": {
+        "setup": {
+          "calls": 128,
+          "not_ready_paths": [
+            "PLACEHOLDER_unit.glb",
+            "battle/models/flag1.glb",
+            "battle/models/flag2.glb",
+            "battle/models/flag3.glb",
+            "battle/models/flag4.glb",
+            "flags/unit_archer.glb",
+            "flags/unit_reserve.glb",
+            "flags/unit_shield.glb",
+            "flags/unit_spear.glb",
+            "motion/npc/unit1.glb",
+            "motion/npc/unit2.glb",
+            "motion/npc/unit3.glb",
+            "motion/npc/unit4.glb",
+            "overview/zone-beacon.glb",
+            "quality_models/rigid-warnings1.glb",
+            "quality_models/rigid-warnings2.glb",
+            "quality_models/rigid-warnings3.glb"
+          ],
+          "model_ms": 10.2598
+        },
+        "start": {
+          "calls": 82,
+          "not_ready_paths": [
+            "motion/ferry/pilot-overview.glb",
+            "motion/ferry/raider-overview.glb",
+            "motion/ferry/raider.glb",
+            "motion/npc/hostile-bow.glb",
+            "motion/npc/unit5.glb",
+            "overview/u1-1.glb",
+            "overview/u1-2.glb",
+            "overview/u1-4.glb",
+            "overview/u1-8.glb",
+            "overview/u2-1.glb",
+            "overview/u2-2.glb",
+            "overview/u2-3.glb",
+            "overview/u2-4.glb",
+            "overview/u2-6.glb",
+            "overview/u2-8.glb",
+            "overview/u3-1.glb",
+            "overview/u3-3.glb",
+            "overview/u3-4.glb",
+            "overview/u3-5.glb",
+            "overview/u3-6.glb",
+            "overview/u3-8.glb",
+            "overview/u4-1.glb",
+            "overview/u4-3.glb",
+            "overview/u4-6.glb",
+            "overview/u4-8.glb",
+            "overview/u5-1.glb",
+            "overview/u5-2.glb",
+            "overview/u6-1.glb",
+            "overview/u6-3.glb",
+            "overview/u6-4.glb",
+            "overview/u6-6.glb",
+            "v2models/MIL-SIEGE-LADDER-01.glb",
+            "v6models/beat.glb"
+          ],
+          "model_ms": 18.4621
+        }
+      }
+    },
+    "calendar-candidate": {
+      "cold": {
+        "calendar": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 16.6667,
+            "max": 25.0116
+          },
+          "lua_ms": {
+            "median": 0.9116,
+            "p95": 1.5175,
+            "max": 19.7747
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "long_frames": 0,
+          "frames": 219
+        },
+        "setup": {
+          "frame_ms": {
+            "median": 32.7749,
+            "p95": 32.7749,
+            "max": 32.7749
+          },
+          "lua_ms": {
+            "median": 30.2733,
+            "p95": 30.2733,
+            "max": 30.2733
+          },
+          "model_ms": {
+            "median": 5.2156,
+            "p95": 5.2156,
+            "max": 5.2156
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 128.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 19.2276,
+            "p95": 19.2276,
+            "max": 19.2276
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "start": {
+          "frame_ms": {
+            "median": 27.0494,
+            "p95": 27.0494,
+            "max": 27.0494
+          },
+          "lua_ms": {
+            "median": 22.5644,
+            "p95": 22.5644,
+            "max": 22.5644
+          },
+          "model_ms": {
+            "median": 2.4394,
+            "p95": 2.4394,
+            "max": 2.4394
+          },
+          "overview_ms": {
+            "median": 1.2904,
+            "p95": 1.2904,
+            "max": 1.2904
+          },
+          "models": {
+            "median": 84.0,
+            "p95": 84.0,
+            "max": 84.0
+          },
+          "overview_models": {
+            "median": 46.0,
+            "p95": 46.0,
+            "max": 46.0
+          },
+          "tactics_ms": {
+            "median": 6.8728,
+            "p95": 6.8728,
+            "max": 6.8728
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "combat": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 18.2686,
+            "max": 18.2686
+          },
+          "lua_ms": {
+            "median": 3.9935,
+            "p95": 4.4394,
+            "max": 4.4394
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.3354,
+            "max": 0.3354
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.3354,
+            "max": 0.3354
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "tactics_ms": {
+            "median": 3.2201,
+            "p95": 3.7806,
+            "max": 3.7806
+          },
+          "long_frames": 0,
+          "frames": 9
+        }
+      },
+      "overview_ready": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "native_loads": {
+        "setup": {
+          "calls": 128,
+          "not_ready_paths": [],
+          "model_ms": 5.2156
+        },
+        "start": {
+          "calls": 84,
+          "not_ready_paths": [],
+          "model_ms": 2.4394
+        }
+      }
+    },
+    "calendar-after": {
+      "cold": {
+        "calendar": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 16.6667,
+            "max": 23.8607
+          },
+          "lua_ms": {
+            "median": 0.9007,
+            "p95": 1.6147,
+            "max": 18.6413
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "long_frames": 0,
+          "frames": 219
+        },
+        "setup": {
+          "frame_ms": {
+            "median": 31.876,
+            "p95": 31.876,
+            "max": 31.876
+          },
+          "lua_ms": {
+            "median": 29.7847,
+            "p95": 29.7847,
+            "max": 29.7847
+          },
+          "model_ms": {
+            "median": 5.0735,
+            "p95": 5.0735,
+            "max": 5.0735
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 128.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 18.9967,
+            "p95": 18.9967,
+            "max": 18.9967
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "start": {
+          "frame_ms": {
+            "median": 27.6996,
+            "p95": 27.6996,
+            "max": 27.6996
+          },
+          "lua_ms": {
+            "median": 22.2505,
+            "p95": 22.2505,
+            "max": 22.2505
+          },
+          "model_ms": {
+            "median": 2.3315,
+            "p95": 2.3315,
+            "max": 2.3315
+          },
+          "overview_ms": {
+            "median": 1.2575,
+            "p95": 1.2575,
+            "max": 1.2575
+          },
+          "models": {
+            "median": 83.0,
+            "p95": 83.0,
+            "max": 83.0
+          },
+          "overview_models": {
+            "median": 46.0,
+            "p95": 46.0,
+            "max": 46.0
+          },
+          "tactics_ms": {
+            "median": 6.7741,
+            "p95": 6.7741,
+            "max": 6.7741
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "combat": {
+          "frame_ms": {
+            "median": 17.7208,
+            "p95": 20.0426,
+            "max": 20.0426
+          },
+          "lua_ms": {
+            "median": 4.1238,
+            "p95": 5.2139,
+            "max": 5.2139
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.2396,
+            "max": 0.2396
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.2396,
+            "max": 0.2396
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "tactics_ms": {
+            "median": 3.4811,
+            "p95": 4.4711,
+            "max": 4.4711
+          },
+          "long_frames": 0,
+          "frames": 9
+        }
+      },
+      "overview_ready": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "native_loads": {
+        "setup": {
+          "calls": 128,
+          "not_ready_paths": [],
+          "model_ms": 5.0735
+        },
+        "start": {
+          "calls": 83,
+          "not_ready_paths": [],
+          "model_ms": 2.3315
+        }
+      }
+    },
+    "calendar-skip-before": {
+      "cold": {
+        "calendar": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 16.6667,
+            "max": 16.6667
+          },
+          "lua_ms": {
+            "median": 3.9007,
+            "p95": 3.9007,
+            "max": 3.9007
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "setup": {
+          "frame_ms": {
+            "median": 52.3224,
+            "p95": 52.3224,
+            "max": 52.3224
+          },
+          "lua_ms": {
+            "median": 40.6218,
+            "p95": 40.6218,
+            "max": 40.6218
+          },
+          "model_ms": {
+            "median": 10.4729,
+            "p95": 10.4729,
+            "max": 10.4729
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 128.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 30.0881,
+            "p95": 30.0881,
+            "max": 30.0881
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "start": {
+          "frame_ms": {
+            "median": 48.0907,
+            "p95": 48.0907,
+            "max": 48.0907
+          },
+          "lua_ms": {
+            "median": 41.9,
+            "p95": 41.9,
+            "max": 41.9
+          },
+          "model_ms": {
+            "median": 17.3656,
+            "p95": 17.3656,
+            "max": 17.3656
+          },
+          "overview_ms": {
+            "median": 10.8121,
+            "p95": 10.8121,
+            "max": 10.8121
+          },
+          "models": {
+            "median": 82.0,
+            "p95": 82.0,
+            "max": 82.0
+          },
+          "overview_models": {
+            "median": 46.0,
+            "p95": 46.0,
+            "max": 46.0
+          },
+          "tactics_ms": {
+            "median": 23.7096,
+            "p95": 23.7096,
+            "max": 23.7096
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "combat": {
+          "frame_ms": {
+            "median": 20.8137,
+            "p95": 24.037,
+            "max": 24.037
+          },
+          "lua_ms": {
+            "median": 4.4443,
+            "p95": 6.4346,
+            "max": 6.4346
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 1.7211,
+            "max": 1.7211
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 1.7211,
+            "max": 1.7211
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "tactics_ms": {
+            "median": 3.5566,
+            "p95": 5.5412,
+            "max": 5.5412
+          },
+          "long_frames": 0,
+          "frames": 9
+        }
+      },
+      "overview_ready": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "native_loads": {
+        "setup": {
+          "calls": 128,
+          "not_ready_paths": [
+            "PLACEHOLDER_unit.glb",
+            "battle/models/flag1.glb",
+            "battle/models/flag2.glb",
+            "battle/models/flag3.glb",
+            "battle/models/flag4.glb",
+            "flags/unit_archer.glb",
+            "flags/unit_reserve.glb",
+            "flags/unit_shield.glb",
+            "flags/unit_spear.glb",
+            "motion/npc/unit1.glb",
+            "motion/npc/unit2.glb",
+            "motion/npc/unit3.glb",
+            "motion/npc/unit4.glb",
+            "overview/zone-beacon.glb",
+            "quality_models/rigid-warnings1.glb",
+            "quality_models/rigid-warnings2.glb",
+            "quality_models/rigid-warnings3.glb"
+          ],
+          "model_ms": 10.4729
+        },
+        "start": {
+          "calls": 82,
+          "not_ready_paths": [
+            "motion/ferry/pilot-overview.glb",
+            "motion/ferry/raider-overview.glb",
+            "motion/ferry/raider.glb",
+            "motion/npc/hostile-bow.glb",
+            "motion/npc/unit5.glb",
+            "overview/u1-1.glb",
+            "overview/u1-2.glb",
+            "overview/u1-4.glb",
+            "overview/u1-8.glb",
+            "overview/u2-1.glb",
+            "overview/u2-2.glb",
+            "overview/u2-3.glb",
+            "overview/u2-4.glb",
+            "overview/u2-6.glb",
+            "overview/u2-8.glb",
+            "overview/u3-1.glb",
+            "overview/u3-3.glb",
+            "overview/u3-4.glb",
+            "overview/u3-5.glb",
+            "overview/u3-6.glb",
+            "overview/u3-8.glb",
+            "overview/u4-1.glb",
+            "overview/u4-3.glb",
+            "overview/u4-6.glb",
+            "overview/u4-8.glb",
+            "overview/u5-1.glb",
+            "overview/u5-2.glb",
+            "overview/u6-1.glb",
+            "overview/u6-3.glb",
+            "overview/u6-4.glb",
+            "overview/u6-6.glb",
+            "v2models/MIL-SIEGE-LADDER-01.glb",
+            "v6models/beat.glb"
+          ],
+          "model_ms": 17.3656
+        }
+      }
+    },
+    "calendar-skip-candidate": {
+      "cold": {
+        "calendar": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 16.6667,
+            "max": 16.6667
+          },
+          "lua_ms": {
+            "median": 3.9694,
+            "p95": 3.9694,
+            "max": 3.9694
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "setup": {
+          "frame_ms": {
+            "median": 50.9255,
+            "p95": 50.9255,
+            "max": 50.9255
+          },
+          "lua_ms": {
+            "median": 38.1518,
+            "p95": 38.1518,
+            "max": 38.1518
+          },
+          "model_ms": {
+            "median": 9.863,
+            "p95": 9.863,
+            "max": 9.863
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 128.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 27.2518,
+            "p95": 27.2518,
+            "max": 27.2518
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "start": {
+          "frame_ms": {
+            "median": 52.146,
+            "p95": 52.146,
+            "max": 52.146
+          },
+          "lua_ms": {
+            "median": 46.0094,
+            "p95": 46.0094,
+            "max": 46.0094
+          },
+          "model_ms": {
+            "median": 21.0126,
+            "p95": 21.0126,
+            "max": 21.0126
+          },
+          "overview_ms": {
+            "median": 13.5611,
+            "p95": 13.5611,
+            "max": 13.5611
+          },
+          "models": {
+            "median": 82.0,
+            "p95": 82.0,
+            "max": 82.0
+          },
+          "overview_models": {
+            "median": 46.0,
+            "p95": 46.0,
+            "max": 46.0
+          },
+          "tactics_ms": {
+            "median": 27.1558,
+            "p95": 27.1558,
+            "max": 27.1558
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "combat": {
+          "frame_ms": {
+            "median": 23.5277,
+            "p95": 26.0949,
+            "max": 26.0949
+          },
+          "lua_ms": {
+            "median": 4.803,
+            "p95": 8.0993,
+            "max": 8.0993
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 1.4947,
+            "max": 1.4947
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 1.4947,
+            "max": 1.4947
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "tactics_ms": {
+            "median": 3.6468,
+            "p95": 6.7833,
+            "max": 6.7833
+          },
+          "long_frames": 0,
+          "frames": 9
+        }
+      },
+      "overview_ready": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "native_loads": {
+        "setup": {
+          "calls": 128,
+          "not_ready_paths": [
+            "PLACEHOLDER_unit.glb",
+            "battle/models/flag1.glb",
+            "battle/models/flag2.glb",
+            "battle/models/flag3.glb",
+            "battle/models/flag4.glb",
+            "flags/unit_archer.glb",
+            "flags/unit_reserve.glb",
+            "flags/unit_shield.glb",
+            "flags/unit_spear.glb",
+            "motion/npc/unit1.glb",
+            "motion/npc/unit2.glb",
+            "motion/npc/unit3.glb",
+            "motion/npc/unit4.glb",
+            "overview/zone-beacon.glb",
+            "quality_models/rigid-warnings1.glb",
+            "quality_models/rigid-warnings2.glb",
+            "quality_models/rigid-warnings3.glb"
+          ],
+          "model_ms": 9.863
+        },
+        "start": {
+          "calls": 82,
+          "not_ready_paths": [
+            "motion/ferry/pilot-overview.glb",
+            "motion/ferry/raider-overview.glb",
+            "motion/ferry/raider.glb",
+            "motion/npc/hostile-bow.glb",
+            "motion/npc/unit5.glb",
+            "overview/u1-1.glb",
+            "overview/u1-2.glb",
+            "overview/u1-4.glb",
+            "overview/u1-8.glb",
+            "overview/u2-1.glb",
+            "overview/u2-2.glb",
+            "overview/u2-3.glb",
+            "overview/u2-4.glb",
+            "overview/u2-6.glb",
+            "overview/u2-8.glb",
+            "overview/u3-1.glb",
+            "overview/u3-3.glb",
+            "overview/u3-4.glb",
+            "overview/u3-5.glb",
+            "overview/u3-6.glb",
+            "overview/u3-8.glb",
+            "overview/u4-1.glb",
+            "overview/u4-3.glb",
+            "overview/u4-6.glb",
+            "overview/u4-8.glb",
+            "overview/u5-1.glb",
+            "overview/u5-2.glb",
+            "overview/u6-1.glb",
+            "overview/u6-3.glb",
+            "overview/u6-4.glb",
+            "overview/u6-6.glb",
+            "v2models/MIL-SIEGE-LADDER-01.glb",
+            "v6models/beat.glb"
+          ],
+          "model_ms": 21.0126
+        }
+      }
+    },
+    "calendar-skip-after": {
+      "cold": {
+        "calendar": {
+          "frame_ms": {
+            "median": 16.6667,
+            "p95": 16.6667,
+            "max": 16.6667
+          },
+          "lua_ms": {
+            "median": 3.6074,
+            "p95": 3.6074,
+            "max": 3.6074
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "long_frames": 0,
+          "frames": 1
+        },
+        "setup": {
+          "frame_ms": {
+            "median": 51.1153,
+            "p95": 51.1153,
+            "max": 51.1153
+          },
+          "lua_ms": {
+            "median": 39.5822,
+            "p95": 39.5822,
+            "max": 39.5822
+          },
+          "model_ms": {
+            "median": 10.446,
+            "p95": 10.446,
+            "max": 10.446
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "models": {
+            "median": 128.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "tactics_ms": {
+            "median": 28.3342,
+            "p95": 28.3342,
+            "max": 28.3342
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "start": {
+          "frame_ms": {
+            "median": 46.9306,
+            "p95": 46.9306,
+            "max": 46.9306
+          },
+          "lua_ms": {
+            "median": 42.078,
+            "p95": 42.078,
+            "max": 42.078
+          },
+          "model_ms": {
+            "median": 18.6549,
+            "p95": 18.6549,
+            "max": 18.6549
+          },
+          "overview_ms": {
+            "median": 11.2558,
+            "p95": 11.2558,
+            "max": 11.2558
+          },
+          "models": {
+            "median": 82.0,
+            "p95": 82.0,
+            "max": 82.0
+          },
+          "overview_models": {
+            "median": 46.0,
+            "p95": 46.0,
+            "max": 46.0
+          },
+          "tactics_ms": {
+            "median": 24.1695,
+            "p95": 24.1695,
+            "max": 24.1695
+          },
+          "long_frames": 1,
+          "frames": 1
+        },
+        "combat": {
+          "frame_ms": {
+            "median": 21.3114,
+            "p95": 24.7339,
+            "max": 24.7339
+          },
+          "lua_ms": {
+            "median": 4.3439,
+            "p95": 6.2546,
+            "max": 6.2546
+          },
+          "model_ms": {
+            "median": 0.0,
+            "p95": 1.7007,
+            "max": 1.7007
+          },
+          "overview_ms": {
+            "median": 0.0,
+            "p95": 1.7007,
+            "max": 1.7007
+          },
+          "models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "overview_models": {
+            "median": 0.0,
+            "p95": 4.0,
+            "max": 4.0
+          },
+          "tactics_ms": {
+            "median": 3.4308,
+            "p95": 5.5875,
+            "max": 5.5875
+          },
+          "long_frames": 0,
+          "frames": 9
+        }
+      },
+      "overview_ready": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "native_loads": {
+        "setup": {
+          "calls": 128,
+          "not_ready_paths": [
+            "PLACEHOLDER_unit.glb",
+            "battle/models/flag1.glb",
+            "battle/models/flag2.glb",
+            "battle/models/flag3.glb",
+            "battle/models/flag4.glb",
+            "flags/unit_archer.glb",
+            "flags/unit_reserve.glb",
+            "flags/unit_shield.glb",
+            "flags/unit_spear.glb",
+            "motion/npc/unit1.glb",
+            "motion/npc/unit2.glb",
+            "motion/npc/unit3.glb",
+            "motion/npc/unit4.glb",
+            "overview/zone-beacon.glb",
+            "quality_models/rigid-warnings1.glb",
+            "quality_models/rigid-warnings2.glb",
+            "quality_models/rigid-warnings3.glb"
+          ],
+          "model_ms": 10.446
+        },
+        "start": {
+          "calls": 82,
+          "not_ready_paths": [
+            "motion/ferry/pilot-overview.glb",
+            "motion/ferry/raider-overview.glb",
+            "motion/ferry/raider.glb",
+            "motion/npc/hostile-bow.glb",
+            "motion/npc/unit5.glb",
+            "overview/u1-1.glb",
+            "overview/u1-2.glb",
+            "overview/u1-4.glb",
+            "overview/u1-8.glb",
+            "overview/u2-1.glb",
+            "overview/u2-2.glb",
+            "overview/u2-3.glb",
+            "overview/u2-4.glb",
+            "overview/u2-6.glb",
+            "overview/u2-8.glb",
+            "overview/u3-1.glb",
+            "overview/u3-3.glb",
+            "overview/u3-4.glb",
+            "overview/u3-5.glb",
+            "overview/u3-6.glb",
+            "overview/u3-8.glb",
+            "overview/u4-1.glb",
+            "overview/u4-3.glb",
+            "overview/u4-6.glb",
+            "overview/u4-8.glb",
+            "overview/u5-1.glb",
+            "overview/u5-2.glb",
+            "overview/u6-1.glb",
+            "overview/u6-3.glb",
+            "overview/u6-4.glb",
+            "overview/u6-6.glb",
+            "v2models/MIL-SIEGE-LADDER-01.glb",
+            "v6models/beat.glb"
+          ],
+          "model_ms": 18.6549
+        }
+      }
+    }
+  },
+  "ferries": {
+    "ferry-before": {
+      "second_slot_before": "2",
+      "second_slot_after": "1",
+      "stable_owner": "false",
+      "elapsed_before": "0.541457",
+      "elapsed_after": "0.966800",
+      "active_models": "2",
+      "pool_size": "2",
+      "near_far_near": "passed"
+    },
+    "ferry-candidate": {
+      "second_slot_before": "2",
+      "second_slot_after": "2",
+      "stable_owner": "true",
+      "elapsed_before": "0.541334",
+      "elapsed_after": "0.541334",
+      "active_models": "2",
+      "pool_size": "2",
+      "near_far_near": "passed"
+    },
+    "ferry-after": {
+      "second_slot_before": "2",
+      "second_slot_after": "2",
+      "stable_owner": "true",
+      "elapsed_before": "0.541334",
+      "elapsed_after": "0.541334",
+      "active_models": "2",
+      "pool_size": "2",
+      "next_wave_pool_reuse": "passed",
+      "near_far_near": "passed"
+    }
+  },
+  "equal_simulation_rows": {
+    "calendar-before:calendar-candidate": 555,
+    "calendar-before:calendar-after": 555,
+    "calendar-skip-before:calendar-skip-candidate": 555,
+    "calendar-skip-before:calendar-skip-after": 555
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "before": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.67,
+      "median_draws": 95.0,
+      "median_triangles": 116718.0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.67,
+      "median_draws": 124.0,
+      "median_triangles": 102385.0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 24.76,
+      "median_draws": 289.0,
+      "median_triangles": 248254.0
+    }
+  },
+  "after": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.67,
+      "median_draws": 95.0,
+      "median_triangles": 116718.0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.67,
+      "median_draws": 124.0,
+      "median_triangles": 102385.0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 24.13,
+      "median_draws": 289.0,
+      "median_triangles": 249650.0
+    }
+  }
+}

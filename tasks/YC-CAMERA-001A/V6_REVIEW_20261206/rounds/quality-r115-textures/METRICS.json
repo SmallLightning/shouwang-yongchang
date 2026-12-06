@@ -1,0 +1,87 @@
+{
+  "models": 30,
+  "old_bytes": 133130780,
+  "new_bytes": 113213372,
+  "backup_bytes": 25383735,
+  "slots": {
+    "metallicRoughnessTexture": 37,
+    "normalTexture": 6
+  },
+  "first_model_creation_sum_ms": [
+    5117.7891,
+    3130.1976
+  ],
+  "instrumented_constructor_ms": [
+    10619.6604,
+    8116.0027
+  ],
+  "launch_before": {
+    "cover_ms": 9896.0953,
+    "load_hint_ms": 369.863,
+    "loading_frame_max_ms": 255.3984,
+    "cover_frame_max_ms": 130.103
+  },
+  "launch_after": {
+    "cover_ms": 9442.6941,
+    "load_hint_ms": 365.3822,
+    "loading_frame_max_ms": 202.0974,
+    "cover_frame_max_ms": 130.0382
+  },
+  "screens": {
+    "dock-roof": {
+      "mean_rgb": 0.021681715341345456,
+      "p95": 1.0,
+      "changed_over_12_percent": 0.0,
+      "largest_pixel": 1
+    },
+    "market-roof": {
+      "mean_rgb": 0.03010482180293501,
+      "p95": 1.0,
+      "changed_over_12_percent": 0.0,
+      "largest_pixel": 1
+    },
+    "north-roof": {
+      "mean_rgb": 0.03419972185897835,
+      "p95": 1.0,
+      "changed_over_12_percent": 0.0,
+      "largest_pixel": 1
+    },
+    "hall-roof": {
+      "mean_rgb": 0.055719534217572704,
+      "p95": 1.0,
+      "changed_over_12_percent": 0.002490815119247774,
+      "largest_pixel": 22
+    },
+    "stone-bridge": {
+      "mean_rgb": 0.4687348734873487,
+      "p95": 2.0,
+      "changed_over_12_percent": 1.4504016439379788,
+      "largest_pixel": 161
+    },
+    "land-gate": {
+      "mean_rgb": 0.3901338813126596,
+      "p95": 3.0,
+      "changed_over_12_percent": 0.24061274051933496,
+      "largest_pixel": 73
+    },
+    "dock-wide": {
+      "mean_rgb": 0.07465305021068144,
+      "p95": 1.0,
+      "changed_over_12_percent": 0.02017560246590697,
+      "largest_pixel": 181
+    },
+    "street-ground": {
+      "mean_rgb": 0.05301783008489528,
+      "p95": 0.0,
+      "changed_over_12_percent": 0.11582290304502148,
+      "largest_pixel": 198
+    },
+    "market-far": {
+      "mean_rgb": 0.024545322456773978,
+      "p95": 0.0,
+      "changed_over_12_percent": 0.0017435705834734415,
+      "largest_pixel": 112
+    }
+  },
+  "relationships": 31
+}

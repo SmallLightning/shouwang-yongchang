@@ -1,0 +1,474 @@
+{
+  "normal": {
+    "events": {
+      "loading-visible": 367.688,
+      "construct-start": 372.5983,
+      "construct-end": 9590.4871,
+      "first-tick": 9729.8321,
+      "first-tick-return": 9744.2733,
+      "first-visible": 9744.3955
+    },
+    "frames": {
+      "cover": {
+        "count": 43,
+        "p95_ms": 17.4814,
+        "max_ms": 17.8844,
+        "max_draw_calls": 79
+      },
+      "window": {
+        "count": 19,
+        "p95_ms": 16.7659,
+        "max_ms": 16.7659,
+        "max_draw_calls": 0
+      },
+      "loading": {
+        "count": 274,
+        "p95_ms": 116.2922,
+        "max_ms": 238.4551,
+        "max_draw_calls": 0
+      },
+      "initialized": {
+        "count": 1,
+        "p95_ms": 20.1184,
+        "max_ms": 20.1184,
+        "max_draw_calls": 0
+      },
+      "first-tick": {
+        "count": 1,
+        "p95_ms": 133.6354,
+        "max_ms": 133.6354,
+        "max_draw_calls": 59
+      }
+    },
+    "during_startup_explore_imports": {
+      "scene_new/explore-north-homes.glb": 107.7694,
+      "scene_new/explore-market.glb": 178.7255,
+      "scene_new/explore-south-homes.glb": 116.4316,
+      "scene_new/explore-outlying-buildings.glb": 188.2708
+    }
+  },
+  "normal-candidate": {
+    "events": {
+      "loading-visible": 365.2167,
+      "construct-start": 372.2257,
+      "construct-end": 8642.3418,
+      "first-tick": 8778.4774,
+      "first-tick-return": 8790.4621,
+      "first-visible": 8790.5831
+    },
+    "frames": {
+      "cover": {
+        "count": 43,
+        "p95_ms": 17.7269,
+        "max_ms": 18.1853,
+        "max_draw_calls": 104
+      },
+      "window": {
+        "count": 19,
+        "p95_ms": 16.7321,
+        "max_ms": 16.7321,
+        "max_draw_calls": 0
+      },
+      "loading": {
+        "count": 268,
+        "p95_ms": 108.3458,
+        "max_ms": 209.0269,
+        "max_draw_calls": 0
+      },
+      "initialized": {
+        "count": 1,
+        "p95_ms": 18.0064,
+        "max_ms": 18.0064,
+        "max_draw_calls": 0
+      },
+      "first-tick": {
+        "count": 1,
+        "p95_ms": 130.0991,
+        "max_ms": 130.0991,
+        "max_draw_calls": 59
+      }
+    },
+    "during_startup_explore_imports": {}
+  },
+  "direct": {
+    "events": {
+      "loading-visible": 368.4693,
+      "construct-start": 374.4801,
+      "construct-end": 9021.2171,
+      "select-start": 9039.278,
+      "select-end": 9041.3554,
+      "first-tick": 9156.8863,
+      "first-tick-return": 9163.0154,
+      "first-visible": 9163.1523,
+      "deployment-start": 9191.2793,
+      "deployment-visible": 9221.6698,
+      "start-battle": 9229.5099,
+      "combat-visible": 9279.76
+    },
+    "frames": {
+      "combat-live": {
+        "count": 41,
+        "p95_ms": 25.8852,
+        "max_ms": 58.0465,
+        "max_draw_calls": 319
+      },
+      "launch-chapter4": {
+        "count": 19,
+        "p95_ms": 16.8159,
+        "max_ms": 16.8159,
+        "max_draw_calls": 0
+      },
+      "loading": {
+        "count": 268,
+        "p95_ms": 109.0094,
+        "max_ms": 200.5093,
+        "max_draw_calls": 0
+      },
+      "deployment-live": {
+        "count": 1,
+        "p95_ms": 48.9,
+        "max_ms": 48.9,
+        "max_draw_calls": 59
+      },
+      "chapter4": {
+        "count": 1,
+        "p95_ms": 9.8112,
+        "max_ms": 9.8112,
+        "max_draw_calls": 59
+      },
+      "initialized": {
+        "count": 1,
+        "p95_ms": 21.2934,
+        "max_ms": 21.2934,
+        "max_draw_calls": 0
+      },
+      "first-tick": {
+        "count": 1,
+        "p95_ms": 120.4935,
+        "max_ms": 120.4935,
+        "max_draw_calls": 59
+      }
+    },
+    "during_startup_explore_imports": {
+      "scene_new/explore-north-homes.glb": 102.2458,
+      "scene_new/explore-market.glb": 162.8988,
+      "scene_new/explore-south-homes.glb": 115.5766,
+      "scene_new/explore-outlying-buildings.glb": 172.7263
+    }
+  },
+  "direct-candidate": {
+    "events": {
+      "loading-visible": 365.1485,
+      "construct-start": 372.8951,
+      "construct-end": 8666.1843,
+      "select-start": 8682.7082,
+      "select-end": 8685.0906,
+      "first-tick": 8808.1277,
+      "first-tick-return": 8814.9706,
+      "first-visible": 8815.4322,
+      "deployment-start": 8843.0069,
+      "deployment-visible": 8874.3936,
+      "start-battle": 8882.9005,
+      "combat-visible": 8927.5855
+    },
+    "frames": {
+      "combat-live": {
+        "count": 41,
+        "p95_ms": 56.4312,
+        "max_ms": 66.9869,
+        "max_draw_calls": 453
+      },
+      "launch-chapter4": {
+        "count": 19,
+        "p95_ms": 16.745,
+        "max_ms": 16.745,
+        "max_draw_calls": 0
+      },
+      "loading": {
+        "count": 265,
+        "p95_ms": 107.6129,
+        "max_ms": 216.3583,
+        "max_draw_calls": 0
+      },
+      "deployment-live": {
+        "count": 1,
+        "p95_ms": 50.6961,
+        "max_ms": 50.6961,
+        "max_draw_calls": 59
+      },
+      "chapter4": {
+        "count": 1,
+        "p95_ms": 8.7686,
+        "max_ms": 8.7686,
+        "max_draw_calls": 59
+      },
+      "initialized": {
+        "count": 1,
+        "p95_ms": 20.5128,
+        "max_ms": 20.5128,
+        "max_draw_calls": 0
+      },
+      "first-tick": {
+        "count": 1,
+        "p95_ms": 128.2781,
+        "max_ms": 128.2781,
+        "max_draw_calls": 59
+      }
+    },
+    "during_startup_explore_imports": {}
+  },
+  "direct-after": {
+    "events": {
+      "loading-visible": 368.4438,
+      "construct-start": 373.6554,
+      "construct-end": 9058.44,
+      "select-start": 9075.757,
+      "select-end": 9077.7704,
+      "first-tick": 9200.3359,
+      "first-tick-return": 9209.8184,
+      "first-visible": 9210.0075,
+      "deployment-start": 9234.5326,
+      "deployment-visible": 9267.3314,
+      "start-battle": 9274.5526,
+      "combat-visible": 9322.2002
+    },
+    "frames": {
+      "combat-live": {
+        "count": 41,
+        "p95_ms": 25.236,
+        "max_ms": 54.8529,
+        "max_draw_calls": 319
+      },
+      "launch-chapter4": {
+        "count": 19,
+        "p95_ms": 16.7099,
+        "max_ms": 16.7099,
+        "max_draw_calls": 0
+      },
+      "loading": {
+        "count": 271,
+        "p95_ms": 106.8566,
+        "max_ms": 210.1732,
+        "max_draw_calls": 0
+      },
+      "deployment-live": {
+        "count": 1,
+        "p95_ms": 52.6594,
+        "max_ms": 52.6594,
+        "max_draw_calls": 59
+      },
+      "chapter4": {
+        "count": 1,
+        "p95_ms": 4.8918,
+        "max_ms": 4.8918,
+        "max_draw_calls": 59
+      },
+      "initialized": {
+        "count": 1,
+        "p95_ms": 20.8316,
+        "max_ms": 20.8316,
+        "max_draw_calls": 0
+      },
+      "first-tick": {
+        "count": 1,
+        "p95_ms": 130.5321,
+        "max_ms": 130.5321,
+        "max_draw_calls": 59
+      }
+    },
+    "during_startup_explore_imports": {
+      "scene_new/explore-north-homes.glb": 108.0375,
+      "scene_new/explore-market.glb": 162.4489,
+      "scene_new/explore-south-homes.glb": 106.8421,
+      "scene_new/explore-outlying-buildings.glb": 160.2618
+    }
+  },
+  "fast-before": {
+    "cold_setup_and_start": [
+      {
+        "round": "1",
+        "stage": "setup",
+        "frame": "1",
+        "frame_ms": "31.29160",
+        "lua_ms": "27.80650",
+        "panel_ms": "6.12140",
+        "voxel_ms": "0.59100",
+        "cache": "none",
+        "batch": "false",
+        "model_ms": "5.20410",
+        "models": "128",
+        "overview_ms": "0.00000",
+        "overview_models": "0",
+        "tactics_ms": "16.41270"
+      },
+      {
+        "round": "1",
+        "stage": "start",
+        "frame": "1",
+        "frame_ms": "31.85950",
+        "lua_ms": "25.99940",
+        "panel_ms": "10.30620",
+        "voxel_ms": "8.13070",
+        "cache": "loading",
+        "batch": "false",
+        "model_ms": "2.99650",
+        "models": "82",
+        "overview_ms": "1.79510",
+        "overview_models": "46",
+        "tactics_ms": "8.52720"
+      }
+    ],
+    "cold_setup_breakdown": {
+      "BattleField.update": {
+        "calls": 2,
+        "elapsed_ms": 9.1284
+      },
+      "model": {
+        "calls": 128,
+        "elapsed_ms": 5.2041
+      },
+      "battle_begin": {
+        "calls": 1,
+        "elapsed_ms": 11.9161
+      }
+    },
+    "wave3_p95_ms": 20.9619,
+    "peak_living_actors": 186,
+    "rally": [
+      {
+        "round": "1",
+        "stage": "fort",
+        "x": "148.29050000",
+        "z": "34.61564000",
+        "map_clear_calls": "50"
+      },
+      {
+        "round": "2",
+        "stage": "fort",
+        "x": "148.29050000",
+        "z": "34.61564000",
+        "map_clear_calls": "50"
+      },
+      {
+        "round": "3",
+        "stage": "fort",
+        "x": "148.29050000",
+        "z": "34.61564000",
+        "map_clear_calls": "50"
+      }
+    ]
+  },
+  "fast-after": {
+    "cold_setup_and_start": [
+      {
+        "round": "1",
+        "stage": "setup",
+        "frame": "1",
+        "frame_ms": "28.94830",
+        "lua_ms": "26.19370",
+        "panel_ms": "6.04050",
+        "voxel_ms": "0.55630",
+        "cache": "none",
+        "batch": "false",
+        "model_ms": "5.54300",
+        "models": "128",
+        "overview_ms": "0.00000",
+        "overview_models": "0",
+        "tactics_ms": "15.72660"
+      },
+      {
+        "round": "1",
+        "stage": "start",
+        "frame": "1",
+        "frame_ms": "29.29530",
+        "lua_ms": "23.46020",
+        "panel_ms": "9.14610",
+        "voxel_ms": "7.41600",
+        "cache": "loading",
+        "batch": "false",
+        "model_ms": "2.78250",
+        "models": "82",
+        "overview_ms": "1.78060",
+        "overview_models": "46",
+        "tactics_ms": "7.28690"
+      }
+    ],
+    "cold_setup_breakdown": {
+      "BattleField.update": {
+        "calls": 1,
+        "elapsed_ms": 8.0489
+      },
+      "model": {
+        "calls": 128,
+        "elapsed_ms": 5.543
+      },
+      "battle_begin": {
+        "calls": 1,
+        "elapsed_ms": 7.6065
+      }
+    },
+    "wave3_p95_ms": 22.1473,
+    "peak_living_actors": 186,
+    "rally": [
+      {
+        "round": "1",
+        "stage": "fort",
+        "x": "148.29050000",
+        "z": "34.61564000",
+        "map_clear_calls": "50"
+      },
+      {
+        "round": "2",
+        "stage": "fort",
+        "x": "148.29050000",
+        "z": "34.61564000",
+        "map_clear_calls": "50"
+      },
+      {
+        "round": "3",
+        "stage": "fort",
+        "x": "148.29050000",
+        "z": "34.61564000",
+        "map_clear_calls": "50"
+      }
+    ]
+  },
+  "verified": {
+    "matching_simulation_frames": 555,
+    "compared_fields": [
+      "round",
+      "frame",
+      "clock",
+      "allies",
+      "enemies",
+      "gates_down",
+      "arrows"
+    ],
+    "practice": [
+      "explicit-entry\tPASS",
+      "initial-squad-selection-and-start\tPASS",
+      "visual-effects-bound\tPASS"
+    ],
+    "relationship_checks": 31,
+    "access": {
+      "engine": "1.10.2.7",
+      "volume": "0.0",
+      "gate_route": "true",
+      "gate_surface": "true",
+      "gate_outside_H": "1.6011",
+      "dock_aboard": "true",
+      "dock_returned": "true",
+      "wet_frames": "0",
+      "max_foot_change_per_frame_H": "0.0313"
+    },
+    "story_nodes": 32,
+    "waves": 18,
+    "rally_positions_matching_previous": 8,
+    "autosave_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802",
+    "production_sources": {
+      "BattleField.lua": "11f4b4f145505a749558d4e6f6e58716fc0d6fc431c4df7197615f6ca8074aae",
+      "BattleTactics.lua": "d7403f43bf187a455cf64b57274c10d98a6c17b214a9bca57ba5f2eed834ad5f",
+      "DistantVillage.lua": "0a5ede2603888840cb9f6a39a51234c3fa04b1a2a49ae6744dc144f510c08ed9"
+    }
+  }
+}

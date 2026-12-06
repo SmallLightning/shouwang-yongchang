@@ -1,17 +1,31 @@
--- A packable reed mat laid over the stone landing. Top of the weave is 0.041H.
+local D=require("Dora")
+-- The original outline and 0.041 H top still drive the hero's contact pose.
 local R={top=.041}
 function R.install(c)
  local p=require("registry_data").spawn
- local parts=c.fixedChapterProps
- local function add(...) parts[#parts+1]=c.h.s:part(c.g.root,...) end
- add(p[1],.033,p[2],1.06,.012,1.82,0xb59c70)
- for j=0,9 do add(p[1],.0395,p[2]-.81+j*.18,1.04,.003,.020,0x947b54) end
- for _,side in ipairs({-1,1}) do add(p[1]+side*.49,.0395,p[2],.022,.003,1.78,0x826e51) end
- c.fixedChapterProps=nil
+ local mat=assert(D.Model3D("scene_new/props_r04/landing-sleeping-mat.glb"))
+ c.g.root:addChild(mat)
+ mat.position=D.Vec3(p[1],.027,p[2])
+ c.sleepingMat=mat
+ mat.visible=false
 end
-function R.lift(x,z)
+function R.lift(c,x,z)
+ if not c.sleepingMat.visible then return 0 end
  local p=require("registry_data").spawn
  local dx,dz=math.abs(x-p[1]),math.abs(z-p[2])
  return R.top*math.max(0,math.min(1,(.53-dx)/.10,(.91-dz)/.10))
 end
+
+function R.sync(c)
+ local story=c.g.story
+ local page=story.page
+ local introductory=page=="序章" or page=="命名"
+  or story.step==1 and (page=="探索" or page=="交谈")
+ local map=c.g.map
+ -- Leave the mat under the player until the last foot contact clears its taper.
+ local leaving=story.step==2 and page=="探索" and R.lift(c,map.x,map.y)>0
+ local visible=introductory or leaving
+ if c.sleepingMat.visible~=visible then c.sleepingMat.visible=visible end
+end
+
 return R

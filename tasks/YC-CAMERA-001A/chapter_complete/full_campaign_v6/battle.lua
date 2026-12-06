@@ -24,7 +24,17 @@ function B:order(i,z)
     u.to=z
     if self.phase=="部署" then
         u.zone=z;u.eta=0;u.duration=0;u.path=nil;require("Battalions").arrange(self)
-        for _,a in ipairs(self.allies) do local stationed=self.units[a.squad];if stationed.eta==0 then local p=People.home(stationed,a.slot);a.x,a.z=p.x,p.z;a.groundX=nil end end
+        for _,a in ipairs(self.allies) do
+            local stationed=self.units[a.squad]
+            if stationed.eta==0 then
+                local p=People.home(stationed,a.slot)
+                a.x,a.z=p.x,p.z
+                if self.surfaceMap then a.floorY=self.surfaceMap:elevation(p.x,p.z) end
+                -- Deployment places a unit at its assigned post without walking from the old one.
+                a.groundX,a.groundZ=nil,nil
+                a.sceneX,a.sceneZ=p.x,p.z
+            end
+        end
     else
         u.path=March[u.zone][z];u.duration=u.path.length/self:marchSpeed(u);u.eta=u.duration
     end

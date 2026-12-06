@@ -1,0 +1,92 @@
+{
+  "north-court-home-01": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "north-court-home-02": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "north-house-01": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "north-house-02": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "north-house-03": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "ancestral-main": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "smith-main": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "south-house-01": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "south-house-02": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "south-house-03": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "granary-main": {
+    "added_triangles": 360,
+    "normal_projection_fraction": 1.0
+  },
+  "tactical-scene": {
+    "added_triangles": 3960,
+    "atlas_tile": 96,
+    "buildings": [
+      "north-court-home-01",
+      "north-court-home-02",
+      "north-house-01",
+      "north-house-02",
+      "north-house-03",
+      "ancestral-main",
+      "smith-main",
+      "south-house-01",
+      "south-house-02",
+      "south-house-03",
+      "granary-main"
+    ]
+  },
+  "explore-north-homes": {
+    "added_triangles": 1800,
+    "atlas_tile": 112,
+    "buildings": [
+      "north-court-home-01",
+      "north-court-home-02",
+      "north-house-01",
+      "north-house-02",
+      "north-house-03"
+    ]
+  },
+  "explore-south-homes": {
+    "added_triangles": 1080,
+    "atlas_tile": 112,
+    "buildings": [
+      "south-house-01",
+      "south-house-02",
+      "south-house-03"
+    ]
+  },
+  "explore-outlying-buildings": {
+    "added_triangles": 1080,
+    "atlas_tile": 112,
+    "buildings": [
+      "ancestral-main",
+      "smith-main",
+      "granary-main"
+    ]
+  }
+}

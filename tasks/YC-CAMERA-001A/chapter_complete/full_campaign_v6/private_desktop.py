@@ -18,6 +18,8 @@ p=PI()
 args=[sys.executable,'-B',str(Path(__file__).with_name('window_playtest.py')),*sys.argv[1:]]
 if sys.argv[1]=='--run':
     args=['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(Path(__file__).with_name('run.ps1')),'-Mode',sys.argv[2],*sys.argv[3:]]
+elif sys.argv[1]=='--script':
+    args=['pwsh.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(Path(sys.argv[2]).resolve(strict=True)),*sys.argv[3:]]
 cmd=ct.create_unicode_buffer(subprocess.list2cmdline(args))
 os.environ['YC_PRIVATE_DESKTOP']=name
 k.CreateProcessW.argtypes=[wt.LPCWSTR,wt.LPWSTR,ct.c_void_p,ct.c_void_p,wt.BOOL,wt.DWORD,ct.c_void_p,wt.LPCWSTR,ct.POINTER(SI),ct.POINTER(PI)]

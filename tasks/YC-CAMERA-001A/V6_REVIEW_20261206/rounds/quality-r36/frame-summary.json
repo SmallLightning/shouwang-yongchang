@@ -1,0 +1,42 @@
+{
+  "masonry-before": {
+    "works": {
+      "frames": 375,
+      "P50_ms": 17.46,
+      "P95_ms": 18.09,
+      "P99_ms": 18.92,
+      "over_33_4_ms": 0,
+      "median_draw_calls": 280,
+      "median_triangles": 337505
+    },
+    "raised": {
+      "frames": 375,
+      "P50_ms": 16.82,
+      "P95_ms": 18.87,
+      "P99_ms": 20.02,
+      "over_33_4_ms": 0,
+      "median_draw_calls": 276,
+      "median_triangles": 359985
+    }
+  },
+  "masonry-after": {
+    "works": {
+      "frames": 375,
+      "P50_ms": 19.01,
+      "P95_ms": 23.11,
+      "P99_ms": 30.46,
+      "over_33_4_ms": 1,
+      "median_draw_calls": 282,
+      "median_triangles": 294983
+    },
+    "raised": {
+      "frames": 375,
+      "P50_ms": 17.71,
+      "P95_ms": 19.26,
+      "P99_ms": 20.87,
+      "over_33_4_ms": 0,
+      "median_draw_calls": 278,
+      "median_triangles": 294645
+    }
+  }
+}

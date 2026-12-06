@@ -17,7 +17,7 @@ function FX:emit(kind,a)
  end
  local yaw=a.yaw or 0;local forward=kind=="spark" and .40 or 0
  if kind=="heavy" then slot.node:getMaterial(0).baseColor=D.Color(0xffdc7852) end
- slot.floor=a.footY or a.floorY or 0;slot.x=a.x+math.sin(yaw)*forward;slot.z=a.z+math.cos(yaw)*forward
+ slot.floor=a.footY or a.bridgeFootY or a.floorY or 0;slot.x=a.x+math.sin(yaw)*forward;slot.z=a.z+math.cos(yaw)*forward
  slot.yaw=yaw+(kind=="slash" and ((a.chain or 1)%2==0 and -.75 or .7) or 0);slot.t=0;slot.node.visible=true
  self.serial=self.serial+1;self.seen[kind]=self.serial
  if kind=="jade" then self.jadeTime=lengths.jade end

@@ -1,6 +1,8 @@
 local D=require("Dora")
 local siegeDressing=require("SiegeDressing")
 local wallRun=require("WallRun")
+local landingMat=require("R2Mat")
+local ledgeDrop=.38
 local C=require("registry_data")
 local router=require("ChapterAudioRouter")
 local explorationAudio=require("ExplorationAudio")
@@ -66,8 +68,11 @@ local function install(c)
   if event=="JADE_SETTLE" and self.h.dir.active and self.h.dir.shot[1]=="06" then router.dispatch(self,"MUS_THEME_JADE_TAIL") end
   local tag=event
   if event=="FOOT_L_CONTACT" or event=="FOOT_R_CONTACT" then
-   local zone=feature(self);tag="HERO_FOOTSTEP_"..(self.g.inside or zone=="DOCK" and "WOOD" or (zone=="FARMLAND" or zone=="FUTURE_FORT" or zone=="TRAINING_GROUND") and "SOIL" or "STONE")
-   if self.g.inside then tag="HERO_FOOTSTEP_WOOD" end
+   local zone=feature(self)
+   local fallback=self.g.inside and explorationAudio.surface(self,zone)
+    or zone=="DOCK" and "WOOD"
+    or (zone=="FARMLAND" or zone=="FUTURE_FORT" or zone=="TRAINING_GROUND") and "SOIL" or "STONE"
+   tag="HERO_FOOTSTEP_"..fallback
    if explorationAudio.enabled(self) then
     if self.airAge or self.exploreLandSound then return end
     local surface=explorationAudio.surface(self,zone)
@@ -85,7 +90,7 @@ local function install(c)
  end
  require("ChapterProps")(c)
  c.dressing=require("QualityVillage").new(c)
- require("R2Mat").install(c)
+ landingMat.install(c)
  c.road=require("RoadLife").new(c)
  c.avatar=require("HeroActor").new(c)
  c.h.dir.visualHero=c.avatar
@@ -110,6 +115,25 @@ local function install(c)
   return true,id
  end
  c.calendar=require("R6Presentation").calendar(c)
+ local follow=c.g.cam.update
+ function c.g.cam:update(dt,position)
+  local height=c.fallCameraHeight
+  local edge=c.fallCameraEdge
+  if not height and edge and edge-position.y>ledgeDrop then height=edge end
+  local rig=c.h.r
+  if height and height>position.y then
+   rig.ledgeLowerY=position.y+rig.offset
+   if edge then
+    local g=c.g
+    local speed=math.sqrt(g.vx*g.vx+g.vz*g.vz)
+    local lead=speed>.001 and .28/speed or 0
+    rig.ledgeProbeX,rig.ledgeProbeZ=position.x+g.vx*lead,position.z+g.vz*lead
+   end
+   position=D.Vec3(position.x,height,position.z)
+  end
+  follow(self,dt,position)
+  rig.ledgeLowerY,rig.ledgeProbeX,rig.ledgeProbeZ=nil,nil,nil
+ end
  local advance=c.tick
  function c:tick(dt,i,draw)
   self.exploreLandSound=nil
@@ -117,6 +141,7 @@ local function install(c)
   motion.speed,motion.intent,motion.pivot=0,false,false
   require("BagItems").update(self.g)
   local current=self.g.story
+  landingMat.sync(self)
   if self.calendarStory~=current then
    self.calendarStory=current;self.calendarDay=current.day;self.firstDawn=false
   end
@@ -126,6 +151,7 @@ local function install(c)
   end
   self.calendarDay=current.day
   if self.calendar.active then
+   if draw and not i.skip then self.dressing:prepareUpcomingBattle() end
    if draw then self.panel(dt,{}) end
    self.calendar:update(dt,i.skip);router.update(self,dt,feature(self));return
   end
@@ -141,6 +167,7 @@ local function install(c)
    end
    self.panel(dt,i)
    if page~="hud" or self.h.ui.page~="hud" or self.g.uiState.consumed then
+    landingMat.sync(self)
     self.g.vx,self.g.vz=0,0;tickEvents(self,old,snapshot(self));router.update(self,dt,feature(self));return
    end
   end
@@ -168,6 +195,7 @@ local function install(c)
   local canJump=h.ui:ownsWorld() and not h.dir.active and not self.homeMenu and not g.uiState.modal and
    ((not fighting and g.story.page=="探索") or (fighting and fighting.phase=="交战" and fighting.heroMode and fighting.hero.hp>0))
   if not canJump and (h.dir.active or fighting and fighting.phase~="交战") then self.airAge=nil;self.air=0;self.exploreJumpSound=nil end
+  if not self.airAge then self.passiveDrop=nil end
   local ax,az=fighting and fighting.hero.x or g.map.x,fighting and fighting.hero.z or g.map.y
   local beforeFloor=g.map:elevation(ax,az)
   if i.jump and canJump and not self.airAge then
@@ -191,7 +219,7 @@ local function install(c)
    if flight>=.62 and (self.air<=.05 or flight>=1.15) then
     if explorationAudio.enabled(self) then landed=true
     else self:emit(g.inside and "HERO_FOOTSTEP_WOOD" or "HERO_FOOTSTEP_STONE") end
-    self.airAge=nil;self.launchFloor=nil;self.air=0
+    self.airAge=nil;self.launchFloor=nil;self.air=0;self.passiveDrop=nil
    end
   end
   if not fighting and not h.dir.active then
@@ -201,10 +229,17 @@ local function install(c)
   g.footOffset=self.air or 0
   if fighting then fighting.hero.footY=g.map:elevation(fighting.hero.x,fighting.hero.z)+g.footOffset end
   g.itemToast=math.max(0,(g.itemToast or 0)-dt)
+  if not fighting and canJump then
+   -- The follow adapter runs after horizontal movement, before passive fall detection.
+   if not self.airAge then self.fallCameraEdge=beforeFloor
+   elseif self.passiveDrop then self.fallCameraHeight=beforeFloor+self.air end
+  end
   advance(self,dt,i,draw)
+  self.fallCameraEdge,self.fallCameraHeight=nil,nil
+  landingMat.sync(self)
   local endX,endZ=fighting and fighting.hero.x or g.map.x,fighting and fighting.hero.z or g.map.y
-  if not self.airAge and canJump and beforeFloor-g.map:elevation(endX,endZ)>.38 then
-   self.airAge=.41;self.launchFloor=beforeFloor-11.25*.31*.31
+  if not self.airAge and canJump and beforeFloor-g.map:elevation(endX,endZ)>ledgeDrop then
+   self.airAge=.41;self.launchFloor=beforeFloor-11.25*.31*.31;self.passiveDrop=true
   end
   if self.airAge and self.launchFloor then
    local x,z=fighting and fighting.hero.x or g.map.x,fighting and fighting.hero.z or g.map.y

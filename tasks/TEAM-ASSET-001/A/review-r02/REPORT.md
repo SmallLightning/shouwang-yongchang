@@ -23,7 +23,7 @@
 
 [23 项逐项复核](ASSET_REVIEW.md) · [机读复核表](ASSET_REVIEW.json) · [待签事项](PENDING.md)
 
-[Dora 实机录像](dora/DORA_DEMO.mp4) · [原试景和证据](dora/scene/README.md) · [已上传的走步、屈膝和衣摆修订](../../../../asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md)
+[Dora 实机走步定帧](dora/scene/SCREEN_Walk.png) · [原试景和证据](dora/scene/README.md) · [已上传的走步、屈膝和衣摆修订](../../../../asset_records/models/3D-NPC-003_v02/evidence/dora-motion/REPORT.md)
 
 [补拍清单](SUPPLEMENTAL_BLOCKBENCH_QA.json) · [王叔果单列审图](character-reviews/3D-NPC-004.md) · [宁村来客单列审图](character-reviews/3D-NPC-015.md)
 

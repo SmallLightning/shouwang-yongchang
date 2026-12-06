@@ -1,0 +1,545 @@
+{
+  "eaves": {
+    "models/north-court-home-02_roof.glb": {
+      "inserted_triangles": 32,
+      "draws": 1,
+      "tile_px": 224
+    },
+    "scene_new/explore-north-homes.glb": {
+      "inserted_triangles": 32,
+      "draws": 3,
+      "tile_px": 224
+    },
+    "scene_new/tactical-scene.glb": {
+      "inserted_triangles": 32,
+      "draws": 3,
+      "tile_px": 112
+    }
+  },
+  "doors": {
+    "north-court-home-01": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.54,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.53,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.12,
+          0,
+          0.039
+        ],
+        "max": [
+          1.151,
+          1.53,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.516,
+          0.039
+        ],
+        "max": [
+          1.154,
+          1.556,
+          0.079
+        ]
+      }
+    ],
+    "north-court-home-02": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.48,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.47,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.04,
+          0,
+          0.039
+        ],
+        "max": [
+          1.071,
+          1.47,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.456,
+          0.039
+        ],
+        "max": [
+          1.074,
+          1.496,
+          0.079
+        ]
+      }
+    ],
+    "north-house-01": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.52,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.51,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.02,
+          0,
+          0.039
+        ],
+        "max": [
+          1.051,
+          1.51,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.496,
+          0.039
+        ],
+        "max": [
+          1.054,
+          1.536,
+          0.079
+        ]
+      }
+    ],
+    "ancestral-main": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.9,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.89,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.9,
+          0,
+          0.039
+        ],
+        "max": [
+          1.931,
+          1.89,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.876,
+          0.039
+        ],
+        "max": [
+          1.934,
+          1.916,
+          0.079
+        ]
+      }
+    ],
+    "smith-main": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.65,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.64,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.44,
+          0,
+          0.039
+        ],
+        "max": [
+          1.471,
+          1.64,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.626,
+          0.039
+        ],
+        "max": [
+          1.474,
+          1.666,
+          0.079
+        ]
+      }
+    ],
+    "market-row-01": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.58,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.57,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.14,
+          0,
+          0.039
+        ],
+        "max": [
+          1.171,
+          1.57,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.556,
+          0.039
+        ],
+        "max": [
+          1.174,
+          1.596,
+          0.079
+        ]
+      }
+    ],
+    "market-row-02": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.58,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.57,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.14,
+          0,
+          0.039
+        ],
+        "max": [
+          1.171,
+          1.57,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.556,
+          0.039
+        ],
+        "max": [
+          1.174,
+          1.596,
+          0.079
+        ]
+      }
+    ],
+    "south-house-01": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.52,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.51,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.02,
+          0,
+          0.039
+        ],
+        "max": [
+          1.051,
+          1.51,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.496,
+          0.039
+        ],
+        "max": [
+          1.054,
+          1.536,
+          0.079
+        ]
+      }
+    ],
+    "granary-main": [
+      {
+        "name": "Hinge stile",
+        "min": [
+          -0.005,
+          0,
+          0.016
+        ],
+        "max": [
+          0.042,
+          1.7,
+          0.064
+        ]
+      },
+      {
+        "name": "Hinge rebate",
+        "min": [
+          0.041,
+          0,
+          0.039
+        ],
+        "max": [
+          0.068,
+          1.69,
+          0.063
+        ]
+      },
+      {
+        "name": "Latch rebate",
+        "min": [
+          1.62,
+          0,
+          0.039
+        ],
+        "max": [
+          1.651,
+          1.69,
+          0.08
+        ]
+      },
+      {
+        "name": "Head rebate",
+        "min": [
+          -0.014,
+          1.676,
+          0.039
+        ],
+        "max": [
+          1.654,
+          1.716,
+          0.079
+        ]
+      }
+    ]
+  },
+  "leaves": {
+    "north-court-home-01": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "north-court-home-02": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "north-house-01": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "ancestral-main": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "smith-main": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "market-row-01": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "market-row-02": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "south-house-01": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    },
+    "granary-main": {
+      "added_triangles": 12,
+      "atlas_tile": 128
+    }
+  }
+}

@@ -15,7 +15,7 @@ function T:overview()
   self.tx,self.tz,self.tdist,self.tpitch,self.tyaw=91,57,110,1.02,.48
  else self.tx,self.tz,self.tdist,self.tpitch,self.tyaw=95,65,78,.93,.05 end
 end
-function T:begin(b)
+function T:begin(b,stream,updatingFrame)
  -- The chapter fade may still be rendering the previous era on direct entry.
  local stage=self.c:prepareBattleRoutes()
  b.fortStage=stage;b.surfaceMap=self.c.g.map
@@ -36,22 +36,32 @@ function T:begin(b)
  if not self.c.g.story.optional.r8Guide and not self.c.g.story.optional.spotSkip then self.tutorial=1 end
  self.followDistance=4.5;self.c.airAge=nil;self.c.air=0;D.View.fieldOfView=52
  local march=require("march");local front=march[1][1].points[1]
- local v=require("CombatPeople").bearing[1]
- local best,rank
+ local bearing=require("CombatPeople").bearing
+ local v=bearing[1]
+ local candidates={}
  for _,depth in ipairs({7,8,9}) do for lateral=-5,5 do
   local dx,dz=-v[1]*depth+v[2]*lateral,-v[2]*depth-v[1]*lateral
-  local clear=true
-  for j=1,24 do if not self.c.g.map:clear(front[1]+dx*j/24,front[2]+dz*j/24) then clear=false;break end end
-  if clear then
-   local x,z=front[1]+dx,front[2]+dz
-   local safety=100
-   for n=1,3 do local p=march[n][n].points[1];local bearing=require("CombatPeople").bearing[n]
-    safety=math.min(safety,((x-p[1]-5*bearing[1])^2+(z-p[2]-5*bearing[2])^2)^.5)
-   end
-   local score=safety-.14*math.abs(lateral)
-   if not rank or score>rank then rank=score;best={x,z} end
+  local x,z=front[1]+dx,front[2]+dz
+  local safety=100
+  for n=1,3 do local p=march[n][n].points[1];local d=bearing[n]
+   safety=math.min(safety,((x-p[1]-5*d[1])^2+(z-p[2]-5*d[2])^2)^.5)
   end
+  candidates[#candidates+1]={dx=dx,dz=dz,score=safety-.14*math.abs(lateral),order=#candidates+1}
  end end
+ -- Ranking is independent of the route test. Keep the old scan order for ties.
+ table.sort(candidates,function(a,b)
+  if a.score==b.score then return a.order<b.order end
+  return a.score>b.score
+ end)
+ local map=self.c.g.map
+ local best
+ for _,point in ipairs(candidates) do
+  local clear=true
+  for j=1,24 do
+   if not map:clear(front[1]+point.dx*j/24,front[2]+point.dz*j/24) then clear=false;break end
+  end
+  if clear then best={front[1]+point.dx,front[2]+point.dz};break end
+ end
  if best then b.hero.x,b.hero.z=best[1],best[2] else
   local p=march[4][4].points[1];b.hero.x,b.hero.z=p[1],p[2]
  end
@@ -63,7 +73,9 @@ function T:begin(b)
  self.tx,self.tz,self.tyaw,self.tpitch,self.tdist=self.x,self.z,self.yaw,self.pitch,self.dist
  if self.c.avatar then self.c.avatar.anchor:removeFromParent(false);self.c.g.root:addChild(self.c.avatar.anchor) end
  b.fortHeight=stage=="fort" and 2.25 or stage=="raised" and 1.55 or stage=="works" and .65 or 0
- self:overview();self.pathQuery=nil;self.lastZone=nil;self.c.dressing:battleMode(true);self.field=Field.new(self.c.g.root);self.field.map=self.c.g.map;self.lod=require("OverviewLOD").new(self.c,self.field);self.field:update(b,1,0)
+ self:overview();self.pathQuery=nil;self.lastZone=nil;self.c.dressing:battleMode(true,stream);self.field=Field.new(self.c.g.root);self.field.map=self.c.g.map;self.lod=require("OverviewLOD").new(self.c,self.field)
+ -- An entry tick draws once after establishing its camera. Only seed the data its input needs.
+ if updatingFrame then self.field:prepareInput(b) else self.field:update(b,1,0) end
  self.blockUntilUp=true;self.pressOwned=false;self.prevLeft=false;self.blend=0
  h.r.mode="battle";h.ui:flush();h.caption.node.visible=false
  self.c.log("tactical enter wave count="..b.waves.." original map and encounter retained")
@@ -265,7 +277,7 @@ function T:pointer(i,world)
 end
 function T:frame(dt,i,draw)
  local g,h=self.c.g,self.c.h
- if not self.b then if not g.story.battle then return false end;self:begin(g.story.battle) end
+ if not self.b then if not g.story.battle then return false end;self:begin(g.story.battle,draw,true) end
  local b=self.b
  if self.pathQuery then
   local started=D.App.runningTime;local okay,err=coroutine.resume(self.pathQuery)

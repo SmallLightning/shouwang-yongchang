@@ -25,8 +25,6 @@ ASSETS = {
     "quality_models/moored-skiff.glb": {"wood": [3, 4, 5, 6], "fibre": [31]},
     "quality_models/dock-landing-tiles.glb": {"wood": [3], "tile": [13, 14, 15, 16]},
     "v3models/villa-roof.glb": {"tile": [0, 1]},
-    "v3models/carved-gallery.glb": {"wood": [0, 3], "stone": [1], "tile": [2]},
-    "v3models/villa-front.glb": {"plaster": [0], "wood": [1, 2]},
     "motion/future-gate-set.glb": FORT,
     "motion/future-gate-leaf.glb": FORT,
     "motion/future-courtyard.glb": FORT,

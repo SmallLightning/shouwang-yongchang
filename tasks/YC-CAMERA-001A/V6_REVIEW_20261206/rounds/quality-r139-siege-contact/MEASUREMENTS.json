@@ -1,0 +1,108 @@
+{
+  "before": {
+    "poses": 1413,
+    "sole_samples": 2826,
+    "clips": {
+      "Walk": 2066,
+      "Fall": 480,
+      "Idle": 280
+    },
+    "visible_shadows": 2826,
+    "origin_shadows": 2826,
+    "visible_shadow_xz_error_H": {
+      "min": 85.274856,
+      "median": 90.215202,
+      "p95": 94.675857,
+      "max": 94.89742
+    },
+    "anchor_error_H": {
+      "min": 85.276092,
+      "median": 90.216416,
+      "p95": 94.677185,
+      "max": 94.898651
+    },
+    "lowest_boot_upright_H": {
+      "min": 0.002117,
+      "median": 0.011313,
+      "p95": 0.029352,
+      "max": 0.050687
+    },
+    "lowest_boot_upright_below_zero": 0,
+    "frame_ms": {
+      "min": 16.6667,
+      "median": 16.6667,
+      "p95": 21.55939,
+      "max": 8221.6762
+    },
+    "siege_stable_frame_ms": {
+      "min": 16.6667,
+      "median": 16.6667,
+      "p95": 16.6667,
+      "max": 16.7426
+    },
+    "siege_stable_frames": 470,
+    "siege_stable_above_33_4_ms": 0,
+    "live_delta_ms": {
+      "min": 0.2474,
+      "median": 0.96765,
+      "p95": 1.571615,
+      "max": 49.0573
+    },
+    "frames": 1130
+  },
+  "installed": {
+    "poses": 1413,
+    "sole_samples": 2826,
+    "clips": {
+      "Walk": 2066,
+      "Fall": 480,
+      "Idle": 280
+    },
+    "visible_shadows": 2820,
+    "origin_shadows": 0,
+    "visible_shadow_xz_error_H": {
+      "min": 0.0,
+      "median": 2e-06,
+      "p95": 6e-06,
+      "max": 8e-06
+    },
+    "anchor_error_H": {
+      "min": 0.0,
+      "median": 1e-06,
+      "p95": 3e-06,
+      "max": 5e-06
+    },
+    "lowest_boot_upright_H": {
+      "min": 0.007999,
+      "median": 0.008,
+      "p95": 0.008,
+      "max": 0.008001
+    },
+    "lowest_boot_upright_below_zero": 0,
+    "frame_ms": {
+      "min": 16.6667,
+      "median": 16.6667,
+      "p95": 21.33982,
+      "max": 8809.8683
+    },
+    "siege_stable_frame_ms": {
+      "min": 16.6667,
+      "median": 16.6667,
+      "p95": 16.6667,
+      "max": 19.5651
+    },
+    "siege_stable_frames": 470,
+    "siege_stable_above_33_4_ms": 0,
+    "live_delta_ms": {
+      "min": 0.2523,
+      "median": 0.8828,
+      "p95": 1.64528,
+      "max": 62.1134
+    },
+    "frames": 1133
+  },
+  "same_actor_xz_and_angles": 1413,
+  "hero_and_camera_rows": 1130,
+  "pose_differences": {},
+  "pose_max_deltas_H": {}
+}

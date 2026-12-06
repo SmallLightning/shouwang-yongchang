@@ -1,0 +1,34 @@
+{
+  "shared_seam_samples": 85,
+  "seam_normal_max_before": 0.029550589621067047,
+  "seam_normal_max_after": 0.0,
+  "luma_strip_before": {
+    "upper_8bit": 109.6948572,
+    "lower_8bit": 129.96310251666665,
+    "absolute_gap": 20.26824531666665
+  },
+  "luma_strip_after": {
+    "upper_8bit": 111.88089698333332,
+    "lower_8bit": 111.46646285000001,
+    "absolute_gap": 0.4144341333333017
+  },
+  "before": {
+    "frames": 256,
+    "p95_ms": 16.6667,
+    "draw_calls": 251,
+    "triangles": 310384,
+    "long_frames": 0
+  },
+  "after": {
+    "frames": 256,
+    "p95_ms": 16.6667,
+    "draw_calls": 251,
+    "triangles": 310384,
+    "long_frames": 0
+  },
+  "unchanged_footing_water_probes": 396,
+  "relations": 31,
+  "journey_nodes": 32,
+  "journey_waves": 18,
+  "save_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802"
+}

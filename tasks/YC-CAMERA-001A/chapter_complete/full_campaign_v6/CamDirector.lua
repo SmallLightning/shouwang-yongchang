@@ -35,9 +35,8 @@ function T:finish(why)
  if self.memory then self.memory.root.visible=false end
  self.active=false;self.waiting=false;self.finishes=self.finishes+1
  local h=self.s.hero;h.x,h.z,h.heading=table.unpack(self.foot)
- self.s:tickActor(h,"idle",0);self.s.gate.angleY=0;self.s.rope.angleY=0
- h.jade:getMaterial(0).emissive=D.Color3(0)
- for _,n in ipairs(self.s.trainingProps) do n.visible=false end
+ self.s:tickActor(h,"idle",0)
+ if self.workRope then self.workRope.angleY=0 end
  for _,a in pairs(self.s.actors) do self.s:tickActor(a,"idle",0) end
  for i,n in ipairs(self.s.fragments) do n.position=restFragment(self.s,i) end
  self.r:restore(self.saved);self.log("director exit "..why.." restored foot and orbit")
@@ -66,13 +65,10 @@ function T:update(dt)
  self.s:tickActor(self.s.actors.boatman,(act=="rope" or act=="signal") and act or "listen",self.elapsed)
  self.s:tickActor(self.s.actors.de,act=="signal" and "signal" or "listen",self.elapsed)
  self.s:tickActor(self.s.actors.instructor,act=="drill" and "signal" or "idle",self.elapsed)
- for i,n in ipairs(self.s.trainingProps) do n.visible=act=="drill" and i==math.min(3,1+math.floor(u*3)) end
- local pendant=h.jade:getMaterial(0);pendant.emissive=D.Color3((act=="jade" or act=="rewind") and 0x3e9775 or 0)
- if act=="rope" then local rope=self.workRope or self.s.rope;rope.angleY=12*math.sin(self.elapsed*3) end
- if act=="breach" then self.s.gate.angleY=-72*f end
+ if act=="rope" and self.workRope then self.workRope.angleY=12*math.sin(self.elapsed*3) end
  if act=="rewind" then
   local released=not self.visualHero or self.visualHero.clip=="Rewind" and self.visualHero.node.elapsed>=41/30
-  local r=self.i==5 and math.min(1,u/.8)^1.35 or released and f or 0;self.s.gate.angleY=-72*(1-r)
+  local r=self.i==5 and math.min(1,u/.8)^1.35 or released and f or 0
   for i,n in ipairs(self.s.fragments) do
    local rest=restFragment(self.s,i)
    n.position=D.Vec3(rest.x,rest.y+(1+i%3*.3)*r,rest.z-1.5*r)

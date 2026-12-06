@@ -1,0 +1,44 @@
+area	probe	pass	observed
+dock	port-foredeck	true	reached=false stop=50.515,50.418 y=0.000
+dock	port-quarter	true	reached=false stop=49.460,50.369 y=0.000
+dock	starboard-quarter	true	reached=false stop=49.170,51.942 y=0.000
+dock	bow-side	true	reached=false stop=51.591,50.888 y=0.000
+dock	under-canopy	true	reached=false stop=50.274,51.180 y=0.156
+dock	still-supported-at-canopy	true	end 50.274,51.180 y=0.156
+dock	starboard-beside-board	true	reached=false stop=50.782,51.815 y=0.000
+dock	ramp-both-directions	true	end 51.120,53.250 y=0.035
+dock	stone-steps-contact	true	0.126,0.126,0.049,0.000,0.049,0.126,0.126
+dock	legacy-saved-inside-skiff	true	restore 50.515,51.180 y=0.156
+market	notice-board	true	offer at board and solid face
+yard	drill-post	true	post center
+alert	fixture-77-73.5	true	fixture core
+alert	fixture-77-72.65	true	fixture core
+alert	fixture-88.25-49.5	true	fixture core
+alert	fixture-89.75-49.5	true	fixture core
+alert	fixture-94-53.75	true	fixture core
+alert	fixture-94-52.9	true	fixture core
+modern	fixture-46.75-63.25	true	base or foot
+modern	fixture-46.75-64.28	true	base or foot
+modern	fixture-81-71.25	true	base or foot
+modern	fixture-81-70.22	true	base or foot
+modern	fixture-112.75-40	true	base or foot
+modern	fixture-111.02-40.45	true	base or foot
+modern	fixture-149.43-27.9	true	base or foot
+modern	fixture-149.43-28.93	true	base or foot
+modern	gate-side-approach-27.9	true	end 149.430,28.980 y=0.000
+modern	gate-side-approach-28.93	true	end 149.970,29.286 y=0.000
+modern	gate-route	true	crossing 148.703,23.548 y=0.000
+modern	gate-no-reach-from-stairs	true	stair 146.480,25.780 y=2.250
+modern	gate-occupancy-1	true	held=true closedAfterLeaving=true
+modern	gate-occupancy-2	true	held=true closedAfterLeaving=true
+modern	gate-occupancy-3	true	held=true closedAfterLeaving=true
+landmarks	echo-1	true	visible=true prompt=true support=true
+landmarks	echo-2	true	visible=true prompt=true support=true
+landmarks	echo-3	true	visible=true prompt=true support=true
+landmarks	echo-4	true	visible=true prompt=true support=true
+home	build-cells-vs-crops	true	pairs=0 cells=50
+home	nearest-crop-only	true	visible choices=1
+home	every-crop-reachable	true	reachable=12/12
+home	outdoor-placement-and-save	true	reject=true placed=true collision=true reload=true indoorOrigin=85.860,30.970
+home	memorial-approach	true	offer from central walk; solid at base
+door	granary-obstruction	true	front=0.18 door=1.00 roof=1.00

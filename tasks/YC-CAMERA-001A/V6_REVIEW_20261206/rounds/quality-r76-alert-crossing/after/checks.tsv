@@ -1,0 +1,24 @@
+case	pass	detail
+alert-flag-1	true	visible=true blocker=true base=0.0000 ground=0.0000 top=1.8355
+alert-flag-2	true	visible=true blocker=true base=0.0000 ground=0.0000 top=1.8355
+alert-flag-3	true	visible=true blocker=true base=0.0000 ground=0.0000 top=1.8355
+flag-rays-1	true	pole=true left=true right=true vacant=false finial=true above=false
+flag-walk-1	true	pole blocked=alert-standard side passage=true other starts=
+flag-rays-2	true	pole=true left=true right=true vacant=false finial=true above=false
+flag-walk-2	true	pole blocked=alert-standard side passage=true other starts=
+flag-rays-3	true	pole=true left=true right=true vacant=false finial=true above=false
+flag-walk-3	true	pole blocked=alert-standard side passage=true other starts=
+patrol-clearance	true	center separation 0.4035 H; fixture edge 1.4606 H; floor difference 0.000002 H; maximum step 0.0416 H
+works-flag-1	true	visible=false blocker=false base=0.0000 ground=0.0000 top=1.8355
+works-flag-2	true	visible=false blocker=false base=0.0000 ground=0.0000 top=1.8355
+works-flag-3	true	visible=false blocker=false base=0.0000 ground=0.0000 top=1.8355
+removed-native-flag-1	true	construction has no flag body
+removed-native-flag-2	true	construction has no flag body
+removed-native-flag-3	true	construction has no flag body
+hidden-patrol-1	true	construction hides alert patrol
+hidden-patrol-2	true	construction hides alert patrol
+hidden-patrol-3	true	construction hides alert patrol
+alert-flag-1	true	visible=true blocker=true base=0.0000 ground=0.0000 top=1.8355
+alert-flag-2	true	visible=true blocker=true base=0.0000 ground=0.0000 top=1.8355
+alert-flag-3	true	visible=true blocker=true base=0.0000 ground=0.0000 top=1.8355
+alert-reentered	true	3 registered flag bodies

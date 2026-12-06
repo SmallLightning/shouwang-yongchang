@@ -1,0 +1,385 @@
+{
+  "interfaces-before": {
+    "north-court-home-01": {
+      "floor_samples": 110,
+      "max_floor_error_H": 2.384185793236071e-09,
+      "max_vertical_step_H": 0.0475,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    },
+    "north-court-home-02": {
+      "floor_samples": 110,
+      "max_floor_error_H": 3.5762786898541066e-09,
+      "max_vertical_step_H": 0.03,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {
+            "0.002": 21,
+            "0.004": 21,
+            "0.005": 21,
+            "0.006": 21,
+            "0.008": 21
+          }
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {
+            "0.002": 21,
+            "0.004": 21,
+            "0.005": 21,
+            "0.006": 21,
+            "0.008": 21
+          }
+        }
+      }
+    },
+    "north-house-01": {
+      "floor_samples": 110,
+      "max_floor_error_H": 7.152557379708213e-09,
+      "max_vertical_step_H": 0.045,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    },
+    "north-house-02": {
+      "floor_samples": 110,
+      "max_floor_error_H": 7.152557379708213e-09,
+      "max_vertical_step_H": 0.045,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    },
+    "north-house-03": {
+      "floor_samples": 110,
+      "max_floor_error_H": 7.152557379708213e-09,
+      "max_vertical_step_H": 0.045,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    }
+  },
+  "interfaces-after": {
+    "north-court-home-01": {
+      "floor_samples": 110,
+      "max_floor_error_H": 2.384185793236071e-09,
+      "max_vertical_step_H": 0.0475,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    },
+    "north-court-home-02": {
+      "floor_samples": 110,
+      "max_floor_error_H": 3.5762786898541066e-09,
+      "max_vertical_step_H": 0.03,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {
+            "0.002": 21,
+            "0.004": 21,
+            "0.005": 21,
+            "0.006": 21,
+            "0.008": 21
+          }
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {
+            "0.002": 21,
+            "0.004": 21,
+            "0.005": 21,
+            "0.006": 21,
+            "0.008": 21
+          }
+        }
+      }
+    },
+    "north-house-01": {
+      "floor_samples": 110,
+      "max_floor_error_H": 7.152557379708213e-09,
+      "max_vertical_step_H": 0.045,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    },
+    "north-house-02": {
+      "floor_samples": 110,
+      "max_floor_error_H": 7.152557379708213e-09,
+      "max_vertical_step_H": 0.045,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    },
+    "north-house-03": {
+      "floor_samples": 110,
+      "max_floor_error_H": 7.152557379708213e-09,
+      "max_vertical_step_H": 0.045,
+      "eave_cross_sections": {
+        "front": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "rear": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "left": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        },
+        "right": {
+          "sample_count_at_each_height": 21,
+          "open_by_offset_H": {}
+        }
+      }
+    }
+  },
+  "closed_door_apertures": {
+    "north-court-home-01": [
+      {
+        "height_from_sill_H": 0.4,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            1.043,
+            1.139
+          ]
+        ]
+      },
+      {
+        "height_from_sill_H": 0.75,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            1.043,
+            1.139
+          ]
+        ]
+      },
+      {
+        "height_from_sill_H": 1.1,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            1.043,
+            1.139
+          ]
+        ]
+      }
+    ],
+    "north-court-home-02": [
+      {
+        "height_from_sill_H": 0.4,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            0.969,
+            1.059
+          ]
+        ]
+      },
+      {
+        "height_from_sill_H": 0.75,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            0.969,
+            1.059
+          ]
+        ]
+      },
+      {
+        "height_from_sill_H": 1.1,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            0.969,
+            1.059
+          ]
+        ]
+      }
+    ],
+    "north-house-01": [
+      {
+        "height_from_sill_H": 0.4,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            0.951,
+            1.039
+          ]
+        ]
+      },
+      {
+        "height_from_sill_H": 0.75,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            0.951,
+            1.039
+          ]
+        ]
+      },
+      {
+        "height_from_sill_H": 1.1,
+        "gaps_H": [
+          [
+            0.043,
+            0.053
+          ],
+          [
+            0.951,
+            1.039
+          ]
+        ]
+      }
+    ]
+  }
+}

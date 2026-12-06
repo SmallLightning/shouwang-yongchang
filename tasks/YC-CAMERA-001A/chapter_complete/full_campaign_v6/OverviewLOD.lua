@@ -12,8 +12,30 @@ local function poolFor(self,key)
  return pool
 end
 
+local function groupPath(key) return "overview/u"..key..".glb" end
+local preparing=false
+function L.prepareAssets(entryPaths)
+ if preparing then return end
+ local paths={}
+ for _,path in ipairs(entryPaths or {}) do
+  if D.Cache:getLoadState(path)=="none" then paths[#paths+1]=path end
+ end
+ for count=1,8 do
+  for skin=1,6 do
+   local path=groupPath(skin.."-"..count)
+   if D.Cache:getLoadState(path)=="none" then paths[#paths+1]=path end
+  end
+ end
+ if #paths==0 then return end
+ preparing=true
+ D.thread(function()
+  D.Cache:loadAsync(paths)
+  preparing=false
+ end)
+end
+
 local function addProxy(self,key,pool)
- local node=assert(D.Model3D("overview/u"..key..".glb"))
+ local node=assert(D.Model3D(groupPath(key)))
  node.visible=false;self.figures:addChild(node);pool[#pool+1]=node
  return node
 end
@@ -35,6 +57,7 @@ end
 function L:set(active)
  if active==self.active then return end
  self.active=active;self.field.remote=active;self.figures.visible=true;self.elapsed=1
+ self.c.dressing.staticWorld:setOverview(active,self.c.dressing.streamingBattle)
 end
 function L:update(b,dt)
  local pose=self.field.drawPose
@@ -57,7 +80,7 @@ function L:update(b,dt)
     or (a.x-b.hero.x)^2+(a.z-b.hero.z)^2<3^2 then return end
    a.farProxy=true
   end
-  local y=a.floorY or 0
+  local y=a.bridgeFootY or a.floorY or 0
   local key=skin..":"..math.floor(a.x/4.8)..":"..math.floor(a.z/4.8)..":"..math.floor(y/.75)
   -- A grouped silhouette can cross a parapet even if each source foot is clear.
   local bin=bins[key]
@@ -65,10 +88,11 @@ function L:update(b,dt)
    used=used+1
    bin=scratch[used]
    if not bin then bin={members={}};scratch[used]=bin end
-   bin.skin,bin.count,bin.checkSurface=skin,0,nil
+   bin.skin,bin.count,bin.checkSurface,bin.checkBridge=skin,0,nil,nil
    bins[key]=bin
   end
   bin.checkSurface=bin.checkSurface or a.wallAdjacent
+  bin.checkBridge=bin.checkBridge or a.onStoneArch or a.bridgeFootY~=nil
   bin.count=bin.count+1
   bin.members[bin.count]=a
  end
@@ -80,19 +104,21 @@ function L:update(b,dt)
  local function renderGroup(bin,first,count)
   local x,y,z,dx,dz=0,0,0,0,0
   for i=first,first+count-1 do
-   local a=bin.members[i];x=x+a.x;y=y+(a.floorY or 0);z=z+a.z
+   local a=bin.members[i];x=x+a.x;y=y+(a.bridgeFootY or a.floorY or 0);z=z+a.z
    dx=dx+math.sin(a.yaw);dz=dz+math.cos(a.yaw)
   end
   x,y,z=x/count,y/count,z/count
   local yaw=math.atan(dx,dz)
-  if bin.checkSurface and count>1 then
+  if (bin.checkSurface or bin.checkBridge) and count>1 then
    -- Use the actual bounds of overview/u*-N.glb, including the silhouette width.
    local w=.18+.24*(math.min(count,4)-1)
    local d=count>4 and .38 or .115
    local co,si=math.cos(yaw),math.sin(yaw)
    local function mismatch(sx,sz)
     local px,pz=x+co*sx+si*sz,z-si*sx+co*sz
-    local height=b.surfaceMap:fortDeck(px,pz) or 0
+    local height=b.surfaceMap:fortDeck(px,pz)
+    if not height and bin.checkBridge then height=b.surfaceMap:bridgeHeight(px,pz) end
+    height=height or 0
     return math.abs(height-y)>.025 or height==0 and b.surfaceMap:waterAt(px,pz)
    end
    if mismatch(0,0) or mismatch(w,d) or mismatch(-w,d) or mismatch(w,-d) or mismatch(-w,-d) then

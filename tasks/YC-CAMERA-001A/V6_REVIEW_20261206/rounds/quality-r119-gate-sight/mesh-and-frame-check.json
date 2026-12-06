@@ -1,0 +1,162 @@
+{
+  "frames": 100,
+  "before": {
+    "0.08": {
+      "counts": {
+        "stages/fort.glb": 5,
+        "scene_new/land_gates/main-land-gate.glb": 17
+      },
+      "frame49": {
+        "scene_new/land_gates/main-land-gate.glb": [
+          147.837222,
+          3.009,
+          25.089147
+        ]
+      }
+    },
+    "0.25": {
+      "counts": {
+        "scene_new/land_gates/main-land-gate.glb": 17
+      },
+      "frame49": {
+        "scene_new/land_gates/main-land-gate.glb": [
+          147.836237,
+          3.009,
+          25.09677
+        ]
+      }
+    },
+    "0.4": {
+      "counts": {
+        "scene_new/land_gates/main-land-gate.glb": 17
+      },
+      "frame49": {
+        "scene_new/land_gates/main-land-gate.glb": [
+          147.835179,
+          3.009,
+          25.104957
+        ]
+      }
+    },
+    "0.66": {
+      "counts": {
+        "scene_new/land_gates/main-land-gate.glb": 16
+      },
+      "frame49": {
+        "scene_new/land_gates/main-land-gate.glb": [
+          147.832727,
+          3.009,
+          25.123948
+        ]
+      }
+    },
+    "0.91": {
+      "counts": {
+        "scene_new/land_gates/main-land-gate.glb": 16
+      },
+      "frame49": {
+        "scene_new/land_gates/main-land-gate.glb": [
+          147.829118,
+          3.009,
+          25.151884
+        ]
+      }
+    }
+  },
+  "after": {
+    "0.08": {
+      "counts": {},
+      "frame49": {}
+    },
+    "0.25": {
+      "counts": {},
+      "frame49": {}
+    },
+    "0.4": {
+      "counts": {},
+      "frame49": {}
+    },
+    "0.66": {
+      "counts": {},
+      "frame49": {}
+    },
+    "0.91": {
+      "counts": {},
+      "frame49": {}
+    }
+  },
+  "eye_to_lintel_plane_at_frame49_H": {
+    "before": -0.03659619999999997,
+    "after": 6.299230308779001
+  },
+  "timings": {
+    "before": {
+      "stair_edge": {
+        "n": 100,
+        "p95_frame_ms": 17.1189,
+        "p95_logic_ms": 1.2397,
+        "peak_logic_ms": 2.2077,
+        "draw_median": 72.0,
+        "triangle_median": 159175.0
+      },
+      "fall": {
+        "n": 228,
+        "p95_frame_ms": 17.0703,
+        "p95_logic_ms": 1.1423,
+        "peak_logic_ms": 3.381,
+        "draw_median": 103.5,
+        "triangle_median": 190628.5
+      }
+    },
+    "after": {
+      "stair_edge": {
+        "n": 100,
+        "p95_frame_ms": 16.9048,
+        "p95_logic_ms": 0.8724,
+        "peak_logic_ms": 1.9191,
+        "draw_median": 69.0,
+        "triangle_median": 144943.0
+      },
+      "fall": {
+        "n": 228,
+        "p95_frame_ms": 17.1574,
+        "p95_logic_ms": 0.9734,
+        "peak_logic_ms": 2.2026,
+        "draw_median": 68.0,
+        "triangle_median": 140239.0
+      }
+    }
+  },
+  "before_frame49": {
+    "frame": "49",
+    "x": "147.3708333",
+    "z": "28.7000000",
+    "foot": "1.1718750",
+    "eye_x": "147.8466187",
+    "eye_y": "3.0444038",
+    "eye_z": "25.0163932",
+    "focus_x": "147.2874115",
+    "focus_y": "1.8918750",
+    "focus_z": "28.7000008",
+    "foot_hit": "false",
+    "knee_hit": "false",
+    "body_hit": "false",
+    "face_hit": "false"
+  },
+  "after_frame49": {
+    "frame": "49",
+    "x": "147.3708333",
+    "z": "28.7000000",
+    "foot": "1.1718750",
+    "eye_x": "147.8466187",
+    "eye_y": "3.0444038",
+    "eye_z": "32.3836083",
+    "focus_x": "147.2874115",
+    "focus_y": "1.8918750",
+    "focus_z": "28.7000008",
+    "foot_hit": "false",
+    "knee_hit": "false",
+    "body_hit": "false",
+    "face_hit": "false"
+  }
+}

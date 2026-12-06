@@ -1,0 +1,102 @@
+{
+  "engine": "1.10.2.7",
+  "view": [
+    1280,
+    720
+  ],
+  "film": {
+    "baseline": {
+      "start_on_rendered_frame": 1,
+      "wait_seconds": 0.0,
+      "first_visible_ms": 161.7591,
+      "first_visible_lua_ms": 158.4044,
+      "max_ms": 161.7591,
+      "longer_than_33_4_ms": 2,
+      "frames": 72
+    },
+    "after": {
+      "start_on_rendered_frame": 1,
+      "wait_seconds": 0.0,
+      "first_visible_ms": 16.627,
+      "first_visible_lua_ms": 2.1551,
+      "max_ms": 17.4152,
+      "longer_than_33_4_ms": 0,
+      "frames": 72
+    },
+    "home-baseline": {
+      "start_on_rendered_frame": 1,
+      "wait_seconds": 0.0,
+      "first_visible_ms": 171.0678,
+      "first_visible_lua_ms": 167.9421,
+      "max_ms": 171.0678,
+      "longer_than_33_4_ms": 2,
+      "frames": 60
+    },
+    "home-after": {
+      "start_on_rendered_frame": 67,
+      "wait_seconds": 1.0972,
+      "first_visible_ms": 16.484,
+      "first_visible_lua_ms": 1.9517,
+      "max_ms": 17.9917,
+      "longer_than_33_4_ms": 0,
+      "frames": 126
+    },
+    "home-cold-after": {
+      "start_on_rendered_frame": 165,
+      "wait_seconds": 2.7278,
+      "first_visible_ms": 16.6563,
+      "first_visible_lua_ms": 1.7703,
+      "max_ms": 19.031,
+      "longer_than_33_4_ms": 0,
+      "frames": 224
+    }
+  },
+  "lead_in": {
+    "baseline": {
+      "patrol-approach": {
+        "max_ms": 27.3102,
+        "median_ms": 16.646
+      },
+      "previous-node": {
+        "max_ms": 19.4491,
+        "median_ms": 16.644
+      },
+      "exploration": {
+        "max_ms": 18.5954,
+        "median_ms": 16.652
+      },
+      "dialogue": {
+        "max_ms": 19.7023,
+        "median_ms": 16.652
+      },
+      "map-settle": {
+        "max_ms": 1640.0752,
+        "median_ms": 16.651
+      }
+    },
+    "after": {
+      "patrol-approach": {
+        "max_ms": 21.0977,
+        "median_ms": 16.644
+      },
+      "previous-node": {
+        "max_ms": 19.783,
+        "median_ms": 16.618
+      },
+      "exploration": {
+        "max_ms": 17.5379,
+        "median_ms": 16.641
+      },
+      "dialogue": {
+        "max_ms": 17.9417,
+        "median_ms": 16.64
+      },
+      "map-settle": {
+        "max_ms": 1522.9526,
+        "median_ms": 16.661
+      }
+    }
+  },
+  "relationship_checks": 31,
+  "contact": "ended=true next=32 parade_frames=450 feast_frames=239 min_actor_separation=0.47401 blocked_samples=0 first_blocked= last_blocked= min_pole_foot=0.08755 max_palm_error=0.00000 max_sleeve_error=0.00001 interval=[0.20470,0.86408]"
+}

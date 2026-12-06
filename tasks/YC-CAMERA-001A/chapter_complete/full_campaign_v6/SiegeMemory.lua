@@ -5,6 +5,8 @@ local V=D.Vec3
 local arrowMotion=require("SiegeArrows")
 local dressing=require("SiegeDressing")
 local Rigid=require("RigidLocomotion")
+local BootContact=require("SiegeOuterContact")
+local guardSoles=require("SiegeGuardSoleData")
 local S={}
 local strikeArrow=42
 -- Keep the defending line clear of the fallen hero and the stonework.
@@ -12,10 +14,11 @@ local meleeMarks={
  {86.00,.70},{87.95,.68},{90.06,4.40},{92.09,.70},{94.12,.72},
  {85.42,3.28},{87.72,3.22},{92.38,3.25},{94.58,3.30},
 }
-local soles,fallen={},{}
-for _,x in ipairs({-.242,-.057,.057,.242}) do
- for _,z in ipairs({-.115,.120}) do soles[#soles+1]=V(x,0,z) end
-end
+-- The courtyard and the earth outside the wall use different ground planes.
+local outsideGround=-.013
+local outsideClearance=.015
+local guardGround=.008
+local fallen={}
 for _,extent in ipairs({{.26,1.12,.155},{.413,.91,.119},{.201,1.585,.176}}) do
  local x,y,z=table.unpack(extent)
  for _,sx in ipairs({-x,x}) do
@@ -24,19 +27,27 @@ for _,extent in ipairs({{.26,1.12,.155},{.413,.91,.119},{.201,1.585,.176}}) do
 end
 local function settle(m,fall)
  local n=m.n
- local low=math.huge
- for _,point in ipairs(soles) do low=math.min(low,n:convertToWorldSpace(point).y) end
+ -- Imported bone children do not expose their animated world transform to Lua.
+ local low=BootContact.sampleFeet(n,m.rigidClip,guardSoles,m.footContacts)
  if fall>0 then
   for _,point in ipairs(fallen) do low=math.min(low,n:convertToWorldSpace(point).y) end
  end
- n.y=.008-low
+ local lift=guardGround-low
+ n.y=n.y+lift
  for i,shade in ipairs(m.footShadows) do
-  local point=m.soleAnchors[i]:convertToWorldSpace(V(0,0,0))
-  dressing.placeContact(shade,point,math.max(0,point.y-.008))
+  local point=m.footContacts[i]
+  point.y=point.y+lift
+  dressing.placeContact(shade,point,math.max(0,point.y-guardGround))
  end
  local chest=n:convertToWorldSpace(V(0,.84,.02))
  dressing.placeContact(m.bodyShadow,chest,fall>.5 and math.max(0,chest.y-.06) or .16)
 end
+local function settleOutside(actor)
+ local minimum=BootContact.height(actor.n,actor.rigidClip)
+ actor.n.y=actor.n.y+outsideGround+outsideClearance-minimum
+ dressing.placeContact(actor.outsideShadow,actor.n.position,outsideClearance,outsideGround+.006)
+end
+
 function S.new(stage)
  local self={root=D.Node3D(),men={},arrows={},clock=0}
  stage.root:addChild(self.root)
@@ -55,13 +66,11 @@ function S.new(stage)
    end
    local actor={n=n,hilt=hilt,kind=kind,x=x+(side-1)*.36,z=z,side=side,phase=pair*.71+side*1.4,pair=pair}
    if dressed then
-    actor.soleAnchors={}
-    for i,name in ipairs({"LegL","LegR"}) do
-     local mark=D.Node3D();mark.position=V(0,-.445,.012)
-     assert(n:attachToNode(name,mark),name);actor.soleAnchors[i]=mark
-    end
+    actor.footContacts={{},{}}
     actor.footShadows={dressing.contact(self.root,.23,.29),dressing.contact(self.root,.23,.29)}
     actor.bodyShadow=dressing.contact(self.root,.39,.48)
+   elseif stage.siegeDressing and side==2 then
+    actor.outsideShadow=dressing.contact(self.root,.41,.30)
    end
    self.men[#self.men+1]=actor
   end
@@ -130,14 +139,15 @@ function S.sample(self,dt,shot,u,sound)
   local beat=t*3.5+m.phase;local side=m.side==1 and 1 or -1
   local jab=math.max(0,math.sin(beat))^3
   local fall=m.pair%4==0 and m.side==1 and math.min(1,math.max(0,(t-2.4-m.pair*.22)*2)) or 0
-  local rootY=m.footShadows and 0 or .06+.065*math.abs(math.sin(beat))-.02*fall
+  local rootY=(m.footShadows or m.outsideShadow) and 0 or .06+.065*math.abs(math.sin(beat))-.02*fall
   local x,z=m.x+.12*math.sin(beat*.65),m.z+side*(.78-.28*jab+.25*math.cos(.8*t+m.phase))
   Rigid.update(m,m.n,dt,x,z,fall>0 and "Fall" or nil,.63)
   m.n.position=V(x,rootY,z)
   local guard=m.kind==3 and math.max(0,-math.sin(beat)) or 0
   m.n.angleY=(m.side==1 and 180 or 0)+14*math.sin(beat)+26*guard
   m.n.angleX=(m.kind==3 and -9 or -33)*jab+fall*78;m.n.angleZ=6*math.cos(beat)+fall*14
-  if m.footShadows then settle(m,fall) end
+  if m.footShadows then settle(m,fall)
+  elseif m.outsideShadow then settleOutside(m) end
   if m.hilt then m.hilt.angleX=38+88*jab;m.hilt.angleZ=30-76*jab end
  end
  for id,a in ipairs(self.arrows) do

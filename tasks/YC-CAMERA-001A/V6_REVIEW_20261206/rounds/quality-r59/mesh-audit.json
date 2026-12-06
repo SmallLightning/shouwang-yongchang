@@ -1,0 +1,449 @@
+{
+  "sources": {
+    "market-display": {
+      "topology": {
+        "low_triangles": 336,
+        "high_polygons": 96768,
+        "editable_parts": 28,
+        "cage_extrusion_H": 0.011,
+        "max_ray_distance_H": 0.02
+      },
+      "uv": {
+        "density_px_per_H": 135,
+        "occupied_pixels_percent": 42.28,
+        "max_stretch_ratio": 1.0000000000000122,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 88706,
+        "baked_xy_change_gt_2_texels": 11989
+      }
+    },
+    "bamboo-divider-short": {
+      "topology": {
+        "low_triangles": 180,
+        "high_polygons": 51840,
+        "editable_parts": 15,
+        "cage_extrusion_H": 0.01,
+        "max_ray_distance_H": 0.018
+      },
+      "uv": {
+        "density_px_per_H": 190,
+        "occupied_pixels_percent": 39.16,
+        "max_stretch_ratio": 1.0000000000000164,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 90884,
+        "baked_xy_change_gt_2_texels": 10965
+      }
+    },
+    "bamboo-divider-long": {
+      "topology": {
+        "low_triangles": 180,
+        "high_polygons": 51840,
+        "editable_parts": 15,
+        "cage_extrusion_H": 0.01,
+        "max_ray_distance_H": 0.018
+      },
+      "uv": {
+        "density_px_per_H": 150,
+        "occupied_pixels_percent": 36.79,
+        "max_stretch_ratio": 1.000000000000006,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 84788,
+        "baked_xy_change_gt_2_texels": 8885
+      }
+    },
+    "domestic-cookstove": {
+      "topology": {
+        "low_triangles": 784,
+        "high_polygons": 214272,
+        "editable_parts": 52,
+        "cage_extrusion_H": 0.014,
+        "max_ray_distance_H": 0.025
+      },
+      "uv": {
+        "density_px_per_H": 94,
+        "occupied_pixels_percent": 35.56,
+        "max_stretch_ratio": 1.0000000000000182,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 72582,
+        "baked_xy_change_gt_2_texels": 9677
+      }
+    }
+  },
+  "slots": {
+    "market-stall-01-display": {
+      "asset": "market-display",
+      "origin": [
+        66.77036,
+        0.06,
+        78.73642
+      ],
+      "local_bounds_H": [
+        [
+          -0.9100000262260437,
+          0.0,
+          -0.23000000417232513
+        ],
+        [
+          0.9100000262260437,
+          0.5099999904632568,
+          0.23000000417232513
+        ]
+      ]
+    },
+    "north-house-01-divider-e-front": {
+      "asset": "bamboo-divider-short",
+      "origin": [
+        60.240030000000004,
+        0.18,
+        30.491580000000003
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.5099999904632568
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.5099999904632568
+        ]
+      ]
+    },
+    "north-house-01-divider-w-front": {
+      "asset": "bamboo-divider-short",
+      "origin": [
+        57.54003,
+        0.18,
+        30.49658
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.5049999952316284
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.5049999952316284
+        ]
+      ]
+    },
+    "north-house-01-divider-e-rear": {
+      "asset": "bamboo-divider-long",
+      "origin": [
+        60.240030000000004,
+        0.18,
+        27.96658
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.8349999785423279
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.8349999785423279
+        ]
+      ]
+    },
+    "north-house-01-divider-w-rear": {
+      "asset": "bamboo-divider-long",
+      "origin": [
+        57.54003,
+        0.18,
+        27.971580000000003
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.8399999737739563
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.8399999737739563
+        ]
+      ]
+    },
+    "north-house-01-cookstove": {
+      "asset": "domestic-cookstove",
+      "origin": [
+        61.340030000000006,
+        0.18,
+        27.976580000000002
+      ],
+      "local_bounds_H": [
+        [
+          -0.33000001311302185,
+          0.0,
+          -0.4950000047683716
+        ],
+        [
+          0.33000001311302185,
+          0.4699999988079071,
+          0.4950000047683716
+        ]
+      ]
+    },
+    "south-house-01-divider-e-front": {
+      "asset": "bamboo-divider-short",
+      "origin": [
+        82.56242999999999,
+        0.18,
+        83.36044000000001
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.5099999904632568
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.5099999904632568
+        ]
+      ]
+    },
+    "south-house-01-divider-w-front": {
+      "asset": "bamboo-divider-short",
+      "origin": [
+        79.86243,
+        0.18,
+        83.36544
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.5049999952316284
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.5049999952316284
+        ]
+      ]
+    },
+    "south-house-01-divider-e-rear": {
+      "asset": "bamboo-divider-long",
+      "origin": [
+        82.56242999999999,
+        0.18,
+        80.83544
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.8349999785423279
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.8349999785423279
+        ]
+      ]
+    },
+    "south-house-01-divider-w-rear": {
+      "asset": "bamboo-divider-long",
+      "origin": [
+        79.86243,
+        0.18,
+        80.84044
+      ],
+      "local_bounds_H": [
+        [
+          -0.05000000074505806,
+          0.0,
+          -0.8399999737739563
+        ],
+        [
+          0.05000000074505806,
+          0.8799999952316284,
+          0.8399999737739563
+        ]
+      ]
+    },
+    "south-house-01-cookstove": {
+      "asset": "domestic-cookstove",
+      "origin": [
+        83.66243,
+        0.18,
+        80.84544000000001
+      ],
+      "local_bounds_H": [
+        [
+          -0.33000001311302185,
+          0.0,
+          -0.4950000047683716
+        ],
+        [
+          0.33000001311302185,
+          0.4699999988079071,
+          0.4950000047683716
+        ]
+      ]
+    }
+  },
+  "batches": {
+    "tactical-scene": {
+      "atlas_tile": 64,
+      "slots": {
+        "market-stall-01-display": {
+          "old_triangles": 10,
+          "current_triangles": 288,
+          "first_install_triangles": 288
+        },
+        "north-house-01-divider-e-front": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "north-house-01-divider-w-front": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "north-house-01-divider-e-rear": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "north-house-01-divider-w-rear": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "north-house-01-cookstove": {
+          "old_triangles": 48,
+          "current_triangles": 200,
+          "first_install_triangles": 404
+        },
+        "south-house-01-divider-e-front": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "south-house-01-divider-w-front": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "south-house-01-divider-e-rear": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "south-house-01-divider-w-rear": {
+          "old_triangles": 10,
+          "current_triangles": 12,
+          "first_install_triangles": 84
+        },
+        "south-house-01-cookstove": {
+          "old_triangles": 48,
+          "current_triangles": 200,
+          "first_install_triangles": 404
+        }
+      }
+    },
+    "explore-market": {
+      "atlas_tile": 120,
+      "slots": {
+        "market-stall-01-display": {
+          "old_triangles": 10,
+          "current_triangles": 288
+        }
+      }
+    },
+    "explore-north-homes": {
+      "atlas_tile": 112,
+      "slots": {
+        "north-house-01-divider-e-front": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "north-house-01-divider-w-front": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "north-house-01-divider-e-rear": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "north-house-01-divider-w-rear": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "north-house-01-cookstove": {
+          "old_triangles": 48,
+          "current_triangles": 784
+        }
+      }
+    },
+    "explore-south-homes": {
+      "atlas_tile": 112,
+      "slots": {
+        "south-house-01-divider-e-front": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "south-house-01-divider-w-front": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "south-house-01-divider-e-rear": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "south-house-01-divider-w-rear": {
+          "old_triangles": 10,
+          "current_triangles": 84
+        },
+        "south-house-01-cookstove": {
+          "old_triangles": 48,
+          "current_triangles": 784
+        }
+      }
+    }
+  },
+  "partition_clear_openings_H": {
+    "north-house-01-e": 1.18,
+    "north-house-01-w": 1.18,
+    "south-house-01-e": 1.18,
+    "south-house-01-w": 1.18
+  }
+}

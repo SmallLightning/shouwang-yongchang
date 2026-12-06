@@ -1,0 +1,12 @@
+case	pass	detail
+drill-post-base	true	world floor=0.000000 min=0.000000 max=1.600000
+drill-post-stage	true	own shapes=9 native bodies=1 other work stages=0
+drill-post-bypass	true	west–east -0.720 H
+drill-menu-range	true	near=true far-offer=false stale-action=false
+survey-pole-base	true	world floor=0.000000 min=0.000000 max=1.764000
+survey-pole-stage	true	own shapes=4 native bodies=1 other work stages=0
+survey-pole-bypass	true	north–south -0.430 H
+barricade-base	true	world floor=0.000000 min=0.000000 max=0.579390
+barricade-stage	true	own shapes=37 native bodies=1 other work stages=0
+barricade-to-stone	true	world x=32.650 z=90.250; nearest stack axis gap 0.3928 H
+barricade-bypass	true	north–south 1.250 H

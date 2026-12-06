@@ -7,6 +7,7 @@ local P={}
 local gate=require("GateDefense")
 local walls=require("FortWallPhysics")
 local arch=require("StoneArch")
+local westBridge=require("WestBridge")
 P.bearing={{.88,-.47},{-.64,.77},{-.30,-.954}}
 local function clone(o)
  if type(o)~="table" then return o end
@@ -71,7 +72,7 @@ function P.ground(b)
  local scene=map.sceneCollision
  local function againstScene(a,px,pz)
   if px and scene and (a.x~=px or a.z~=pz) then
-   local foot=a.floorY or map:elevation(a.x,a.z)
+   local foot=a.bridgeFootY or a.floorY or map:elevation(a.x,a.z)
    a.x,a.z=scene:constrain(px,pz,a.x,a.z,foot,.24,.94)
   end
  end
@@ -83,19 +84,34 @@ function P.ground(b)
      local height=arch.support(a.x,a.z)
      if height or a.onStoneArch then a.floorY=height or 0 end
      a.onStoneArch=height~=nil
+     -- The low western bridge needs foot contact without activating the
+     -- raised-position damage and ranged bonuses tied to floorY.
+     a.bridgeFootY=nil
+     if westBridge.near(a.x,a.z) then
+      local west,id=map:bridgeHeight(a.x,a.z)
+      if id=="second_bridge" then a.bridgeFootY=west end
+     end
      a.sceneX,a.sceneZ=a.x,a.z
-    else a.sceneX,a.sceneZ=nil,nil end
+    else
+     a.sceneX,a.sceneZ=nil,nil
+     if a.transit then a.bridgeFootY=nil end
+    end
    end
   end
   return
  end
  local stage=b.fortStage
  local function support(a)
-  if a.hp<=0 or a.transit or a.drop then a.sceneX,a.sceneZ=nil,nil;return end
+  if a.hp<=0 or a.transit or a.drop then
+   a.sceneX,a.sceneZ=nil,nil
+   if a.transit then a.bridgeFootY=nil end
+   return
+  end
   againstScene(a,a.sceneX,a.sceneZ)
   local x,z=a.x,a.z
   local px,pz=a.groundX,a.groundZ
   if x==px and z==pz and a.floorY==a.groundY then return end
+  a.bridgeFootY,a.onStoneArch=nil,nil
   if px then
    local stopX,stopZ=gate.blocked(b,px,pz,x,z,a.floorY or 0)
    if stopX then x,z=stopX,stopZ end
@@ -115,6 +131,10 @@ function P.ground(b)
   local height=walls.deck(stage,x,z)
   a.x,a.z=x,z
   a.floorY=height or (solid and (a.floorY or 0)>=solid-.12 and solid) or map:elevation(x,z)
+  if not height and not solid and westBridge.near(x,z) then
+   local visual,id,previous=map:bridgeHeight(x,z)
+   if id=="second_bridge" then a.bridgeFootY,a.floorY=visual,previous end
+  end
   a.wallAdjacent=height~=nil or walls.deck(stage,x,z,1.45)~=nil
   a.groundX,a.groundZ,a.groundY=x,z,a.floorY
   a.sceneX,a.sceneZ=x,z
@@ -434,7 +454,10 @@ local function advance(b,dt)
  local function closestReachable(a,list)
   local best,d=nil,math.huge
   for _,t in ipairs(list) do
-   if canReach(a,t) then local r=dist(a,t);if r<d then best,d=t,r end end
+   local r=dist(a,t)
+   -- A farther candidate cannot replace the current reachable target.
+   -- Keep the original iteration order and strict comparison for ties.
+   if r<d and canReach(a,t) then best,d=t,r end
   end
   return best,d
  end

@@ -1,0 +1,14 @@
+case	pass	detail
+works-yard-gap	true	static=6000 AABB overlaps=0 cart overlaps=0 gap=0.2554
+works-idle-routes	true	cart max excursions 2.170 2.512 2.512 1.490 2.385
+works-body-block	false	cart position 29.385 84.000
+works-camera-ray	false	cross-cart ray at 29.385 0.460 84.000
+works-wait-for-player	false	minimum signed centre-to-bed gap -0.4574 H
+works-resume	true	cart travelled 1.6638 H
+raised-yard-gap	true	static=6000 AABB overlaps=0 cart overlaps=0 gap=0.2554
+raised-idle-routes	true	cart max excursions 1.560 2.776 2.776 1.461 2.273
+raised-body-block	false	cart position 29.364 84.000
+raised-camera-ray	false	cross-cart ray at 29.364 0.460 84.000
+raised-wait-for-player	false	minimum signed centre-to-bed gap -0.4552 H
+raised-resume	true	cart travelled 0.5094 H
+stage-inactive	true	stage=fort active carts=0

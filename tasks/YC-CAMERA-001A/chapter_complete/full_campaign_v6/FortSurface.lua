@@ -40,8 +40,10 @@ local function groundSlot(unit,slot,x,z,f)
  local position=group.slots[slot]
  if position then return position[1],position[2] end
  local map=binding.map
+ local scene=map.sceneCollision
  local function place(px,pz)
   if map:waterAt(px,pz) or map:fortDeck(px,pz,.28) or map:reason(px,pz,.27) then return end
+  if scene and scene:blocker(px,pz,map:elevation(px,pz),.24,.94) then return end
   for _,p in ipairs(group.used) do if (p[1]-px)^2+(p[2]-pz)^2<.40 then return end end
   local p={px,pz};group.slots[slot]=p;group.used[#group.used+1]=p
   return px,pz

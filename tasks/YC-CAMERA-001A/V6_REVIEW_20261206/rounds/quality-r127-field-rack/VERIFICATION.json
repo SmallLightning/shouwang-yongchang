@@ -1,0 +1,142 @@
+{
+  "ground-before": {
+    "timings": {
+      "rack": {
+        "sample_count": 72,
+        "median_ms": 19.882350000000002,
+        "p95_ms": 21.224225,
+        "max_ms": 23.7948,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "rack-end": {
+        "sample_count": 72,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "shed": {
+        "sample_count": 72,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "bench": {
+        "sample_count": 72,
+        "median_ms": 16.6667,
+        "p95_ms": 16.670144999999998,
+        "max_ms": 16.8025,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 415
+      }
+    },
+    "tests": {
+      "F-FRAME/base_H": "0",
+      "F-FRAME/native_bodies": "4",
+      "C-SHED/base_H": "0",
+      "C-SHED/native_bodies": "6",
+      "E-BENCH/base_H": "0",
+      "E-BENCH/native_bodies": "4",
+      "F-FRAME/post-0.52": "true",
+      "F-FRAME/post0.52": "true",
+      "F-FRAME/tools/rail": "true",
+      "F-FRAME/east-side": "true",
+      "C-SHED/post-2.015/-1.070": "true",
+      "C-SHED/post-2.015/+1.070": "true",
+      "C-SHED/post+2.015/-1.070": "true",
+      "C-SHED/post+2.015/+1.070": "true",
+      "C-SHED/central-bay": "true",
+      "C-SHED/eave_H": "2.002000093460083",
+      "C-SHED/ridge_H": "2.2000000476837158",
+      "C-SHED/air-under-ridge": "false",
+      "E-BENCH/seat": "true",
+      "E-BENCH/around-end": "true",
+      "E-BENCH/seat-top_H": "0.45999997854232788"
+    }
+  },
+  "installed": {
+    "timings": {
+      "rack": {
+        "sample_count": 72,
+        "median_ms": 20.603099999999998,
+        "p95_ms": 22.124560000000002,
+        "max_ms": 23.3525,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 404
+      },
+      "rack-end": {
+        "sample_count": 72,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6827,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 404
+      },
+      "shed": {
+        "sample_count": 72,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6915,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 404
+      },
+      "bench": {
+        "sample_count": 72,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.7045,
+        "stalls_over_33_4_ms": 0,
+        "static_bodies": 404
+      }
+    },
+    "tests": {
+      "F-FRAME/base_H": "0.034",
+      "F-FRAME/native_bodies": "1",
+      "C-SHED/base_H": "0.018",
+      "C-SHED/native_bodies": "1",
+      "E-BENCH/base_H": "0.018",
+      "E-BENCH/native_bodies": "1",
+      "F-FRAME/post-0.52": "true",
+      "F-FRAME/post0.52": "true",
+      "F-FRAME/tools/rail": "true",
+      "F-FRAME/east-side": "true",
+      "C-SHED/post-2.015/-1.070": "true",
+      "C-SHED/post-2.015/+1.070": "true",
+      "C-SHED/post+2.015/-1.070": "true",
+      "C-SHED/post+2.015/+1.070": "true",
+      "C-SHED/central-bay": "true",
+      "C-SHED/eave_H": "1.8691897392272949",
+      "C-SHED/ridge_H": "2.2180001735687256",
+      "C-SHED/air-under-ridge": "true",
+      "E-BENCH/seat": "true",
+      "E-BENCH/around-end": "true",
+      "E-BENCH/seat-top_H": "0.4779999852180481"
+    }
+  },
+  "official_autosave_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802",
+  "regressions": {
+    "scene_relations": 31,
+    "campaign_nodes": 32,
+    "battle_waves": 18
+  },
+  "rack_same_process": {
+    "before": {
+      "samples": 384,
+      "median_ms": 20.351300000000002,
+      "p95_ms": 22.573095,
+      "over_33_4_ms": 0,
+      "max_ms": 24.7407
+    },
+    "after": {
+      "samples": 384,
+      "median_ms": 19.893,
+      "p95_ms": 21.273,
+      "over_33_4_ms": 0,
+      "max_ms": 30.34
+    }
+  }
+}

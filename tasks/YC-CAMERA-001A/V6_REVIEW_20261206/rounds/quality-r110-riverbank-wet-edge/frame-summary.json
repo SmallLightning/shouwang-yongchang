@@ -1,0 +1,201 @@
+{
+  "shore_pixel_samples": {
+    "dock": {
+      "source_isolated_pixels": 2997,
+      "before_mean_RGB": [
+        165.9,
+        187.85,
+        127.37
+      ],
+      "after_mean_RGB": [
+        144.66,
+        153.15,
+        110.24
+      ],
+      "before_green_minus_red_mean": 21.943276609943275,
+      "after_green_minus_red_mean": 8.490824157490824
+    },
+    "wood-bridge": {
+      "source_isolated_pixels": 13157,
+      "before_mean_RGB": [
+        129.31,
+        146.09,
+        98.58
+      ],
+      "after_mean_RGB": [
+        117.48,
+        126.5,
+        88.52
+      ],
+      "before_green_minus_red_mean": 16.78004104279091,
+      "after_green_minus_red_mean": 9.021053431633351
+    },
+    "market-bank": {
+      "source_isolated_pixels": 11118,
+      "before_mean_RGB": [
+        161.43,
+        182.49,
+        122.53
+      ],
+      "after_mean_RGB": [
+        141.53,
+        149.61,
+        106.6
+      ],
+      "before_green_minus_red_mean": 21.053067098398994,
+      "after_green_minus_red_mean": 8.08652635366073
+    },
+    "east-bank": {
+      "source_isolated_pixels": 1129,
+      "before_mean_RGB": [
+        166.02,
+        180.26,
+        124.69
+      ],
+      "after_mean_RGB": [
+        147.62,
+        150.07,
+        109.87
+      ],
+      "before_green_minus_red_mean": 14.237378210806023,
+      "after_green_minus_red_mean": 2.4481842338352524
+    },
+    "opposite-bank": {
+      "source_isolated_pixels": 14260,
+      "before_mean_RGB": [
+        71.81,
+        84.27,
+        61.06
+      ],
+      "after_mean_RGB": [
+        63.03,
+        69.0,
+        53.19
+      ],
+      "before_green_minus_red_mean": 12.454417952314165,
+      "after_green_minus_red_mean": 5.969985974754558
+    }
+  },
+  "water_interior_samples": {
+    "dock": {
+      "sampled": 324965,
+      "exact_RGB": 324965
+    },
+    "wood-bridge": {
+      "sampled": 398360,
+      "exact_RGB": 398360
+    },
+    "market-bank": {
+      "sampled": 389477,
+      "exact_RGB": 389477
+    },
+    "east-bank": {
+      "sampled": 312607,
+      "exact_RGB": 312607
+    },
+    "opposite-bank": {
+      "sampled": 422454,
+      "exact_RGB": 422454
+    }
+  },
+  "baseline": {
+    "dock": {
+      "frames": 100,
+      "median_ms": 15.399,
+      "p95_ms": 15.644,
+      "over_33_4_ms": 0,
+      "median_draws": 174,
+      "median_triangles": 265462
+    },
+    "wood-bridge": {
+      "frames": 100,
+      "median_ms": 15.556,
+      "p95_ms": 15.674,
+      "over_33_4_ms": 0,
+      "median_draws": 77,
+      "median_triangles": 190435
+    },
+    "market-bank": {
+      "frames": 100,
+      "median_ms": 15.424,
+      "p95_ms": 15.677,
+      "over_33_4_ms": 0,
+      "median_draws": 25,
+      "median_triangles": 106293
+    },
+    "east-bank": {
+      "frames": 100,
+      "median_ms": 15.443,
+      "p95_ms": 15.691,
+      "over_33_4_ms": 0,
+      "median_draws": 26,
+      "median_triangles": 116131
+    },
+    "opposite-bank": {
+      "frames": 100,
+      "median_ms": 15.447,
+      "p95_ms": 15.698,
+      "over_33_4_ms": 0,
+      "median_draws": 41,
+      "median_triangles": 140020
+    },
+    "wave3": {
+      "frames": 140,
+      "median_ms": 16.598,
+      "p95_ms": 17.31,
+      "over_33_4_ms": 0,
+      "median_draws": 32,
+      "median_triangles": 154688
+    }
+  },
+  "after": {
+    "dock": {
+      "frames": 100,
+      "median_ms": 15.449,
+      "p95_ms": 15.794,
+      "over_33_4_ms": 0,
+      "median_draws": 174,
+      "median_triangles": 265462
+    },
+    "wood-bridge": {
+      "frames": 100,
+      "median_ms": 15.458,
+      "p95_ms": 15.696,
+      "over_33_4_ms": 0,
+      "median_draws": 77,
+      "median_triangles": 190435
+    },
+    "market-bank": {
+      "frames": 100,
+      "median_ms": 15.425,
+      "p95_ms": 15.691,
+      "over_33_4_ms": 0,
+      "median_draws": 25,
+      "median_triangles": 106293
+    },
+    "east-bank": {
+      "frames": 100,
+      "median_ms": 15.601,
+      "p95_ms": 16.002,
+      "over_33_4_ms": 0,
+      "median_draws": 26,
+      "median_triangles": 116131
+    },
+    "opposite-bank": {
+      "frames": 100,
+      "median_ms": 15.476,
+      "p95_ms": 15.681,
+      "over_33_4_ms": 0,
+      "median_draws": 41,
+      "median_triangles": 140020
+    },
+    "wave3": {
+      "frames": 140,
+      "median_ms": 16.605,
+      "p95_ms": 17.075,
+      "over_33_4_ms": 0,
+      "median_draws": 32,
+      "median_triangles": 154688
+    }
+  }
+}

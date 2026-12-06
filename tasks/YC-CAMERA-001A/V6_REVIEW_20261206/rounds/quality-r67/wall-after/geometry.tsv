@@ -1,0 +1,12 @@
+case	pass	detail
+entrance-inbound	true	player walked in to z=+5.617
+entrance-outbound	true	player walked out to z=+8.719
+jamb-player-clearance	true	physical opening 2.60 H, actor radius .270 H
+front-wall-no-crossing	true	wall approached normally, player center z=+7.475
+front-coping-native-contact	true	ray at y=1.087 through front coping
+side-coping-native-contact	true	ray at y=1.087 through visible side coping above the solid wall
+coping-air-above	true	same beam above all masonry
+gate-not-sealed-at-coping-height	true	coping has no collider across the opening
+corner-joined	true	solid corner=true air outside=true
+garden-access	true	existing bed beside the path remains reachable
+phase-clear	true	static enclosure removed outside the estate phase

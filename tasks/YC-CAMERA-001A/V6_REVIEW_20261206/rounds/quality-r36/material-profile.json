@@ -1,0 +1,122 @@
+{
+  "works": {
+    "wide": {
+      "base": {
+        "samples": 255,
+        "p50_ms": 17.91,
+        "p95_ms": 19.67,
+        "p99_ms": 20.49,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 278,
+        "median_triangles": 337497
+      },
+      "relief": {
+        "samples": 255,
+        "p50_ms": 18.36,
+        "p95_ms": 20.19,
+        "p99_ms": 21.15,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 282,
+        "median_triangles": 294971
+      },
+      "baked": {
+        "samples": 255,
+        "p50_ms": 18.35,
+        "p95_ms": 20.17,
+        "p99_ms": 21.32,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 282,
+        "median_triangles": 294971
+      }
+    },
+    "near": {
+      "base": {
+        "samples": 255,
+        "p50_ms": 16.67,
+        "p95_ms": 16.67,
+        "p99_ms": 16.68,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 237,
+        "median_triangles": 334132
+      },
+      "relief": {
+        "samples": 255,
+        "p50_ms": 16.67,
+        "p95_ms": 16.67,
+        "p99_ms": 16.68,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 239,
+        "median_triangles": 291610
+      },
+      "baked": {
+        "samples": 255,
+        "p50_ms": 16.67,
+        "p95_ms": 16.68,
+        "p99_ms": 21.47,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 242,
+        "median_triangles": 291622
+      }
+    }
+  },
+  "raised": {
+    "wide": {
+      "base": {
+        "samples": 255,
+        "p50_ms": 17.74,
+        "p95_ms": 19.85,
+        "p99_ms": 22.01,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 276,
+        "median_triangles": 359985
+      },
+      "relief": {
+        "samples": 255,
+        "p50_ms": 17.89,
+        "p95_ms": 19.82,
+        "p99_ms": 20.9,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 278,
+        "median_triangles": 294633
+      },
+      "baked": {
+        "samples": 255,
+        "p50_ms": 18.17,
+        "p95_ms": 20.56,
+        "p99_ms": 22.65,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 278,
+        "median_triangles": 291421
+      }
+    },
+    "near": {
+      "base": {
+        "samples": 255,
+        "p50_ms": 16.67,
+        "p95_ms": 16.67,
+        "p99_ms": 16.7,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 234,
+        "median_triangles": 356288
+      },
+      "relief": {
+        "samples": 255,
+        "p50_ms": 16.67,
+        "p95_ms": 16.67,
+        "p99_ms": 16.69,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 237,
+        "median_triangles": 290948
+      },
+      "baked": {
+        "samples": 255,
+        "p50_ms": 16.67,
+        "p95_ms": 16.67,
+        "p99_ms": 16.7,
+        "over_33_4_ms": 0,
+        "median_draw_calls": 236,
+        "median_triangles": 290948
+      }
+    }
+  }
+}

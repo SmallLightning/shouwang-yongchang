@@ -1,0 +1,17 @@
+case	pass	detail
+screen-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+screen-space	true	ground clear=true panel hit=true
+screen-player-passage	true	player walked 1.1433 H behind the screen at normal collision radius
+screen-recover	true	item returns to stock and removes the actual camera fixture
+shelf-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+shelf-through-bay	true	open bay hit=false shelf hit=true
+shelf-recover	true	item returns to stock and removes the actual camera fixture
+tea-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+tea-underside	true	under=false slab=true apron=true
+tea-recover	true	item returns to stock and removes the actual camera fixture
+lamp-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+home-lantern-geometry	true	foot=true distant=false shade=true
+lamp-recover	true	item returns to stock and removes the actual camera fixture
+chair-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+chair-seat-back-open-base	true	seat=true back=true under=false
+chair-recover	true	item returns to stock and removes the actual camera fixture

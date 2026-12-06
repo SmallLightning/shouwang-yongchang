@@ -1,0 +1,51 @@
+{
+  "background_frames": 287,
+  "p95_ms": 16.6667,
+  "max_ms": 16.7171,
+  "over_33_4_ms": 0,
+  "long_frames": [],
+  "cache_transitions": [
+    {
+      "phase": "background",
+      "frame": "83",
+      "tick_ms": "0.90340",
+      "wall_ms": "16.66670",
+      "mode": "battle",
+      "tactical_ready": "true",
+      "tactical_cache": "loading",
+      "decor_cache": "loading",
+      "floor_cache": "ready",
+      "draws": "216",
+      "collect_us": "392",
+      "submit_us": "625"
+    },
+    {
+      "phase": "background",
+      "frame": "210",
+      "tick_ms": "0.90850",
+      "wall_ms": "16.66670",
+      "mode": "battle",
+      "tactical_ready": "true",
+      "tactical_cache": "loading",
+      "decor_cache": "ready",
+      "floor_cache": "ready",
+      "draws": "199",
+      "collect_us": "623",
+      "submit_us": "880"
+    },
+    {
+      "phase": "background",
+      "frame": "286",
+      "tick_ms": "0.92950",
+      "wall_ms": "16.66670",
+      "mode": "battle",
+      "tactical_ready": "true",
+      "tactical_cache": "ready",
+      "decor_cache": "ready",
+      "floor_cache": "ready",
+      "draws": "189",
+      "collect_us": "427",
+      "submit_us": "522"
+    }
+  ]
+}

@@ -1,21 +1,21 @@
 local D=require("Dora")
--- Surface-mounted props stay within the existing furniture/wall footprint.
+local function place(root,path,x,y,z)
+ local node=assert(D.Model3D(path),path)
+ root:addChild(node)
+ node.position=D.Vec3(x,y,z)
+ return node
+end
+
+-- The targets flank the practice shed approach and stand on the actual ground.
 return function(c)
- local s,g=c.h.s,c.g;local wood=0x886442
- local parts={}
- local function add(x,y,z,w,h,d,col)
-  local n=s:part(g.root,x,y,z,w,h,d,col);parts[#parts+1]=n;return n
+ local root=c.g.root
+ local range=require("YardTargets")
+ for _,point in ipairs(range.positions) do
+  local x,z=table.unpack(point)
+  local target=place(root,"scene_new/55-yard-target.glb",x,c.g.map:elevation(x,z),z)
+  local s=range.scale
+  target.scale=D.Vec3(s,s,s)
  end
- -- Reuse the original shed locations for the two new practice boards.
- for _,x in ipairs({139.52,140.72}) do
-  local target=assert(D.Model3D("scene_new/55-yard-target.glb"))
-  target.position=D.Vec3(x,.36,42.35);target.scale=D.Vec3(.76,.76,.76)
-  g.root:addChild(target);parts[#parts+1]=target
- end
- for j=1,3 do add(35.0+j*.22,.92,86.99,.036,1.55,.04,wood) end
- -- Light reeds grow in water alongside the berth, outside its deck.
- for j=1,7 do local y=.19+(j%3)*.05
-  local n=add(45.35+j*.07,y,52.1+j%2*.13,.035,y*2,.045,0x788063);n.angleZ=j%2==0 and -9 or 12
- end
- c.fixedChapterProps=parts
+ place(root,"scene_new/props_r04/worksite-marker-stakes.glb",35.44,.145,86.99)
+ place(root,"scene_new/props_r04/landing-reed-clump.glb",44.68,-0.01,57.22)
 end

@@ -7,6 +7,7 @@ local Story = require("story")
 local C = require("registry_data")
 local VoxelUI = require("voxel_ui_layer")
 local Screens = require("ui_screens")
+local Guide = require("ExplorationGuide")
 
 return function(g)
     local font=math.max(12,math.floor(38*math.max(.75,D.App.visualSize.height/1080)+.5))
@@ -213,8 +214,14 @@ return function(g)
                     local target=Story.nodes[s.step]
                     if target and host.mix.showQuest and not s.optional.atHome then
                         pane("hud_guide",q.x+15,q.guideY,q.w-30,46,function()
-                            styledBtn(g.route and "停止引路 [H]" or "引路 [H]",not not g.route,function()
-                                if g.route then g.route=nil else g:guide() end
+                            local busy=g.guideQuery or g.route or host.heldRoute
+                            local label=g.guideQuery and "寻路中 [H]" or (busy and "停止引路 [H]" or "引路 [H]")
+                            if g.guideBlockedUntil and D.App.totalTime<g.guideBlockedUntil then
+                                local door=g.inside and g.doorwork.byId[g.inside]
+                                label=door and door.phase==0 and "先开门再引路 [H]" or "暂时无路 [H]"
+                            end
+                            styledBtn(label,not not busy,function()
+                                Guide.toggle(host)
                             end,(q.w-30)*sc,43*sc,true,false,{icon="guide"})
                         end)
                     end

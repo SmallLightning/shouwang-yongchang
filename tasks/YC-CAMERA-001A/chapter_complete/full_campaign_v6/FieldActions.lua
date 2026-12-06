@@ -38,19 +38,20 @@ function F.options(c)
 end
 function F.selected(c,options)
  for i,o in ipairs(options) do if o.key==c.choiceKey then return i end end
+ c.choiceKey=nil
  return 1
 end
 function F.useSelected(c,displayedDoor)
  local opts=F.options(c)
  local key=displayedDoor and "door:"..displayedDoor or c.choiceKey
- if key and key:sub(1,5)=="door:" then
+ if key then
   c.choiceKey=nil
   for _,action in ipairs(opts) do
    if action.key==key then return action.perform() end
   end
   return false
  end
- local action=opts[F.selected(c,opts)]
- c.choiceKey=nil;return action and action.perform()
+ local action=opts[1]
+ return action and action.perform()
 end
 return F

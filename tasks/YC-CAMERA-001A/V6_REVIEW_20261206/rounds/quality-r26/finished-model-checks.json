@@ -1,0 +1,88 @@
+[
+  {
+    "id": "west-water-gate-junction",
+    "triangles": 4612,
+    "material_count": 1,
+    "bounds_H": [
+      [
+        -2.593400001525879,
+        -0.03400000184774399,
+        -9.860199928283691
+      ],
+      [
+        1.4573999643325806,
+        3.0859999656677246,
+        9.219799995422363
+      ]
+    ],
+    "sides": [
+      {
+        "terminal_wall_id": [
+          13,
+          13
+        ],
+        "prior_pier_to_wall_gap_H": 0.0,
+        "new_wing_area_H2": 7.95,
+        "new_wing_and_impost_overlap_H2": 2.6,
+        "impost_and_arch_overlap_in_plan_H2": 0.553,
+        "impost_and_coping_overlap_in_plan_H2": 2.6,
+        "impost_and_coping_height_overlap_H": 0.028
+      },
+      {
+        "terminal_wall_id": [
+          14,
+          13
+        ],
+        "prior_pier_to_wall_gap_H": 0.0,
+        "new_wing_area_H2": 4.798,
+        "new_wing_and_impost_overlap_H2": 2.56,
+        "impost_and_arch_overlap_in_plan_H2": 0.553,
+        "impost_and_coping_overlap_in_plan_H2": 2.6,
+        "impost_and_coping_height_overlap_H": 0.028
+      }
+    ]
+  },
+  {
+    "id": "east-water-gate-junction",
+    "triangles": 6252,
+    "material_count": 1,
+    "bounds_H": [
+      [
+        -5.694300174713135,
+        -0.03400000184774399,
+        -8.859299659729004
+      ],
+      [
+        4.747600078582764,
+        3.0859999656677246,
+        9.3326997756958
+      ]
+    ],
+    "sides": [
+      {
+        "terminal_wall_id": [
+          5,
+          15
+        ],
+        "prior_pier_to_wall_gap_H": 0.425,
+        "new_wing_area_H2": 9.542,
+        "new_wing_and_impost_overlap_H2": 2.56,
+        "impost_and_arch_overlap_in_plan_H2": 0.553,
+        "impost_and_coping_overlap_in_plan_H2": 2.6,
+        "impost_and_coping_height_overlap_H": 0.028
+      },
+      {
+        "terminal_wall_id": [
+          6,
+          13
+        ],
+        "prior_pier_to_wall_gap_H": 1.129,
+        "new_wing_area_H2": 14.325,
+        "new_wing_and_impost_overlap_H2": 2.6,
+        "impost_and_arch_overlap_in_plan_H2": 0.553,
+        "impost_and_coping_overlap_in_plan_H2": 2.6,
+        "impost_and_coping_height_overlap_H": 0.028
+      }
+    ]
+  }
+]

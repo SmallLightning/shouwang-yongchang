@@ -1,0 +1,15 @@
+case	pass	detail
+screen-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+screen-space	false	ground clear=false panel hit=true
+screen-recover	true	item returns to stock and removes the actual camera fixture
+shelf-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+shelf-through-bay	false	open bay hit=true shelf hit=true
+shelf-recover	true	item returns to stock and removes the actual camera fixture
+tea-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+tea-underside	false	under=true slab=true
+tea-recover	true	item returns to stock and removes the actual camera fixture
+lamp-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+home-lantern-geometry	false	foot=false distant=false shade=true
+lamp-recover	true	item returns to stock and removes the actual camera fixture
+chair-rotation	true	placed, rotated in quarter-turns and grounded with a registered camera body
+chair-recover	true	item returns to stock and removes the actual camera fixture

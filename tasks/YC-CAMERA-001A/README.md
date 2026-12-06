@@ -15,7 +15,7 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File "$env:APPDATA\IppC
 
 运行依赖为本机 Dora SSR 1.10.2.10、同级 YC-012A 和上级镜头样片资源。启动器在子目录建私有引擎缓存并临时映射空闲盘符，退出释放。纯 PowerShell 试玩无需 Python；复验工具使用本机已有 Python、Pillow/NumPy/Shapely、Playwright/Edge 和 FFmpeg。
 
-[章节验收与实测](CHAPTER_COMPLETION_MATRIX.md) · [全章演练录像](chapter_complete/delivery/chapter-flow-4x-silent.mp4) · [三波战场录像](chapter_complete/delivery/three-waves-silent.mp4)
+[章节验收与实测](CHAPTER_COMPLETION_MATRIX.md) · [V6 本轮验收](V6_REVIEW_20261206/REPORT.md)
 <!-- YC-CHAPTER-001 end -->
 
 # 第一章试玩与镜头预演

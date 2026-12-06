@@ -1,0 +1,16 @@
+test	pass	details
+notice-out-of-range	true	open path beyond the interaction range
+notice-rear	true	on the reverse side within the old radius
+notice-front-read	true	front reading spot reachable on foot
+notice-opens-village-panel	true	real board action opens the existing task panel
+notice-checkpoint-rejected	true	failed checkpoint leaves the job available
+notice-three-jobs	true	all three original jobs accepted once in isolated save
+notice-jobs-round-trip	true	all three job flags decode from the isolated campaign checkpoint
+notice-stale-offer	true	the earlier front-side offer cannot open the panel from behind
+notice-occluded	true	temporary native solid between reader and board
+notice-physical-collision	true	native walk stops before passing into the board
+notice-walk-around	true	walk along the side to the back
+notice-grounded	true	post shoes touch the village ground
+memory-menu	true	family memory menu still opens
+memory-dedicated-source	true	stages/memory-stele.glb
+memory-footprint	true	historic family path remains open beside the solid stone plinth

@@ -1,0 +1,27 @@
+version	id	probe	mesh_depth_H	dora_depth_H	difference_H	match
+before	drill-post	shaft-right	0.051500000059604645	0.095001	0.04350099994039536	True
+before	drill-post	open-under				True
+before	drill-post	board	0.06300000101327896	0.120003	0.05700299898672104	True
+before	drill-post	cap	0.061846191384259466			False
+before	drill-post	above				True
+before	survey-pole	shaft	0.03999999910593033	0.036995	0.0030049991059303283	True
+before	survey-pole	neck	0.04749999940395355	0.036995	0.010504999403953552	True
+before	survey-pole	band-edge	0.04749999940395355			False
+before	survey-pole	above				True
+before	barricade	rail-center				True
+before	barricade	open-under				True
+before	barricade	foot-right				True
+before	barricade	above				True
+after	drill-post	shaft-right	0.04399999976158142	0.043999	9.997615814175131e-07	True
+after	drill-post	open-under				True
+after	drill-post	board	0.04399999976158142	0.031002	0.012997999761581423	True
+after	drill-post	cap	0.10700000077486038	0.107002	1.9992251396178107e-06	True
+after	drill-post	above				True
+after	survey-pole	shaft	0.03314327495621612	0.033493	0.0003497250437838814	True
+after	survey-pole	neck	0.03251169467382059	0.033493	0.0009813053261794116	True
+after	survey-pole	band-edge	0.04349999874830246	0.043488	1.1998748302460838e-05	True
+after	survey-pole	above				True
+after	barricade	rail-center	0.01549999974668026	0.015503	3.000253319739715e-06	True
+after	barricade	open-under				True
+after	barricade	foot-right	0.2004999965429306	0.200485	1.4996542930606482e-05	True
+after	barricade	above				True

@@ -1,0 +1,162 @@
+{
+  "walls": {
+    "market-row-01": {
+      "front": {
+        "samples": 3717,
+        "open_samples": 1001,
+        "max_inset_H": 0.002,
+        "triangles_before": 60,
+        "triangles_after": 384
+      },
+      "left": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.002411,
+        "triangles_before": 10,
+        "triangles_after": 396
+      },
+      "right": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.003,
+        "triangles_before": 10,
+        "triangles_after": 24
+      },
+      "rear": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.002,
+        "triangles_before": 10,
+        "triangles_after": 216
+      }
+    },
+    "market-row-02": {
+      "front": {
+        "samples": 3717,
+        "open_samples": 1001,
+        "max_inset_H": 0.002,
+        "triangles_before": 60,
+        "triangles_after": 384
+      },
+      "left": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.003,
+        "triangles_before": 10,
+        "triangles_after": 24
+      },
+      "right": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.003,
+        "triangles_before": 10,
+        "triangles_after": 24
+      },
+      "rear": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.002,
+        "triangles_before": 10,
+        "triangles_after": 216
+      }
+    },
+    "market-row-03": {
+      "front": {
+        "samples": 3717,
+        "open_samples": 861,
+        "max_inset_H": 0.002,
+        "triangles_before": 30,
+        "triangles_after": 240
+      },
+      "left": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.003,
+        "triangles_before": 10,
+        "triangles_after": 24
+      },
+      "right": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.002411,
+        "triangles_before": 10,
+        "triangles_after": 396
+      },
+      "rear": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.002,
+        "triangles_before": 10,
+        "triangles_after": 216
+      }
+    }
+  },
+  "floors": {
+    "before": {
+      "market-row-01": {
+        "samples": 110,
+        "max_level_error_H": 3.2782554587607038e-09,
+        "max_vertical_step_H": 0.035
+      },
+      "market-row-02": {
+        "samples": 110,
+        "max_level_error_H": 3.2782554587607038e-09,
+        "max_vertical_step_H": 0.035
+      },
+      "market-row-03": {
+        "samples": 110,
+        "max_level_error_H": 3.2782554587607038e-09,
+        "max_vertical_step_H": 0.035
+      }
+    },
+    "after": {
+      "market-row-01": {
+        "samples": 110,
+        "max_level_error_H": 3.2782554587607038e-09,
+        "max_vertical_step_H": 0.035
+      },
+      "market-row-02": {
+        "samples": 110,
+        "max_level_error_H": 3.2782554587607038e-09,
+        "max_vertical_step_H": 0.035
+      },
+      "market-row-03": {
+        "samples": 110,
+        "max_level_error_H": 3.2782554587607038e-09,
+        "max_vertical_step_H": 0.035
+      }
+    }
+  },
+  "party_walls": [
+    {
+      "party_wall": [
+        "market-row-01",
+        "market-row-02"
+      ],
+      "visible_faces_gap_H": 0.005999994277956944,
+      "adjacent_front_and_back_flush": true
+    },
+    {
+      "party_wall": [
+        "market-row-02",
+        "market-row-03"
+      ],
+      "visible_faces_gap_H": 0.005999994277949838,
+      "adjacent_front_and_back_flush": true
+    }
+  ],
+  "end_cap_clearance": {
+    "market-row-01": {
+      "old_top_H": 1.7020000219345093,
+      "new_top_H": 1.7020000219345093,
+      "original_tile_edge_H": 1.709,
+      "retained_eave_recess_H": 0.006999978065490797
+    },
+    "market-row-03": {
+      "old_top_H": 1.7020000219345093,
+      "new_top_H": 1.7020000219345093,
+      "original_tile_edge_H": 1.709,
+      "retained_eave_recess_H": 0.006999978065490797
+    }
+  }
+}

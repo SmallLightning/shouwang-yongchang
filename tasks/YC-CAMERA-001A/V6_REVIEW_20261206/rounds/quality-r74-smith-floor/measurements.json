@@ -1,0 +1,79 @@
+{
+  "route": {
+    "walk_positions_and_foot_heights_match": true,
+    "frames": 151,
+    "frames_with_updated_step_surface": 84
+  },
+  "performance": {
+    "smith/steps": {
+      "before": {
+        "samples": 240,
+        "p95_ms": 16.667,
+        "draws_median": 106.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 240,
+        "p95_ms": 16.667,
+        "draws_median": 106.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "smith/interior": {
+      "before": {
+        "samples": 240,
+        "p95_ms": 16.667,
+        "draws_median": 75.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 240,
+        "p95_ms": 16.667,
+        "draws_median": 75.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "map/dock": {
+      "before": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 89.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 89.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "map/market": {
+      "before": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 123.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 123.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "map/siege": {
+      "before": {
+        "samples": 555,
+        "p95_ms": 19.145,
+        "draws_median": 237,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 555,
+        "p95_ms": 17.979,
+        "draws_median": 237,
+        "over_33_4_ms": 0
+      }
+    }
+  }
+}

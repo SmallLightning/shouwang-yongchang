@@ -1,0 +1,130 @@
+{
+  "walls": {
+    "south-house-01": {
+      "front": {
+        "samples": 3717,
+        "open_samples": 483,
+        "max_inset_H": 0.002,
+        "triangles_before": 60,
+        "triangles_after": 516
+      },
+      "left": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 372
+      },
+      "right": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 372
+      },
+      "rear": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 456
+      }
+    },
+    "south-house-02": {
+      "front": {
+        "samples": 3717,
+        "open_samples": 385,
+        "max_inset_H": 0.002,
+        "triangles_before": 30,
+        "triangles_after": 384
+      },
+      "left": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 372
+      },
+      "right": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 372
+      },
+      "rear": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 456
+      }
+    },
+    "south-house-03": {
+      "front": {
+        "samples": 3717,
+        "open_samples": 385,
+        "max_inset_H": 0.002,
+        "triangles_before": 30,
+        "triangles_after": 384
+      },
+      "left": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 372
+      },
+      "right": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 372
+      },
+      "rear": {
+        "samples": 3717,
+        "open_samples": 0,
+        "max_inset_H": 0.0,
+        "triangles_before": 10,
+        "triangles_after": 456
+      }
+    }
+  },
+  "floors": {
+    "before": {
+      "south-house-01": {
+        "samples": 110,
+        "max_level_error_H": 7.152557379708213e-09,
+        "max_vertical_step_H": 0.045
+      },
+      "south-house-02": {
+        "samples": 110,
+        "max_level_error_H": 7.152557379708213e-09,
+        "max_vertical_step_H": 0.045
+      },
+      "south-house-03": {
+        "samples": 110,
+        "max_level_error_H": 7.152557379708213e-09,
+        "max_vertical_step_H": 0.045
+      }
+    },
+    "after": {
+      "south-house-01": {
+        "samples": 110,
+        "max_level_error_H": 7.152557379708213e-09,
+        "max_vertical_step_H": 0.045
+      },
+      "south-house-02": {
+        "samples": 110,
+        "max_level_error_H": 7.152557379708213e-09,
+        "max_vertical_step_H": 0.045
+      },
+      "south-house-03": {
+        "samples": 110,
+        "max_level_error_H": 7.152557379708213e-09,
+        "max_vertical_step_H": 0.045
+      }
+    }
+  }
+}

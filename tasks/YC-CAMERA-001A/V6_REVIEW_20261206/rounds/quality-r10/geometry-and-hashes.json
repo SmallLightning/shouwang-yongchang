@@ -1,0 +1,35 @@
+{
+  "installed_assets": {
+    "quality_models/survey-canvas.glb": {
+      "bytes": 1312044,
+      "sha256": "5d3ab0e820366d67598931588cd252565d4c09c7cc97b5733febd150a4b7f786",
+      "triangles": 824
+    },
+    "scene_new/static-decor.glb": {
+      "bytes": 6599828,
+      "sha256": "f657dcac40dbd5f11cf2760ca7ddc0998491db13ea526215411e14a4a358cac0",
+      "triangles": 58074
+    },
+    "stages/stonecart.glb": {
+      "bytes": 1384152,
+      "sha256": "a26166e2c77d12811f9ab1e111043064848fdff44cdcda826a2347e952d4495c",
+      "triangles": 476
+    },
+    "stages/stonecart-wheel.glb": {
+      "bytes": 537812,
+      "sha256": "e5ee5020462e6e80267f1677a74c8724d19ce9ea796d7e2295ac9073fe0cb39d",
+      "triangles": 484
+    },
+    "models/smith-main-stock.glb": {
+      "bytes": 686748,
+      "sha256": "5613ae4085323a0c0213c38a06cd7438a8380a537dc4f3452c250478b1605a8a",
+      "triangles": 552
+    }
+  },
+  "wheel_ground_mesh_contact": {
+    "tire_radius_H": 0.28,
+    "sampled_angular_step_deg": 0.125,
+    "min_gap_H": -4.125252861530981e-09,
+    "max_gap_H": 0.005380118142427781
+  }
+}

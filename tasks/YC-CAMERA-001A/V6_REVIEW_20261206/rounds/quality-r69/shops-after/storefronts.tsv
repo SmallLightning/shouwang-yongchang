@@ -1,0 +1,17 @@
+case	pass	detail
+restaurant-walk-inside	true	front-to-room z=+0.211 H, floor=0.140 H
+restaurant-room-camera	true	normal camera eye z=-3.915 H, arm=4.100 H
+restaurant-only-rear-faded	true	rear=0.055 front=1.000 floor opaque
+restaurant-physical-wall-active-inside	true	wall remains available to native ray queries while camera ignores it inside
+restaurant-outside-physical-camera	true	outside camera arm=0.222 through rear-wall test
+restaurant-door-menu	true	main door offers and opens the existing menu
+restaurant-through-wall-menu	true	sight blocks the offer and rechecks an already-shown action
+shop-walk-inside	true	front-to-room z=+0.064 H, floor=0.140 H
+shop-room-camera	true	normal camera eye z=-3.915 H, arm=4.100 H
+shop-only-rear-faded	true	rear=0.055 front=1.000 floor opaque
+shop-physical-wall-active-inside	true	wall remains available to native ray queries while camera ignores it inside
+shop-outside-physical-camera	true	outside camera arm=0.227 through rear-wall test
+shop-door-menu	true	main door offers and opens the existing menu
+shop-through-wall-menu	true	sight blocks the offer and rechecks an already-shown action
+stage-release	true	both native merchant bodies unregister and unload when the estate phase ends
+stage-rejects-stale-menu	true	an already-shown shop action cannot open a shop outside the estate phase

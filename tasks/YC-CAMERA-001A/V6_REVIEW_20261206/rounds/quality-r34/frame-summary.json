@@ -1,0 +1,70 @@
+{
+  "wall-before": {
+    "samples": 405,
+    "p95_ms": 16.6667,
+    "max_ms": 16.791,
+    "frames_over_33_4_ms": 0,
+    "draws_median": 127,
+    "triangles_median": 170336
+  },
+  "wall-after": {
+    "samples": 405,
+    "p95_ms": 16.6667,
+    "max_ms": 17.3996,
+    "frames_over_33_4_ms": 0,
+    "draws_median": 125,
+    "triangles_median": 182571
+  },
+  "bench-before": {
+    "dock": {
+      "samples": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7723,
+      "frames_over_33_4_ms": 0,
+      "draws_median": 88.0,
+      "triangles_median": 125410.0
+    },
+    "market": {
+      "samples": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7307,
+      "frames_over_33_4_ms": 0,
+      "draws_median": 122.0,
+      "triangles_median": 109257.0
+    },
+    "siege": {
+      "samples": 555,
+      "p95_ms": 21.8824,
+      "max_ms": 23.9214,
+      "frames_over_33_4_ms": 0,
+      "draws_median": 268,
+      "triangles_median": 239523
+    }
+  },
+  "bench-after": {
+    "dock": {
+      "samples": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7744,
+      "frames_over_33_4_ms": 0,
+      "draws_median": 88.0,
+      "triangles_median": 125410.0
+    },
+    "market": {
+      "samples": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7219,
+      "frames_over_33_4_ms": 0,
+      "draws_median": 122.0,
+      "triangles_median": 109257.0
+    },
+    "siege": {
+      "samples": 555,
+      "p95_ms": 21.6232,
+      "max_ms": 25.2705,
+      "frames_over_33_4_ms": 0,
+      "draws_median": 267,
+      "triangles_median": 239525
+    }
+  }
+}

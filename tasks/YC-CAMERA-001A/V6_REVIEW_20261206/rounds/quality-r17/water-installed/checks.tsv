@@ -1,0 +1,16 @@
+test	pass	details
+native-rower	true	civil oarsman animates with a production rig
+civil-turn-continuity	true	largest heading change 2.48 deg in one 0.065 s step
+civil-wet-centre	true	dry samples=0 x=[17.55,152.10] closest gate=4.72/11.09
+civil-wet-hull	true	dry hull samples 0 of 2400 on actual schedule
+civil-arch-clear	true	conservative bridge opening 1.384 H (1321 samples)
+blade-water-recovery	true	blade min/max Y -0.233 / 0.263 H; submerged samples on dry ground=0
+gate-west	true	controlled passage, dry hull samples=0, native hits=0/33
+gate-oar-west	true	conservative oar-envelope rays, native hits=0/66
+gate-east	true	controlled passage, dry hull samples=0, native hits=0/33
+gate-oar-east	true	conservative oar-envelope rays, native hits=0/66
+native-raider	true	battle oarsman uses a native animation
+raider-clear	true	battle boat under bridge 1.254 H with 2224 samples
+raider-turn-continuity	true	battle boat largest turn per 0.05 s 21.05 deg
+tactical-rower	true	remote animation=1 bounds max Y 2.095 / 2.041
+tactical-return	true	close view resumes the original rower

@@ -1,0 +1,155 @@
+{
+  "walks_match": true,
+  "geometry": {
+    "quality_models/road-verges.glb": {
+      "removed_triangles": 320,
+      "unmodified_vertex_and_texture_buffers": true,
+      "unchanged_materials_and_transforms": true
+    },
+    "quality_models/village-grasses.glb": {
+      "removed_triangles": 30,
+      "unmodified_vertex_and_texture_buffers": true,
+      "unchanged_materials_and_transforms": true
+    },
+    "scene_new/static-decor.glb": {
+      "removed_triangles": 350,
+      "unmodified_vertex_and_texture_buffers": true,
+      "unchanged_materials_and_transforms": true
+    },
+    "scene_new/overview-static-decor.glb": {
+      "removed_triangles": 350,
+      "unmodified_vertex_and_texture_buffers": true,
+      "unchanged_materials_and_transforms": true
+    }
+  },
+  "performance": {
+    "local/drill": {
+      "before": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 115.0,
+        "triangles_median": 120274.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 115.0,
+        "triangles_median": 119924.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "local/yard": {
+      "before": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 126.0,
+        "triangles_median": 110595.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 126.0,
+        "triangles_median": 110245.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "local/market": {
+      "before": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 141.0,
+        "triangles_median": 186417.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 141.0,
+        "triangles_median": 186067.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "local/hall": {
+      "before": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 74.0,
+        "triangles_median": 91745.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 74.0,
+        "triangles_median": 91395.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "local/dock": {
+      "before": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 93.0,
+        "triangles_median": 149452.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "samples": 150,
+        "p95_ms": 16.667,
+        "draws_median": 93.0,
+        "triangles_median": 149102.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "regression/dock": {
+      "bench-before": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 89.0,
+        "triangles_median": 148860.0,
+        "over_33_4_ms": 0
+      },
+      "bench-after": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 89.0,
+        "triangles_median": 148510.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "regression/market": {
+      "bench-before": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 123.0,
+        "triangles_median": 125079.0,
+        "over_33_4_ms": 0
+      },
+      "bench-after": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "draws_median": 123.0,
+        "triangles_median": 124729.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "regression/siege": {
+      "bench-before": {
+        "samples": 555,
+        "p95_ms": 18.134,
+        "draws_median": 237,
+        "triangles_median": 266761,
+        "over_33_4_ms": 0
+      },
+      "bench-after": {
+        "samples": 555,
+        "p95_ms": 18.095,
+        "draws_median": 237,
+        "triangles_median": 266219,
+        "over_33_4_ms": 0
+      }
+    }
+  }
+}

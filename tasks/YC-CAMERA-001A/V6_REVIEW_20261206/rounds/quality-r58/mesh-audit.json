@@ -1,0 +1,59 @@
+{
+  "hall-bench": {
+    "uv": {
+      "density_px_per_H": 120,
+      "occupied_pixels_percent": 43.32,
+      "max_stretch_ratio": 1.0000000000000064,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        512,
+        512
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 92774,
+      "baked_xy_change_gt_2_texels": 18780
+    },
+    "topology": {
+      "low_triangles": 276,
+      "high_polygons": 79488,
+      "editable_parts": 23,
+      "cage_extrusion_H": 0.013,
+      "max_ray_distance_H": 0.022
+    }
+  },
+  "dock-crates": {
+    "uv": {
+      "density_px_per_H": 86,
+      "occupied_pixels_percent": 25.13,
+      "max_stretch_ratio": 1.000000000000019,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        512,
+        512
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 41568,
+      "baked_xy_change_gt_2_texels": 1506
+    },
+    "topology": {
+      "low_triangles": 1128,
+      "high_polygons": 324864,
+      "editable_parts": 94,
+      "cage_extrusion_H": 0.009,
+      "max_ray_distance_H": 0.017
+    }
+  },
+  "tactical-scene": {
+    "ancestral-main-east-seats": 204,
+    "ancestral-main-west-seats": 204,
+    "dock-landing-dock-crates": 840
+  },
+  "explore-outlying-buildings": {
+    "ancestral-main-east-seats": 204,
+    "ancestral-main-west-seats": 204
+  }
+}

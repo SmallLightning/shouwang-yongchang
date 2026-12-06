@@ -1,0 +1,117 @@
+{
+  "assets": {
+    "echo-bridge-joint": {
+      "UV": {
+        "density_px_per_H": 310,
+        "occupied_pixels_percent": 39.21,
+        "max_stretch_ratio": 1.0000000000000153,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 86825,
+        "baked_xy_change_gt_2_texels": 3266
+      },
+      "topology": {
+        "low_triangles": 212,
+        "high_polygons": 50728,
+        "editable_parts": 3,
+        "cage_extrusion_H": 0.0038,
+        "max_ray_distance_H": 0.0075
+      }
+    },
+    "echo-foundation": {
+      "UV": {
+        "density_px_per_H": 185,
+        "occupied_pixels_percent": 31.32,
+        "max_stretch_ratio": 1.0000000160479396,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 64271,
+        "baked_xy_change_gt_2_texels": 2214
+      },
+      "topology": {
+        "low_triangles": 280,
+        "high_polygons": 60288,
+        "editable_parts": 6,
+        "cage_extrusion_H": 0.0038,
+        "max_ray_distance_H": 0.0075
+      }
+    },
+    "echo-mooring": {
+      "UV": {
+        "density_px_per_H": 145,
+        "occupied_pixels_percent": 9.45,
+        "max_stretch_ratio": 1.0000000045745485,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 6900,
+        "baked_xy_change_gt_2_texels": 231
+      },
+      "topology": {
+        "low_triangles": 1036,
+        "high_polygons": 203624,
+        "editable_parts": 5,
+        "cage_extrusion_H": 0.0038,
+        "max_ray_distance_H": 0.0075
+      }
+    },
+    "echo-threshold": {
+      "UV": {
+        "density_px_per_H": 360,
+        "occupied_pixels_percent": 43.32,
+        "max_stretch_ratio": 1.0000000000000109,
+        "overlap_pixels": 0
+      },
+      "bake": {
+        "atlas": [
+          512,
+          512
+        ],
+        "covered_fraction": 1.0,
+        "checked_interior_texels": 100243,
+        "baked_xy_change_gt_2_texels": 3159
+      },
+      "topology": {
+        "low_triangles": 140,
+        "high_polygons": 12304,
+        "editable_parts": 1,
+        "cage_extrusion_H": 0.0038,
+        "max_ray_distance_H": 0.0075
+      }
+    }
+  },
+  "rope_tip_error_H": 5.551115123125783e-17,
+  "rope_vs_ramp_clearance_H": 0.6453963976303072,
+  "sill_rise_H": 0.02,
+  "runtime_sha256": {
+    "scene_new/echoes/echo-bridge-joint.glb": "9ecbb6f7020e2de2e9842d4514299f1cbba660537affd531d8496789c9153c28",
+    "scene_new/echoes/echo-foundation.glb": "77a897f62e10979eacdda408af03e444405ab5d193a8cb958003fff2f9d658e9",
+    "scene_new/echoes/echo-mooring.glb": "af2f3a4a0583f0f8331afcf76c0680c696cb966c06c82e5210c16249f25d4957",
+    "scene_new/echoes/echo-threshold.glb": "5376a754db97021f44755cb9a3bcbc732bfba3ef9cda7e95f4f9ba5266c84995",
+    "V3World.lua": "b581bfe952c0ca72bb89b1ad6fe3f724671a4f347dc20c90683a76cab2a1e31e",
+    "VillageStories.lua": "aef81cdea0de66e65ce165d9377f998b73ce6acd5e3e25af2b09b5d1d0fb29ef",
+    "SceneCollision.lua": "0379082ad9b4a1c9887e071b21af35c249dfb9dd2f809a85c799fe30aae917d0",
+    "V6Scene.lua": "db4dfc927aa15aa2730948b418ea367fe99a270569a6e1765b141dd44bebdbf0",
+    "FieldActions.lua": "acb0b2f11177a8e57058b71da20d49138173550e39d4c04561089851602b24b4",
+    "ui_screens.lua": "b7bad1f2e519fa22fafc901158da6f8cc4107d8b91ee7cd9458ba45e4c8564cf",
+    "V6RetiredModels.json": "710b85ccc343e792ce0b1f79be35f4204bd74079c668cf38e6c7b697b0ed1152"
+  },
+  "reference_sha256": "9521852a1f3ba5f32ae9a95a684f23e0b9309b0692ad39e29dff52ffd056b5c5"
+}

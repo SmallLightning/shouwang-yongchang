@@ -1,0 +1,13 @@
+case	pass	detail
+stage-open	true	runtime=open open=true covered=false westY=0.0280 eastY=0.0280
+walk-west-open	true	out=1.552 H back=1.552 H maxStep=0.0510 H
+walk-east-open	true	out=2.001 H back=2.001 H maxStep=0.0502 H
+existing-ditch-crossing	true	walked 4.083 H maxStep 0.0531 H
+stage-works	true	runtime=works open=false covered=true westY=0.1640 eastY=0.1640
+stage-raised	true	runtime=raised open=false covered=true westY=0.1640 eastY=0.1640
+stage-fort	true	runtime=fort open=false covered=true westY=0.1640 eastY=0.1640
+walk-west-fort	true	out=1.552 H back=1.552 H maxStep=0.0986 H
+walk-east-fort	true	out=2.001 H back=2.001 H maxStep=0.1120 H
+stage-modern	true	runtime=modern open=false covered=true westY=0.1640 eastY=0.1640
+stage-open-return	true	runtime=open open=true covered=false westY=0.0280 eastY=0.0280
+fort-wall	true	original wall segment still blocks a ground approach

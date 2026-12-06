@@ -1,0 +1,82 @@
+{
+  "granary/yard": {
+    "before": {
+      "frames": 405,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 73,
+      "median_triangles": 93829
+    },
+    "after": {
+      "frames": 405,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 73,
+      "median_triangles": 94971
+    }
+  },
+  "granary/warehouse": {
+    "before": {
+      "frames": 405,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 79,
+      "median_triangles": 101200
+    },
+    "after": {
+      "frames": 405,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 79,
+      "median_triangles": 102342
+    }
+  },
+  "map/dock": {
+    "before": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 89.0,
+      "median_triangles": 147940.0
+    },
+    "after": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 89.0,
+      "median_triangles": 148552.0
+    }
+  },
+  "map/market": {
+    "before": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 123.0,
+      "median_triangles": 124159.0
+    },
+    "after": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "median_draws": 123.0,
+      "median_triangles": 124771.0
+    }
+  },
+  "map/siege": {
+    "before": {
+      "frames": 555,
+      "p95_ms": 18.679,
+      "over_33_4_ms": 0,
+      "median_draws": 237,
+      "median_triangles": 264817
+    },
+    "after": {
+      "frames": 555,
+      "p95_ms": 18.63,
+      "over_33_4_ms": 0,
+      "median_draws": 237,
+      "median_triangles": 265429
+    }
+  }
+}

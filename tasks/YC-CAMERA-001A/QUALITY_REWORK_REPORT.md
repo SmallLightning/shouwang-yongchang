@@ -6,9 +6,9 @@
 
 使用 Windows PowerShell，指令见 FIRST_PLAYTEST_GUIDE.md。玩家档 chapter-player.sav 和自动测试档分开。全部改动位于任务候选，正式入口没有接线。完整三日跑图日志为 [campaignTest](chapter_complete/evidence/campaignTest-4757e607/chapter.log)，独立进程读档为 [continueTest](chapter_complete/evidence/continueTest-5a937dae/chapter.log)。
 
-- [32 张机位图索引](chapter_complete/delivery_r1/regions-review.jpg)，[四区同一导航机位旧新对照](chapter_complete/delivery_r1/follow-comparison.jpg)。拼版为审阅缩略图，PNG 为真实 TGA 同尺寸转存。固定构图为摆拍，连续行走另见 [auditFHD](chapter_complete/evidence/auditFHD-500b5021/walk.csv)。
-- [抽帧审阅图](chapter_complete/delivery_r1/cinematic-review.jpg)、[船家动作及对话](chapter_complete/delivery_r1/boatman-silent.mp4)、[宗祠入场及反打](chapter_complete/delivery_r1/hall-silent.mp4)、[探索镜头操作与回正](chapter_complete/delivery_r1/orbit-silent.mp4)。
-- [布阵到结算实机录像](chapter_complete/delivery_r1/battle-silent.mp4)、[Antigravity 原型与 Dora 合屏](chapter_complete/delivery_r1/battle-ui-silent.mp4)。合屏左侧为帧缓冲，右侧为 Edge 实际原型。按同机时间匹配，逐帧误差在 matched-wall.json。点击由 Playwright 执行。所有媒体均为 silent preview。
+- 32 张机位图索引（旧版归档），四区同一导航机位旧新对照（旧版归档）。拼版为审阅缩略图，PNG 为真实 TGA 同尺寸转存。固定构图为摆拍，连续行走另见 [auditFHD](chapter_complete/evidence/auditFHD-500b5021/walk.csv)。
+- 抽帧审阅图（旧版归档）、船家动作及对话（旧版归档）、宗祠入场及反打（旧版归档）、探索镜头操作与回正（旧版归档）。
+- 布阵到结算实机录像（旧版归档）、Antigravity 原型与 Dora 合屏（旧版归档）。合屏左侧为帧缓冲，右侧为 Edge 实际原型。按同机时间匹配，逐帧误差在 matched-wall.json。点击由 Playwright 执行。所有媒体均为 silent preview。
 
 ## 问题、修改与证据
 
@@ -28,8 +28,8 @@
 
 ## 运行与测量
 
-程序化地表取原 MAP-007 道路及建筑足迹，按 12 纹素/H 生成土草过渡与接地色。独立路缘/草簇、桥栏、屋面瓦列、室内陈设和水面纹层可在新入口观察。静态组详见 quality_models/objects.json；树、建筑没有新增逻辑碰撞体。原 H 尺度、桥阶、门槛、交互触点继续使用 YC-012A 数据。逐座门洞/门前站位与室内测量见 [buildings.csv](chapter_complete/delivery_r1/buildings.csv)。
-   
+程序化地表取原 MAP-007 道路及建筑足迹，按 12 纹素/H 生成土草过渡与接地色。独立路缘/草簇、桥栏、屋面瓦列、室内陈设和水面纹层可在新入口观察。静态组详见 quality_models/objects.json；树、建筑没有新增逻辑碰撞体。原 H 尺度、桥阶、门槛、交互触点继续使用 YC-012A 数据。逐座门洞/门前站位与室内测量见 buildings.csv（旧版归档）。
+
 十区与两桥以相机相对输入连续实走 555.16 H；模拟 245.52 秒。[auditHD](chapter_complete/evidence/auditHD-3daa800d/walk.csv)、[auditFHD](chapter_complete/evidence/auditFHD-500b5021/walk.csv)、[auditQHD](chapter_complete/evidence/auditQHD-58a4664b/walk.csv)。六处实测开门、走入、近墙渐隐、存读档、回到室外与关门，分别为 ancestral-main、smith-main、granary-main、south-house-01、north-house-01、market-row-01。屋顶剩余 alpha 约 0.08。其余建筑保留接口与尺寸记录。[interiors](chapter_complete/evidence/interiors-fad7cec3/interiors.csv)、[villageTest](chapter_complete/evidence/villageTest-7fa081c9/chapter.log)。
 
 战斗性能单机复测。主机报告 Intel Core Ultra 7 255HX，同时枚举 Intel Graphics 和 RTX 5090，未逐帧测量各 GPU 用时。前三行沿用同一个 BattleExercise，150 个连续帧间隔；后十八行逐机位120帧，满编首波及有减员的第三波实际开始后 1.44–3.60 模拟秒，同战况比较，通过 App.runningTime 计真实连续帧间隔。上屏帧缓冲逐次断言；没有在采样中抓屏。峰值内存为独立 Dora 进程每 500 ms 采样的工作集，含启动与全部机位。战场使用静态几何合批，动态编队、门窗及玩家逻辑独立；动态阴影关闭。整机队列与操作系统负载会影响尾部延迟。
@@ -59,7 +59,7 @@
 | QHD 第三波 high | 59.99 | 16.8 | 16.87 | 162 | 112351 | 299.8 |
 | FHD 第三波 low 独立重启复验 | 59.98 | 16.88 | 17.78 | 106 | 81433 | 303.5 |
 
-[战场机位对照](chapter_complete/delivery_r1/battle-framing.jpg)、[原始统计索引](chapter_complete/delivery_r1/performance.csv)。FHD 第三波低机位首次采集中出现单帧 359.95 ms，P99 达 126.73 ms。慢帧仍约 105–106 次绘制，峰值缺少 CPU/GPU 分段证据。同配置独立重启后测得 59.98 FPS，P99 17.78 ms。该异常保留为间歇卡顿，持续稳帧尚待前台长时复测。没有 GPU 时间戳或逐项消融，这组对比只说明合并实施的净效果。低中高视图 PNG 的命名为 battle-HD/FHD/QHD-low/middle/high。不同机位可见代理数、三角形和每帧调用见对应 perf.csv。
+战场机位对照（旧版归档）、原始统计索引（旧版归档）。FHD 第三波低机位首次采集中出现单帧 359.95 ms，P99 达 126.73 ms。慢帧仍约 105–106 次绘制，峰值缺少 CPU/GPU 分段证据。同配置独立重启后测得 59.98 FPS，P99 17.78 ms。该异常保留为间歇卡顿，持续稳帧尚待前台长时复测。没有 GPU 时间戳或逐项消融，这组对比只说明合并实施的净效果。低中高视图 PNG 的命名为 battle-HD/FHD/QHD-low/middle/high。不同机位可见代理数、三角形和每帧调用见对应 perf.csv。
 
 ## 地图、战场和 UI 的剩余质量差距
 
@@ -82,8 +82,8 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\run.ps1 chapter
 
 资产表 382 个唯一逻辑记录，状态 {'not_replaced': 381, 'scene_verified': 1}。可复用目录 ID 可被多个不同建筑实例引用。音频 155 个唯一 cue，状态 {'silent_placeholder': 138, 'reserved': 17}；没有实际音轨进入本轮验收。分镜进入、故事推进、脚步接触、交战、布阵和 UI 命令已区分为静音派发和预留。音频组提供授权文件后按同 ID 填入 AudioBindings.lua，并录制带系统音轨的新版本，对照对白压低、循环、淡入退出与水声密度实听。
 
-Antigravity 战斗页面完成 15 项原生回传检查（[battleFilm](chapter_complete/evidence/battleFilm-280dd03a/web-checks.json)），探索/设置等页面 11 项（[chapterUITest](chapter_complete/evidence/chapterUITest-fa0001e9/ui-checks.json)）。长姓名保持全值进档，HUD 使用缩略显示；长对白按现有窗口可用宽度换行。原生三档压力测试见 [qualityUiHD](chapter_complete/evidence/qualityUiHD-13487551/chapter.log)、[qualityUiFHD](chapter_complete/evidence/qualityUiFHD-6fdbfa04/chapter.log)、[qualityUiQHD](chapter_complete/evidence/qualityUiQHD-55d72873/chapter.log)。[长姓名、长台词与结算界面复核图](chapter_complete/delivery_r1/ui-review.jpg)。页面层次与样式仍由 Antigravity 负责。
+Antigravity 战斗页面完成 15 项原生回传检查（[battleFilm](chapter_complete/evidence/battleFilm-280dd03a/web-checks.json)），探索/设置等页面 11 项（[chapterUITest](chapter_complete/evidence/chapterUITest-fa0001e9/ui-checks.json)）。长姓名保持全值进档，HUD 使用缩略显示；长对白按现有窗口可用宽度换行。原生三档压力测试见 [qualityUiHD](chapter_complete/evidence/qualityUiHD-13487551/chapter.log)、[qualityUiFHD](chapter_complete/evidence/qualityUiFHD-6fdbfa04/chapter.log)、[qualityUiQHD](chapter_complete/evidence/qualityUiQHD-55d72873/chapter.log)。长姓名、长台词与结算界面复核图（旧版归档）。页面层次与样式仍由 Antigravity 负责。
 
 **复核重点**　首次游玩是否能自行找到粮仓和回报点；从常用战术高度辨认真实威胁与在途部队；船家发现主角、宗祠反打和穿门过程是否顺畅。使用 FIRST_PLAYTEST_GUIDE.md 的空表。灯光、稀疏的外围背景、树冠遮挡、屋后通行空间和战场远机位的小标签仍可从人工反馈中定位具体机位。
 
-[三日全流程四倍速回放](chapter_complete/delivery_r1/chapter-4x-silent.mp4) 来自独立进程真实 Dora 运行，按模拟时间加速，自动控制角色；首次游玩另行记录。
+三日全流程四倍速回放（旧版归档） 来自独立进程真实 Dora 运行，按模拟时间加速，自动控制角色；首次游玩另行记录。

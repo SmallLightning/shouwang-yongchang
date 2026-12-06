@@ -1,0 +1,82 @@
+{
+  "smith/front": {
+    "before": {
+      "samples": 240,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 130.0,
+      "triangles": 143786.0
+    },
+    "after": {
+      "samples": 240,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 130.0,
+      "triangles": 145252.0
+    }
+  },
+  "smith/interior": {
+    "before": {
+      "samples": 240,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 78.0,
+      "triangles": 133012.0
+    },
+    "after": {
+      "samples": 240,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 78.0,
+      "triangles": 134036.0
+    }
+  },
+  "map/dock": {
+    "before": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 89.0,
+      "triangles": 148552.0
+    },
+    "after": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 89.0,
+      "triangles": 148860.0
+    }
+  },
+  "map/market": {
+    "before": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 123.0,
+      "triangles": 124771.0
+    },
+    "after": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_than_33_4_ms": 0,
+      "draws": 123.0,
+      "triangles": 125079.0
+    }
+  },
+  "map/siege": {
+    "before": {
+      "samples": 555,
+      "p95_ms": 18.733,
+      "longer_than_33_4_ms": 0,
+      "draws": 237,
+      "triangles": 265621
+    },
+    "after": {
+      "samples": 555,
+      "p95_ms": 18.732,
+      "longer_than_33_4_ms": 0,
+      "draws": 237,
+      "triangles": 265737
+    }
+  }
+}

@@ -6,7 +6,7 @@ TEAM-ASSET-001-A · P1 · Issue #1 · **待复核**。柯（Octidote）负责，
 
 第一章 P1。由同一聊天批准的四张 r01 分板、男女不持杖灰模和正式像素贴图装配而成。两套分件及拟合骨架独立保留。
 
-[Dora 站姿与慢走实机演示](evidence\dora-elder-r01/DORA_DEMO.mp4) · [同尺度站姿](PREVIEW.png) · [向前慢走](evidence\dora-elder-r01/frames/PREVIEW_WALK_LATE.png)
+Dora 站姿与慢走实机演示（旧版归档） · [同尺度站姿](PREVIEW.png) · [向前慢走](evidence\dora-elder-r01/frames/PREVIEW_WALK_LATE.png)
 
 | 候选 | 可编辑装配源 | 运行候选 | 装配与骨轴 |
 | --- | --- | --- | --- |
