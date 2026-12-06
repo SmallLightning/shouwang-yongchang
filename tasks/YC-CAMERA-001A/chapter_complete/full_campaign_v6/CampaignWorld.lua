@@ -44,9 +44,13 @@ function W.install(c)
  for _,id in ipairs({"alert","works","raised","fort","modern"}) do stageRoots[id]=group(root);stageRoots[id].visible=false end
  for _,id in ipairs({"works","raised"}) do mesh(stageRoots[id],id) end
  local fortDetail=mesh(stageRoots.fort,"fort")
- local fortOverview=assert(D.Model3D("scene_new/fort-overview.glb"))
- stageRoots.fort:addChild(fortOverview)
- fortOverview.visible=false
+ local okOv,fortOverview=pcall(D.Model3D,"scene_new/fort-overview.glb")
+ if okOv and fortOverview then
+  stageRoots.fort:addChild(fortOverview)
+  fortOverview.visible=false
+ else
+  fortOverview=nil
+ end
  Startup.checkpoint()
  local fortParts={}
  for _,spec in ipairs(require("LandGateFrames")) do
@@ -274,7 +278,7 @@ function W.install(c)
  end
  local function position()
   local t=c.tactics
-  local overview=t.b~=nil and t.lod~=nil and t.lod.active==true
+  local overview=fortOverview~=nil and t.b~=nil and t.lod~=nil and t.lod.active==true
   if overview~=usingOverview then
    usingOverview=overview;fortOverview.visible=overview;fortDetail.visible=not overview
    for _,cap in ipairs(fortParts) do cap.visible=not overview end
