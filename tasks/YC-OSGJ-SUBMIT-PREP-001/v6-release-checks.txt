@@ -1,0 +1,58 @@
+Dora SSR 1.10.2.10 | Windows | 2026-12-06
+
+journey-7808b5b4
+PASS 32 nodes 18 waves; report acknowledged before each advance
+PASS uninterrupted prologue through final credits into earned homestead on the campaign slot
+
+reload-65d13056
+fresh process restored boundary 14 -> 15
+fresh process restored boundary 20 -> 21
+fresh process restored boundary 26 -> 27
+fresh process restored boundary 31 -> 32
+fresh process ending OK: kills=1379
+fresh process continued earned homestead from the same campaign slot
+
+finalPolish004-74e3f613
+PASS all changed Lua modules parsed by native Lua
+PASS first display, fifteen-second rollback, accept and saved preference reload
+PASS first deployment, IME editor, live troops refresh, battalions five and six, dispatch, active phase and rewind
+PASS ancestral oath speakers 2.02H apart; both redundant Wang rigs hidden
+PASS all six static soldier GLBs natively loaded and grounded
+
+finalPolishFollowup-dd524296
+PASS Day 2 夜间防守: repeated F enters exactly one deployment; emblem persisted in the checkpoint
+PASS F dialogue-to-deployment step 6 day 1
+PASS F dialogue-to-deployment step 13 day 3
+PASS F dialogue-to-deployment step 17 day 4
+PASS F dialogue-to-deployment step 18 day 5
+PASS F dialogue-to-deployment step 23 day 6
+PASS F dialogue-to-deployment step 25 day 7
+PASS F dialogue-to-deployment step 29 day 8
+PASS legacy save without campicon, four default skins, invalid badge rejected and icon-only edit preserves day-based growth
+PASS 720p/1080p/1440p formation, 8 emblem slots, paging, deployment, folded overview, order dialog and six live controls
+
+v6Rules-7447b6d6
+PASS actual damage function: front resilience 1.20, flank arrow/oil 1.25, water intercept 1.20; reserves and transit excluded
+PASS perfect dodge: 250 ms wall duration at 0.35x with real incoming attack and armed counter
+PASS four named dishes consume harvest and pantry, pay copper and favor; unique furniture milestones and permanent rare lamp survive save decode
+
+v6B1-1ce94ddd
+PASS two displaced units ejected from solid masonry; closed gate held land capture; ladder bypass, durability attacks, splinters, breach and wave finish
+PASS real cross-zone contact pauses battalion ETA, attacks in transit, resumes after threat
+PASS battle sprint + Space wall running preserves feet and lands on existing 2.25H walkable deck
+PASS actual Block animation with HandR weapon; perfect parry prevented damage and stunned enemy
+PASS hero swing and Q input, +18 health, native audio and visible 3D rally effect
+PASS deploy barrier and rolling log, release with F, switch views with V, and use F to topple a live ladder
+PASS same sprint + Space on ground in exploration climbs to the deck
+PASS three new WAV cues accepted by native AudioSource routes
+PASS native battalion grid drew 9 filled role and support icons
+
+Post-cleanup repository root init.lua
+native root entry displayed and confirmed the first-launch resolution menu
+all declared native audio and A-pack actors resolved from the root entry
+root init.lua loaded V6 cover; native title WAV playing
+exploration guide reached step 8 and the updated frame aligns with the actual formation button
+new campaign -> prologue -> name -> exploration; live movement changed player position
+chapter-selector battle exercise entered deployment; active wave spawned opponents
+normal exit returned from root entry and restored host search paths
+Identical 1580 runtime source paths and 58 approved archive WAV hashes before/after cleanup.

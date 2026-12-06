@@ -69,13 +69,13 @@ return function(out)
   local function open() untilAction("军务 · 编队##deployment")();frames(2);assert(c.homeMenu=="formation") end
   open()
   local initial=#b.allies
-  untilAction("新增乡勇营")();frames(2)
+  untilAction("新增营")();frames(2)
   assert(#b.units==4)
   local f=require("Battalions")
   local e=f.init(s)
   local ap,grain=s.ap,s.grain
   assert(ap>0 and grain>0)
-  untilAction("弓箭 +3##train1")();frames(3)
+  untilAction("+3 弓箭##train1")();frames(3)
   assert(#b.allies==initial+3 and #b.units==5 and b.units[5].id==5 and b.units[5].roles[1]==1)
   assert(s.ap==ap-1 and s.grain==grain-1 and b.units[1].zone==2)
   local editor=c.estateScene.formationEdit.editor
@@ -83,8 +83,8 @@ return function(out)
   untilAction("保存营名")();frames(2)
   assert(f.name(e,5)=="东瓯水关守备新营" and b.units[5].name==f.name(e,5))
   shot("battalion-editor")
-  untilAction("新增乡勇营")();frames(3)
-  untilAction("长枪 +3##train2")();frames(3)
+  untilAction("新增营")();frames(3)
+  untilAction("+3 长枪##train2")();frames(3)
   assert(#b.units==6 and b.units[6].id==6 and b.units[6].roles[3]==2)
   untilAction("收起军务")();frames(3)
   q.squad=5;frames();q.squad=nil

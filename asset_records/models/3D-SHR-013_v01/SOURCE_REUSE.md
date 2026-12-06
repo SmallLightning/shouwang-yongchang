@@ -1,1 +1,0 @@
-复用来源：tasks/TEAM-ASSET-001/YC012A_TEAM_CONTRACT.json（3f205e6基线）；本轮../3D-RES-001_v07同版源和实际验证。获批造型图及用户转述记录见该件REFERENCE_PROMPT.md与REFERENCE_DETAIL_REVIEW.md。工程图按数值绘制，不以image生成图作为尺寸证据。PREVIEW.png为样件原生截图原样副本，其余SAMPLE_*是本轮Blockbench MCP实际拍摄。所有内容作为私有团队原创候选；公开许可与标准批准仍由负责人确认。

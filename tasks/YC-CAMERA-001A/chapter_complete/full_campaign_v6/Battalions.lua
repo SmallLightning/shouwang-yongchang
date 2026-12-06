@@ -3,6 +3,13 @@ local M={}
 M.roles={"弓箭","长枪","刀盾","乡勇"}
 M.support={"急行鼓手","火油工兵","战地医护"}
 M.names={"主门重盾营","侧翼快反营","水关劲弩营","乡勇机动营","城墙守备营","乡关新营"}
+M.emblems={"unit_shield","unit_spear","unit_archer","unit_reserve","emblem_fort","emblem_banner","emblem_fire","emblem_drum"}
+M.emblemNames={"重盾","长枪","劲弩","乡旗","铁堡","战旗","烈火","战鼓"}
+M.defaultEmblems={"unit_shield","unit_spear","unit_archer","unit_reserve","emblem_fort","emblem_banner"}
+local preferredSkins={3,2,1,4,3,2}
+local skinIcons={"unit_archer","unit_spear","unit_shield","unit_reserve"}
+local allowedEmblems={}
+for _,id in ipairs(M.emblems) do allowedEmblems[id]=true end
 local function key(id,slot)return "company"..(id*10+slot) end
 local function sup(id,slot)return "service"..(id*10+slot) end
 function M.capacity(s,kind)
@@ -90,6 +97,16 @@ function M.train(s,id,kind)
  return 3-left,left
 end
 function M.name(e,id)return e["campname"..id] or M.names[id] end
+function M.icon(e,id,skin)
+ local custom=e and e["campicon"..id]
+ return allowedEmblems[custom] and custom or M.defaultEmblems[id] or skinIcons[skin] or "unit_shield"
+end
+function M.setIcon(s,id,icon)
+ local e=M.init(s)
+ if e["active"..id]~=1 or not allowedEmblems[icon] then return false end
+ e["campicon"..id]=icon
+ return true
+end
 function M.rename(s,id,name)
  local e=M.init(s);name=name:gsub("[%c|;=]",""):match("^%s*(.-)%s*$")
  local count=utf8.len(name);if not count or count<1 or count>8 or e["active"..id]~=1 then return false end
@@ -105,13 +122,15 @@ function M.remove(s,id)
  if others==0 or count<=1 or e["active"..id]~=1 then return false end
  for i=1,9 do e[key(id,i)]=nil end
  for i=1,3 do e[sup(id,i)]=nil end
- e["campname"..id]=nil;e["campexp"..id]=nil;e["active"..id]=0;e.campEdited=1;return true
+ e["campname"..id]=nil;e["campicon"..id]=nil;e["campexp"..id]=nil;e["active"..id]=0;e.campEdited=1;return true
 end
 function M.stats(s,id)
  local e=M.init(s);local a={0,0,0,0};local roles={};local supports={}
  for i=1,9 do local k,n=M.slot(e,id,i);if k>0 then a[k]=a[k]+n end end
  for i=1,3 do supports[M.service(e,id,i)]=true end
- local xp,total=0,0;local skin=1
+ local xp,total=0,0
+ local pref=preferredSkins[id] or 3
+ local skin=a[pref]>0 and pref or 1
  for _,k in ipairs({3,2,4,1}) do
   for j=1,a[k] do roles[#roles+1]=k end
   total=total+a[k];xp=xp+a[k]*((e["train"..k] or 0)+(e["xp"..k] or 0))
@@ -119,7 +138,7 @@ function M.stats(s,id)
  end
  local training=xp/math.max(1,total);xp=math.min(20,training+(e["campexp"..id] or 0))
  local power=1+.0125*xp
- return {id=id,name=M.name(e,id),count=total,roles=roles,skin=skin,kind=skin==4 and 2 or skin,experience=xp,initialTraining=training,
+ return {id=id,name=M.name(e,id),icon=M.icon(e,id,skin),count=total,roles=roles,skin=skin,kind=skin==4 and 2 or skin,experience=xp,initialTraining=training,
   melee=(a[3]*4+a[2]*4.5+a[4]*3)*power,ranged=a[1]*4*power,
   defense=(a[3]*6+a[2]*4+a[1]*2+a[4]*3)*power*(supports[2] and 1.12 or 1),
   speed=3.8*power*(supports[1] and 1.25 or 1),maxMorale=1+.10*(a[3]+a[2])/math.max(1,total),

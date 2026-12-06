@@ -25,7 +25,7 @@ return function(dir)
   if c.h.dir.active then c.h.dir:finish("review");c:finishScene() end
   c.calendar.active=false;c.calendar.root.visible=false;c.calendarDay=g.story.day;c.calendarStory=g.story
  end
- local function fight()
+ local function fight(beforeStart)
   c:title();c:selectChapter("chapter4");skip()
   local s=g.story;s.step=29;s.day=8;skip()
   c.h.ui:setPage("hud");s.optional.spotSkip=true
@@ -33,6 +33,7 @@ return function(dir)
   for i=1,34 do skip();frame() end
   assert(t.b and t.b.fortStage=="fort" and t.b.gates[1])
   t.foldAmount=1;t.folded=true
+  if beforeStart then beforeStart(t) end
   assert(t:command("start"));t.b.column=9
   return t.b
  end
@@ -127,14 +128,38 @@ return function(dir)
   assert(c.avatar.node.elapsed>.12)
   shot("guard")
   note("PASS actual Block animation with HandR weapon; perfect parry prevented damage and stunned enemy")
+  local swings=h.swingSerial or 0
+  frame({strike=true});assert((h.swingSerial or 0)>swings)
   h.hp=22;b.spirit=100
   t.reviewPose={h.x+3.3,4.3,h.z+3,h.x,h.footY+.55,h.z}
   frame();shot("rally-before")
-  assert(t:command("rally"));assert(h.hp==40)
+  frame({rally=true});assert(h.hp==40 and b.spirit<100 and b.rallyUntil>b.clock)
+  local visible=false
+  for _,effect in ipairs(c.fx.vfx3d.active) do
+   if effect.id=="rally_horn" and effect.node.visible then visible=true end
+  end
+  assert(visible and c.audio.seen.SFX_V3_RALLY=="playing")
   for j=1,19 do frame() end
-  assert(c.fx.live>0 and (c.fx.counts.rally_flame or 0)==1)
   shot("rally-flame")
-  note("PASS Q command heals +18, genuine Effekseer handle and screen/world burst")
+  note("PASS hero swing and Q input, +18 health, native audio and visible 3D rally effect")
+
+  b=fight(function(tactics)
+   assert(tactics:command("apparatus","barrier"))
+   assert(tactics:command("apparatus","log"))
+  end)
+  local log=assert(b.devices[1].log)
+  frame({interact=true});assert(log.used)
+  frame({toggle=true});assert(b.heroMode)
+  local climber
+  for _,e in ipairs(b.enemies) do if e.transit=="ladder" then climber=e;break end end
+  assert(climber)
+  local ladder=climber.site
+  b.clock=math.max(b.clock,2.5)
+  b.hero.x,b.hero.z,b.hero.footY=ladder.cx,ladder.cz,ladder.h
+  assert(require("SiegePlay").canPush(b)==ladder)
+  frame({interact=true})
+  assert(ladder.toppled and b.siege.fallen>0 and not climber.transit)
+  note("PASS deploy barrier and rolling log, release with F, switch views with V, and use F to topple a live ladder")
   c:title();c:selectChapter("chapter4");skip();c.h.ui:setPage("hud");g.story.optional.spotSkip=true
   for i=1,5 do frame() end
   g.map.x,g.map.y=cell[1]+nx*1.72,cell[2]+nz*1.72;g.map.z=m:elevation(g.map.x,g.map.y)
@@ -148,7 +173,12 @@ return function(dir)
   c:openEstate("formation")
   for i=1,6 do frame() end
   local count=0
-  for _,icon in ipairs(g.uiState.inlineIcons or {}) do if icon.id:match("^unit_") or icon.id=="weapon" then count=count+1 end end
+  for _,item in ipairs(g.uiState.buttonInk) do
+   if item.meta and item.meta.icon and item.drawn and (item.id:find("##cell") or item.id:find("##support")) then
+    assert(D.Content:exist("icon_"..item.meta.icon..".png"))
+    count=count+1
+   end
+  end
   assert(count>=3,"live battalion icon count "..count)
   shot("battalions")
   assert(require("ChapterAudioRouter").dispatch(c,"SFX_WATER_STEP")=="playing")

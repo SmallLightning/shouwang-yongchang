@@ -19,7 +19,7 @@ function I.forButton(v,battle)
  local team=tonumber(v.id:match("##s(%d+)$"))
  if team then
   local u=battle and battle.units[team]
-  return I.units[u and (u.skin or u.kind) or team],"unit"
+  return (u and u.icon) or I.units[u and (u.skin or u.kind) or team],"unit"
  end
 end
 return I

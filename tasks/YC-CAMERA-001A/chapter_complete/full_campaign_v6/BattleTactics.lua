@@ -385,7 +385,7 @@ function T:frame(dt,i,draw)
  end
  if keyboard then
   if i.rally then self:command("rally") end
-  if i.interact then
+  if i.interact and b.phase=="交战" then
    local siege=require("SiegePlay")
    if b.heroMode and siege.canPush(b) then siege.push(b) else self:command("release") end
   end

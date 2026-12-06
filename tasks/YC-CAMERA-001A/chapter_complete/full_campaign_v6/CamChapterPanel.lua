@@ -57,6 +57,9 @@ return function(g)
         local pos,size=UI.GetWindowPos(),UI.GetWindowSize()
         local visible=UI.IsItemVisible() and a.x>=pos.x-1 and a.y>=pos.y-1
            and b.x<=pos.x+size.x+1 and b.y<=pos.y+size.y+1
+        if uiState.auditClipped and not visible then
+            uiState.auditClipped[text]={a.x,a.y,b.x,b.y,pos.x,pos.y,pos.x+size.x,pos.y+size.y}
+        end
         if visible then
             local list=uiState.buttonInk
             list[#list+1]={id=text,label=label,x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=hot,
@@ -211,24 +214,27 @@ return function(g)
             elseif s.page=="交谈" or uiState.roadText or host.h.dir.waiting then
                 UI.PushStyleVar("WindowPadding",D.Vec2(0,0),function()
                     pane("talk_opt",1508,802,356,146,function()
+                        local advanced=false
                         local function advance(reply)
+                            if advanced then return end
+                            advanced=true
+                            uiState.consumed=true
+                            input.interact=false;input.start=false
                             uiState.stampTimer=.28
                             if uiState.roadText then uiState.roadText=nil;uiState.roadDialogue=nil
                             elseif host.h.dir.waiting then host:advanceDialogueChoice(reply)
                             elseif not host.h.dir.active then g:interact() end
                         end
                         if host.h.dir.active and not host.h.dir.waiting then return end
-                        styledBtn(host.h.dir.waiting and "  壹   问去街市的路" or "  壹   继续对话  [E]",true,function()
+                        styledBtn(host.h.dir.waiting and "  壹   问去街市的路" or "  壹   继续对话  [F / E]",true,function()
                             advance(host.h.dir.waiting and "沿岸走，到石桥就是街市。" or nil)
                         end,340*sc,58*sc,true)
                         -- Particle bounds are read from the actual ImGui item.
                         if host.h.dir.waiting then
                             styledBtn("  贰   谢过船家",false,function() advance("船家点了点头，把船缆系紧。") end,340*sc,58*sc,true)
                         end
-                        if uiState.roadText then
-                            if input.interact or input.back then advance() end
-                            uiState.consumed=true
-                        end
+                        if input.interact or uiState.roadText and input.back then advance() end
+                        if uiState.roadText then uiState.consumed=true end
                     end)
                 end)
             elseif s.page=="探索" then

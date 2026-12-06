@@ -360,6 +360,7 @@ function M.new(g)
             local iconSize,iconX,iconY
             if v.quick then iconSize,iconX,iconY=39,x+w/2,yy+64
             elseif meta.item then iconSize,iconX,iconY=75,x+w/2,y+h*.60
+            elseif id and meta.compact then iconSize,iconX,iconY=17,x+w/2-8,y+h*.52
             elseif id then iconSize,iconX,iconY=math.min(38,h-11),x+26,y+h*.52 end
             local sp=inkSprites[i]
             if sp and sp.id~=id then sp.node:removeFromParent();inkSprites[i]=nil;sp=nil end
@@ -403,6 +404,8 @@ function M.new(g)
                     text(meta.quantity and ("×"..meta.quantity),18,x+w-11,y+12,1,w-15,Style.gold)
                     if meta.equipped then text("已装",16,x+9,y+h-13,0,w-12,Style.jade) end
                 end
+            elseif meta.compact then
+                text(v.label,18,x+w/2+10,y+h/2,.5,20,Style.moon)
             elseif meta.zone then
                 local statusW=Style.width(meta.status,20)
                 local labelW=w-31-statusW

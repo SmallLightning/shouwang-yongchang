@@ -22,7 +22,15 @@ function E.state(s)
 end
 function E.pack(s)
  if not s.estate then return "" end
- local a={};for k,v in pairs(s.estate) do if type(v)=="string" and k:match("^campname%d$") then a[#a+1]=k.."="..v else a[#a+1]=k.."="..math.floor(v*100+.5) end end;table.sort(a);return table.concat(a,";")
+ local a={}
+ for k,v in pairs(s.estate) do
+  if k:match("^campname[1-6]$") or k:match("^campicon[1-6]$") then
+   if type(v)=="string" and v:match("^[^;|\r\n]+$") then a[#a+1]=k.."="..v end
+  else
+   a[#a+1]=k.."="..math.floor(v*100+.5)
+  end
+ end
+ table.sort(a);return table.concat(a,";")
 end
 function E.unpack(s,txt)
  if txt=="" then return true end
@@ -35,6 +43,8 @@ function E.unpack(s,txt)
   local k,v=term:match("^(%a+%d*)=([^;|]+)$")
   if k then
    if k:match("^campname[1-6]$") then h[k]=v
+   elseif k:match("^campicon[1-6]$") then
+    if v:match("^[a-z_]+$") then h[k]=v end
    elseif v:match("^%d+$") then h[k]=number(v)
    else return false end
   else

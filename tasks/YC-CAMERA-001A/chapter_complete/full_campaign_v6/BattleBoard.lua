@@ -1,6 +1,7 @@
 local D=require("Dora")
 local V=require("village_data")
 local march=require("march")
+local style=require("VoxelStyle")
 return function(t,parent,d,ov,box,label,rect)
  local ink=0xe62e2924
  local function panel(x,y,w,h) box(d,x,y,w,h,ink,0x88c89b63) end
@@ -64,8 +65,10 @@ return function(t,parent,d,ov,box,label,rect)
    if unit.zone==i and unit.eta==0 then
     local palette={0xff405465,0xff856139,0xffa44735,0xff596543}
     box(d,x+10,nextY,200,31,palette[unit.skin or unit.kind],0xffdbc19a)
-    local icon=art.add(parent,art.units[unit.skin or unit.kind],29);icon.position=D.Vec2(x+29,nextY+16)
-    label(parent,(unit.name or ({"弓队","枪队","刀盾","预备"})[unit.skin or unit.kind]).." "..unit.count,18,x+118,nextY+15,0xfff1eee4,.5,.5)
+    local icon=art.add(parent,unit.icon or art.units[unit.skin or unit.kind],29);icon.position=D.Vec2(x+29,nextY+16)
+    local name=unit.name or ({"弓队","枪队","刀盾","预备"})[unit.skin or unit.kind]
+    label(parent,style.fit(name,24,121),16,x+46,nextY+15,0xfff1eee4,0,.5)
+    label(parent,tostring(unit.count),16,x+201,nextY+15,0xfff1eee4,1,.5)
     nextY=nextY-35
    end
   end
