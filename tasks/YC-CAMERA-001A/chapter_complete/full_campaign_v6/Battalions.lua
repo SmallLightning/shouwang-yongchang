@@ -72,6 +72,23 @@ function M.assign(s,id,i,k,service)
  end
  e.campEdited=1;return true
 end
+function M.train(s,id,kind)
+ local e=M.init(s)
+ local trained=e["train"..kind] or 0
+ if e["active"..id]~=1 or not M.roles[kind] or s.ap<1 or s.grain<1 or trained>=8 then return end
+ s.ap=s.ap-1;s.grain=s.grain-1;e["train"..kind]=trained+1;e.campEdited=1
+ local left=3
+ for i=1,9 do
+  local role,n=M.slot(e,id,i)
+  if role==kind and n<6 then
+   local take=math.min(6-n,left);e[key(id,i)]=10*kind+n+take;left=left-take
+  end
+ end
+ if left>0 then
+  for i=1,9 do if M.slot(e,id,i)==0 then e[key(id,i)]=10*kind+left;left=0;break end end
+ end
+ return 3-left,left
+end
 function M.name(e,id)return e["campname"..id] or M.names[id] end
 function M.rename(s,id,name)
  local e=M.init(s);name=name:gsub("[%c|;=]",""):match("^%s*(.-)%s*$")

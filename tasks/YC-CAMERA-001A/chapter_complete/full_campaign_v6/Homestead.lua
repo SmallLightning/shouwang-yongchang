@@ -500,7 +500,7 @@ function H.offers(c)
    c:openEstate(menu);return true
   end}
  end
- add("drill","校场练兵扩编",h.drill,"drill")
+ add("drill","打开军务 · 编队",h.drill,"formation")
  if not h.root.visible then return out end
  if s.optional.atHome and math.abs(g.map.x-h.x)<8 and math.abs(g.map.y-h.z)<7 then
   out[#out+1]={key="homeSky",label="庭院观景 · 换一时辰",perform=function()

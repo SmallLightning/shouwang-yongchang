@@ -55,6 +55,7 @@ function B:ordersAt(x,z,selectUnit,view)
 end
 function B:start()
     if self.phase~="部署" and self.phase~="间歇" then return false end
+    self.formationLocked=true
     People.start(self)
     return true
 end

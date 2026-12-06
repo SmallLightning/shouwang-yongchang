@@ -24,11 +24,6 @@ return function(c,pane,button,k)
    btn("换一件家具",function()h.piece=h.piece%#E.ids+1 end)
    btn("向前一格",function()h.cell=h.cell%16+1 end);btn("退后一格",function()h.cell=(h.cell+14)%16+1 end)
    btn("旋转九十度",function()h.rot=(h.rot+1)%4 end);act("放置到预览位置","place",h.cell,{id=h.piece,rot=h.rot});act("收回格中家具","recover",h.cell)
-  elseif menu=="drill" then
-   for i,n in ipairs({"弓队","枪队","刀盾队","预备队"}) do btn(n.."扩编一人 · 1 AP、1 粮",function()
-    if s.ap<=0 or s.grain<=0 or (e["train"..i] or 0)>=8 then h.message="训练名额或资源不足";return end
-    s.ap=s.ap-1;s.grain=s.grain-1;e["train"..i]=(e["train"..i] or 0)+1;g:save();h.message=n.."扩编完成"
-   end) end
   elseif menu=="memory" then
    for j=1,4 do btn("重温第 "..j.." 章",function()c:memoryEntry("chapter"..j) end) end
    btn("宁村来客 · 民俗回忆",function()c:memoryEntry("folk")end);btn("守堡挑战",function()c:memoryEntry("challenge")end)

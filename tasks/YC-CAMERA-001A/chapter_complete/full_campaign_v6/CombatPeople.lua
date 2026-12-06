@@ -80,11 +80,19 @@ function P.init(b)
  b.allies={};b.enemies={};b.arrows={};b.kills=0;b.escaped=0;b.shots=0;b.impacts=0;b.blocks=0;b.heroHits=0;b.zoneLoss={0,0,0}
  local p=March[1][1].points[1]
  b.hero={x=p[1],z=p[2],hp=48,maxhp=48,yaw=0,cool=0,stun=0,actionAge=0,guard=false,action="Grip",team="hero"}
- for i,u in ipairs(b.units) do for slot=1,u.count do
-  u.first=u.first or #b.allies+1;u.roster=u.count;local a=P.home(u,slot)
-  a.team="ally";a.squad=i;a.slot=slot;a.hp=27;a.maxhp=27;a.skin=u.roles and u.roles[slot] or u.skin;a.kind=a.skin==4 and 2 or a.skin or u.kind;a.yaw=0;a.cool=slot*.11;a.stun=0
-  b.allies[#b.allies+1]=a
- end end
+ P.rebuildAllies(b)
+end
+function P.rebuildAllies(b)
+ b.allies={}
+ for i,u in ipairs(b.units) do
+  u.first=#b.allies+1;u.roster=u.count
+  for slot=1,u.count do
+   local a=P.home(u,slot)
+   if b.surfaceMap then a.floorY=b.surfaceMap:elevation(a.x,a.z) end
+   a.team="ally";a.squad=i;a.slot=slot;a.hp=27;a.maxhp=27;a.skin=u.roles and u.roles[slot] or u.skin;a.kind=a.skin==4 and 2 or a.skin or u.kind;a.yaw=0;a.cool=slot*.11;a.stun=0
+   b.allies[#b.allies+1]=a
+  end
+ end
 end
 local saved={"spirit","devices","spawnedTotal","units","allies","hero","loss","aid","wounded","suppliesLost","rescued","kills","escaped","zoneLoss","shots","impacts","blocks","heroHits"}
 function P.ground(b)
@@ -160,7 +168,7 @@ function P.ground(b)
    else
     -- The safe assembly point is used only if both faces and the previous point are inaccessible.
     local fallback=March[a.team=="ally" and 4 or a.zone][a.team=="ally" and 4 or a.zone].points[1]
-    x,z=walls.escape(map,stage,fallback[1],fallback[2]) 
+    x,z=walls.escape(map,stage,fallback[1],fallback[2])
     if not x then return end
    end
   end

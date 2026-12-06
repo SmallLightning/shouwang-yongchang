@@ -168,7 +168,7 @@ return function(dir)
   local target=g:target("uncle").point
   point(target[1]-.94,target[2]+.45)
   for i=1,8 do frame() end
-  assert(not Book.wangFallen(s) and c.dressing.actors.pei.root.visible and c.dressing.actors.de.root.visible)
+  assert(Book.wangFallen(s) and not c.dressing.actors.pei.root.visible and not c.dressing.actors.de.root.visible)
   assert(s:act("uncle") and s:finishTalk() and s.film=="sacrifice")
   for i=1,26 do frame(nil,.065,false) end
   shot("remember-date")

@@ -12,18 +12,26 @@ local function poolFor(self,key)
  return pool
 end
 
-local function groupPath(key) return "overview/u"..key..".glb" end
+local cachedPaths={}
+local function groupPath(key)
+ if not cachedPaths[key] then
+  local coloredKey=key:gsub("^4%-","2-")
+  local path="catalog_battle/lod/group-"..coloredKey..".glb"
+  cachedPaths[key]=D.Content:exist(path) and path or "overview/u"..key..".glb"
+ end
+ return cachedPaths[key]
+end
 local preparing=false
 function L.prepareAssets(entryPaths)
  if preparing then return end
- local paths={}
+ local paths,queued={},{}
  for _,path in ipairs(entryPaths or {}) do
   if D.Cache:getLoadState(path)=="none" then paths[#paths+1]=path end
  end
  for count=1,8 do
   for skin=1,6 do
    local path=groupPath(skin.."-"..count)
-   if D.Cache:getLoadState(path)=="none" then paths[#paths+1]=path end
+   if not queued[path] and D.Cache:getLoadState(path)=="none" then paths[#paths+1]=path;queued[path]=true end
   end
  end
  if #paths==0 then return end
@@ -113,9 +121,9 @@ function L:update(b,dt)
   x,y,z=x/count,y/count,z/count
   local yaw=math.atan(dx,dz)
   if (bin.checkSurface or bin.checkBridge) and count>1 then
-   -- Use the actual bounds of overview/u*-N.glb, including the silhouette width.
-   local w=.18+.24*(math.min(count,4)-1)
-   local d=count>4 and .38 or .115
+   -- Check the body footprint, including the second row in grouped meshes.
+   local w=.31+.24*(math.min(count,4)-1)
+   local d=count>4 and .48 or .22
    local co,si=math.cos(yaw),math.sin(yaw)
    local function mismatch(sx,sz)
     local px,pz=x+co*sx+si*sz,z-si*sx+co*sz

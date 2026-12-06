@@ -177,7 +177,7 @@ local function install(c)
   local old=snapshot(self)
   local page=self.h.ui.page
   if draw then
-   if i.back and not self.tactics.orderPrompt and not require("Spotlight").group(self,page~="hud") and not self.h.dir.active and not self.g.uiState.modal and not self.g.uiState.settings.pending and not self.g.uiState.roadText then
+   if i.back and self.homeMenu~="formation" and not self.g.uiState.settings.firstDisplay and not self.tactics.orderPrompt and not require("Spotlight").group(self,page~="hud") and not self.h.dir.active and not self.g.uiState.modal and not self.g.uiState.settings.pending and not self.g.uiState.roadText then
     if page~="hud" then self.h.ui:setPage(page=="settings" and self.g.uiState.prevOverlay or "hud")
     elseif self.g.story.page~="声明" then self.h.ui:setPage("pause") end
     router.dispatch(self,"UI_CANCEL");i.back=false
@@ -299,6 +299,8 @@ local function install(c)
  end
  local close=c.close
  function c:close()
+  local edit=self.estateScene and self.estateScene.formationEdit
+  if edit and edit.editor then edit.editor:close() end
   if self.h.dir.active then self.h.dir:finish("shutdown");self.after=nil end
   self.calendar.root:removeFromParent();router.close(self)
   if self.ambience then D.Audio:stop(self.ambience) end

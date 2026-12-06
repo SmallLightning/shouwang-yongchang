@@ -130,7 +130,7 @@ local function hide(node,detail,gaits)
  node.visible=false;gaits[node]=nil
 end
 
-local function pose(n,detail,a,b,baseX,baseZ,gaits,frameDt)
+local function pose(n,detail,a,b,baseX,baseZ,gaits,frameDt,static)
  local clock=b.clock
  if a.escaped or not (a.hp>0 or a.deadAt and clock-a.deadAt<.75) then
   hide(n,detail,gaits);return
@@ -156,12 +156,16 @@ local function pose(n,detail,a,b,baseX,baseZ,gaits,frameDt)
  local clockRate=renderDt>0 and elapsed/renderDt or 0
  local dx,dz
  if detail then dx,dz=Catalog.pose(state,detail,renderDt,a.x,a.z,clockRate)
+ elseif static then
+  dx,dz=a.x-(state.lastX or a.x),a.z-(state.lastZ or a.z)
+  state.lastX,state.lastZ=a.x,a.z
  else dx,dz=Rigid.update(state,n,renderDt,a.x,a.z,special,a.boss and .96 or .68,clockRate) end
  n.position=V(a.x-baseX,a.bridgeFootY or a.floorY or 0,a.z-baseZ)
  n.angleY=math.deg(not special and dx*dx+dz*dz>.00015^2 and math.atan(dx,dz) or a.yaw)
  local attack=math.max(0,1-(clock-(a.attackAt or -5))/.22)
  local hit=math.max(0,1-(clock-(a.hitAt or -5))/.19)
- n.angleX=a.hp>0 and (15*hit-18*attack+(a.tilt or 0)) or math.min(85,(clock-a.deadAt)*240)
+ local sway=static and dx*dx+dz*dz>.00015^2 and 2.2*math.sin(clock*17+(a.slot or a.id or 0)) or 0
+ n.angleX=a.hp>0 and (15*hit-18*attack+(a.tilt or 0)+sway) or math.min(85,(clock-a.deadAt)*240)
 end
 -- Conservative margin covers the entire proxy, equipment, and the current frame of camera motion.
 local function visibleActors(pose)
@@ -272,7 +276,11 @@ function Field:update(b,selectedZone,dt,wallDt)
     end
    end
   end
-  s.models=s.models or {};s.catalog=s.catalog or {};s.details=s.details or {}
+  s.models=s.models or {};s.catalog=s.catalog or {};s.details=s.details or {};s.statics=s.statics or {}
+  if s.renderedRoster~=u.roster then
+   for j,n in pairs(s.men) do if j>u.roster then hide(n,s.details[j],self.gaits) end end
+   s.renderedRoster=u.roster
+  end
   if self.remote then
    if s.hiddenRoster~=u.roster then
     for j=1,u.roster do
@@ -293,11 +301,13 @@ function Field:update(b,selectedZone,dt,wallDt)
      if not n or s.models[j]~=skin or s.catalog[j]~=desired then
       if n then self.gaits[n]=nil;n:removeFromParent() end
       local detail
-      if desired then n,detail=Catalog.actor(s.node,desired) else n=nil end
-      n=n or proxy(s.node,"unit"..skin)
-      s.men[j],s.models[j],s.catalog[j],s.details[j]=n,skin,desired,detail
+      n=nil
+      if desired then n,detail=Catalog.actor(s.node,desired) end
+      local static=not n and Catalog.staticActor(s.node,Catalog.allies[skin])
+      n=n or static or proxy(s.node,"unit"..skin)
+      s.men[j],s.models[j],s.catalog[j],s.details[j],s.statics[j]=n,skin,desired,detail,not not static
      end
-     pose(n,s.details[j],actor,b,x,z,self.gaits,wallDt or dt)
+     pose(n,s.details[j],actor,b,x,z,self.gaits,wallDt or dt,s.statics[j])
     end
    end
   end
@@ -352,20 +362,21 @@ function Field:update(b,selectedZone,dt,wallDt)
     if s.hostile[index] then hide(s.hostile[index],s.details and s.details[index],self.gaits) end
     if s.health and s.health[index] then s.health[index].visible=false end
    else
-   s.kinds=s.kinds or {};s.catalog=s.catalog or {};s.details=s.details or {}
+   s.kinds=s.kinds or {};s.catalog=s.catalog or {};s.details=s.details or {};s.statics=s.statics or {}
    local key=e.boss and "commander" or e.kind==1 and "raiderBow" or "raider"
    local desired=not e.transit and detailAt(self,e,key,s.catalog[index]) or false
-   if s.kinds[index]~=e.kind or s.catalog[index]~=desired then
+   if s.kinds[index]~=key or s.catalog[index]~=desired then
     if s.hostile[index] then self.gaits[s.hostile[index]]=nil;s.hostile[index]:removeFromParent() end
     local node,detail
     if desired then node,detail=Catalog.actor(s.wave,desired) end
-    s.hostile[index]=node or proxy(s.wave,e.kind==1 and "hostile-bow" or "unit5")
-    s.kinds[index],s.catalog[index],s.details[index]=e.kind,desired,detail
+    local static=not node and Catalog.staticActor(s.wave,key)
+    s.hostile[index]=node or static or proxy(s.wave,e.kind==1 and "hostile-bow" or "unit5")
+    s.kinds[index],s.catalog[index],s.details[index],s.statics[index]=key,desired,detail,not not static
     if s.flashes then s.flashes[index],s.flash[index]=nil,nil end
    end
    local body,detail=s.hostile[index],s.details[index]
-   if not detail then local scale=e.boss and .96 or .68;body.scale=V(scale,scale,scale) end
-   pose(body,detail,e,b,p[1],p[2],self.gaits,wallDt or dt);if e.transit=="boat" and b.siege and not b.siege.boats[e.ship].active then body.visible=false end
+   if not detail and not s.statics[index] then local scale=e.boss and .96 or .68;body.scale=V(scale,scale,scale) end
+   pose(body,detail,e,b,p[1],p[2],self.gaits,wallDt or dt,s.statics[index]);if e.transit=="boat" and b.siege and not b.siege.boats[e.ship].active then body.visible=false end
    s.health=s.health or {}
    local health=s.health[index]
    if not health and e.hp>0 and e.hp<e.maxhp then

@@ -1,4 +1,4 @@
-param([ValidateSet('campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','v6B2','v6B1','v6Static','v6Polish','v6Rules','v6Crowd','v6Wide','v6Probe','v6Water','v6WaterFilm','v6QHD','v6Film','endingReview','siegeBench','entrySmoke','worldChecks','journey','reload','paceTiming','paceFinal','routeHD','filmFinal','inputLive','checks','combatAudit','combatFilm','worldFilm','rulesAudit','entryAudit','cueAudit','reviewContactFHD','reviewContactQHD','reviewHD','reviewFHD','reviewQHD','reviewFilm','settingsAudit','pointerAudit','angleAudit','dayHD','dayFHD','dayQHD','typeHD','typeFHD','typeQHD','soundAudit','campaignTest','continueTest','chapterUITest')][string]$Mode='campaign',[switch]$InputCheck,[ValidateSet('walk','step')][string]$AudioReview='walk',[ValidateSet(1280,1600,1920,2560)][int]$Width=1600)
+param([ValidateSet('campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle','v6B2','v6B1','v6Static','v6Polish','v6Rules','v6Crowd','v6Wide','v6Probe','v6Water','v6WaterFilm','v6QHD','v6Film','endingReview','siegeBench','entrySmoke','finalPolish004','worldChecks','journey','reload','paceTiming','paceFinal','routeHD','filmFinal','inputLive','checks','combatAudit','combatFilm','worldFilm','rulesAudit','entryAudit','cueAudit','reviewContactFHD','reviewContactQHD','reviewHD','reviewFHD','reviewQHD','reviewFilm','settingsAudit','pointerAudit','angleAudit','dayHD','dayFHD','dayQHD','typeHD','typeFHD','typeQHD','soundAudit','campaignTest','continueTest','chapterUITest')][string]$Mode='campaign',[switch]$InputCheck,[ValidateSet('walk','step')][string]$AudioReview='walk',[ValidateSet(1280,1600,1920,2560)][int]$Width=1600)
 $ErrorActionPreference='Stop'
 $active=@(Get-Process -Name Dora -ErrorAction SilentlyContinue)
 if($active | Where-Object { $_.Path -like ("$PSScriptRoot\_runtime\*") }){throw 'This chapter candidate is already running.'}
@@ -79,7 +79,7 @@ if(-not $PSBoundParameters.ContainsKey('Width')){
  elseif($ww -ge 1616 -and $wh -ge 942){$Width=1600}
  else{$Width=1280}
 }
-$dm="return {width=$($screen.Bounds.Width),height=$($screen.Bounds.Height),workWidth=$($screen.WorkingArea.Width),workHeight=$($screen.WorkingArea.Height)}"
+$dm="return {width=$($screen.Bounds.Width),height=$($screen.Bounds.Height),workWidth=$($screen.WorkingArea.Width),workHeight=$($screen.WorkingArea.Height),workX=$($screen.WorkingArea.X),workY=$($screen.WorkingArea.Y)}"
 [IO.File]::WriteAllText("$cache/Script/DesktopMetrics.lua",$dm)
 [IO.File]::WriteAllText("$cache/Script/LaunchOptions.lua",("return {width=$Width,input="+($InputCheck.IsPresent.ToString().ToLower())+",audioReview='"+$AudioReview+"'}"))
 $boot=@"
@@ -106,6 +106,7 @@ D.thread(function()
  elseif mode=='v6Wide' then require('DenseReview')(path,true)
  elseif mode:match('^v6') then require('V6Review')(mode,path)
  elseif mode=='endingReview' then require('EndingReview')(path,[[$baseLua/]])
+ elseif mode=='finalPolish004' then require('FinalPolish004Review')(path)
  elseif mode=='siegeBench' then require('SiegeBenchmark')(path)
  elseif mode=='entrySmoke' then
   local results={}

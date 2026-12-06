@@ -105,8 +105,9 @@ return function(g)
         local vs=D.App.visualSize
         local view=Style.viewport(vs);uiState.view=view
         local sc=view.k
-        local size=math.max(12,math.floor(38*math.max(.75,sc)+.5))
-        if font~=size then UI.SetDefaultFont("sarasa-mono-sc-regular",size);font=size end
+        -- The visible type is drawn by Dora labels at viewport scale. Keep
+        -- ImGui's font atlas stable while the screen previews a new size.
+        if not font then UI.SetDefaultFont("sarasa-mono-sc-regular",32);font=true end
         uiState.hoverPrevious=uiState.hoverNow;uiState.hoverNow=nil
         uiState.consumed=false
         uiState.optHovered=false
@@ -118,6 +119,11 @@ return function(g)
         uiState.overlay=overlay
         local s=g.story
         if s.page~="命名" or overlay then editor:focus(false) end
+        local campEdit=host.estateScene and host.estateScene.formationEdit
+        if host.homeMenu=="formation" and (input.back or host.tactics.b and not host.tactics:canEditFormation()) then
+            host.homeMenu=nil;input.back=false;uiState.consumed=true
+        end
+        if campEdit and campEdit.editor and (overlay or host.homeMenu~="formation") then campEdit.editor:focus(false) end
         if s.page~="命名" then uiState.nameFocus=nil;uiState.confirmName=nil end
         Type.begin(uiState);uiState.buttonInk={}
         uiState.largeButtons=true -- all explicit hit rectangles share their ink
@@ -148,7 +154,36 @@ return function(g)
         end
         uiState.modal=nil
         local function drawContent()
-            if overlay or uiState.settings.pending then
+            local prefs=uiState.settings
+            if prefs.firstDisplay then
+                decor="first_display";uiState.consumed=true
+                if prefs.pending and prefs.pending.deadline<=D.App.totalTime then prefs:finish(false) end
+                pane("first_display",520,224,890,653,function()
+                    Type.color(D.Color(0xffdfbc8b),"画面分辨率适配")
+                    Type.wrap("选一个档位预览。15 秒内未确认将恢复上一档，之后可在设置中调整。")
+                    local current=prefs:currentResIndex()
+                    if prefs.pending then
+                        local p=prefs.pending
+                        Type.text(("预览中 · %d 秒后自动恢复"):format(math.ceil(p.deadline-D.App.totalTime)))
+                    else
+                        Type.text("当前画面　"..prefs.resLabels[current])
+                    end
+                    for idx,label in ipairs(prefs.resLabels) do
+                        styledBtn(label..(idx==prefs:defaultResIndex() and "　推荐" or "").."##display"..idx,
+                            idx==current,function()
+                                if prefs.pending then prefs:finish(false) end
+                                prefs:request(idx)
+                            end,756*sc,51*sc,true)
+                    end
+                    styledBtn("确认并进入游戏",true,function()prefs:acceptDisplay() end,490*sc,58*sc)
+                    if prefs.pending then
+                        UI.SameLine()
+                        styledBtn("恢复上一档",false,function()prefs:finish(false) end,254*sc,58*sc)
+                    end
+                end)
+                return
+            end
+            if overlay or prefs.pending then
                 if overlay=="codex" then UI.PushStyleColor("Text",D.Color(0xff2e2924),function() drawScreens(dt) end)
                 else drawScreens(dt) end
                 if uiState.modal then uiState.consumed=true end

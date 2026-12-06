@@ -44,6 +44,9 @@ return function(mode,dir,root,probe,launchOptions)
   c=create(note,slot)
  end
  c.audioReview=options.audioReview
+ if (mode=="chapter" or mode=="battle") and not probe and not YC_INPUT_PROBE and not options.skipFirstDisplay then
+  c.g.uiState.settings:beginDisplay()
+ end
  local pointer=require("ActionMouse")
  local focusNode=D.Node();D.Director.ui:addChild(focusNode)
  focusNode:gslot("AppEvent",function(e)
@@ -140,7 +143,7 @@ return function(mode,dir,root,probe,launchOptions)
    local heroFight=c.tactics.b and c.tactics.b.heroMode and c.tactics.b.phase=="交战"
    c:tick(math.min(.1,A.deltaTime),{lockedLook=locked,freeCursor=alt,drag=locked or not pointer.follow(c) and M.rightButtonPressed,dx=changed and 0 or M.delta.x,dy=changed and 0 or M.delta.y,wheel=M.wheel.y,
     bag=key("B"),atlas=key("M"),rally=key("Q"),rotateBuild=key("R"),left=M.leftButtonPressed,mx=M.position.x,my=M.position.y,
-    squad=key("1") and 1 or key("2") and 2 or key("3") and 3 or key("4") and 4,
+    squad=key("1") and 1 or key("2") and 2 or key("3") and 3 or key("4") and 4 or key("5") and 5 or key("6") and 6,
     zone=key("Z") and 1 or key("X") and 2 or key("C") and 3,
     run=shiftHeld,cycle=key("Tab"),fold=key("M") or key("Tab"),home=key("Home") or key("F1"),jump=spacePressed,order=key("G"),start=key("Return"),focus=false,right=axis("D","A"),forward=axis("W","S"),skillDash=heroFight and key("E"),skillWhirl=heroFight and key("R"),reset=not heroFight and key("R"),interact=key("F") or not heroFight and key("E") or key("Return"),
     memoryExit=key("F8"),decor=key("U"),toggle=key("V"),exploreSwing=locked and not heroFight and not changed and clicked,strike=key("J") or locked and heroFight and not changed and clicked,guard=K:isKeyPressed("K") or locked and heroFight and not changed and M.rightButtonPressed,roll=shiftPressed,jade=key("Y"),back=key("Escape"),skip=key("Space"),guide=key("H"),window=key("V"),aid=key("J")},true)

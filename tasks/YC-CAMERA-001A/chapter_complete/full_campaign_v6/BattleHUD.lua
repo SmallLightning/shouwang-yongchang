@@ -46,6 +46,11 @@ return function(t,pane,btn,k)
   pane("result_done",1458,822,390,90,function()btn("继续剧情  [F]",true,function()t.pendingExit=true end,352*k,56*k)end)
   return
  end
+ if t:canEditFormation() then
+  pane("formation_entry",1260,99,190,63,function()
+   btn("军务 · 编队##deployment",false,function()t.c:openEstate("formation") end,171*k,45*k,true)
+  end)
+ end
  if not combat and not live and not t.tutorial then
   pane("devices",75,813,920,70,function()
    action("布拒马","apparatus","barrier",false,158,42);UI.SameLine();action("置滚木","apparatus","log",false,158,42);UI.SameLine();action("置油罐","apparatus","pot",false,158,42)

@@ -8,8 +8,9 @@ local steps={
  {1524,24,366,84,"每日行动力","每天有三点用于筹备，主线交谈无需消耗。","Enter"},
  {10,958,326,116,"残时玉","战中可申请回溯本波。按 Enter 继续。","Enter"},
  {38,18,380,98,"观察水乡","移动鼠标转镜。交战时左键挥剑，右键格挡。","转镜"},
- {674,954,568,108,"使用快捷栏","按住 Alt 呼出指针点击 HUD，松开恢复转镜。","Alt"}},
- deploy={{1450,254,420,515,"选择乡勇营","按 1 至 4 选择一营。","1–4"},
+ {674,954,568,108,"使用快捷栏","按住 Alt 呼出指针点击 HUD，松开恢复转镜。","Alt"},
+ {1052,957,179,104,"军务 · 编队","按住 Alt，点军务编队，练兵扩编或调整乡勇营。","军务"}},
+ deploy={{1450,254,420,515,"选择乡勇营","按 1 至 6 选择出战乡勇营。","1–6"},
  {65,190,1300,650,"观察战场","按 M 或 Tab 切换战略图。","M / Tab"},
  {60,909,1350,105,"复核军令","Z / X / C 选防区，按 G 复核，也可右键目的地。","G"}},
  live={{1200,956,698,96,"亲自参战","按 V 切至主角跟随视角。","V"},
@@ -36,7 +37,7 @@ function S.new()
 end
 function S.group(c,overlay)
  local story=c.g.story;local t=c.tactics
- if overlay or c.g.uiState.settings.pending or c.homeMenu or c.h.dir.active or c.calendar.active or t.orderPrompt then return end
+ if overlay or c.g.uiState.settings.pending or c.g.uiState.settings.firstDisplay or c.homeMenu or c.h.dir.active or c.calendar.active or t.orderPrompt then return end
  local group=t.b and (t.report and "result" or t.b.phase=="交战" and "live" or t.b.phase=="间歇" and "interval" or "deploy") or story.page=="探索" and not story.optional.atHome and "explore"
  if group and not story.optional["spot"..group] and not story.optional.spotSkip then return group end
 end
@@ -128,7 +129,8 @@ function S.draw(state,c,pane,btn,k,overlay,input)
   if c.h.ui.page==page then success() end;c.g.uiState.consumed=true
  elseif badge=="F" and input.interact then
   local old=story.page;local last=story.last;test=function()return story.page~=old or c.h.dir.active or story.last~=last or c.g.uiState.roadText end
- elseif badge=="1–4" and input.squad then
+ elseif badge=="军务" then test=function()return c.homeMenu=="formation" end
+ elseif badge=="1–6" and input.squad then
   local num=input.squad;test=function()return b.selected==num and t.unitChosen end
  elseif badge=="M / Tab" and input.fold then
   local folded=t.folded;test=function()return t.folded~=folded end

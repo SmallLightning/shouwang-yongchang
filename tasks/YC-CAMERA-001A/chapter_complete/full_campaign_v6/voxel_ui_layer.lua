@@ -559,6 +559,12 @@ function M.new(g)
             Style.plate(dn,(1920-mw)/2,(1080-mh)/2,mw,mh,0xff3d2e24,COL.honey,6)
             return
         end
+        if ov=="first_display" then
+            makeRect(dn,0,0,1920,1080,0xb7251c16)
+            Style.plate(dn,493,194,934,698,0xfa3c2e24,COL.honey,6)
+            makeRect(dn,512,218,4,650,COL.cinnabar)
+            return
+        end
         if ov == "pause" then
             makeRect(dn, 0, 0, 1920, 1080, 0xBC18130E)
             local pNode = D.Node()

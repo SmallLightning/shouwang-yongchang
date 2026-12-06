@@ -1,7 +1,9 @@
 local B={}
 B.days={"第一日 · 水乡初醒","第二日 · 战云渐起","第三日 · 上金烽烟","烽火乡关 · 急报","烽火乡关 · 忠烈","石筑永昌 · 勘线","石筑永昌 · 合拢","百年守望 · 巡城","百年守望 · 家风","记忆长存 · 现代回响"}
 B.years={"嘉靖三十五年","嘉靖三十五年","嘉靖三十五年","嘉靖三十六年","嘉靖三十七年","嘉靖三十七年","嘉靖三十八年","嘉靖三十八年","嘉靖三十八年","现代"}
-function B.wangFallen(s) return s.step>=20 or s.day>=6 or s.optional and (s.optional.remembrance or s.optional.atHome) end
+-- Step 19 starts after the second chapter's last battle. Wang Pei's post
+-- now belongs to Wang Shugao, and the two fallen roles only appear in memory.
+function B.wangFallen(s) return s.step>=19 or s.day>=6 or s.optional and (s.optional.remembrance or s.optional.atHome) end
 B.entries={chapter1=1,chapter2=15,chapter3=21,chapter4=27,epilogue=32}
 B.nodes={
  {4,"boat","接过渡口急报","老船家：昨夜来了三条载人的船。信在我袖里，你带去宗祠，问清哪处还能接人。"},

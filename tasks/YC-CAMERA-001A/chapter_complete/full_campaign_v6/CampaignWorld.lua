@@ -338,13 +338,13 @@ function W.install(c)
    end
   end
   local u=g:target("uncle").point
-  local x,z=u[1]+1.65,u[2]+.48
+  local x,z=u[1]+1.95,u[2]+.52
   kin.root.visible=(s.step>=20 and s.day<=9) or (remembering and (c.filmTime or 0)>=11.3)
   kin.root.position=V(x,g.map:elevation(x,z),z);kin.root.angleY=-30
   local role=Dialogue.resolve(g);local speaking=role and role.key
   guard.root.visible=s.page=="交谈" and s.step==25
   if guard.root.visible then
-   local gx,gz=u[1]+.55,u[2]-.89
+   local gx,gz=u[1]+.38,u[2]-1.48
    guard.root.position=V(gx,g.map:elevation(gx,gz),gz)
    guard.root.angleY=math.deg(math.atan(g.map.x-gx,g.map.y-gz))
    if not guard.catalogSoldier then
@@ -466,12 +466,16 @@ function W.install(c)
     if self.filmCue~=4 then audio.dispatch(self,"MUS_THEME_WATCH_MOTIF") end
     local u=g:target("uncle").point
     local live=c.dressing.actors.uncle
-    live.root.position=V(u[1],g.map:elevation(u[1],u[2]),u[2]);live.root.angleY=35
+    local x,z=u[1]+1.95,u[2]+.52
+    live.root.position=V(u[1],g.map:elevation(u[1],u[2]),u[2]);live.root.angleY=49
+    kin.root.position=V(x,g.map:elevation(x,z),z);kin.root.angleY=-29
     kin.root.visible=true
+    c.h.s.actors.uncle.root.visible=false
+    g.registry.items.uncle.node.visible=false
     local speaker=current==4 and live or kin
     A.play(live,speaker==live and "Talk" or "Idle")
     A.play(kin,speaker==kin and "Talk" or "Idle")
-    shot={u[1]-2.25,1.72,u[2]+4.5,u[1]+.78,.76,u[2]+.19}
+    shot={u[1]-1.9,1.79,u[2]+5.05,u[1]+.94,.76,u[2]+.24}
    end
   elseif k=="modern" then
    local p=({{50,65},{84,61},{111,38},{148,25}})[current];shot={p[1]+7-t*.085,4.1,p[2]+8,p[1],.85,p[2]}

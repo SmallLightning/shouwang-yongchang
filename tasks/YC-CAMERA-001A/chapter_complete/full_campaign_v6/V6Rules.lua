@@ -13,7 +13,11 @@ function M.check(log)
  log("PASS actual damage function: front resilience 1.20, flank arrow/oil 1.25, water intercept 1.20; reserves and transit excluded")
  local story=require("story").new();local batt=require("battle").new(1,story);local P=require("CombatPeople");assert(batt:start())
  local h=batt.hero;local e=batt.enemies[1];e.x,e.z=h.x,h.z+.65;e.target=h;e.stun=0;e.kind=2;e.cool=.15;batt.heroMode=true
- P.heroInput(batt,{roll=true},0,.016,{clear=function()return true end})
+ local flat={
+  clear=function()return true end,elevation=function()return 0 end,
+  bridgeHeight=function()return 0 end,waterAt=function()return false end,
+ }
+ P.heroInput(batt,{roll=true},0,.016,flat)
  assert(h.perfect==1 and batt.slow==.25 and h.bonus==2)
  local before=batt.clock;P.tick(batt,.20);assert(math.abs(batt.clock-before-.07)<.00001)
  log("PASS perfect dodge: 250 ms wall duration at 0.35x with real incoming attack and armed counter")

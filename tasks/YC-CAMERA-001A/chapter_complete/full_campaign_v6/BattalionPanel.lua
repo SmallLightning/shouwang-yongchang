@@ -12,8 +12,14 @@ return function(c,pane,button,k)
  end
  local unitIcons=require("ArtIcons").units
  local serviceIcons={"unit_reserve","weapon","basket"}
- local function select(n)edit.id=n;edit.slot=1;edit.support=false;edit.buffer=nil;edit.message=nil end
- local function save()c.g:save() end
+ local function select(n)
+  if edit.editor then edit.editor:focus(false) end
+  edit.id=n;edit.slot=1;edit.support=false;edit.namedId=nil;edit.message=nil
+ end
+ local function save(refresh)
+  if refresh~=false and c.tactics.b then assert(c.tactics:refreshFormation()) end
+  c.g:save()
+ end
  pane("camp_roster",124,118,370,865,function()
   T.color(D.Color(0xffdfbc8b),"军务 · 乡勇营")
   for j=1,6 do if e["active"..j]==1 then
@@ -21,26 +27,44 @@ return function(c,pane,button,k)
   end end
   UI.Separator()
   T.color(D.Color(0xffdfbc8b),"营务管理")
-  btn("新增乡勇营",false,160,function()local n=M.add(s);if n then select(n);save() else edit.message="最多编设六营" end end,46)
+  btn("新增乡勇营",false,160,function()local n=M.add(s);if n then select(n);save();edit.message="空营已建。配属兵力后即可出战。" else edit.message="最多编设六营" end end,46)
   UI.SameLine()
   btn("× 解编本营",false,160,function() if M.remove(s,id) then select(1);save() else edit.message="请保留一支有兵力的乡勇营" end end,46)
-  if not edit.buffer then edit.buffer=D.Buffer(64);edit.buffer.text=M.name(e,id) end
-  T.color(D.Color(0xffdfbc8b),"编辑营名（1-8字）")
-  UI.SetNextItemWidth(330*k)
-  UI.PushStyleVar("FramePadding",D.Vec2(12*k,14*k),function()
-   UI.PushStyleColor("FrameBg",D.Color(0xff6d5c4c),function()
-    UI.PushStyleColor("Text",D.Color(0),function()UI.InputText("##camp_name",edit.buffer)end)
-   end)
-  end)
+  edit.editor=edit.editor or require("NameEditor").new()
+  local editor=edit.editor
+  if edit.namedId~=id then editor.value=M.name(e,id);editor.cursor=utf8.len(editor.value);edit.namedId=id end
+  T.color(D.Color(0xffdfbc8b),"编辑营名（1–8字）")
+  UI.InvisibleButton("##camp_name",D.Vec2(330*k,54*k))
   local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
   local state=c.g.uiState
-  local field="##camp_name"
-  if UI.IsItemVisible() then
-   state.buttonInk[#state.buttonInk+1]={id=field,label=edit.buffer.text~="" and edit.buffer.text or "输入营名",
-       x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=UI.IsItemHovered(),selected=UI.IsItemActive(),left=true}
-   if state.auditRects then state.auditRects[field]={a.x,a.y,b.x,b.y} end
+  if UI.IsItemClicked() then
+   editor:focus(true)
+   local x=(UI.GetMousePos().x-a.x)/k-10
+   editor.cursor=0
+   for _,j in utf8.codes(editor.value) do
+    local nextChar=utf8.offset(editor.value,editor.cursor+2) or #editor.value+1
+    if require("VoxelStyle").width(editor.value:sub(1,nextChar-1),27)>x then break end
+    editor.cursor=editor.cursor+1
+   end
   end
-  btn("保存营名",true,330,function()if M.rename(s,id,edit.buffer.text) then save() else edit.message="营名可用一至八字" end end,48)
+  if editor.active then D.Keyboard:updateIMEPosHint(D.Vec2(a.x+10*k,b.y)) end
+  local enter=editor:tick()
+  local prefix,suffix=editor:parts()
+  local caret=editor.active and math.floor(D.App.runningTime*2)%2==0 and "│" or ""
+  state.buttonInk[#state.buttonInk+1]={id="##camp_name",label=prefix..caret..suffix,
+   x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=UI.IsItemHovered(),selected=editor.active,left=true}
+  if state.auditRects then state.auditRects["##camp_name"]={a.x,a.y,b.x,b.y} end
+  local function saveName()
+   if M.rename(s,id,editor.value) then
+    editor:focus(false);editor.value=M.name(e,id);editor.cursor=utf8.len(editor.value);edit.message="已保存营名";save()
+   else edit.message="营名可用一至八字" end
+  end
+  if enter then saveName() end
+  btn("保存营名",true,330,saveName,48)
+  T.color(D.Color(0xffdfbc8b),"可用预备池")
+  T.text(("刀盾 %d　长枪 %d"):format(p[3],p[2]))
+  T.text(("弓箭 %d　乡勇 %d"):format(p[1],p[4]))
+  T.text(("鼓手 %d　工兵 %d　医护 %d"):format(sp[1],sp[2],sp[3]))
  end)
  pane("camp_grid",525,135,765,770,function()
   T.color(D.Color(0xffdfbc8b),M.name(e,id).." · 主战编制")
@@ -64,7 +88,7 @@ return function(c,pane,button,k)
   end
   btn("清空此格 · 返还兵力",false,420,function()if M.assign(s,id,edit.slot,0,edit.support) then edit.message=nil;save() else edit.message="至少需要一排出战" end end)
  end)
- pane("camp_stats",1320,135,465,790,function()
+ pane("camp_stats",1320,115,465,522,function()
   T.color(D.Color(0xffdfbc8b),"战团属性")
   local rows={{"总兵力",stats.count,54},{"近战杀伤",stats.melee,300},{"远程压制",stats.ranged,270},
    {"防线韧性",stats.defense,460},{"行军速度",stats.speed,6},{"组织上限 %",100*stats.maxMorale,110},{"精锐加成 %",stats.experience*1.25,25}}
@@ -74,12 +98,22 @@ return function(c,pane,button,k)
     UI.ProgressBar(math.min(1,row[2]/row[3]),D.Vec2(370*k,5*k),"")
    end)
   end
-  T.color(D.Color(0xffdfbc8b),"可用预备池")
-  T.text(("刀盾 %d　长枪 %d"):format(p[3],p[2]))
-  T.text(("弓箭 %d　乡勇 %d"):format(p[1],p[4]))
-  T.text(("鼓手 %d　工兵 %d　医护 %d"):format(sp[1],sp[2],sp[3]))
-  T.wrap("刀盾在前，长枪居中，弓手在后。")
+ end)
+ pane("camp_drill",1320,637,465,232,function()
+  T.color(D.Color(0xffdfbc8b),"练兵扩编")
+  T.text(("1 行动力 + 1 粮草　余 %d / %d"):format(s.ap,s.grain))
+  for kind,role in ipairs(M.roles) do
+   if kind%2==0 then UI.SameLine() end
+   btn(role.." +3##train"..kind,false,195,function()
+    local joined,reserve=M.train(s,id,kind)
+    if joined then
+     edit.message=("%s扩编：本营 +%d，兵力池 +%d"):format(role,joined,reserve);save()
+    else edit.message="训练名额或资源不足" end
+   end,39,unitIcons[kind])
+  end
   if edit.message then T.wrap(edit.message) end
  end)
- pane("camp_close",1320,875,465,95,function()btn("收起军务",true,360,function()c.homeMenu=nil end)end)
+ pane("camp_close",1320,875,465,95,function()btn("收起军务",true,360,function()
+  if edit.editor then edit.editor:focus(false) end;c.homeMenu=nil
+ end)end)
 end

@@ -2,7 +2,7 @@ local D=require("Dora")
 local M={}
 function M.follow(c)
  local t,s=c.tactics,c.g.story
- if not c.h.ui:ownsWorld() or c.h.dir.active or c.calendar.active or c.homeMenu or c.menu or c.buildMode or c.g.uiState.modal or c.g.uiState.roadText or c.g.uiState.settings.pending or t.orderPrompt or t.leavePrompt or t.report then return false end
+ if not c.h.ui:ownsWorld() or c.h.dir.active or c.calendar.active or c.homeMenu or c.menu or c.buildMode or c.g.uiState.modal or c.g.uiState.roadText or c.g.uiState.settings.pending or c.g.uiState.settings.firstDisplay or t.orderPrompt or t.leavePrompt or t.report then return false end
  if t.b then return t.b.heroMode and t.b.phase=="交战" and not t.liveMap end
  return s.page=="探索" and not s.film
 end

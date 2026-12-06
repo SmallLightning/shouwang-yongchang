@@ -54,6 +54,12 @@ function C.actor(parent, key)
  return holder, body
 end
 
+function C.staticActor(parent,key)
+ local node=load("lod/"..key)
+ if node then parent:addChild(node) end
+ return node
+end
+
 function C.pose(state, body, dt, x, z, timeRate)
  local dx, dz = x-(state.catalogX or x), z-(state.catalogZ or z)
  state.catalogX, state.catalogZ = x, z
@@ -87,7 +93,7 @@ function C.preload(paths)
    paths[#paths+1]=path;seen[path]=true
   end
  end
- for _, spec in pairs(actors) do add(spec[1]) end
+ for key,spec in pairs(actors) do add(spec[1]);add("lod/"..key) end
  for _, spec in ipairs(scenery) do add(spec[1]) end
  add("WPN-005.draw")
 end

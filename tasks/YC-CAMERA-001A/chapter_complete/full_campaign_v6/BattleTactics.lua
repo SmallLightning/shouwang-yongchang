@@ -31,7 +31,7 @@ function T:begin(b,stream,updatingFrame)
   self.c.fx:play(id,a.x,(a.floorY or a.footY or self.c.g.map:elevation(a.x,a.z))+.65,a.z,minor,a.yaw,a.chain)
  end
  b.sound=function(id) require("ChapterAudioRouter").dispatch(self.c,id) end
- self.liveMap=false;self.liveDispatch=false;self.simScale=1;self.issuedOrders=0
+ self.liveMap=false;self.liveDispatch=false;self.simScale=1;self.issuedOrders=0;self.rosterPage=1
  self.unitChosen=true;b.unitChosen=true;b.heroSelected=false;self.dispatchHero=false;self.heroRoute=nil;self.orderPrompt=nil;self.folded=false;self.foldAmount=0;self.tutorial=nil
  if not self.c.g.story.optional.r8Guide and not self.c.g.story.optional.spotSkip then self.tutorial=1 end
  self.followDistance=4.5;self.c.airAge=nil;self.c.air=0;D.View.fieldOfView=52
@@ -99,6 +99,44 @@ function T:acceptReport()
  if self.c.returnAfterBattle then self.c:resumeEstate() end
  return true
 end
+function T:canEditFormation()
+ local b=self.b
+ return b and b.wave==1 and b.phase=="部署" and not b.formationLocked and not self.report and not self.orderPrompt
+end
+function T:refreshFormation()
+ if not self:canEditFormation() then return false end
+ local b=self.b
+ local formations=require("Battalions")
+ local previous={}
+ local selected=b.units[b.selected] and b.units[b.selected].id
+ for _,u in ipairs(b.units) do previous[u.id]=u end
+ b.units=formations.units(self.c.g.story)
+ b.selected=1
+ for i,u in ipairs(b.units) do
+  local old=previous[u.id]
+  if old then u.zone=old.zone;u.morale=math.min(u.maxMorale,old.morale+u.maxMorale-old.maxMorale) end
+  if u.id==selected then b.selected=i end
+  u.fortStage=b.fortStage;u.fortIndex=i;require("FortSurface").bind(u,b.surfaceMap)
+ end
+ formations.arrange(b)
+ local people=require("CombatPeople")
+ people.rebuildAllies(b)
+ if b.checkpoint then
+  local units=formations.units(self.c.g.story)
+  local originalZones={}
+  for _,u in ipairs(b.checkpoint.units) do originalZones[u.id]=u.zone end
+  for i,u in ipairs(units) do
+   u.zone=originalZones[u.id] or u.zone;u.fortStage=b.fortStage;u.fortIndex=i
+   require("FortSurface").bind(u,b.surfaceMap)
+  end
+  local snapshot={units=units,surfaceMap=b.surfaceMap}
+  formations.arrange(snapshot);people.rebuildAllies(snapshot)
+  b.checkpoint.units,b.checkpoint.allies=snapshot.units,snapshot.allies
+ end
+ b.previewZone=nil;self.rosterPage=math.ceil(b.selected/4);self.notice=b:forecast()
+ if self.field then self.field:update(b,self.zone,0) end
+ return true
+end
 function T:command(k,v)
  local b=self.b;if not b then return false end
  if self.orderPrompt then
@@ -142,7 +180,7 @@ function T:command(k,v)
  elseif k=="apparatus" then return require("DefenseTools").place(self,v)
  elseif k=="release" then return require("DefenseTools").release(self)
  elseif k=="home" then b.heroMode=false;self.tx,self.tz,self.tdist=b.hero.x,b.hero.z,12
- elseif k=="squad" and b.units[v] then self.liveDispatch=b.phase=="交战" and not b.heroMode;b.selected=v;self.unitChosen=true;self.dispatchHero=false;b.heroSelected=false;b.unitChosen=true
+ elseif k=="squad" and b.units[v] then self.liveDispatch=b.phase=="交战" and not b.heroMode;b.selected=v;self.rosterPage=math.ceil(v/4);self.unitChosen=true;self.dispatchHero=false;b.heroSelected=false;b.unitChosen=true
   local u=b.units[v]
   b.previewZone=(u and u.eta==0 and self.zone~=u.zone and March[u.zone] and March[u.zone][self.zone]) and self.zone or nil
   if self.field then self.field:update(b,self.zone,0) end
@@ -164,7 +202,7 @@ function T:command(k,v)
   self.issuedOrders=self.issuedOrders+1
   self.notice=b.units[b.selected].eta==0 and "战前部署已到位" or ("已调动 · 行军 %.1f 秒"):format(b.units[b.selected].eta);self.ordersLog=("第%d波 · %s → %s"):format(b.wave,b.types[b.units[b.selected].kind],b.zones[self.zone])
  elseif k=="start" then
-  if not b:start() then return false end
+  if self.c.homeMenu=="formation" or not b:start() then return false end
   self.liveMap=false;self.liveDispatch=false;self.simScale=1
   if self.tutorial then self:command("guideSkip") end
   self.notice=("第 %d 波开始"):format(b.wave)
