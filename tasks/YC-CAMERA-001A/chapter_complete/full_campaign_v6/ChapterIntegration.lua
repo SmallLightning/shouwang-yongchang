@@ -24,7 +24,7 @@ local function feature(c)
  return z and zones[z.id] or "VILLAGE"
 end
 local function snapshot(c)
- local g,s=c.g,c.g.story;local b=s.battle
+ local g,s=c.g,c.g.story;local b=s.battle or c.tactics.b
  return {step=s.step,page=s.page,b=b,phase=b and b.phase,wave=b and b.wave,aid=b and b.aid or 0,
   wounded=s.wounded,day=s.day,ap=s.ap,zone=feature(c),shot=c.h.dir.active and c.h.dir.shot[1]}
 end
@@ -50,12 +50,29 @@ local function tickEvents(c,old,new)
  local shotTheme=musicShot[new.shot]
  if shotTheme=="WATER_TOWN" then shotTheme="WATER_TOWN_LOOP" end
  local theme=shotTheme or themes[new.page] or "WATER_TOWN_LOOP"
- if new.b then theme=new.phase=="交战" and (new.b.pressure[new.b:threat()]>6 and "BATTLE_HIGH" or "BATTLE_LOW") or "BATTLE_PREP"
- elseif c.tactics.report then theme="SILENCE"
+ if c.tactics.report then theme="WATCH"
+ elseif new.b then
+  local p=new.b.pressure[new.b:threat()] or 0
+  if new.phase=="交战" then
+   local wantHigh=(c.theme=="BATTLE_HIGH") and (p>4.2) or (p>7.5)
+   local target=wantHigh and "BATTLE_HIGH" or "BATTLE_LOW"
+   local now=D.App.totalTime
+   if (c.theme=="BATTLE_HIGH" or c.theme=="BATTLE_LOW") and target~=c.theme and (now-(c.battleMusicAt or -99))<8.0 then
+    theme=c.theme
+   else
+    theme=target
+   end
+  else
+   theme="BATTLE_PREP"
+  end
  elseif not new.shot and new.zone:find("ANCESTRAL") then theme="WANG_LOOP" end
  if theme=="WATER_TOWN" then theme="WATER_TOWN_LOOP" end
- if theme~=c.theme then
-  c.theme=theme;c:emit("MUS_THEME_"..theme)
+ -- Keep whichever daily water-town track (A or B) is already playing uninterrupted during daily explore/dialogue!
+ local sameDaily=(theme=="WATER_TOWN_LOOP") and (c.theme=="WATER_TOWN_LOOP" or c.theme=="WATER_TOWN_LOOP_B")
+ if theme~=c.theme and not sameDaily then
+  c.theme=theme
+  if theme=="BATTLE_HIGH" or theme=="BATTLE_LOW" then c.battleMusicAt=D.App.totalTime end
+  c:emit("MUS_THEME_"..theme)
   if new.b then c.log(("music_transition %.4f %s wave=%d phase=%s pressure=%.3f"):format(D.App.totalTime,theme,new.wave,new.phase,new.b.pressure[new.b:threat()])) end
  end
 end

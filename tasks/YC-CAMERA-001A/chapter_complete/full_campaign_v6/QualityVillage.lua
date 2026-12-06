@@ -9,6 +9,7 @@ local Props=require("RoadProps")
 local Dialogue=require("DialogueActors")
 local book=require("CampaignBook")
 local battleScene=require("V6BattleScene")
+local Catalog=require("CatalogSceneModels")
 local battleEffect={drill=true,night=true,final=true,fight2=true,fight3=true}
 local Q={};Q.__index=Q
 local scene=require("V6Scene")
@@ -18,6 +19,11 @@ end
 local function citizen(parent,id)
  if A.paths[id] then return A.new(parent,id) end
  assert(id=="instructor",id)
+ local holder,body=require("BattleCatalogModels").actor(parent,"spear")
+ if holder and body then
+  body:play("Idle",true)
+  return {root=holder,model=body,catalogSoldier=true}
+ end
  local root=D.Node3D();parent:addChild(root)
  local body=Rigid.model(root,"instructor-body");local head=mesh(root,id.."-head");head.y=.91
  local left=mesh(root,id.."-arm");local right=mesh(root,id.."-arm")
@@ -46,9 +52,25 @@ function Q.new(c)
   end
  end
  for j,pos in ipairs({{61.9,74.7,"vendor"},{62.0,77.85,"resident"},{64.55,78.7,"farmer"},{146.1,37.2,"instructor"},{146.9,37.6,"instructor"},{147.7,38,"instructor"}}) do
-  local a=citizen(c.g.root,pos[3]);a.base=pos;a.root.position=V(pos[1],.03,pos[2]);self.extras[j]=a
-  local prop=({"practice-bow","practice-pole","practice-shield"})[j-3]
-  if prop then a.roadProp=Props.practice(a,prop) end
+  local a
+  if j>=4 then
+   local cat=require("BattleCatalogModels")
+   local key=({"archer","spear","shield"})[j-3]
+   local holder,body=cat.actor(c.g.root,key)
+   if holder and body then
+    body:play("Idle",true)
+    a={root=holder,model=body,catalogSoldier=true,base=pos}
+   end
+  end
+  if not a then
+   a=citizen(c.g.root,pos[3]);a.base=pos
+   local prop=({"practice-bow","practice-pole","practice-shield"})[j-3]
+   if prop then a.roadProp=Props.practice(a,prop) end
+  end
+  a.root.position=V(pos[1],.03,pos[2]);self.extras[j]=a
+ end
+ for _,id in ipairs(battleScene.registry) do
+  if Catalog.isCatalog(c.g.registry.items[id].path) then self.catalogWorld=true;break end
  end
  self.staticWorld=require("StaticWorld").new(self)
  self.distant=require("DistantVillage").new(self)
@@ -56,7 +78,7 @@ function Q.new(c)
  return self
 end
 function Q:prepareBattle()
- if self.tacticalLoading then return end
+ if self.catalogWorld or self.tacticalLoading then return end
  local state=D.Cache:getLoadState(battleScene.path)
  if self.tacticalModel or state=="ready" then
   self.staticWorld:prepareOverview()
@@ -79,6 +101,7 @@ local function hideForBattle(self,node)
  node.visible=false
 end
 function Q:attachTacticalMap()
+ if self.catalogWorld then return end
  local c=self.c
  self.distant:update(nil,c.g.map)
  if not self.tacticalModel then self.tacticalModel=assert(D.Model3D(battleScene.path),battleScene.path) end
@@ -128,7 +151,7 @@ function Q:tick(dt)
   -- Deployment already has the resident exploration geometry. Replace it
   -- only after the engine finishes streaming the tactical render batch.
   if not self.batched then
-   if D.Cache:getLoadState(battleScene.path)=="ready" then self:attachTacticalMap()
+   if not self.catalogWorld and D.Cache:getLoadState(battleScene.path)=="ready" then self:attachTacticalMap()
    else
     local lod=self.c.tactics.lod
     self.distant:update(self.c.h.r.pose,self.c.g.map,lod and lod.active)
@@ -189,12 +212,14 @@ function Q:tick(dt)
   local boatMove=name=="boatman" and c.dockMove
   local edit=q=="09" and boatMove and boatMove.edit
   n.root.visible=not (d.active and d.shot[2]<=2)
-   and not (edit and edit.phase=="wake")
    and not ((name=="pei" or name=="de") and book.wangFallen(c.g.story))
   n.root.position=V(x,y,z);n.root.angleY=math.deg(yaw)
-  if n.model then
+  if n.catalogSoldier then
+   n.shot=q
+  elseif n.model then
    local action
    if name=="boatman" and (q=="07" or q=="08" or q=="11") then action="Gesture"
+   elseif edit and edit.phase=="wake" then action="Idle"
    elseif boatMove then action=boatMove.clip
    elseif speaking==n then action="Talk" end
    if not n.root.visible or (name=="pei" or name=="de") and n.shot~=q and
@@ -226,7 +251,9 @@ function Q:tick(dt)
    A.face(a,yaw,elapsed)
   end
   a.root.position=V(x,.03,z)
-  if a.model then
+  if a.catalogSoldier then
+   a.root.y=c.g.map:elevation(a.root.x,a.root.z)
+  elseif a.model then
    a.root.y=c.g.map:elevation(a.root.x,a.root.z)
    A.locomotion(a,elapsed)
   else
@@ -237,6 +264,7 @@ function Q:tick(dt)
  if self.ember then self.ember.scale=V(1,.92+.12*math.sin(t*7),1) end
  local page=c.g.story.page
  local roam=(page=="探索" or page=="声明") and not d.active and c.g.root.visible
- self.distant:update(roam and c.h.r.pose or nil,c.g.map)
+ local inBattle=c.tactics.b~=nil and c.g.root.visible
+ self.distant:update((roam or inBattle) and c.h.r.pose or nil,c.g.map,inBattle and not c.tactics.b.heroMode)
 end
 return Q

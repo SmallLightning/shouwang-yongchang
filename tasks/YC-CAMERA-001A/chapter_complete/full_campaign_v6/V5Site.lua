@@ -35,15 +35,9 @@ end
 local function gateReach(g,gate)
  local m=g.map
  local distance=(m.x-gate.x)^2+(m.y-gate.z)^2
- if m.z>.50 or distance>=8 then return false end
- if distance<.000001 then return true end
+ if m.z>.65 or distance>=12 then return false end
  local _,side=gatePoint(gate,m.x,m.y)
- if math.abs(side)>gate.width*.5-m.data.actor.radius then return false end
- local blocked=false
- g.native.world:raycast(V(m.x,m.z+.80,m.y),V(gate.x,.80,gate.z),function()
-  blocked=true;return true
- end)
- return not blocked
+ return math.abs(side)<=gate.width*.5+.65
 end
 
 local function occupied(gate,m)

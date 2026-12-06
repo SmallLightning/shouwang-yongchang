@@ -37,7 +37,7 @@ return function(t,pane,btn,k)
   end)
   return
  end
- if not live and not t.report then pane("switch_brief",820,99,375,78,function()btn("切换视角 [V]",false,function() t.switchByButton=true end,320*k,49*k)end) end
+ if not live and not t.report then pane("switch_brief",820,99,375,62,function()btn("切换视角 [V]",false,function() t.switchByButton=true end,320*k,49*k)end) end
  if not live or t.report then pane("war_head",52,16,1100,76,function()
   for i,name in ipairs(phases) do if i>1 then UI.SameLine() end;Type.color(D.Color(i==index and 0xffffb598 or 0xfff1eee4),("%d %s  "):format(i,name)) end
  end) end
@@ -94,7 +94,7 @@ return function(t,pane,btn,k)
   if t.liveDispatch and not b.heroMode then pane("tempo",930,14,565,75,function()
    heading("战术缓速 · 调度中　0.35×")
   end) end
-  pane("rally_signal",49,77,672,69,function()
+  pane("rally_signal",64,140,680,72,function()
    action(("众志成城 [Q]　%d%%"):format(math.floor(b.spirit or 0)),"rally",nil,(b.spirit or 0)>=100,335,43);UI.SameLine();action("启用守具 [F]","release",nil,false,234,43)
   end)
   if b.boss and b.boss.hp>0 then pane("boss_health",650,82,760,74,function()
@@ -111,22 +111,13 @@ return function(t,pane,btn,k)
    local r=layout[id]
    pane(id,r[1],r[2],r[3],r[4],render)
   end
-  UI.PushStyleVar("WindowPadding",D.Vec2(8*k,4*k),function()
   for z=1,3 do tile("zone"..z,function()
    local progress=b.capture and b.capture[z] or 0
-   local pressure=b.pressure[z]
+   local title=progress>0 and ("%s · 敌占 %d%%"):format(b.zones[z],math.max(1,math.floor(progress*100))) or ("%s   %.1f"):format(b.zones[z],b.pressure[z])
    local gate=b.gates and b.gates[z]
-   local fraction=gate and math.max(0,gate.hp/gate.maxhp) or nil
-   local status=progress>0 and ("敌占 %d%%"):format(math.max(1,math.floor(progress*100)))
-       or fraction and (fraction>0 and ("门 %d%%"):format(math.ceil(fraction*100)) or "门破")
-       or ("压力 %.1f"):format(pressure)
-   local fill=progress>0 and progress or fraction or math.min(1,pressure/30)
-   local alert=progress>0 or pressure>6 or (fraction and fraction<=.25) or false
-   btn(b.zones[z].." · "..status.."##pressure"..z,alert,function()t:observe(z)end,
-       292*k,53*k,true,false,{zone=b.zones[z],status=status,fill=math.floor(fill*100+.5)/100,alert=alert})
-   rightZone(z)
+   if gate and progress<=0 then title=b.zones[z]..(gate.hp>0 and (" · 门 %d%%"):format(math.ceil(100*gate.hp/gate.maxhp)) or " · 门破") end
+   btn(title.."##pressure"..z,progress>0 or b.pressure[z]>6 or gate and gate.hp<=0,function()t:observe(z)end,238*k,35*k,true);rightZone(z)
   end) end
-  end)
   if b.heroMode and ((b.hero.bonus or 0)>0 or b.hero.action=="Attack01") then
    pane("jade_combo",54,836,530,75,function()
     Type.color(D.Color((b.hero.bonus or 0)>0 and 0xff97d5c5 or 0xffe8bb84),(b.hero.bonus or 0)>0 and "残时玉 · 极限闪避　下一击双倍" or (b.hero.chain==4 and "第四式 · 破阵" or ("连击 · %d / 4"):format(b.hero.chain or 1)))
@@ -137,14 +128,14 @@ return function(t,pane,btn,k)
    local u=b.units[b.selected]
    heading(("%s    %d 人    士气 %d%%"):format(u.name or b.types[u.kind],u.count,math.floor(u.morale*100+.5)))
    for n=1,math.min(6,#b.units) do if n>1 then UI.SameLine() end;action(tostring(n),"squad",n,t.unitChosen and b.selected==n,#b.units>4 and 40 or 54,35) end
-   UI.SameLine();btn("切换视角 [V]",false,function()t.switchByButton=true end,171*k,39*k)
+   UI.SameLine();btn("V 切换视角",false,function()t.switchByButton=true end,150*k,35*k)
    UI.SameLine();action(("援护 %.1fs"):format(b.cooldown),"aid",nil,true,175,35)
   end)
-  pane("home_live",1540,748,344,123,function()action("查看主角 [Home]","home",nil,false,318,44);action("派遣"..t.c.g.story.name.."到防区","dispatchHero",nil,t.dispatchHero,318,44)end)
-  pane("live_dispatch",1540,871,344,174,function()
-   action("战略图 [M / Tab]","fold",nil,false,318,44)
-   action("调动所选队伍 [G]","move",nil,false,318,44)
-   if t.liveDispatch then btn("战术缓速 · 返回实时",true,function()t.liveDispatch=false end,318*k,44*k,true) end
+  pane("home_live",1455,290,434,115,function()action("查看主角  [Home]","home",nil,false,302,42);action("派遣"..t.c.g.story.name.."到防区","dispatchHero",nil,t.dispatchHero,302,42)end)
+  pane("live_dispatch",1455,421,436,196,function()
+   action("战略图 [M / Tab]","fold",nil,false,335,43)
+   action("调动所选队伍 [G]","move",nil,false,335,43)
+   if t.liveDispatch then btn("战术缓速 · 返回实时",true,function()t.liveDispatch=false end,335*k,43*k,true) end
   end)
   return
  end

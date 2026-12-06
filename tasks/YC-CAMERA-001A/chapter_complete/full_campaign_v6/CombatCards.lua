@@ -22,7 +22,7 @@ function M.skills(t,pane,k)
   local cd=math.max(0,(p[4] or 0)-now)
   pane("art_"..j,695+(j-1)*124,945,122,126,function()
    local level=math.floor(226+24*math.sin(now*3))
-   icon(p[1],41,k,cd>0 and 0xff827b70 or (0xff000000|(level<<16)|(level<<8)|level),cd>0 and cd/p[5] or 0)
+   icon(p[1],32,k,cd>0 and 0xff827b70 or (0xff000000|(level<<16)|(level<<8)|level),cd>0 and cd/p[5] or 0)
    UI.SameLine();Type.text(p[2])
    Type.text(cd>0 and ("%.1fs"):format(cd) or p[3])
    if cd>0 then UI.ProgressBar(1-cd/p[5],D.Vec2(85*k,5*k),"") end

@@ -1,5 +1,6 @@
 local D=require("Dora")
 local M={}
+M.gameTitle=assert(D.Content:load("GameTitle.txt"),"GameTitle.txt"):match("^%s*(.-)%s*$")
 M.font="sarasa-mono-sc-regular"
 M.ink=0xff36271f
 M.paper=0xffeee0c1

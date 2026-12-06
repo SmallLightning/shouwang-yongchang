@@ -178,7 +178,7 @@ function Model:buildingCandidates(x,y)
     return column and column[math.floor(y/cellSize)] or empty
 end
 
-function Model:elevation(x,y)
+function Model:elevation(x,y,currentZ)
     for _,b in ipairs(self:buildingCandidates(x,y)) do
         if math.abs(x-b.x)<7 and math.abs(y-b.y)<7 then
             local u,v=self:localPoint(b,x,y)
@@ -186,7 +186,13 @@ function Model:elevation(x,y)
             if z>0 then return z end
         end
     end
-    return self:bridgeHeight(x,y)
+    local bh=self:bridgeHeight(x,y)
+    if bh>.72 then
+        local refZ=currentZ
+        if refZ==nil and self.x and self.y and (x-self.x)^2+(y-self.y)^2<1.2^2 then refZ=self.z end
+        if refZ~=nil and refZ<.45 then return 0 end
+    end
+    return bh
 end
 
 function Model:zone()

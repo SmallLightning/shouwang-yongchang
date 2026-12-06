@@ -45,8 +45,23 @@ return function(mode,dir,root,probe)
  local pointer=require("ActionMouse")
  local focusNode=D.Node();D.Director.ui:addChild(focusNode)
  focusNode:gslot("AppEvent",function(e)
-  if e=="WindowFocusLost" or e=="WindowHidden" then c.h.ui:focus(false);D.Mouse.relativeMode=false;c.mouseLocked=false
-  elseif e=="WindowFocusGained" then c.h.ui:focus(true) end
+  if e=="WindowFocusLost" or e=="WindowHidden" or e=="WindowMinimized" then
+   c.h.ui:focus(false);D.Mouse.relativeMode=false;c.mouseLocked=false
+   if not probe and not YC_INPUT_PROBE and not browserTest then
+    c.windowPaused=true
+    if c.audio then
+     c.audio.musicBus:fadeVolume(.12,0);c.audio.bedBus:fadeVolume(.12,0);c.audio.fxBus:fadeVolume(.12,0)
+    end
+   end
+  elseif e=="WindowFocusGained" or e=="WindowExposed" or e=="WindowRestored" then
+   c.h.ui:focus(true)
+   if c.windowPaused then
+    c.windowPaused=false
+    if c.audio then
+     c.audio.musicLevel=nil;c.audio.bedLevel=nil;c.audio.fxLevel=nil
+    end
+   end
+  end
  end)
  local ok,msg=xpcall(function()
   if entry:match("^chapter[1-4]$") or entry=="epilogue" or entry=="homestead" then c:selectChapter(entry) end
@@ -94,6 +109,10 @@ return function(mode,dir,root,probe)
     if D.Content:exist(dir.."/quit") then break end
     if D.Content:exist(dir.."/capture") then local id=(D.Content:load(dir.."/capture") or ""):match("^([%w_-]+)");D.Content:remove(dir.."/capture");if id then A:saveScreenshot(dir.."/"..id..".tga") end end
    end
+   if c.windowPaused then
+    c.panel(0,{})
+    goto continue_loop
+   end
    local function key(s)return K:isKeyDown(s)end
    local function axis(a,b)return (K:isKeyPressed(a) and 1 or 0)-(K:isKeyPressed(b) and 1 or 0) end
    if not c.tactics.b and c.g.story.page=="探索" and not c.calendar.active and not c.h.dir.active and not c.g.uiState.modal and not c.homeMenu then
@@ -137,6 +156,7 @@ return function(mode,dir,root,probe)
     A:saveScreenshot(("%s/live%05d.tga"):format(dir,index))
     recording=true
    end
+   ::continue_loop::
   end
   if recording then D.Content:save(dir.."/wall.csv",table.concat(frames,"\n"));D.sleep(.15) end
  end,debug.traceback)

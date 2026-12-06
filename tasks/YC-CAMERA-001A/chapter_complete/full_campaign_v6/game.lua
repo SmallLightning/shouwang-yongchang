@@ -425,7 +425,9 @@ function Game:tick(dt,dx,dz)
     self.vx,self.vz=self.vx+ax*k,self.vz+az*k
     local speed=dist(self.vx,self.vz,0,0);m.data.actor.speed=speed
     local beforeX,beforeZ=m.x,m.y
-    if (self.dashTime or 0)>0 and s.page=="探索" then m:move(self.dashX*10.2,self.dashZ*10.2,dt) else m:move(self.vx,self.vz,dt) end
+    if (self.dashTime or 0)>0 and s.page=="探索" then
+        for _=1,3 do m:move(self.dashX*10.2,self.dashZ*10.2,dt/3) end
+    else m:move(self.vx,self.vz,dt) end
     local p=self:foot()
     local item=self.registry.items.player;local player=item.node
     local stepX,stepZ=m.x-beforeX,m.y-beforeZ

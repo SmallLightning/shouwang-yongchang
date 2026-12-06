@@ -3,6 +3,7 @@ local Startup=require("CampaignStartup")
 local R=require("registry")
 local data=require("registry_data")
 local A=require("APackActors")
+local catalog=require("CatalogSceneModels")
 
 -- The campaign draws these actors on its own root. Keep only the map anchors here.
 local staged={boat=true,merchant=true,farmer=true,keeper=true,pei=true,de=true,smith=true,uncle=true}
@@ -50,7 +51,10 @@ function M.new(root,log)
    if id=="north-court-home-boundary" then
     replacement={path="scene_new/props_r04/north-court-home-boundary.glb"}
    end
-   registry:replace(id,replacement and replacement.path or data.variants[spec.variant].candidate,replacement)
+   local fallback=replacement or {path=data.variants[spec.variant].candidate}
+   local candidate=catalog.binding(spec.variant)
+   if candidate then registry:replace(id,candidate,nil,fallback)
+   else registry:replace(id,fallback.path,replacement) end
   end
   Startup.checkpoint()
  end

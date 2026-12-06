@@ -61,17 +61,36 @@ function M.actor(host,role)
  return host.dressing.actors[key]
 end
 
-function M.addPortrait(parent,role)
- local path=role.hero and "ui_assets/portrait_gu.png" or role.portrait and ("ui_assets/dialogue_apack/"..role.portrait..".png")
+function M.addPortrait(parent,role,x,y,targetH)
+ local painted={
+  pei="portrait_wang_pei.png",
+  de="portrait_wang_de.png",
+  uncle="portrait_wang_shugao.png",
+  shuguo="portrait_wang_shuguo.png",
+  boatman="portrait_boatman.png",
+  visitor="portrait_visitor.png",
+  smith="portrait_smith.png",
+  vendor="portrait_vendor.png",
+  farmer="portrait_farmer.png",
+  resident="portrait_resident.png",
+  instructor="portrait_instructor.png",
+ }
+ local path
+ if role.hero then
+  path="ui_assets/portrait_gu.png"
+ elseif role.portrait and painted[role.portrait] and D.Content:exist(painted[role.portrait]) then
+  path=painted[role.portrait]
+ elseif role.portrait and D.Content:exist("ui_assets/dialogue_apack/"..role.portrait..".png") then
+  path="ui_assets/dialogue_apack/"..role.portrait..".png"
+ end
  if not path or not D.Content:exist(path) then return end
  local texture=assert(D.Texture2D(path),path)
- local crop=role.portrait=="boatman" and D.Rect(70,65,378,354)
-    or (role.hero or role.portrait=="instructor") and D.Rect(0,0,texture.width,texture.height)
-    or D.Rect(68,46,376,394)
- local sprite=D.Sprite(texture,crop)
- local scale=184/math.max(sprite.width,sprite.height)
+ local sprite=D.Sprite(texture)
+ local h=targetH or 640
+ local scale=h/math.max(1,sprite.height)
  sprite.scaleX,sprite.scaleY=scale,scale
- sprite.position=D.Vec2(171,150)
+ sprite.anchor=D.Vec2(.5,0)
+ sprite.position=D.Vec2(x or 190,y or -14)
  parent:addChild(sprite)
  return sprite
 end

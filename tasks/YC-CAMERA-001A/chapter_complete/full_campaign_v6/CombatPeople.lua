@@ -35,20 +35,45 @@ end
 local function sound(b,id)
  if b.sound then b.sound(id) end
 end
-function P.home(u,slot)
+local function unsupportedWater(map,x,z)
+ return map and map:waterAt(x,z) and map:bridgeHeight(x,z)<=0
+end
+
+function P.home(u,slot,map)
  local gx,gz=require("FortSurface").stand(u,slot);if gx then return {x=gx,z=gz} end
  local p=March[u.zone][u.zone].points[1];local x,z=p[1],p[2]
  if u.eta>0 then
-  local progress=(1-u.eta/u.duration)*u.path.length
-  for i=2,#u.path.points do
-   local a,n=u.path.points[i-1],u.path.points[i];local dx,dz=n[1]-a[1],n[2]-a[2];local len=(dx*dx+dz*dz)^.5
-   x,z=n[1],n[2]
-   if len>0 and progress<=len then x,z=a[1]+dx*progress/len,a[2]+dz*progress/len;break end
+  -- Keep the rear ranks on the same polyline, even when the column bends
+  -- onto a bridge. Narrow to three files and close ranks at the destination.
+  local row=math.floor((slot-1)/3)
+  local spacing=.46*math.min(1,u.eta/2)
+  local progress=math.max(0,(1-u.eta/u.duration)*u.path.length-row*spacing)
+  local side=((slot-1)%3-1)*.56
+  local points=u.path.points
+  for i=2,#points do
+   local a,n=points[i-1],points[i]
+   local dx,dz=n[1]-a[1],n[2]-a[2]
+   local len=(dx*dx+dz*dz)^.5
+   if len>0 and (progress<=len or i==#points) then
+    local f=math.min(1,progress/len)
+    x,z=a[1]+dx*f,a[2]+dz*f
+    local px,pz=x+side*dz/len,z-side*dx/len
+    if westBridge.near(x,z) then px,pz=x+side*.4*dz/len,z-side*.4*dx/len end
+    if not unsupportedWater(map,px,pz) then x,z=px,pz end
+    return {x=x,z=z}
+   end
    progress=progress-len
   end
  end
  local v=P.bearing[u.zone] or {0,1};local lateral=(u.lane or 0)+((slot-1)%3-1)*.75;local row=.45-math.floor((slot-1)/3)*.85
- return {x=x+lateral*v[2]+row*v[1],z=z-lateral*v[1]+row*v[2]}
+ x,z=x+lateral*v[2]+row*v[1],z-lateral*v[1]+row*v[2]
+ if u.zone==1 and (not u.fortStage or u.fortStage=="open" or u.fortStage=="alert") then
+  local along,across=arch.localPoint(x,z)
+  if math.abs(along)<arch.half and math.abs(across)<3.5 then
+   x,z=arch.world(along,math.max(-1.72,math.min(1.72,across)))
+  end
+ end
+ return {x=x,z=z}
 end
 function P.init(b)
  b.spirit=0;b.devices={};b.spawnedTotal=0
@@ -76,11 +101,22 @@ function P.ground(b)
    a.x,a.z=scene:constrain(px,pz,a.x,a.z,foot,.24,.94)
   end
  end
+ local function marchFoot(a,x,z)
+  if a.team~="ally" then return x,z end
+  local marching=b.units[a.squad].eta>0
+  local wasMarching=a.wasMarching
+  a.wasMarching=marching or nil
+  if (marching or wasMarching) and a.sceneX and unsupportedWater(map,x,z) then
+   return a.sceneX,a.sceneZ
+  end
+  return x,z
+ end
  if (b.fortHeight or 0)<=0 then
   for _,team in ipairs({b.allies,b.enemies}) do
    for _,a in ipairs(team) do
     if a.hp>0 and not a.transit and not a.drop then
      againstScene(a,a.sceneX,a.sceneZ)
+     a.x,a.z=marchFoot(a,a.x,a.z)
      local height=arch.support(a.x,a.z)
      if height or a.onStoneArch then a.floorY=height or 0 end
      a.onStoneArch=height~=nil
@@ -129,8 +165,12 @@ function P.ground(b)
    end
   end
   local height=walls.deck(stage,x,z)
+  local safeX,safeZ=marchFoot(a,x,z)
+  if safeX~=x or safeZ~=z then
+   x,z=safeX,safeZ;height=walls.deck(stage,x,z);solid=walls.solid(stage,x,z)
+  end
   a.x,a.z=x,z
-  a.floorY=height or (solid and (a.floorY or 0)>=solid-.12 and solid) or map:elevation(x,z)
+  a.floorY=height or (solid and (a.floorY or 0)>=solid-.12 and solid) or arch.support(x,z) or map:elevation(x,z)
   if not height and not solid and westBridge.near(x,z) then
    local visual,id,previous=map:bridgeHeight(x,z)
    if id=="second_bridge" then a.bridgeFootY,a.floorY=visual,previous end
@@ -310,6 +350,7 @@ function P.heroInput(b,i,yaw,dt,map)
   h.chain=b.clock-(h.lastStrike or -10)<1.05 and (h.chain or 0)%4+1 or 1
   h.thrust=h.chain==3 and (i.forward or 0)>.45;h.lastStrike=b.clock;h.swingSerial=(h.swingSerial or 0)+1;h.buffer=0
   h.chainWindow=(h.chainWindow or 0)+1;h.action="Attack01";h.actionAge=0;h.cool=h.chain==4 and .64 or .34;h.struck=false;h.mult=h.bonus>0 and 2 or 1;h.bonus=0
+  sound(b,"SFX_SPEAR_SWING")
   if b.nativeFX then b.nativeFX("slash",h,true) end
  end
  if h.dash>0 then h.action="Dodge"
@@ -321,15 +362,18 @@ function P.heroInput(b,i,yaw,dt,map)
  local nx,nz=h.x+x*speed*dt+lunge*math.sin(h.yaw),h.z+z*speed*dt+lunge*math.cos(h.yaw)
  local scene=map.sceneCollision
  local foot=h.footY or h.floorY or map:elevation(h.x,h.z)
- if scene then nx=scene:constrain(h.x,h.z,nx,h.z,foot,.27,1) end
- if map:clear(nx,h.z,foot,false,h.x,h.z) then h.x=nx end
- if scene then local _,stop=scene:constrain(h.x,h.z,h.x,nz,foot,.27,1);nz=stop end
- if map:clear(h.x,nz,foot,false,h.x,h.z) then h.z=nz end
+ local underArch=foot<.45 and (map:bridgeHeight(nx,h.z)>0 or map:bridgeHeight(h.x,nz)>0)
+ local headroom=underArch and .68 or 1
+ if scene then nx=scene:constrain(h.x,h.z,nx,h.z,foot,.27,headroom) end
+ if map:clear(nx,h.z,foot,false,h.x,h.z) and (not map:waterAt(nx,h.z) or map:bridgeHeight(nx,h.z)>0) then h.x=nx end
+ if scene then local _,stop=scene:constrain(h.x,h.z,h.x,nz,foot,.27,headroom);nz=stop end
+ if map:clear(h.x,nz,foot,false,h.x,h.z) and (not map:waterAt(h.x,nz) or map:bridgeHeight(h.x,nz)>0) then h.z=nz end
 end
 function P.strike(b)
  local h=b.hero
  if h.action~="Attack01" or h.struck or h.hp<=0 then return end
  h.struck=true
+ local landed,landedHeavy,landedGuard,landedKill=false,false,false,false
  for _,e in ipairs(b.enemies) do if e.hp>0 and dist(h,e)<(h.chain==4 and 3.05 or h.thrust and 2.65 or 2.22) and (e.x-h.x)*math.sin(h.yaw)+(e.z-h.z)*math.cos(h.yaw)>-.16 then
   local guarding=e.kind==2 and (e.brokenUntil or 0)<=b.clock and e.stun==0
   local heavy=h.chain==4
@@ -340,15 +384,27 @@ function P.strike(b)
   end
   if heavy and h.lastSpirit~=h.chainWindow then defense.gain(b,24);h.lastSpirit=h.chainWindow end
   local dealt=damage*(h.mult or 1)
-  hit(b,h,e,dealt,false);b.hitStop=heavy and .048 or .032;b.impact={left=.11,yaw=h.yaw,px=heavy and 5 or 2}
-  if heavy and D.Content:exist("SFX_HEAVY_BOOM.wav") then D.Audio:play("SFX_HEAVY_BOOM.wav") end
+  local wasAlive=e.hp>0
+  hit(b,h,e,dealt,false);b.hitStop=heavy and .068 or .042;b.impact={left=.13,yaw=h.yaw,px=heavy and 7.5 or 3.5}
+  landed=true;landedHeavy=landedHeavy or heavy;landedGuard=landedGuard or guarding
+  if wasAlive and e.hp<=0 then landedKill=true end
   if b.nativeFX then b.nativeFX(heavy and "hit_heavy" or "hit_slash",e,not heavy) end
   b.popups=b.popups or {};local crit=heavy or (h.mult or 1)>1
   b.popups[#b.popups+1]={x=e.x,y=(e.floorY or 0)+1.25,z=e.z,text=tostring(math.floor(dealt*10+.5)),crit=crit,born=b.clock}
-  local kb=heavy and 1.25 or .32
-  e.x=e.x+math.sin(h.yaw)*kb;e.z=e.z+math.cos(h.yaw)*kb;e.flashUntil=b.clock+.14;e.stun=.42;b.heroHits=b.heroHits+1
+  local kb=heavy and 1.35 or .42
+  e.x=e.x+math.sin(h.yaw)*kb;e.z=e.z+math.cos(h.yaw)*kb;e.flashUntil=b.clock+.16;e.stun=.48;b.heroHits=b.heroHits+1
   for _,u in ipairs(b.units) do if u.zone==e.zone and u.eta<=0 then u.morale=math.min(u.maxMorale or 1.12,u.morale+.023) end end
  end end
+ if landed then
+  if landedHeavy and D.Content:exist("SFX_HEAVY_BOOM.wav") then D.Audio:play("SFX_HEAVY_BOOM.wav") end
+  if landedGuard then
+   sound(b,"SFX_SWORD_PARRY")
+  else
+   sound(b,"SFX_METAL_CLASH")
+   sound(b,"SFX_SHIELD_HIT")
+  end
+  if landedKill then sound(b,"SFX_SWORD_PARRY") end
+ end
 end
 function P.aid(b,z)
  if b.phase~="交战" or b.cooldown>0 then return false end
@@ -471,7 +527,7 @@ local function advance(b,dt)
   elseif u.eta>0 and u.intercepting then
    if not intercept then a.target=nil end
   elseif u.eta>0 or u.zone==4 then
-   local p=P.home(u,a.slot)
+   local p=P.home(u,a.slot,b.surfaceMap)
    toward(a,p,math.max(5,b:marchSpeed(u)+1.25),dt);a.target=nil
   elseif a.stun==0 then
    local e=closestReachable(a,enemiesByZone[u.zone])
@@ -526,7 +582,26 @@ local function advance(b,dt)
  P.ground(b)
  require("ZoneCapture").step(b,dt)
  local live=0;b.pressure={0,0,0}
- for _,e in ipairs(b.enemies) do if e.hp>0 then b.pressure[e.zone]=b.pressure[e.zone]+e.hp/e.maxhp;live=live+1 end end
+ for _,e in ipairs(b.enemies) do if e.hp>0 then
+  if b.column>8 then
+   local moved=(e.lastCheckX and ((e.x-e.lastCheckX)^2+(e.z-e.lastCheckZ)^2)^.5) or 1
+   local activeCombat=(b.clock-(e.attackAt or -99)<4) or (b.clock-(e.hitAt or -99)<4)
+   if moved<.04 and not activeCombat then
+    e.stuckTime=(e.stuckTime or 0)+dt
+    if e.stuckTime>=10 and not e.unstuckOnce then
+     e.unstuckOnce=true;e.transit=nil;e.drop=nil
+     local p=gate.core(b,e.zone,March[e.zone][e.zone].points[1])
+     e.x,e.z=p[1],p[2];e.floorY=b.surfaceMap and b.surfaceMap:elevation(e.x,e.z) or 0
+    elseif e.stuckTime>=22 then
+     e.hp=0;e.escaped=true;e.withdrew=true
+    end
+   else
+    e.stuckTime=0
+   end
+   e.lastCheckX,e.lastCheckZ=e.x,e.z
+  end
+  if e.hp>0 then b.pressure[e.zone]=b.pressure[e.zone]+e.hp/e.maxhp;live=live+1 end
+ end end
  if live==0 and b.column>8 then
   b.waveDurations=b.waveDurations or {};b.waveDurations[#b.waveDurations+1]=b.clock
   if b.timingLog then b.timingLog(("wave_duration %d/%d %.3f"):format(b.wave,b.waves,b.clock)) end

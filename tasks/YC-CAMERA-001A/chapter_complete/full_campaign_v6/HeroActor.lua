@@ -4,6 +4,7 @@ local mat=require("R2Mat")
 local clips=require("ClipEvents")
 local tracks=require("AnchorTrails")
 local coatTrack=require("SiegeHitTrack")
+local SiegeMemory=require("SiegeMemory")
 local Hero={};Hero.__index=Hero
 local actorModel="motion/GuSuchuan-ACT-R2.glb"
 function Hero.new(c)
@@ -108,7 +109,7 @@ local function wakeSpeed(elapsed)
  return 1-.47*wakeEase(frame,55,61,69,74)-.34*wakeEase(frame,88,93,100,105)
 end
 -- One loop's displacement, measured from the planted halves of the scaled foot tracks.
-local stride={Walk=.8167,Run=.8515}
+local stride={Walk=1.88,Run=2.72}
 local gaitDuration={Start=.12,Stop=.28,Turn=.40}
 local function explorationClip(self,motion)
  local previous=self.clip
@@ -129,9 +130,13 @@ function Hero:update(dt)
  local c=self.c;local g,h=c.g,c.h;local a=h.s.hero;local s=g.story
  self.anchor.position=D.Vec3(a.x,(a.floorY or 0)+mat.lift(c,a.x,a.z),a.z);self.anchor.angleY=math.deg(a.heading)
  self.anchor.visible=s.page~="声明" and not c.tactics.b
+ self.anchor.angleX,self.anchor.angleZ=0,0
 
  if self.blade then self.blade.visible=c.tactics.b~=nil end
  local shot=h.dir.active and h.dir.shot[1]
+ local siegeShot=shot and tonumber(shot)
+ siegeShot=siegeShot and siegeShot<=3 and siegeShot or nil
+ local siegePose,siegeSpeed,siegeHit
  local namingAfterWake=s.page=="命名" and self:wakeSettled()
  local moving=math.sqrt(g.vx*g.vx+g.vz*g.vz);local wanted="Idle"
  local groundGait=s.page=="探索" and not c.tactics.b and not h.dir.active and not c.airAge
@@ -160,10 +165,16 @@ function Hero:update(dt)
   wanted=fighter.hp<=0 and "Down" or (fighter.pushUntil or -1)>b.clock and "Dodge" or fighter.action
  elseif h.dir.active then
   local q=h.dir.shot;wanted=acts[q[9]] or "Idle"
-  local strike=h.dir.memory and h.dir.memory.strike
-  if shot=="05" or shot=="06" then wanted="Death" end
-  if h.dir.i>=3 and h.dir.i<=6 and strike and not strike.fallReady then wanted="Block" end
-  if shot=="02" and self.siegeGuardPose==nil then self.siegeGuardPose=self:prepareCutPose("Block",2) end
+  if siegeShot then
+   wanted,siegeHit,siegeSpeed,siegePose=SiegeMemory.action(siegeShot,h.dir.elapsed)
+   if siegeShot==3 then
+    local x,z,pitch,roll=SiegeMemory.recoil(h.dir.elapsed)
+    self.anchor.x,self.anchor.z=self.anchor.x+x,self.anchor.z+z
+    self.anchor.angleX,self.anchor.angleZ=pitch,roll
+   end
+   if siegeHit and siegeHit~=self.siegeHit then self.clip=nil end
+  elseif shot=="04" or shot=="05" or shot=="06" then wanted="Death" end
+  self.siegeHit=siegeHit
   if shot=="06" then
    if self.comaPose==nil then self.comaPose=self:prepareCutPose("ComaBreath",.01) end
    local pose=self.comaPose
@@ -199,10 +210,11 @@ function Hero:update(dt)
   wanted="Jump"
   self.anchor.y=c.tactics.b and ((c.tactics.b.hero.footY or 0)+.03) or (g:foot().y+mat.lift(c,a.x,a.z))
  end
- if wanted=="Attack01" then local seq=c.tactics.b.hero.swingSerial;if seq~=self.lastSwing then self.clip=nil;self.lastSwing=seq end end
+ if wanted=="Attack01" and c.tactics.b then local seq=c.tactics.b.hero.swingSerial;if seq~=self.lastSwing then self.clip=nil;self.lastSwing=seq end end
  if not c.airAge and (g.dashTime or 0)>0 then wanted="Dodge" end
  self:set(wanted);self.age=self.age+dt
  self.node.speed=wanted=="Wake" and wakeSpeed(self.node.elapsed) or wanted=="Jump" and ((c.airAge<.10 or c.airAge>=.72) and (8/30)/.10 or (14/30)/.62) or c.tactics.b and (wanted=="Attack01" and (c.tactics.b.hero.chain==4 and 1.65 or 3.0) or 1) or wanted=="Walk" and math.max(.15,moving*clips.Walk.seconds/(2*.94)) or wanted=="Run" and math.max(.15,moving*clips.Run.seconds/(2*1.36)) or 1
+ if siegeSpeed then self.node.speed=siegeSpeed end
  if wanted=="ComaBreath" and shot=="09" and c.dockMove and c.dockMove.edit and c.dockMove.edit.phase=="wake" then
   self.node.speed=1.2
  end
@@ -230,14 +242,6 @@ function Hero:update(dt)
   self:events(self.rewindCueTime or -.00001,h.dir.elapsed,"Rewind")
   self.rewindCueTime=h.dir.elapsed
  else self.rewindCueTime=nil end
- local siegeGuardPose=self.siegeGuardPose
- local showSiegeGuard=shot=="03" and wanted=="Death" and t==0 and siegeGuardPose and not siegeGuardPose.playing
- if showSiegeGuard then
-  siegeGuardPose.visible=true
- elseif siegeGuardPose~=nil and shot~="02" and (shot~="03" or wanted=="Death") then
-  if siegeGuardPose then siegeGuardPose:removeFromParent() end
-  self.siegeGuardPose=nil
- end
  local wakePose=self.wakePose
  local showWakePose=shot=="09" and wanted=="Wake" and t==0 and wakePose and wakePose.paused
  if showWakePose then
@@ -257,11 +261,17 @@ function Hero:update(dt)
  end
  if self.guardBlade then
   local guarding=wanted=="Block" and c.tactics.b~=nil
-  self.guardBlade.visible=guarding
-  if guarding then
+  local prologueBlade=siegeShot and (not siegePose or not self.swordRig) and wanted~="Death"
+  self.guardBlade.visible=guarding or not not prologueBlade
+  if self.guardBlade.visible then
    -- Native Block poses supply the hand position. The straight blade crosses the chest.
    local grip=self:worldAnchor("HandR")
-   local p=self.anchor:convertToNodeSpace(D.Vec3(table.unpack(grip)))
+   local position=D.Vec3(table.unpack(grip))
+   if prologueBlade then
+    position.x=position.x+self.anchor.x-a.x
+    position.z=position.z+self.anchor.z-a.z
+   end
+   local p=self.anchor:convertToNodeSpace(position)
    self.guardBlade.position=D.Vec3(p.x,p.y-.024,p.z+.055)
    self.guardBlade.scale=D.Vec3(.42,.42,.42)
    self.guardBlade.angles=D.Vec3(2,p.x<0 and -91 or 91,p.x<0 and -11 or 11)
@@ -274,7 +284,9 @@ function Hero:update(dt)
   local water=g.map:waterAt(x,z) and g.map:bridgeHeight(x,z)<=0 and not c.airAge and not h.dir.active
   local pose=water and not namingAfterWake and "water_walk" or nil
   local expSwing=not hero and (g.exploreSwingTime or 0)>0
-  if hero and wanted~="Down" and wanted~="Jump" then
+  if siegeShot then
+   pose=siegePose
+  elseif hero and wanted~="Down" and wanted~="Jump" then
    if wanted=="Attack01" then pose=({"slash_1","slash_2","slash_3","heavy_break"})[hero.chain or 1]
    elseif wanted=="Block" then pose=nil
    elseif wanted=="Dodge" then pose="dodge_jade"
@@ -294,9 +306,10 @@ function Hero:update(dt)
    assert(self.swordRig:play(pose,loop)>0,pose)
   end
   if pose then
-   if groundGait and pose==wanted then self.swordRig.speed=self.node.speed
+   if siegeShot then self.swordRig.speed=pose:match("^slash") and 2.34 or 1
+   elseif groundGait and pose==wanted then self.swordRig.speed=self.node.speed
    elseif waterGait and pose=="water_walk" then self.swordRig.speed=math.max(.04,g.motion.speed/2.45)
-   else self.swordRig.speed=b and (b.hitStop or 0)>0 and 0 or pose=="heavy_break" and 1.7 or pose:match("^slash") and 2.1 or 1 end
+   else self.swordRig.speed=b and (b.hitStop or 0)>0 and 0 or pose=="dodge_jade" and 2.6 or pose=="heavy_break" and 1.7 or pose:match("^slash") and 2.1 or 1 end
   end
   if pose=="water_walk" then
    -- Dora elapsed keeps advancing across loops. Compare against the local 18-frame clip.
@@ -309,7 +322,7 @@ function Hero:update(dt)
   else self.waterElapsed=nil end
   self.swordPose=pose;self.swordSerial=serial
  end
- self.node.visible=not showComaPose and not showWakePose and not showSiegeGuard and not self.swordPose
+ self.node.visible=not showComaPose and not showWakePose and not self.swordPose
 end
 function Hero:once(name) self.held=name;self:set(name);self.age=0 end
 return Hero

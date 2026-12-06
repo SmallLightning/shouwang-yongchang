@@ -30,7 +30,7 @@ end
 
 local function refresh(s)
  local dots=math.floor((D.App.runningTime-s.started)*3)%4
- s.show("正在载入永昌 · "..s.phase..string.rep("·",dots))
+ s.show("正在载入"..Style.gameTitle.." · "..s.phase..string.rep("·",dots))
  D.sleep()
  s.frameStart=D.App.runningTime
 end

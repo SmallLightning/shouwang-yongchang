@@ -95,13 +95,23 @@ function Road.new(c)
  local actors={}
  for _,e in ipairs(specs) do
   local mode=e[11]
-  local a=mode=="cart" and A.new(root,e[7],"motion/worksite/farmer.glb") or c.dressing.citizen(root,e[7])
+  local a
+  if mode=="drill" then
+   local holder,body=require("BattleCatalogModels").actor(root,"spear")
+   if holder and body then
+    body:play("Idle",true)
+    a={root=holder,model=body,catalogSoldier=true}
+   end
+  end
+  if not a then
+   a=mode=="cart" and A.new(root,e[7],"motion/worksite/farmer.glb") or c.dressing.citizen(root,e[7])
+  end
   actors[e[1]]=a
   if movesWithCargo(mode) then a.track=carryTrack(c.g.map,e[3],e[4]) end
   if mode=="lift" then
    a.roadProp=Props.yoke(a,e[1]=="porter")
   elseif mode=="evacuate" then a.roadProp=Props.pack(a)
-  elseif mode=="drill" then a.roadProp=Props.practice(a,"practice-pole")
+  elseif mode=="drill" and not a.catalogSoldier then a.roadProp=Props.practice(a,"practice-pole")
   elseif mode=="sack" then
    local n=Props.grain(root)
    n.position=V(e[3]-.63,0,e[4]+.63)
@@ -292,6 +302,8 @@ function Road:update(dt,inspect)
    if a.roadCart then
     cartPose(a,g.map,dt)
     a.roadCart:enableCollision(g.native,g.map.sceneCollision)
+   elseif a.catalogSoldier then
+    -- Catalog spearman already loops native Idle with equipped spear.
    elseif a.model then
     A.locomotion(a,dt,talking and "Talk" or waiting and "Idle" or authored)
    else
@@ -331,7 +343,7 @@ function Road:use(e)
   s.optional[key],s.last,s.grain=nil,title,grain
   return false
  end
- if actor.model and not actor.roadCart then A.play(actor,"Talk") end
+ if actor.model and not actor.roadCart and not actor.catalogSoldier then A.play(actor,"Talk") end
  self.c:emit(e[10],"road help "..e[1],{e[3],e[4]})
  return true
 end

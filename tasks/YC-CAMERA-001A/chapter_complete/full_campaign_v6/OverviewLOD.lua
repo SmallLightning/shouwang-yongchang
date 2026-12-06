@@ -68,6 +68,9 @@ function L:update(b,dt)
  if self.elapsed<.10 then return end
  self.elapsed=0
  local bins,scratch=self.bins,self.scratch
+ -- Tactical views can show several formations at once. Keep individual
+ -- actors around the lens, the point of focus, and the player.
+ local individualRange=b.heroMode and 30 or 18
  for key in pairs(bins) do bins[key]=nil end
  local used=0
  local function add(a,skin)
@@ -75,7 +78,7 @@ function L:update(b,dt)
   a.farProxy=false
   if a.hp<=0 or a.escaped or a.boss or a.transit then return end
   if not self.active then
-   if b.phase~="交战" or (a.x-pose[1])^2+(a.z-pose[3])^2<30^2
+   if b.phase~="交战" or (a.x-pose[1])^2+(a.z-pose[3])^2<individualRange^2
     or (a.x-pose[4])^2+(a.z-pose[6])^2<4^2
     or (a.x-b.hero.x)^2+(a.z-b.hero.z)^2<3^2 then return end
    a.farProxy=true

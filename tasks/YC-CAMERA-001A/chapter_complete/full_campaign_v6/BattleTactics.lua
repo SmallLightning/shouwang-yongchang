@@ -54,11 +54,14 @@ function T:begin(b,stream,updatingFrame)
   return a.score>b.score
  end)
  local map=self.c.g.map
+ local function dryClear(px,pz)
+  return map:clear(px,pz) and (not map:waterAt(px,pz) or map:bridgeHeight(px,pz)>0)
+ end
  local best
  for _,point in ipairs(candidates) do
   local clear=true
   for j=1,24 do
-   if not map:clear(front[1]+point.dx*j/24,front[2]+point.dz*j/24) then clear=false;break end
+   if not dryClear(front[1]+point.dx*j/24,front[2]+point.dz*j/24) then clear=false;break end
   end
   if clear then best={front[1]+point.dx,front[2]+point.dz};break end
  end
@@ -139,9 +142,15 @@ function T:command(k,v)
  elseif k=="apparatus" then return require("DefenseTools").place(self,v)
  elseif k=="release" then return require("DefenseTools").release(self)
  elseif k=="home" then b.heroMode=false;self.tx,self.tz,self.tdist=b.hero.x,b.hero.z,12
- elseif k=="squad" and b.units[v] then self.liveDispatch=b.phase=="交战" and not b.heroMode;b.selected=v;self.unitChosen=true;self.dispatchHero=false;b.heroSelected=false;b.unitChosen=true;b.previewZone=nil
+ elseif k=="squad" and b.units[v] then self.liveDispatch=b.phase=="交战" and not b.heroMode;b.selected=v;self.unitChosen=true;self.dispatchHero=false;b.heroSelected=false;b.unitChosen=true
+  local u=b.units[v]
+  b.previewZone=(u and u.eta==0 and self.zone~=u.zone and March[u.zone] and March[u.zone][self.zone]) and self.zone or nil
+  if self.field then self.field:update(b,self.zone,0) end
   if not b.heroMode then local p=self.field.squads[v];self.tx,self.tz,self.tdist=p.x,p.z,17 end
  elseif k=="zone" and b.zones[v] then self.zone=v;self.intelZone=v;self.intelUntil=D.App.totalTime+2.8
+  local u=b.units[b.selected]
+  b.previewZone=(self.unitChosen and not self.dispatchHero and u and u.eta==0 and v~=u.zone and March[u.zone] and March[u.zone][v]) and v or nil
+  if self.field then self.field:update(b,v,0) end
   b.heroMode=false;local p=self.field.pads[v];self.tx,self.tz,self.tdist=p[1],p[2],20
  elseif k=="move" then
   if self.dispatchHero then self.liveDispatch=b.phase=="交战";self.orderPrompt={hero=true,zone=self.zone,name=self.c.g.story.name};return true end
@@ -309,7 +318,13 @@ function T:frame(dt,i,draw)
   self.switchByButton=nil
   self.liveMap=false;self.liveDispatch=false;self.simScale=1
   b.heroMode=not b.heroMode
-  if b.heroMode then self.pathQuery=nil;self.heroRoute=nil;b.heroRoute=nil;self.tpitch=.36;b.hero.art=nil;b.hero.action="Grip";b.hitStop=nil else self.liveDispatch=b.phase=="交战";b.hero.guard=false;b.hero.art=nil;b.hero.dash=0;b.hero.cool=0;b.hero.struck=true;b.hero.action="Grip";b.hitStop=nil;self.c.airAge=nil;self.c.air=0;self.c.wallAscent=nil;self:overview() end
+  if b.heroMode then
+   if g.map:waterAt(b.hero.x,b.hero.z) and g.map:bridgeHeight(b.hero.x,b.hero.z)<=0 then
+    local fallback=March[self.zone] and March[self.zone][self.zone] and March[self.zone][self.zone].points[1] or March[4][4].points[1]
+    b.hero.x,b.hero.z=fallback[1],fallback[2];b.hero.footY=g.map:elevation(b.hero.x,b.hero.z)
+   end
+   self.pathQuery=nil;self.heroRoute=nil;b.heroRoute=nil;self.tpitch=.36;b.hero.art=nil;b.hero.action="Grip";b.hitStop=nil
+  else self.liveDispatch=b.phase=="交战";b.hero.guard=false;b.hero.art=nil;b.hero.dash=0;b.hero.cool=0;b.hero.struck=true;b.hero.action="Grip";b.hitStop=nil;self.c.airAge=nil;self.c.air=0;self.c.wallAscent=nil;self:overview() end
  end
  if world and i.jade and b.phase=="交战" and b.rewound~=b.wave then self.orderPrompt={jade=true,zone=self.zone};return true end
  local wallDt=dt

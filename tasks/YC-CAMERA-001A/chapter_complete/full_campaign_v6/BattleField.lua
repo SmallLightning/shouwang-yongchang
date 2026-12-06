@@ -3,6 +3,7 @@ local D=require("Dora")
 local March=require("march")
 local People=require("CombatPeople")
 local Rigid=require("RigidLocomotion")
+local Catalog=require("BattleCatalogModels")
 local V=D.Vec3
 local Field={};Field.__index=Field
 local colors={0x40666d,0x395581,0x746235,0x665372}
@@ -20,6 +21,8 @@ for skin=1,4 do
  entryPaths[#entryPaths+1]="flags/"..require("ArtIcons").units[skin]..".glb"
 end
 for zone=1,3 do entryPaths[#entryPaths+1]="quality_models/rigid-warnings"..zone..".glb" end
+
+Catalog.preload(entryPaths)
 
 function Field.prepareAssets()
  require("OverviewLOD").prepareAssets(entryPaths)
@@ -122,10 +125,17 @@ function Field:route(i,path)
  end
  return route
 end
-local function pose(n,a,b,baseX,baseZ,gaits,frameDt)
+local function hide(node,detail,gaits)
+ if node.visible and detail then detail.speed=0 end
+ node.visible=false;gaits[node]=nil
+end
+
+local function pose(n,detail,a,b,baseX,baseZ,gaits,frameDt)
  local clock=b.clock
- n.visible=not a.escaped and (a.hp>0 or a.deadAt and clock-a.deadAt<.75)
- if not n.visible then gaits[n]=nil;return end
+ if a.escaped or not (a.hp>0 or a.deadAt and clock-a.deadAt<.75) then
+  hide(n,detail,gaits);return
+ end
+ n.visible=true
  local state=gaits[n]
  if not state or state.actor~=a or (state.clock or clock)>clock then
   state={actor=a};gaits[n]=state
@@ -144,7 +154,9 @@ local function pose(n,a,b,baseX,baseZ,gaits,frameDt)
  end
  local renderDt=elapsed>0 and (frameDt and frameDt>0 and frameDt or elapsed) or 0
  local clockRate=renderDt>0 and elapsed/renderDt or 0
- local dx,dz=Rigid.update(state,n,renderDt,a.x,a.z,special,a.boss and .96 or .68,clockRate)
+ local dx,dz
+ if detail then dx,dz=Catalog.pose(state,detail,renderDt,a.x,a.z,clockRate)
+ else dx,dz=Rigid.update(state,n,renderDt,a.x,a.z,special,a.boss and .96 or .68,clockRate) end
  n.position=V(a.x-baseX,a.bridgeFootY or a.floorY or 0,a.z-baseZ)
  n.angleY=math.deg(not special and dx*dx+dz*dz>.00015^2 and math.atan(dx,dz) or a.yaw)
  local attack=math.max(0,1-(clock-(a.attackAt or -5))/.22)
@@ -170,6 +182,20 @@ local function visibleActors(pose)
   return depth> -2 and math.abs(dx*rx+dz*rz)<depth*wide+3 and math.abs(dx*ux+dy*horizontal+dz*uz)<depth*half+3
  end
 end
+local function detailAt(field,a,key,previous)
+ if not field.drawPose or not key then return false end
+ if key~="commander" and (field.detailUsed or 0)>=28 then return false end
+ local max=key=="commander" and 30 or 22
+ if key==previous then max=max+2 end
+ local eye=field.drawPose
+ local dx,dy,dz=a.x-eye[1],(a.bridgeFootY or a.floorY or 0)-eye[2],a.z-eye[3]
+ if dx*dx+dy*dy+dz*dz<=max*max then
+  if key~="commander" then field.detailUsed=(field.detailUsed or 0)+1 end
+  return key
+ end
+ return false
+end
+
 local function placeSquad(field,u,i)
  if not field.squads[i] then squad(field,i,u.skin or u.kind) end
  local s=field.squads[i]
@@ -194,6 +220,8 @@ end
 
 function Field:update(b,selectedZone,dt,wallDt)
  self.gaits=self.gaits or {}
+ self.detailUsed=0
+ Catalog.dress(self,b.fortStage,March,People.bearing)
  if b.phase~="交战" then require("CombatPeople").ground(b) end
  if self.glyphStage~=b.fortStage and b.surfaceMap then
   self.glyphStage=b.fortStage
@@ -244,12 +272,12 @@ function Field:update(b,selectedZone,dt,wallDt)
     end
    end
   end
-  s.models=s.models or {}
+  s.models=s.models or {};s.catalog=s.catalog or {};s.details=s.details or {}
   if self.remote then
    if s.hiddenRoster~=u.roster then
     for j=1,u.roster do
      local n=s.men[j]
-     if n then n.visible=false;self.gaits[n]=nil end
+     if n then hide(n,s.details[j],self.gaits) end
     end
     s.hiddenRoster=u.roster
    end
@@ -258,14 +286,18 @@ function Field:update(b,selectedZone,dt,wallDt)
    for j=1,u.roster do
     local n=s.men[j];local actor=b.allies[u.first+j-1]
     if actor.farProxy or not inView(actor) then
-     if n then n.visible=false;self.gaits[n]=nil end
+     if n then hide(n,s.details[j],self.gaits) end
     else
      local skin=actor.skin or u.skin or u.kind
-     if not n or s.models[j]~=skin then
+     local desired=detailAt(self,actor,Catalog.allies[skin],s.catalog[j])
+     if not n or s.models[j]~=skin or s.catalog[j]~=desired then
       if n then self.gaits[n]=nil;n:removeFromParent() end
-      n=proxy(s.node,"unit"..skin);s.men[j]=n;s.models[j]=skin
+      local detail
+      if desired then n,detail=Catalog.actor(s.node,desired) else n=nil end
+      n=n or proxy(s.node,"unit"..skin)
+      s.men[j],s.models[j],s.catalog[j],s.details[j]=n,skin,desired,detail
      end
-     pose(n,actor,b,x,z,self.gaits,wallDt or dt)
+     pose(n,s.details[j],actor,b,x,z,self.gaits,wallDt or dt)
     end
    end
   end
@@ -317,15 +349,23 @@ function Field:update(b,selectedZone,dt,wallDt)
   end
   for index,e in ipairs(s.enemies) do
    if e.farProxy or (self.remote and not e.boss and not e.transit) or (not e.boss and not e.transit and not inView(e)) then
-    if s.hostile[index] then self.gaits[s.hostile[index]]=nil;s.hostile[index].visible=false end
+    if s.hostile[index] then hide(s.hostile[index],s.details and s.details[index],self.gaits) end
     if s.health and s.health[index] then s.health[index].visible=false end
    else
-   s.kinds=s.kinds or {};if s.kinds[index]~=e.kind then
+   s.kinds=s.kinds or {};s.catalog=s.catalog or {};s.details=s.details or {}
+   local key=e.boss and "commander" or e.kind==1 and "raiderBow" or "raider"
+   local desired=not e.transit and detailAt(self,e,key,s.catalog[index]) or false
+   if s.kinds[index]~=e.kind or s.catalog[index]~=desired then
     if s.hostile[index] then self.gaits[s.hostile[index]]=nil;s.hostile[index]:removeFromParent() end
-    s.hostile[index]=proxy(s.wave,e.kind==1 and "hostile-bow" or "unit5");s.kinds[index]=e.kind
+    local node,detail
+    if desired then node,detail=Catalog.actor(s.wave,desired) end
+    s.hostile[index]=node or proxy(s.wave,e.kind==1 and "hostile-bow" or "unit5")
+    s.kinds[index],s.catalog[index],s.details[index]=e.kind,desired,detail
+    if s.flashes then s.flashes[index],s.flash[index]=nil,nil end
    end
-   local body=s.hostile[index];local scale=e.boss and .96 or .68;body.scale=V(scale,scale,scale)
-   pose(body,e,b,p[1],p[2],self.gaits,wallDt or dt);if e.transit=="boat" and b.siege and not b.siege.boats[e.ship].active then body.visible=false end
+   local body,detail=s.hostile[index],s.details[index]
+   if not detail then local scale=e.boss and .96 or .68;body.scale=V(scale,scale,scale) end
+   pose(body,detail,e,b,p[1],p[2],self.gaits,wallDt or dt);if e.transit=="boat" and b.siege and not b.siege.boats[e.ship].active then body.visible=false end
    s.health=s.health or {}
    local health=s.health[index]
    if not health and e.hp>0 and e.hp<e.maxhp then
@@ -340,21 +380,29 @@ function Field:update(b,selectedZone,dt,wallDt)
    s.flash=s.flash or {}
    s.flashes=s.flashes or {};if flash~=s.flashes[index] then
     s.flashes[index]=flash
-    local material=body:getMaterial(0)
+    local material=(detail or body):getMaterial(0)
     if flash then s.flash[index]=s.flash[index] or material.emissive;material.emissive=D.Color3(tell and (e.tellSerial%2==0 and 0xd68333 or 0xbe3324) or 0xfff1d9)
     elseif s.flash[index] then material.emissive=s.flash[index];s.flash[index]=nil end
    end
   end end
-  for j,n in pairs(s.hostile) do if j>#s.enemies then n.visible=false;if s.health and s.health[j] then s.health[j].visible=false end end end
+  for j,n in pairs(s.hostile) do if j>#s.enemies then
+   hide(n,s.details and s.details[j],self.gaits)
+   if s.health and s.health[j] then s.health[j].visible=false end
+  end end
  end
- self.shotPool=self.shotPool or {}
+ self.shotPool=self.shotPool or {};self.shotMeshes=self.shotMeshes or {}
  for j,a in ipairs(b.arrows) do
   local m=self.shotPool[j]
-  if not m then m=assert(D.Model3D("fx/arrow.glb"));self.root:addChild(m);self.shotPool[j]=m end
+  if not m then
+   local mesh
+   m,mesh=Catalog.arrow(self.root)
+   if not m then m=assert(D.Model3D("fx/arrow.glb"));self.root:addChild(m);mesh=m end
+   self.shotPool[j],self.shotMeshes[j]=m,mesh
+  end
   local t=math.min(1,a.t/a.duration)
   self.shotFire=self.shotFire or {};local fire=a.fire==true
   if self.shotFire[j]~=fire then
-   m:getMaterial(0).emissive=D.Color3(fire and 0xff782a or 0x000000)
+   self.shotMeshes[j]:getMaterial(0).emissive=D.Color3(fire and 0xff782a or 0x000000)
    m.scale=V(1,1,fire and 1.9 or 1.4)
    self.shotFire[j]=fire
   end

@@ -1,12 +1,11 @@
-# 《守望·永昌》全战役 V6 试玩
+# 《剑守东瓯》全战役 V6 试玩
 
 Windows 版 Dora SSR 1.10.2.10。默认 1600×900，窗口保持 16:9。使用 Windows 自带的 Windows PowerShell 即可启动。
 
-## 在项目工作空间试玩
+## 在本地试玩仓库根目录启动
 
 ```powershell
-$game = Join-Path $env:APPDATA 'IppClub\DoraSSR\守望·永昌\tasks\YC-CAMERA-001A\chapter_complete\full_campaign_v6\run.ps1'
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File $game -Mode campaign
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\tasks\YC-CAMERA-001A\chapter_complete\full_campaign_v6\run.ps1" -Mode campaign
 ```
 
 | `-Mode` 参数 | 入口 |

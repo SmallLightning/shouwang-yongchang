@@ -4,6 +4,7 @@ local Startup=require("CampaignStartup")
 local Book=require("CampaignBook")
 local A=require("APackActors")
 local Rigid=require("RigidLocomotion")
+local BattleModels=require("BattleCatalogModels")
 local FolkProcession=require("FolkProcession")
 local Dialogue=require("DialogueActors")
 local DialogueUI=require("voxel_ui_layer")
@@ -295,11 +296,18 @@ function W.install(c)
      local f=(math.sin(t*.45-j*.19)+1)*.5
      local x,z=91.05+f*4.4-.35*j,52.13-f*3.38-.24*j
      a.root.position=V(x,g.map:elevation(x,z),z);a.root.angleY=math.cos(t*.45-j*.19)>0 and 128 or -52
-     Rigid.update(a,a.body,elapsed,x,z)
-     a.right.angleX=17*math.sin(t*4-j)
+     if a.catalogSoldier then
+      BattleModels.pose(a,a.model,elapsed,x,z,1)
+     else
+      Rigid.update(a,a.body,elapsed,x,z)
+      a.right.angleX=17*math.sin(t*4-j)
+     end
      a.patrolTime=t
     end
-   elseif a.patrolTime then a.patrolTime=nil;Rigid.reset(a) end
+   elseif a.patrolTime then
+    a.patrolTime,a.catalogX,a.catalogZ=nil,nil,nil
+    Rigid.reset(a)
+   end
   end
   for _,w in ipairs(workers) do
    if w.stage==id then
@@ -339,7 +347,9 @@ function W.install(c)
    local gx,gz=u[1]+.55,u[2]-.89
    guard.root.position=V(gx,g.map:elevation(gx,gz),gz)
    guard.root.angleY=math.deg(math.atan(g.map.x-gx,g.map.y-gz))
-   local t=c.h.t;guard.head.angleX=3*math.sin(t*4);guard.right.angleX=-10+5*math.sin(t*3)
+   if not guard.catalogSoldier then
+    local t=c.h.t;guard.head.angleX=3*math.sin(t*4);guard.right.angleX=-10+5*math.sin(t*3)
+   end
   end
   local surveying=s.page=="纪事" and s.film=="survey"
   A.use(kin,surveying and "shuguo_map" or "shuguo")

@@ -21,9 +21,12 @@ end
 
 local function overlaps(door, x, z, radius, cosine, sine)
     local dx, dz = x - door.x, z - door.z
-    if dx * dx + dz * dz > (door.width + radius + door.halfDepth)^2 then return false end
+    local effHalf = (door.phase ~= nil and door.phase < .35) and math.max(door.halfDepth, .14) or door.halfDepth
+    if dx * dx + dz * dz > (door.width + radius + effHalf)^2 then return false end
     local u, v = dx * cosine - dz * sine, dx * sine + dz * cosine
-    return distanceSquared(door, u, v) < radius * radius
+    local du = math.max(0, -u, u - door.width)
+    local dv = math.max(0, math.abs(v) - effHalf)
+    return du * du + dv * dv < radius * radius
 end
 
 local pi, tau = math.pi, 2 * math.pi

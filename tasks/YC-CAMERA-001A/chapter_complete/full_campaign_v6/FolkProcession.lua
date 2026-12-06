@@ -1,6 +1,7 @@
 local D=require("Dora")
 local Actors=require("APackActors")
 local Grip=require("ProcessionGrip")
+local Catalog=require("CatalogSceneModels")
 local V=D.Vec3
 local P={}
 P.__index=P
@@ -46,9 +47,18 @@ local function mesh(parent,name,beforeModel,x,z)
  local path="stages/"..name..".glb"
  if beforeModel then beforeModel(path) end
  local model=assert(D.Model3D(path),name)
+ if name=="standard" then
+  local fitted,spec=Catalog.fit(model,{id="folk-standard",path=path,pos={0,0,0},yaw=0,scale=1})
+  if fitted~=model then
+   local pivot=D.Node3D();parent:addChild(pivot);pivot:addChild(fitted)
+   fitted.position=V(table.unpack(spec.pos));fitted.scale=V(spec.scale,spec.scale,spec.scale)
+   fitted.angleY=spec.yaw
+   return pivot,spec.path
+  end
+ end
  parent:addChild(model)
  model.position=V(x or 0,0,z or 0)
- return model
+ return model,path
 end
 
 function P.new(root,map,beforeModel)
@@ -62,7 +72,8 @@ function P.new(root,map,beforeModel)
   self.cast[i]=actor
  end
  for i=1,flagCount do
-  self.flags[i]=mesh(root,"standard",beforeModel)
+  local node,path=mesh(root,"standard",beforeModel)
+  self.flags[i]=node;self.flagPath=path
  end
  for i=1,dragonLength do
   self.dragon[i]=mesh(root,i==1 and "dragonhead" or i==dragonLength and "dragon-tail" or "dragon",beforeModel)
@@ -83,6 +94,11 @@ function P.new(root,map,beforeModel)
   local tableSection=mesh(self.feast,"table",beforeModel,x,feastZ)
   tableSection.angleY=dx<0 and 90 or -90
   self.fixtures[#self.fixtures+1]=tableSection
+  if dx>0 then self.tableSection=tableSection end
+ end
+ local offering=Catalog.read("catalog_life/3D-CUL-005.glb")
+ if offering then
+  self.feast:addChild(offering);offering.scale=V(.52,.52,.52);self.offering=offering
  end
  self.feast.visible=false
  return self
@@ -94,6 +110,11 @@ function P:reset()
   Actors.play(actor,"Idle",1,true)
  end
  for _,fixture in ipairs(self.fixtures) do fixture.y=self.map:elevation(fixture.x,fixture.z) end
+ if self.offering then
+  local tableTop=self.tableSection:getLocalBoundsMax().y+self.tableSection.y
+  local bottom=self.offering:getLocalBoundsMin().y*.52
+  self.offering.position=V(feastX+1.55,tableTop-bottom,feastZ)
+ end
  self.phase=nil
 end
 

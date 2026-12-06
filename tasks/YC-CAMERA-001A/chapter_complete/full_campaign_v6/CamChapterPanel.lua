@@ -1,6 +1,6 @@
 local Type=require("ReadableType")
 local Style=require("VoxelStyle")
--- 《守望·永昌》Dora SSR 1.10.2 完整实机 UI 面板（探索 HUD + 升级 1 精修对话 60fps 动效 + 暂停/五分类设置/舆图/行囊/典籍）
+-- Dora SSR 1.10.2 完整实机 UI 面板（探索 HUD + 升级 1 精修对话 60fps 动效 + 暂停/五分类设置/舆图/行囊/典籍）
 local D = require("Dora")
 local UI = require("ImGui")
 local Story = require("story")
@@ -61,6 +61,11 @@ return function(g)
             local list=uiState.buttonInk
             list[#list+1]={id=text,label=label,x=a.x,y=a.y,w=b.x-a.x,h=b.y-a.y,hot=hot,
                 selected=isPrimary,left=leftAlign,quick=quick,pressed=pressed,meta=meta}
+            if (text:find("壹") or text:find("贰")) and hot then
+                local k=view.k
+                uiState.optRect={(a.x-view.x)/k,1080-(b.y-view.y)/k,(b.x-a.x)/k,(b.y-a.y)/k}
+                uiState.optHovered=true
+            end
             if uiState.auditRects then uiState.auditRects[text]={a.x,a.y,b.x,b.y} end
             if uiState.auditActions then uiState.auditActions[text]=f end
         end
@@ -170,7 +175,7 @@ return function(g)
                 decor="hidden"
             elseif s.page=="交谈" or uiState.roadText or host.h.dir.waiting then
                 UI.PushStyleVar("WindowPadding",D.Vec2(0,0),function()
-                    pane("talk_opt",Style.dialogue.optionX,Style.dialogue.optionY,Style.dialogue.optionW,115,function()
+                    pane("talk_opt",1508,802,356,146,function()
                         local function advance(reply)
                             uiState.stampTimer=.28
                             if uiState.roadText then uiState.roadText=nil;uiState.roadDialogue=nil
@@ -180,10 +185,10 @@ return function(g)
                         if host.h.dir.active and not host.h.dir.waiting then return end
                         styledBtn(host.h.dir.waiting and "  壹   问去街市的路" or "  壹   继续对话  [E]",true,function()
                             advance(host.h.dir.waiting and "沿岸走，到石桥就是街市。" or nil)
-                        end,Style.dialogue.optionW*sc,50*sc,true)
+                        end,340*sc,58*sc,true)
                         -- Particle bounds are read from the actual ImGui item.
                         if host.h.dir.waiting then
-                            styledBtn("  贰   谢过船家",false,function() advance("船家点了点头，把船缆系紧。") end,Style.dialogue.optionW*sc,50*sc,true)
+                            styledBtn("  贰   谢过船家",false,function() advance("船家点了点头，把船缆系紧。") end,340*sc,58*sc,true)
                         end
                         if uiState.roadText then
                             if input.interact or input.back then advance() end
@@ -270,27 +275,28 @@ return function(g)
             elseif s.page=="序章" then decor="hidden"
             else
                 decor="cover"
-                pane("chapter_cover",200,366,530,585,function()
-                    Type.color(D.Color(0xffdfbc8b),uiState.titleConfirm=="intro" and "序章 · 历史虚构声明" or "守望 · 永昌　全篇")
+                pane("chapter_cover",200,404,540,610,function()
+                    Type.color(D.Color(0xffdfbc8b),uiState.titleConfirm=="intro" and "序章 · 历史虚构声明" or Style.gameTitle.."　全篇")
                     UI.Separator()
                     if s.page=="声明" then
                         if uiState.titleConfirm=="slots" then
-                            styledBtn("继续自动检查点",false,function() if g:restore() then uiState.titleConfirm=nil end end,510*sc,48*sc)
+                            styledBtn("继续自动检查点",false,function() if g:restore() then uiState.titleConfirm=nil end end,504*sc,48*sc)
                             for i,summary in ipairs(uiState.slotCards) do
                                 styledBtn(("槽位 %d  %s"):format(i,summary),false,function()
                                     if require("SaveSlots").use(g,i,false) then uiState.titleConfirm=nil end
-                                end,510*sc,58*sc)
+                                end,504*sc,52*sc)
                             end
-                            styledBtn("返回封面",false,function()uiState.titleConfirm=nil end,315*sc,52*sc)
+                            styledBtn("返回封面",false,function()uiState.titleConfirm=nil end,315*sc,48*sc)
                         elseif uiState.titleConfirm=="select" then
                             for _,v in ipairs({{"chapter1","第一章 · 乡土初识"},{"chapter2","第二章 · 烽火乡关"},{"chapter3","第三章 · 石筑永昌"},{"chapter4","第四章 · 百年守望"},{"epilogue","尾声 · 记忆长存"},{"homestead","通关后自由家园"},{"battle","战场演练"}}) do
-                                styledBtn(v[2],false,function() uiState.titleConfirm=nil;host:selectChapter(v[1]) end,420*sc,48*sc)
+                                styledBtn(v[2],false,function() uiState.titleConfirm=nil;host:selectChapter(v[1]) end,440*sc,46*sc)
                             end
-                            styledBtn("返回封面",false,function()uiState.titleConfirm=nil end,420*sc,45*sc)
+                            styledBtn("返回封面",false,function()uiState.titleConfirm=nil end,440*sc,46*sc)
                         elseif not uiState.titleConfirm then
                             styledBtn("开始新章",true,function() uiState.titleConfirm="intro" end,330*sc,60*sc)
                             styledBtn("继续存档",false,function() uiState.slotCards=require("SaveSlots").cards(g);uiState.titleConfirm="slots" end,330*sc,60*sc)
                             styledBtn("章节选择",false,function() uiState.titleConfirm="select" end,330*sc,60*sc)
+                            styledBtn("设　置",false,function() uiState.prevOverlay=nil;uiState.overlay="settings" end,330*sc,60*sc)
                             styledBtn("退出游戏",false,function() uiState.titleConfirm="quit" end,330*sc,60*sc)
                         else
                             local intro=uiState.titleConfirm=="intro"

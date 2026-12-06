@@ -1,0 +1,5408 @@
+{
+  "regions": {
+    "dock": {
+      "instances": 52,
+      "groups": 2,
+      "primitives": 1,
+      "triangles": 11424,
+      "kinds": {
+        "crate": 1,
+        "grain": 1,
+        "basket": 2,
+        "waterjar": 1,
+        "flower": 22,
+        "grass": 20,
+        "lily": 2,
+        "reed": 3
+      }
+    },
+    "market": {
+      "instances": 33,
+      "groups": 3,
+      "primitives": 1,
+      "triangles": 12960,
+      "kinds": {
+        "produce": 2,
+        "basket": 2,
+        "jar": 2,
+        "waterjar": 1,
+        "crate": 1,
+        "flower": 11,
+        "grass": 14
+      }
+    },
+    "lanes": {
+      "instances": 92,
+      "groups": 1,
+      "primitives": 1,
+      "triangles": 20628,
+      "kinds": {
+        "waterjar": 1,
+        "basket": 1,
+        "flower": 41,
+        "grass": 39,
+        "stone": 1,
+        "sapling": 4,
+        "lily": 4,
+        "reed": 1
+      }
+    },
+    "hall": {
+      "instances": 95,
+      "groups": 3,
+      "primitives": 1,
+      "triangles": 18048,
+      "kinds": {
+        "waterjar": 2,
+        "jar": 2,
+        "basket": 2,
+        "crate": 2,
+        "flower": 43,
+        "grass": 41,
+        "stone": 3
+      }
+    },
+    "homes": {
+      "instances": 68,
+      "groups": 4,
+      "primitives": 1,
+      "triangles": 29412,
+      "kinds": {
+        "waterjar": 2,
+        "jar": 3,
+        "basket": 4,
+        "flower": 30,
+        "grass": 25,
+        "sapling": 3,
+        "stone": 1
+      }
+    },
+    "granary": {
+      "instances": 76,
+      "groups": 3,
+      "primitives": 1,
+      "triangles": 13656,
+      "kinds": {
+        "grain": 3,
+        "crate": 1,
+        "basket": 2,
+        "cart": 1,
+        "flower": 36,
+        "grass": 31,
+        "stone": 1,
+        "shrub": 1
+      }
+    },
+    "fields": {
+      "instances": 52,
+      "groups": 2,
+      "primitives": 1,
+      "triangles": 7368,
+      "kinds": {
+        "hoe": 2,
+        "basket": 2,
+        "flower": 23,
+        "grass": 24,
+        "shrub": 1
+      }
+    },
+    "northbank": {
+      "instances": 57,
+      "groups": 1,
+      "primitives": 1,
+      "triangles": 7476,
+      "kinds": {
+        "jar": 1,
+        "basket": 1,
+        "grass": 28,
+        "flower": 26,
+        "lily": 1
+      }
+    }
+  },
+  "placements": {
+    "dock": [
+      {
+        "key": "crate",
+        "x": 54.04,
+        "y": 0,
+        "z": 59.03,
+        "scale": 0.42275,
+        "yaw": 3.98464,
+        "radius": 0.40341,
+        "station": "dock-1"
+      },
+      {
+        "key": "grain",
+        "x": 54.76375,
+        "y": 0,
+        "z": 59.03,
+        "scale": 0.41351,
+        "yaw": 3.82809,
+        "radius": 0.16398,
+        "station": "dock-1"
+      },
+      {
+        "key": "basket",
+        "x": 53.53916,
+        "y": 0,
+        "z": 59.62558,
+        "scale": 0.39802,
+        "yaw": 5.01332,
+        "radius": 0.24355,
+        "station": "dock-1"
+      },
+      {
+        "key": "waterjar",
+        "x": 44.0,
+        "y": 0,
+        "z": 62.0,
+        "scale": 0.5406,
+        "yaw": 4.10439,
+        "radius": 0.30105,
+        "station": "dock-3"
+      },
+      {
+        "key": "basket",
+        "x": 43.56504,
+        "y": 0,
+        "z": 62.51724,
+        "scale": 0.32904,
+        "yaw": 3.40001,
+        "radius": 0.20135,
+        "station": "dock-3"
+      },
+      {
+        "key": "flower",
+        "x": 44.69958,
+        "y": 0,
+        "z": 58.55134,
+        "scale": 0.19246,
+        "yaw": 4.63621,
+        "radius": 0.06928,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 44.71604,
+        "y": 0,
+        "z": 59.09095,
+        "scale": 0.20118,
+        "yaw": 1.04342,
+        "radius": 0.07242,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 44.38984,
+        "y": 0,
+        "z": 58.95723,
+        "scale": 0.21399,
+        "yaw": 3.92795,
+        "radius": 0.07704,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 44.92607,
+        "y": 0,
+        "z": 59.34068,
+        "scale": 0.14243,
+        "yaw": 2.68218,
+        "radius": 0.06963,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 44.76162,
+        "y": 0,
+        "z": 58.77108,
+        "scale": 0.31991,
+        "yaw": 0.9729,
+        "radius": 0.11516,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 44.3573,
+        "y": 0,
+        "z": 59.45229,
+        "scale": 0.16715,
+        "yaw": 0.50509,
+        "radius": 0.08171,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 44.63242,
+        "y": 0,
+        "z": 59.2812,
+        "scale": 0.29433,
+        "yaw": 0.75013,
+        "radius": 0.10595,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 45.06728,
+        "y": 0,
+        "z": 58.5731,
+        "scale": 0.20189,
+        "yaw": 2.52382,
+        "radius": 0.07268,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 44.34456,
+        "y": 0,
+        "z": 58.30726,
+        "scale": 0.20223,
+        "yaw": 5.24252,
+        "radius": 0.09886,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 44.55955,
+        "y": 0,
+        "z": 58.20853,
+        "scale": 0.20782,
+        "yaw": 1.23968,
+        "radius": 0.10159,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 44.55674,
+        "y": 0,
+        "z": 58.66404,
+        "scale": 0.13383,
+        "yaw": 5.11832,
+        "radius": 0.06542,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.79125,
+        "y": 0,
+        "z": 60.89345,
+        "scale": 0.1393,
+        "yaw": 3.94006,
+        "radius": 0.0681,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.40092,
+        "y": 0,
+        "z": 60.54138,
+        "scale": 0.23291,
+        "yaw": 4.38654,
+        "radius": 0.08384,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 55.4307,
+        "y": 0,
+        "z": 60.26047,
+        "scale": 0.16212,
+        "yaw": 3.63185,
+        "radius": 0.07926,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.17992,
+        "y": 0,
+        "z": 60.38277,
+        "scale": 0.22745,
+        "yaw": 5.73949,
+        "radius": 0.11119,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 53.63413,
+        "y": 0,
+        "z": 60.27624,
+        "scale": 0.21594,
+        "yaw": 4.59329,
+        "radius": 0.07774,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.64035,
+        "y": 0,
+        "z": 60.03495,
+        "scale": 0.21747,
+        "yaw": 0.26998,
+        "radius": 0.07829,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.58012,
+        "y": 0,
+        "z": 59.79835,
+        "scale": 0.20817,
+        "yaw": 2.01186,
+        "radius": 0.10177,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.84204,
+        "y": 0,
+        "z": 60.50492,
+        "scale": 0.17953,
+        "yaw": 0.00255,
+        "radius": 0.08777,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.769,
+        "y": 0,
+        "z": 60.07749,
+        "scale": 0.29312,
+        "yaw": 5.20994,
+        "radius": 0.10552,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 53.95612,
+        "y": 0,
+        "z": 60.33804,
+        "scale": 0.12005,
+        "yaw": 4.15407,
+        "radius": 0.05869,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.01751,
+        "y": 0,
+        "z": 60.27815,
+        "scale": 0.27987,
+        "yaw": 3.5371,
+        "radius": 0.10075,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.80075,
+        "y": 0,
+        "z": 58.56786,
+        "scale": 0.28533,
+        "yaw": 3.30242,
+        "radius": 0.10271,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 56.92324,
+        "y": 0,
+        "z": 59.19786,
+        "scale": 0.16096,
+        "yaw": 0.69407,
+        "radius": 0.07868,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 56.24334,
+        "y": 0,
+        "z": 58.85768,
+        "scale": 0.16001,
+        "yaw": 1.18205,
+        "radius": 0.07822,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 56.94005,
+        "y": 0,
+        "z": 58.90666,
+        "scale": 0.25419,
+        "yaw": 3.63288,
+        "radius": 0.0915,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.96074,
+        "y": 0,
+        "z": 58.20097,
+        "scale": 0.19804,
+        "yaw": 1.941,
+        "radius": 0.07129,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 56.83935,
+        "y": 0,
+        "z": 58.48587,
+        "scale": 0.15255,
+        "yaw": 6.27619,
+        "radius": 0.07457,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 56.31802,
+        "y": 0,
+        "z": 58.65305,
+        "scale": 0.1208,
+        "yaw": 0.86929,
+        "radius": 0.05905,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.20574,
+        "y": 0,
+        "z": 58.0682,
+        "scale": 0.30236,
+        "yaw": 1.86321,
+        "radius": 0.10885,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.57269,
+        "y": 0,
+        "z": 57.93058,
+        "scale": 0.22171,
+        "yaw": 2.16796,
+        "radius": 0.07981,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 55.6647,
+        "y": 0,
+        "z": 58.48425,
+        "scale": 0.23256,
+        "yaw": 1.21026,
+        "radius": 0.11369,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 43.89803,
+        "y": 0,
+        "z": 62.54981,
+        "scale": 0.19336,
+        "yaw": 4.30929,
+        "radius": 0.09452,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 43.70103,
+        "y": 0,
+        "z": 61.6748,
+        "scale": 0.31036,
+        "yaw": 1.50661,
+        "radius": 0.11173,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 43.02557,
+        "y": 0,
+        "z": 61.93258,
+        "scale": 0.12865,
+        "yaw": 0.07115,
+        "radius": 0.06289,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 42.71303,
+        "y": 0,
+        "z": 61.82801,
+        "scale": 0.30197,
+        "yaw": 1.20403,
+        "radius": 0.10871,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 42.6568,
+        "y": 0,
+        "z": 61.43096,
+        "scale": 0.21128,
+        "yaw": 3.2565,
+        "radius": 0.10329,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 44.28348,
+        "y": 0,
+        "z": 62.52418,
+        "scale": 0.17796,
+        "yaw": 4.02603,
+        "radius": 0.087,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 43.30224,
+        "y": 0,
+        "z": 61.86987,
+        "scale": 0.20517,
+        "yaw": 0.44382,
+        "radius": 0.07386,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 44.29265,
+        "y": 0,
+        "z": 61.53621,
+        "scale": 0.19392,
+        "yaw": 4.08565,
+        "radius": 0.06981,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 43.03962,
+        "y": 0,
+        "z": 62.753,
+        "scale": 0.19191,
+        "yaw": 6.22968,
+        "radius": 0.06908,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.83996,
+        "y": 0,
+        "z": 63.58326,
+        "scale": 0.18316,
+        "yaw": 1.51467,
+        "radius": 0.06594,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 56.21741,
+        "y": -0.095,
+        "z": 53.35039,
+        "scale": 0.12328,
+        "yaw": 3.63332,
+        "radius": 0.35393,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 58.04065,
+        "y": -0.095,
+        "z": 53.28757,
+        "scale": 0.12528,
+        "yaw": 0.0737,
+        "radius": 0.35968,
+        "station": null
+      },
+      {
+        "key": "reed",
+        "x": 57.11399,
+        "y": 0,
+        "z": 54.42373,
+        "scale": 0.56012,
+        "yaw": 1.76047,
+        "radius": 0.22526,
+        "station": null
+      },
+      {
+        "key": "reed",
+        "x": 56.92745,
+        "y": 0,
+        "z": 55.09105,
+        "scale": 0.57422,
+        "yaw": 0.01456,
+        "radius": 0.23093,
+        "station": null
+      },
+      {
+        "key": "reed",
+        "x": 57.50798,
+        "y": 0,
+        "z": 54.82273,
+        "scale": 0.3815,
+        "yaw": 5.202,
+        "radius": 0.15343,
+        "station": null
+      }
+    ],
+    "market": [
+      {
+        "key": "produce",
+        "x": 67.55,
+        "y": 0,
+        "z": 84.0,
+        "scale": 0.2571,
+        "yaw": 4.73637,
+        "radius": 0.84657,
+        "station": "market-1"
+      },
+      {
+        "key": "basket",
+        "x": 68.77134,
+        "y": 0,
+        "z": 84.0,
+        "scale": 0.28791,
+        "yaw": 2.37687,
+        "radius": 0.17618,
+        "station": "market-1"
+      },
+      {
+        "key": "jar",
+        "x": 66.78409,
+        "y": 0,
+        "z": 84.91079,
+        "scale": 0.43677,
+        "yaw": 4.25807,
+        "radius": 0.20718,
+        "station": "market-1"
+      },
+      {
+        "key": "waterjar",
+        "x": 69.26,
+        "y": 0,
+        "z": 80.24,
+        "scale": 0.61935,
+        "yaw": 3.10647,
+        "radius": 0.3449,
+        "station": "market-3"
+      },
+      {
+        "key": "basket",
+        "x": 68.79682,
+        "y": 0,
+        "z": 80.7908,
+        "scale": 0.39038,
+        "yaw": 4.86418,
+        "radius": 0.23888,
+        "station": "market-3"
+      },
+      {
+        "key": "produce",
+        "x": 54.1,
+        "y": 0,
+        "z": 83.65,
+        "scale": 0.24809,
+        "yaw": 2.84881,
+        "radius": 0.81691,
+        "station": "market-4"
+      },
+      {
+        "key": "crate",
+        "x": 55.58129,
+        "y": 0,
+        "z": 83.65,
+        "scale": 0.48379,
+        "yaw": 5.57091,
+        "radius": 0.46166,
+        "station": "market-4"
+      },
+      {
+        "key": "jar",
+        "x": 53.35318,
+        "y": 0,
+        "z": 84.53809,
+        "scale": 0.30834,
+        "yaw": 3.33515,
+        "radius": 0.14626,
+        "station": "market-4"
+      },
+      {
+        "key": "flower",
+        "x": 67.6377,
+        "y": 0,
+        "z": 77.34338,
+        "scale": 0.20638,
+        "yaw": 6.0858,
+        "radius": 0.07429,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 69.77832,
+        "y": 0,
+        "z": 76.62233,
+        "scale": 0.22502,
+        "yaw": 3.63504,
+        "radius": 0.11001,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 68.61165,
+        "y": 0,
+        "z": 76.26971,
+        "scale": 0.17882,
+        "yaw": 0.77244,
+        "radius": 0.08742,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 68.52745,
+        "y": 0,
+        "z": 76.64412,
+        "scale": 0.31118,
+        "yaw": 6.06927,
+        "radius": 0.11202,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 69.69678,
+        "y": 0,
+        "z": 76.99189,
+        "scale": 0.22625,
+        "yaw": 4.23668,
+        "radius": 0.08145,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 67.99376,
+        "y": 0,
+        "z": 77.49234,
+        "scale": 0.21537,
+        "yaw": 5.97947,
+        "radius": 0.10529,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 68.27342,
+        "y": 0,
+        "z": 76.65461,
+        "scale": 0.16936,
+        "yaw": 4.46646,
+        "radius": 0.08279,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 68.85376,
+        "y": 0,
+        "z": 76.42297,
+        "scale": 0.27333,
+        "yaw": 2.70698,
+        "radius": 0.0984,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 68.81656,
+        "y": 0,
+        "z": 76.81361,
+        "scale": 0.25165,
+        "yaw": 2.41705,
+        "radius": 0.09059,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 67.79302,
+        "y": 0,
+        "z": 77.23556,
+        "scale": 0.22231,
+        "yaw": 0.14995,
+        "radius": 0.08003,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 68.16478,
+        "y": 0,
+        "z": 76.96584,
+        "scale": 0.13424,
+        "yaw": 1.32502,
+        "radius": 0.06562,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 69.22728,
+        "y": 0,
+        "z": 76.38799,
+        "scale": 0.31711,
+        "yaw": 2.60429,
+        "radius": 0.11416,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 61.09007,
+        "y": 0,
+        "z": 80.02763,
+        "scale": 0.24261,
+        "yaw": 6.15632,
+        "radius": 0.08734,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 61.91886,
+        "y": 0,
+        "z": 79.91843,
+        "scale": 0.14898,
+        "yaw": 1.59416,
+        "radius": 0.07283,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 61.65526,
+        "y": 0,
+        "z": 79.58973,
+        "scale": 0.203,
+        "yaw": 5.65067,
+        "radius": 0.09924,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 60.7442,
+        "y": 0,
+        "z": 79.9693,
+        "scale": 0.18523,
+        "yaw": 3.12663,
+        "radius": 0.09055,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 61.64858,
+        "y": 0,
+        "z": 79.04545,
+        "scale": 0.29443,
+        "yaw": 0.55259,
+        "radius": 0.10599,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 62.19941,
+        "y": 0,
+        "z": 80.02207,
+        "scale": 0.2641,
+        "yaw": 2.78384,
+        "radius": 0.09507,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 62.17562,
+        "y": 0,
+        "z": 79.48576,
+        "scale": 0.16382,
+        "yaw": 0.11861,
+        "radius": 0.08008,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 60.29619,
+        "y": 0,
+        "z": 80.0359,
+        "scale": 0.12644,
+        "yaw": 3.77058,
+        "radius": 0.06181,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 60.32565,
+        "y": 0,
+        "z": 79.87239,
+        "scale": 0.14412,
+        "yaw": 2.98526,
+        "radius": 0.07046,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 62.24375,
+        "y": 0,
+        "z": 79.11044,
+        "scale": 0.21227,
+        "yaw": 5.48858,
+        "radius": 0.07642,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 61.25684,
+        "y": 0,
+        "z": 78.93895,
+        "scale": 0.12629,
+        "yaw": 1.2403,
+        "radius": 0.06174,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 60.94041,
+        "y": 0,
+        "z": 78.95022,
+        "scale": 0.22771,
+        "yaw": 4.46511,
+        "radius": 0.11132,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 69.83299,
+        "y": 0,
+        "z": 75.28374,
+        "scale": 0.20291,
+        "yaw": 1.6689,
+        "radius": 0.0992,
+        "station": null
+      }
+    ],
+    "lanes": [
+      {
+        "key": "waterjar",
+        "x": 73.94,
+        "y": 0,
+        "z": 73.62,
+        "scale": 0.65414,
+        "yaw": 1.28796,
+        "radius": 0.36428,
+        "station": "lanes-3"
+      },
+      {
+        "key": "basket",
+        "x": 74.67905,
+        "y": 0,
+        "z": 73.62,
+        "scale": 0.28865,
+        "yaw": 0.07707,
+        "radius": 0.17663,
+        "station": "lanes-3"
+      },
+      {
+        "key": "flower",
+        "x": 55.21822,
+        "y": 0,
+        "z": 68.68653,
+        "scale": 0.26992,
+        "yaw": 1.32337,
+        "radius": 0.09717,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.45338,
+        "y": 0,
+        "z": 68.27921,
+        "scale": 0.24555,
+        "yaw": 3.64582,
+        "radius": 0.08839,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 53.70294,
+        "y": 0,
+        "z": 68.95017,
+        "scale": 0.29642,
+        "yaw": 2.50433,
+        "radius": 0.10671,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.05586,
+        "y": 0,
+        "z": 68.27112,
+        "scale": 0.20843,
+        "yaw": 3.89534,
+        "radius": 0.10189,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 53.72336,
+        "y": 0,
+        "z": 68.10336,
+        "scale": 0.20144,
+        "yaw": 1.52876,
+        "radius": 0.07252,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.03664,
+        "y": 0,
+        "z": 68.34765,
+        "scale": 0.27649,
+        "yaw": 1.67164,
+        "radius": 0.09953,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 55.29891,
+        "y": 0,
+        "z": 68.21826,
+        "scale": 0.19882,
+        "yaw": 3.60124,
+        "radius": 0.07157,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.83753,
+        "y": 0,
+        "z": 68.52214,
+        "scale": 0.212,
+        "yaw": 4.33995,
+        "radius": 0.07632,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.65777,
+        "y": 0,
+        "z": 68.1053,
+        "scale": 0.22265,
+        "yaw": 2.59875,
+        "radius": 0.08015,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.2468,
+        "y": 0,
+        "z": 68.55747,
+        "scale": 0.1771,
+        "yaw": 2.34594,
+        "radius": 0.08658,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.23868,
+        "y": 0,
+        "z": 68.79463,
+        "scale": 0.13157,
+        "yaw": 3.71035,
+        "radius": 0.06432,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 59.19915,
+        "y": 0,
+        "z": 68.70145,
+        "scale": 0.28953,
+        "yaw": 4.78283,
+        "radius": 0.10423,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 58.55126,
+        "y": 0,
+        "z": 68.58069,
+        "scale": 0.16231,
+        "yaw": 5.54822,
+        "radius": 0.07935,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 58.79991,
+        "y": 0,
+        "z": 68.69108,
+        "scale": 0.30664,
+        "yaw": 3.77128,
+        "radius": 0.11039,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 57.54295,
+        "y": 0,
+        "z": 68.65716,
+        "scale": 0.19421,
+        "yaw": 5.99959,
+        "radius": 0.09494,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 58.2881,
+        "y": 0,
+        "z": 68.70501,
+        "scale": 0.16748,
+        "yaw": 5.86989,
+        "radius": 0.08187,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 63.21441,
+        "y": 0,
+        "z": 66.84479,
+        "scale": 0.15367,
+        "yaw": 3.452,
+        "radius": 0.07512,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 64.0988,
+        "y": 0,
+        "z": 67.14197,
+        "scale": 0.20043,
+        "yaw": 4.13446,
+        "radius": 0.07215,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 62.94629,
+        "y": 0,
+        "z": 67.45793,
+        "scale": 0.23564,
+        "yaw": 0.05416,
+        "radius": 0.08483,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 63.22698,
+        "y": 0,
+        "z": 66.61095,
+        "scale": 0.32197,
+        "yaw": 3.6364,
+        "radius": 0.1159,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 63.90849,
+        "y": 0,
+        "z": 67.06424,
+        "scale": 0.22837,
+        "yaw": 1.06788,
+        "radius": 0.08221,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 64.33622,
+        "y": 0,
+        "z": 67.4133,
+        "scale": 0.25956,
+        "yaw": 4.30386,
+        "radius": 0.09344,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 63.30955,
+        "y": 0,
+        "z": 67.21025,
+        "scale": 0.22951,
+        "yaw": 1.51775,
+        "radius": 0.1122,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 71.34508,
+        "y": 0,
+        "z": 63.74251,
+        "scale": 0.23436,
+        "yaw": 6.07991,
+        "radius": 0.08437,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 70.6072,
+        "y": 0,
+        "z": 63.08778,
+        "scale": 0.16824,
+        "yaw": 3.14537,
+        "radius": 0.08225,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 70.53089,
+        "y": 0,
+        "z": 62.8326,
+        "scale": 0.18536,
+        "yaw": 0.10117,
+        "radius": 0.06673,
+        "station": null
+      },
+      {
+        "key": "stone",
+        "x": 71.59901,
+        "y": 0,
+        "z": 63.0631,
+        "scale": 0.20142,
+        "yaw": 3.15203,
+        "radius": 0.59064,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 69.77289,
+        "y": 0,
+        "z": 64.06339,
+        "scale": 0.18279,
+        "yaw": 0.20527,
+        "radius": 0.0658,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 69.79766,
+        "y": 0,
+        "z": 62.99462,
+        "scale": 0.24025,
+        "yaw": 0.23527,
+        "radius": 0.08649,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 71.45606,
+        "y": 0,
+        "z": 63.91463,
+        "scale": 0.21285,
+        "yaw": 2.22439,
+        "radius": 0.07662,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 69.46974,
+        "y": 0,
+        "z": 63.87424,
+        "scale": 0.17798,
+        "yaw": 6.24756,
+        "radius": 0.08701,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 69.53533,
+        "y": 0,
+        "z": 63.38586,
+        "scale": 0.18655,
+        "yaw": 4.20668,
+        "radius": 0.0912,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 69.48053,
+        "y": 0,
+        "z": 63.17337,
+        "scale": 0.22653,
+        "yaw": 2.64757,
+        "radius": 0.08155,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 71.15281,
+        "y": 0,
+        "z": 63.72211,
+        "scale": 0.13845,
+        "yaw": 4.84104,
+        "radius": 0.06768,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 70.24418,
+        "y": 0,
+        "z": 63.30595,
+        "scale": 0.15156,
+        "yaw": 3.72895,
+        "radius": 0.07409,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 72.14583,
+        "y": 0,
+        "z": 64.79979,
+        "scale": 0.75758,
+        "yaw": 1.31045,
+        "radius": 0.42136,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 73.12289,
+        "y": 0,
+        "z": 64.54845,
+        "scale": 0.82162,
+        "yaw": 5.17445,
+        "radius": 0.45698,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 73.81767,
+        "y": 0,
+        "z": 65.10096,
+        "scale": 0.17246,
+        "yaw": 2.32935,
+        "radius": 0.08431,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 73.16908,
+        "y": 0,
+        "z": 65.61178,
+        "scale": 0.12134,
+        "yaw": 0.54164,
+        "radius": 0.05932,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 72.62765,
+        "y": 0,
+        "z": 65.37695,
+        "scale": 0.24291,
+        "yaw": 3.07629,
+        "radius": 0.08745,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 72.19845,
+        "y": 0,
+        "z": 65.3361,
+        "scale": 0.18822,
+        "yaw": 0.20055,
+        "radius": 0.09201,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 77.31552,
+        "y": 0,
+        "z": 74.05104,
+        "scale": 0.27651,
+        "yaw": 2.09207,
+        "radius": 0.09954,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 76.79727,
+        "y": 0,
+        "z": 74.35673,
+        "scale": 0.2145,
+        "yaw": 5.54605,
+        "radius": 0.10486,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 75.8778,
+        "y": 0,
+        "z": 73.88219,
+        "scale": 0.17051,
+        "yaw": 0.74092,
+        "radius": 0.08335,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 77.3104,
+        "y": 0,
+        "z": 74.43117,
+        "scale": 0.18382,
+        "yaw": 0.96294,
+        "radius": 0.06617,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 75.81006,
+        "y": 0,
+        "z": 73.24982,
+        "scale": 0.30023,
+        "yaw": 2.9972,
+        "radius": 0.10808,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 76.51922,
+        "y": 0,
+        "z": 74.44294,
+        "scale": 0.16739,
+        "yaw": 0.45996,
+        "radius": 0.08183,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 77.12198,
+        "y": 0,
+        "z": 73.18308,
+        "scale": 0.31383,
+        "yaw": 0.74571,
+        "radius": 0.11298,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 76.89033,
+        "y": 0,
+        "z": 73.22943,
+        "scale": 0.26668,
+        "yaw": 1.02751,
+        "radius": 0.096,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 77.5823,
+        "y": 0,
+        "z": 74.29201,
+        "scale": 0.1518,
+        "yaw": 5.63821,
+        "radius": 0.07421,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 77.22305,
+        "y": 0,
+        "z": 73.51852,
+        "scale": 0.19537,
+        "yaw": 5.15863,
+        "radius": 0.09551,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 77.69535,
+        "y": 0,
+        "z": 73.81046,
+        "scale": 0.16804,
+        "yaw": 1.08524,
+        "radius": 0.08215,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 77.73641,
+        "y": 0,
+        "z": 73.19256,
+        "scale": 0.24604,
+        "yaw": 3.66405,
+        "radius": 0.08857,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.70555,
+        "y": 0,
+        "z": 68.79788,
+        "scale": 0.18246,
+        "yaw": 2.67726,
+        "radius": 0.06568,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.0987,
+        "y": 0,
+        "z": 68.31333,
+        "scale": 0.22535,
+        "yaw": 5.84506,
+        "radius": 0.11017,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.5556,
+        "y": 0,
+        "z": 69.45322,
+        "scale": 0.19502,
+        "yaw": 4.36409,
+        "radius": 0.09534,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 83.8832,
+        "y": 0,
+        "z": 68.87471,
+        "scale": 0.18584,
+        "yaw": 1.05593,
+        "radius": 0.0669,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.99854,
+        "y": 0,
+        "z": 68.30822,
+        "scale": 0.29842,
+        "yaw": 1.85448,
+        "radius": 0.10743,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.61363,
+        "y": 0,
+        "z": 68.20216,
+        "scale": 0.21102,
+        "yaw": 0.61774,
+        "radius": 0.10316,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.87238,
+        "y": 0,
+        "z": 69.47824,
+        "scale": 0.24764,
+        "yaw": 3.68093,
+        "radius": 0.08915,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.24315,
+        "y": 0,
+        "z": 69.17626,
+        "scale": 0.21683,
+        "yaw": 0.79213,
+        "radius": 0.106,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.82106,
+        "y": 0,
+        "z": 69.23888,
+        "scale": 0.18026,
+        "yaw": 0.79061,
+        "radius": 0.08812,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 85.11657,
+        "y": 0,
+        "z": 69.12362,
+        "scale": 0.31659,
+        "yaw": 0.77166,
+        "radius": 0.11397,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.18986,
+        "y": 0,
+        "z": 68.22927,
+        "scale": 0.21777,
+        "yaw": 5.73381,
+        "radius": 0.0784,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.51004,
+        "y": 0,
+        "z": 68.97449,
+        "scale": 0.19852,
+        "yaw": 3.18653,
+        "radius": 0.09705,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 97.63904,
+        "y": 0,
+        "z": 54.70834,
+        "scale": 0.23015,
+        "yaw": 4.61858,
+        "radius": 0.08285,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 96.67326,
+        "y": 0,
+        "z": 55.03695,
+        "scale": 0.2256,
+        "yaw": 6.18856,
+        "radius": 0.11029,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 96.74949,
+        "y": 0,
+        "z": 53.85103,
+        "scale": 0.15275,
+        "yaw": 0.18988,
+        "radius": 0.07467,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 97.79656,
+        "y": 0,
+        "z": 53.96471,
+        "scale": 0.31653,
+        "yaw": 0.49412,
+        "radius": 0.11395,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 98.10024,
+        "y": 0,
+        "z": 54.25545,
+        "scale": 0.20475,
+        "yaw": 1.00788,
+        "radius": 0.07371,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 97.37422,
+        "y": 0,
+        "z": 54.68329,
+        "scale": 0.13598,
+        "yaw": 1.48888,
+        "radius": 0.06647,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 96.39979,
+        "y": 0,
+        "z": 54.94757,
+        "scale": 0.16176,
+        "yaw": 4.20865,
+        "radius": 0.07908,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 97.90204,
+        "y": 0,
+        "z": 55.19104,
+        "scale": 0.3293,
+        "yaw": 3.04295,
+        "radius": 0.11854,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 98.30185,
+        "y": 0,
+        "z": 54.40726,
+        "scale": 0.20432,
+        "yaw": 6.05381,
+        "radius": 0.09988,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 97.61061,
+        "y": 0,
+        "z": 54.27268,
+        "scale": 0.16109,
+        "yaw": 2.05985,
+        "radius": 0.07875,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 97.06215,
+        "y": 0,
+        "z": 53.78276,
+        "scale": 0.2247,
+        "yaw": 5.78486,
+        "radius": 0.10985,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 96.31642,
+        "y": 0,
+        "z": 54.05015,
+        "scale": 0.30074,
+        "yaw": 2.43898,
+        "radius": 0.10826,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 104.44997,
+        "y": 0,
+        "z": 35.92568,
+        "scale": 0.82242,
+        "yaw": 2.13728,
+        "radius": 0.45743,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 103.4894,
+        "y": 0,
+        "z": 35.99097,
+        "scale": 0.76658,
+        "yaw": 1.53796,
+        "radius": 0.42637,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 102.73948,
+        "y": 0,
+        "z": 35.58553,
+        "scale": 0.27099,
+        "yaw": 3.36588,
+        "radius": 0.09755,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 103.97921,
+        "y": 0,
+        "z": 35.28739,
+        "scale": 0.20504,
+        "yaw": 0.78827,
+        "radius": 0.10023,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 103.19224,
+        "y": 0,
+        "z": 35.36705,
+        "scale": 0.17971,
+        "yaw": 2.82513,
+        "radius": 0.08785,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 103.20441,
+        "y": 0,
+        "z": 36.46526,
+        "scale": 0.20321,
+        "yaw": 4.90409,
+        "radius": 0.07315,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 103.53328,
+        "y": 0,
+        "z": 35.311,
+        "scale": 0.20939,
+        "yaw": 6.08827,
+        "radius": 0.10236,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 103.86036,
+        "y": 0,
+        "z": 36.50549,
+        "scale": 0.2169,
+        "yaw": 3.14759,
+        "radius": 0.10603,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 72.34086,
+        "y": -0.095,
+        "z": 56.19594,
+        "scale": 0.11168,
+        "yaw": 3.39513,
+        "radius": 0.32064,
+        "station": null
+      },
+      {
+        "key": "reed",
+        "x": 70.10917,
+        "y": 0,
+        "z": 56.54858,
+        "scale": 0.45355,
+        "yaw": 1.41027,
+        "radius": 0.1824,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 71.76818,
+        "y": -0.095,
+        "z": 56.70208,
+        "scale": 0.10427,
+        "yaw": 4.68651,
+        "radius": 0.29935,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 71.68172,
+        "y": -0.095,
+        "z": 55.51457,
+        "scale": 0.11217,
+        "yaw": 2.70623,
+        "radius": 0.32205,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 70.02824,
+        "y": -0.095,
+        "z": 55.28874,
+        "scale": 0.11508,
+        "yaw": 0.82369,
+        "radius": 0.3304,
+        "station": null
+      }
+    ],
+    "hall": [
+      {
+        "key": "waterjar",
+        "x": 109.78,
+        "y": 0,
+        "z": 30.76,
+        "scale": 0.65763,
+        "yaw": 3.23356,
+        "radius": 0.36622,
+        "station": "hall-1"
+      },
+      {
+        "key": "jar",
+        "x": 110.48967,
+        "y": 0,
+        "z": 30.76,
+        "scale": 0.3358,
+        "yaw": 5.42163,
+        "radius": 0.15928,
+        "station": "hall-1"
+      },
+      {
+        "key": "basket",
+        "x": 109.30309,
+        "y": 0,
+        "z": 31.32712,
+        "scale": 0.36264,
+        "yaw": 5.58099,
+        "radius": 0.22191,
+        "station": "hall-1"
+      },
+      {
+        "key": "crate",
+        "x": 120.7,
+        "y": 0,
+        "z": 32.65,
+        "scale": 0.37547,
+        "yaw": 0.06533,
+        "radius": 0.35829,
+        "station": "hall-2"
+      },
+      {
+        "key": "jar",
+        "x": 121.40174,
+        "y": 0,
+        "z": 32.65,
+        "scale": 0.34325,
+        "yaw": 4.62198,
+        "radius": 0.16282,
+        "station": "hall-2"
+      },
+      {
+        "key": "basket",
+        "x": 120.2282,
+        "y": 0,
+        "z": 33.21105,
+        "scale": 0.36843,
+        "yaw": 5.69805,
+        "radius": 0.22545,
+        "station": "hall-2"
+      },
+      {
+        "key": "waterjar",
+        "x": 119.2,
+        "y": 0,
+        "z": 25.42,
+        "scale": 0.55722,
+        "yaw": 4.81327,
+        "radius": 0.3103,
+        "station": "hall-3"
+      },
+      {
+        "key": "crate",
+        "x": 120.17468,
+        "y": 0,
+        "z": 25.42,
+        "scale": 0.5164,
+        "yaw": 1.16416,
+        "radius": 0.49277,
+        "station": "hall-3"
+      },
+      {
+        "key": "flower",
+        "x": 109.75462,
+        "y": 0,
+        "z": 31.50046,
+        "scale": 0.31847,
+        "yaw": 3.58458,
+        "radius": 0.11465,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 109.16658,
+        "y": 0,
+        "z": 30.77454,
+        "scale": 0.13915,
+        "yaw": 4.64117,
+        "radius": 0.06802,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.3126,
+        "y": 0,
+        "z": 31.49631,
+        "scale": 0.20166,
+        "yaw": 0.55095,
+        "radius": 0.09858,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 108.7731,
+        "y": 0,
+        "z": 31.86029,
+        "scale": 0.18732,
+        "yaw": 0.63428,
+        "radius": 0.06743,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.1911,
+        "y": 0,
+        "z": 32.00292,
+        "scale": 0.23134,
+        "yaw": 1.86499,
+        "radius": 0.11309,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.22751,
+        "y": 0,
+        "z": 31.71824,
+        "scale": 0.21838,
+        "yaw": 2.59489,
+        "radius": 0.10676,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.5722,
+        "y": 0,
+        "z": 31.38538,
+        "scale": 0.20361,
+        "yaw": 4.23091,
+        "radius": 0.0733,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.43791,
+        "y": 0,
+        "z": 31.12396,
+        "scale": 0.1244,
+        "yaw": 2.76436,
+        "radius": 0.06082,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.72341,
+        "y": 0,
+        "z": 31.14336,
+        "scale": 0.2547,
+        "yaw": 2.03597,
+        "radius": 0.09169,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 109.80443,
+        "y": 0,
+        "z": 34.01256,
+        "scale": 0.12952,
+        "yaw": 3.02665,
+        "radius": 0.06332,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.24328,
+        "y": 0,
+        "z": 33.82298,
+        "scale": 0.18244,
+        "yaw": 4.48647,
+        "radius": 0.06568,
+        "station": null
+      },
+      {
+        "key": "stone",
+        "x": 111.4041,
+        "y": 0,
+        "z": 33.57066,
+        "scale": 0.22166,
+        "yaw": 0.95724,
+        "radius": 0.65,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.59714,
+        "y": 0,
+        "z": 33.65108,
+        "scale": 0.31303,
+        "yaw": 1.47535,
+        "radius": 0.11269,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.19833,
+        "y": 0,
+        "z": 33.24777,
+        "scale": 0.18275,
+        "yaw": 2.85942,
+        "radius": 0.06579,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.18898,
+        "y": 0,
+        "z": 33.45517,
+        "scale": 0.29688,
+        "yaw": 5.38359,
+        "radius": 0.10687,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.65616,
+        "y": 0,
+        "z": 34.2179,
+        "scale": 0.18439,
+        "yaw": 1.55875,
+        "radius": 0.09014,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.59183,
+        "y": 0,
+        "z": 33.08841,
+        "scale": 0.29483,
+        "yaw": 1.61187,
+        "radius": 0.10614,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 109.96362,
+        "y": 0,
+        "z": 33.60934,
+        "scale": 0.21783,
+        "yaw": 4.05122,
+        "radius": 0.07842,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.62274,
+        "y": 0,
+        "z": 33.89958,
+        "scale": 0.20497,
+        "yaw": 5.89063,
+        "radius": 0.1002,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 109.92695,
+        "y": 0,
+        "z": 33.85418,
+        "scale": 0.22763,
+        "yaw": 3.01873,
+        "radius": 0.11128,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.17686,
+        "y": 0,
+        "z": 34.37496,
+        "scale": 0.15927,
+        "yaw": 0.29374,
+        "radius": 0.07786,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 111.97797,
+        "y": 0,
+        "z": 35.03972,
+        "scale": 0.32903,
+        "yaw": 5.3356,
+        "radius": 0.11845,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 113.86529,
+        "y": 0,
+        "z": 34.87344,
+        "scale": 0.18192,
+        "yaw": 0.67513,
+        "radius": 0.08893,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 112.31194,
+        "y": 0,
+        "z": 34.17684,
+        "scale": 0.23174,
+        "yaw": 0.17896,
+        "radius": 0.08342,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 113.32527,
+        "y": 0,
+        "z": 35.01889,
+        "scale": 0.15995,
+        "yaw": 0.58126,
+        "radius": 0.07819,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 111.93518,
+        "y": 0,
+        "z": 34.25619,
+        "scale": 0.2407,
+        "yaw": 1.93801,
+        "radius": 0.08665,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 112.98453,
+        "y": 0,
+        "z": 34.93976,
+        "scale": 0.25945,
+        "yaw": 5.43344,
+        "radius": 0.0934,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 111.94064,
+        "y": 0,
+        "z": 34.73385,
+        "scale": 0.18509,
+        "yaw": 0.5391,
+        "radius": 0.09048,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 112.57765,
+        "y": 0,
+        "z": 33.98484,
+        "scale": 0.21785,
+        "yaw": 2.73183,
+        "radius": 0.1065,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 112.14261,
+        "y": 0,
+        "z": 34.03138,
+        "scale": 0.26396,
+        "yaw": 4.48739,
+        "radius": 0.09502,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 112.82956,
+        "y": 0,
+        "z": 34.6532,
+        "scale": 0.31611,
+        "yaw": 1.66523,
+        "radius": 0.11379,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 113.57077,
+        "y": 0,
+        "z": 34.78903,
+        "scale": 0.21716,
+        "yaw": 6.14038,
+        "radius": 0.10616,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 112.52981,
+        "y": 0,
+        "z": 35.0839,
+        "scale": 0.16538,
+        "yaw": 2.91848,
+        "radius": 0.08085,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 118.91403,
+        "y": 0,
+        "z": 33.10428,
+        "scale": 0.22338,
+        "yaw": 2.51278,
+        "radius": 0.08042,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 119.2633,
+        "y": 0,
+        "z": 33.49712,
+        "scale": 0.28316,
+        "yaw": 4.76675,
+        "radius": 0.10193,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 119.25531,
+        "y": 0,
+        "z": 33.88097,
+        "scale": 0.12066,
+        "yaw": 1.0137,
+        "radius": 0.05899,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 118.64392,
+        "y": 0,
+        "z": 33.61665,
+        "scale": 0.2322,
+        "yaw": 0.68218,
+        "radius": 0.08359,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 118.01623,
+        "y": 0,
+        "z": 33.34529,
+        "scale": 0.26836,
+        "yaw": 5.27821,
+        "radius": 0.09661,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 118.33477,
+        "y": 0,
+        "z": 33.03483,
+        "scale": 0.30211,
+        "yaw": 1.22983,
+        "radius": 0.10876,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 117.68003,
+        "y": 0,
+        "z": 33.01836,
+        "scale": 0.12632,
+        "yaw": 3.43795,
+        "radius": 0.06175,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 119.06319,
+        "y": 0,
+        "z": 33.70723,
+        "scale": 0.2298,
+        "yaw": 1.15785,
+        "radius": 0.08272,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 119.39911,
+        "y": 0,
+        "z": 33.21644,
+        "scale": 0.25893,
+        "yaw": 3.5949,
+        "radius": 0.09321,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 121.56042,
+        "y": 0,
+        "z": 31.04731,
+        "scale": 0.29261,
+        "yaw": 0.35108,
+        "radius": 0.10534,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.62863,
+        "y": 0,
+        "z": 31.93514,
+        "scale": 0.19773,
+        "yaw": 4.38399,
+        "radius": 0.09666,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 120.82239,
+        "y": 0,
+        "z": 31.93459,
+        "scale": 0.22088,
+        "yaw": 4.61785,
+        "radius": 0.07951,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 121.27613,
+        "y": 0,
+        "z": 31.30673,
+        "scale": 0.19311,
+        "yaw": 3.42888,
+        "radius": 0.06952,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.24679,
+        "y": 0,
+        "z": 32.26994,
+        "scale": 0.1348,
+        "yaw": 5.27706,
+        "radius": 0.0659,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 122.04354,
+        "y": 0,
+        "z": 32.28712,
+        "scale": 0.13823,
+        "yaw": 3.11953,
+        "radius": 0.06758,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 120.27476,
+        "y": 0,
+        "z": 32.31213,
+        "scale": 0.20815,
+        "yaw": 3.94359,
+        "radius": 0.07493,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 120.61278,
+        "y": 0,
+        "z": 31.3839,
+        "scale": 0.30671,
+        "yaw": 0.44755,
+        "radius": 0.11041,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.22968,
+        "y": 0,
+        "z": 32.00216,
+        "scale": 0.13137,
+        "yaw": 3.98748,
+        "radius": 0.06422,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 120.92166,
+        "y": 0,
+        "z": 31.34377,
+        "scale": 0.31224,
+        "yaw": 5.71909,
+        "radius": 0.1124,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.44936,
+        "y": 0,
+        "z": 36.18145,
+        "scale": 0.1988,
+        "yaw": 1.33558,
+        "radius": 0.09718,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 120.54292,
+        "y": 0,
+        "z": 34.91842,
+        "scale": 0.306,
+        "yaw": 0.16131,
+        "radius": 0.11016,
+        "station": null
+      },
+      {
+        "key": "stone",
+        "x": 122.10565,
+        "y": 0,
+        "z": 35.08187,
+        "scale": 0.22166,
+        "yaw": 4.48172,
+        "radius": 0.65,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.67338,
+        "y": 0,
+        "z": 36.11563,
+        "scale": 0.2027,
+        "yaw": 1.26502,
+        "radius": 0.09909,
+        "station": null
+      },
+      {
+        "key": "stone",
+        "x": 120.55926,
+        "y": 0,
+        "z": 35.69839,
+        "scale": 0.18067,
+        "yaw": 1.00095,
+        "radius": 0.52981,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.59481,
+        "y": 0,
+        "z": 35.74107,
+        "scale": 0.19397,
+        "yaw": 6.02457,
+        "radius": 0.09482,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 122.38859,
+        "y": 0,
+        "z": 36.00164,
+        "scale": 0.24372,
+        "yaw": 1.58922,
+        "radius": 0.08774,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 121.11929,
+        "y": 0,
+        "z": 36.28692,
+        "scale": 0.30401,
+        "yaw": 2.71217,
+        "radius": 0.10944,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.81601,
+        "y": 0,
+        "z": 35.89493,
+        "scale": 0.23482,
+        "yaw": 2.24083,
+        "radius": 0.11479,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 122.14327,
+        "y": 0,
+        "z": 36.07226,
+        "scale": 0.32972,
+        "yaw": 0.50125,
+        "radius": 0.1187,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 122.29802,
+        "y": 0,
+        "z": 36.25937,
+        "scale": 0.16771,
+        "yaw": 2.04112,
+        "radius": 0.08198,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 121.26044,
+        "y": 0,
+        "z": 35.21364,
+        "scale": 0.18883,
+        "yaw": 3.19601,
+        "radius": 0.09231,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 117.42815,
+        "y": 0,
+        "z": 26.11166,
+        "scale": 0.30249,
+        "yaw": 3.32134,
+        "radius": 0.10889,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 117.87355,
+        "y": 0,
+        "z": 25.54265,
+        "scale": 0.21092,
+        "yaw": 4.21786,
+        "radius": 0.10311,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 117.02155,
+        "y": 0,
+        "z": 25.27071,
+        "scale": 0.1808,
+        "yaw": 3.93569,
+        "radius": 0.06509,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 118.25924,
+        "y": 0,
+        "z": 25.97088,
+        "scale": 0.27794,
+        "yaw": 5.29084,
+        "radius": 0.10006,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 118.39265,
+        "y": 0,
+        "z": 25.5763,
+        "scale": 0.20508,
+        "yaw": 3.7939,
+        "radius": 0.10026,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 116.83526,
+        "y": 0,
+        "z": 25.5561,
+        "scale": 0.13183,
+        "yaw": 4.19145,
+        "radius": 0.06445,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 117.05516,
+        "y": 0,
+        "z": 25.9069,
+        "scale": 0.18643,
+        "yaw": 5.85312,
+        "radius": 0.09114,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 116.83478,
+        "y": 0,
+        "z": 26.02713,
+        "scale": 0.2869,
+        "yaw": 3.22414,
+        "radius": 0.10328,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 117.50572,
+        "y": 0,
+        "z": 25.10812,
+        "scale": 0.1434,
+        "yaw": 1.69785,
+        "radius": 0.0701,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 116.97394,
+        "y": 0,
+        "z": 26.24934,
+        "scale": 0.21688,
+        "yaw": 6.18074,
+        "radius": 0.10602,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 119.00984,
+        "y": 0,
+        "z": 25.92858,
+        "scale": 0.18246,
+        "yaw": 1.06019,
+        "radius": 0.0892,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 106.79849,
+        "y": 0,
+        "z": 36.42565,
+        "scale": 0.26518,
+        "yaw": 1.18809,
+        "radius": 0.09546,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 106.22884,
+        "y": 0,
+        "z": 36.37125,
+        "scale": 0.21556,
+        "yaw": 3.77188,
+        "radius": 0.10538,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 106.26864,
+        "y": 0,
+        "z": 35.5904,
+        "scale": 0.15802,
+        "yaw": 6.00941,
+        "radius": 0.07725,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 106.44505,
+        "y": 0,
+        "z": 36.36788,
+        "scale": 0.22593,
+        "yaw": 2.24256,
+        "radius": 0.08133,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 107.69763,
+        "y": 0,
+        "z": 35.97328,
+        "scale": 0.21483,
+        "yaw": 4.8452,
+        "radius": 0.07734,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 106.5257,
+        "y": 0,
+        "z": 35.60493,
+        "scale": 0.12843,
+        "yaw": 2.71039,
+        "radius": 0.06278,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.90947,
+        "y": 0,
+        "z": 36.51495,
+        "scale": 0.1235,
+        "yaw": 5.30834,
+        "radius": 0.06037,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 106.80422,
+        "y": 0,
+        "z": 36.78117,
+        "scale": 0.2775,
+        "yaw": 0.55291,
+        "radius": 0.0999,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.81884,
+        "y": 0,
+        "z": 35.69459,
+        "scale": 0.13197,
+        "yaw": 0.20135,
+        "radius": 0.06452,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 107.33365,
+        "y": 0,
+        "z": 36.24517,
+        "scale": 0.14463,
+        "yaw": 3.51208,
+        "radius": 0.0707,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 107.80346,
+        "y": 0,
+        "z": 36.58189,
+        "scale": 0.20427,
+        "yaw": 3.14392,
+        "radius": 0.07353,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 107.12356,
+        "y": 0,
+        "z": 36.73886,
+        "scale": 0.32626,
+        "yaw": 5.89352,
+        "radius": 0.11745,
+        "station": null
+      }
+    ],
+    "homes": [
+      {
+        "key": "waterjar",
+        "x": 52.65,
+        "y": 0,
+        "z": 30.45,
+        "scale": 0.57226,
+        "yaw": 0.4137,
+        "radius": 0.31868,
+        "station": "homes-1"
+      },
+      {
+        "key": "jar",
+        "x": 53.31213,
+        "y": 0,
+        "z": 30.45,
+        "scale": 0.40781,
+        "yaw": 1.30262,
+        "radius": 0.19344,
+        "station": "homes-1"
+      },
+      {
+        "key": "basket",
+        "x": 52.20369,
+        "y": 0,
+        "z": 30.98073,
+        "scale": 0.3542,
+        "yaw": 6.03775,
+        "radius": 0.21674,
+        "station": "homes-1"
+      },
+      {
+        "key": "jar",
+        "x": 63.6,
+        "y": 0,
+        "z": 32.42,
+        "scale": 0.36864,
+        "yaw": 1.73208,
+        "radius": 0.17486,
+        "station": "homes-3"
+      },
+      {
+        "key": "basket",
+        "x": 63.24626,
+        "y": 0,
+        "z": 32.84066,
+        "scale": 0.33389,
+        "yaw": 3.26124,
+        "radius": 0.20431,
+        "station": "homes-3"
+      },
+      {
+        "key": "waterjar",
+        "x": 76.88,
+        "y": 0,
+        "z": 84.56,
+        "scale": 0.58129,
+        "yaw": 5.82923,
+        "radius": 0.32371,
+        "station": "homes-4"
+      },
+      {
+        "key": "basket",
+        "x": 76.43045,
+        "y": 0,
+        "z": 85.09458,
+        "scale": 0.36779,
+        "yaw": 6.28285,
+        "radius": 0.22506,
+        "station": "homes-4"
+      },
+      {
+        "key": "jar",
+        "x": 92.74,
+        "y": 0,
+        "z": 84.27,
+        "scale": 0.36336,
+        "yaw": 5.63736,
+        "radius": 0.17236,
+        "station": "homes-5"
+      },
+      {
+        "key": "basket",
+        "x": 93.28713,
+        "y": 0,
+        "z": 84.27,
+        "scale": 0.27394,
+        "yaw": 1.6249,
+        "radius": 0.16763,
+        "station": "homes-5"
+      },
+      {
+        "key": "flower",
+        "x": 49.63949,
+        "y": 0,
+        "z": 34.73194,
+        "scale": 0.32934,
+        "yaw": 0.55165,
+        "radius": 0.11856,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 50.02335,
+        "y": 0,
+        "z": 35.066,
+        "scale": 0.12216,
+        "yaw": 4.51397,
+        "radius": 0.05972,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 48.83163,
+        "y": 0,
+        "z": 34.55573,
+        "scale": 0.14086,
+        "yaw": 2.09308,
+        "radius": 0.06886,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 49.88918,
+        "y": 0,
+        "z": 33.86968,
+        "scale": 0.18726,
+        "yaw": 1.13239,
+        "radius": 0.06741,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 50.172,
+        "y": 0,
+        "z": 34.07154,
+        "scale": 0.20714,
+        "yaw": 3.42286,
+        "radius": 0.07457,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 50.47376,
+        "y": 0,
+        "z": 35.027,
+        "scale": 0.18845,
+        "yaw": 3.10495,
+        "radius": 0.09213,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 49.15141,
+        "y": 0,
+        "z": 34.75319,
+        "scale": 0.28449,
+        "yaw": 0.01235,
+        "radius": 0.10241,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 48.82322,
+        "y": 0,
+        "z": 34.88118,
+        "scale": 0.22713,
+        "yaw": 3.23085,
+        "radius": 0.11103,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 50.35578,
+        "y": 0,
+        "z": 34.34429,
+        "scale": 0.28356,
+        "yaw": 3.81436,
+        "radius": 0.10208,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 50.56027,
+        "y": 0,
+        "z": 34.1872,
+        "scale": 0.23772,
+        "yaw": 4.28415,
+        "radius": 0.08558,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 54.21588,
+        "y": 0,
+        "z": 31.73975,
+        "scale": 0.73547,
+        "yaw": 3.94378,
+        "radius": 0.40907,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 54.34562,
+        "y": 0,
+        "z": 33.02797,
+        "scale": 0.80558,
+        "yaw": 4.86609,
+        "radius": 0.44806,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 53.70747,
+        "y": 0,
+        "z": 32.11126,
+        "scale": 0.18478,
+        "yaw": 0.79797,
+        "radius": 0.09033,
+        "station": null
+      },
+      {
+        "key": "stone",
+        "x": 53.01557,
+        "y": 0,
+        "z": 31.99104,
+        "scale": 0.18645,
+        "yaw": 4.2662,
+        "radius": 0.54674,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 53.98394,
+        "y": 0,
+        "z": 32.2324,
+        "scale": 0.18224,
+        "yaw": 0.11709,
+        "radius": 0.08909,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.12602,
+        "y": 0,
+        "z": 32.50055,
+        "scale": 0.22225,
+        "yaw": 0.44223,
+        "radius": 0.08001,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 53.47898,
+        "y": 0,
+        "z": 33.02465,
+        "scale": 0.21629,
+        "yaw": 2.78257,
+        "radius": 0.10573,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 54.45065,
+        "y": 0,
+        "z": 32.44411,
+        "scale": 0.25846,
+        "yaw": 3.39677,
+        "radius": 0.09304,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 54.76823,
+        "y": 0,
+        "z": 32.60026,
+        "scale": 0.14974,
+        "yaw": 5.55162,
+        "radius": 0.0732,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 61.08533,
+        "y": 0,
+        "z": 35.06454,
+        "scale": 0.12135,
+        "yaw": 4.69179,
+        "radius": 0.05932,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 76.61174,
+        "y": 0,
+        "z": 32.9352,
+        "scale": 0.20987,
+        "yaw": 5.68498,
+        "radius": 0.07555,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 76.46012,
+        "y": 0,
+        "z": 32.62115,
+        "scale": 0.2212,
+        "yaw": 5.09075,
+        "radius": 0.07963,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 77.70594,
+        "y": 0,
+        "z": 32.768,
+        "scale": 0.24931,
+        "yaw": 4.15228,
+        "radius": 0.08975,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 76.97897,
+        "y": 0,
+        "z": 32.62882,
+        "scale": 0.23565,
+        "yaw": 2.59003,
+        "radius": 0.1152,
+        "station": null
+      },
+      {
+        "key": "sapling",
+        "x": 80.1464,
+        "y": 0,
+        "z": 88.70233,
+        "scale": 0.832,
+        "yaw": 1.09984,
+        "radius": 0.46275,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 81.14615,
+        "y": 0,
+        "z": 88.20589,
+        "scale": 0.21547,
+        "yaw": 2.1247,
+        "radius": 0.10533,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 80.81232,
+        "y": 0,
+        "z": 87.6638,
+        "scale": 0.23844,
+        "yaw": 2.69533,
+        "radius": 0.08584,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 80.807,
+        "y": 0,
+        "z": 88.32055,
+        "scale": 0.20784,
+        "yaw": 3.6395,
+        "radius": 0.07482,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 80.05975,
+        "y": 0,
+        "z": 88.02416,
+        "scale": 0.18054,
+        "yaw": 2.46648,
+        "radius": 0.06499,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 79.40992,
+        "y": 0,
+        "z": 88.27079,
+        "scale": 0.31663,
+        "yaw": 0.39732,
+        "radius": 0.11398,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 79.71262,
+        "y": 0,
+        "z": 88.12858,
+        "scale": 0.20261,
+        "yaw": 0.32759,
+        "radius": 0.07294,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 80.75743,
+        "y": 0,
+        "z": 87.97822,
+        "scale": 0.12037,
+        "yaw": 1.40012,
+        "radius": 0.05885,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 79.39612,
+        "y": 0,
+        "z": 87.90445,
+        "scale": 0.21385,
+        "yaw": 1.03542,
+        "radius": 0.10455,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 79.90945,
+        "y": 0,
+        "z": 87.83332,
+        "scale": 0.23331,
+        "yaw": 0.68123,
+        "radius": 0.11405,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 80.52958,
+        "y": 0,
+        "z": 88.21161,
+        "scale": 0.20572,
+        "yaw": 3.89526,
+        "radius": 0.10057,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 79.18382,
+        "y": 0,
+        "z": 88.17544,
+        "scale": 0.22159,
+        "yaw": 3.56266,
+        "radius": 0.07977,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 86.51604,
+        "y": 0,
+        "z": 85.39938,
+        "scale": 0.24828,
+        "yaw": 4.8058,
+        "radius": 0.08938,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 85.97885,
+        "y": 0,
+        "z": 84.94561,
+        "scale": 0.1481,
+        "yaw": 3.64666,
+        "radius": 0.0724,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 86.61382,
+        "y": 0,
+        "z": 85.09235,
+        "scale": 0.19965,
+        "yaw": 5.95453,
+        "radius": 0.07187,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.82824,
+        "y": 0,
+        "z": 84.19614,
+        "scale": 0.1647,
+        "yaw": 2.9481,
+        "radius": 0.08051,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 85.23197,
+        "y": 0,
+        "z": 85.36418,
+        "scale": 0.23352,
+        "yaw": 5.15526,
+        "radius": 0.08407,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.47519,
+        "y": 0,
+        "z": 85.3241,
+        "scale": 0.32554,
+        "yaw": 3.70875,
+        "radius": 0.11719,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 85.18856,
+        "y": 0,
+        "z": 84.81497,
+        "scale": 0.12718,
+        "yaw": 1.31976,
+        "radius": 0.06217,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 85.84727,
+        "y": 0,
+        "z": 85.35069,
+        "scale": 0.26937,
+        "yaw": 2.47511,
+        "radius": 0.09697,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.73636,
+        "y": 0,
+        "z": 85.27427,
+        "scale": 0.31332,
+        "yaw": 4.49485,
+        "radius": 0.11279,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 86.17546,
+        "y": 0,
+        "z": 85.12141,
+        "scale": 0.19889,
+        "yaw": 0.27593,
+        "radius": 0.09723,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.95222,
+        "y": 0,
+        "z": 85.09569,
+        "scale": 0.16848,
+        "yaw": 2.90369,
+        "radius": 0.08236,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 85.1649,
+        "y": 0,
+        "z": 84.60099,
+        "scale": 0.14487,
+        "yaw": 1.55295,
+        "radius": 0.07082,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 90.55822,
+        "y": 0,
+        "z": 85.33731,
+        "scale": 0.18209,
+        "yaw": 5.159,
+        "radius": 0.06555,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 91.39734,
+        "y": 0,
+        "z": 85.16141,
+        "scale": 0.12628,
+        "yaw": 2.75145,
+        "radius": 0.06173,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 91.61825,
+        "y": 0,
+        "z": 85.1315,
+        "scale": 0.23999,
+        "yaw": 0.85906,
+        "radius": 0.0864,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 91.03404,
+        "y": 0,
+        "z": 85.23037,
+        "scale": 0.27709,
+        "yaw": 0.39562,
+        "radius": 0.09975,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 91.11242,
+        "y": 0,
+        "z": 84.96063,
+        "scale": 0.14897,
+        "yaw": 5.56424,
+        "radius": 0.07283,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 91.18124,
+        "y": 0,
+        "z": 91.24391,
+        "scale": 0.20836,
+        "yaw": 3.51903,
+        "radius": 0.07501,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 92.23517,
+        "y": 0,
+        "z": 90.97694,
+        "scale": 0.1571,
+        "yaw": 3.63607,
+        "radius": 0.0768,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 90.49655,
+        "y": 0,
+        "z": 89.96048,
+        "scale": 0.20918,
+        "yaw": 3.20286,
+        "radius": 0.10226,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 90.5101,
+        "y": 0,
+        "z": 90.54166,
+        "scale": 0.30907,
+        "yaw": 3.70936,
+        "radius": 0.11126,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 91.75601,
+        "y": 0,
+        "z": 91.13683,
+        "scale": 0.32147,
+        "yaw": 4.34011,
+        "radius": 0.11572,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 90.85883,
+        "y": 0,
+        "z": 90.57871,
+        "scale": 0.25175,
+        "yaw": 3.03124,
+        "radius": 0.09063,
+        "station": null
+      }
+    ],
+    "granary": [
+      {
+        "key": "grain",
+        "x": 109.6,
+        "y": 0,
+        "z": 98.1,
+        "scale": 0.34906,
+        "yaw": 3.06154,
+        "radius": 0.13842,
+        "station": "granary-1"
+      },
+      {
+        "key": "crate",
+        "x": 110.4028,
+        "y": 0,
+        "z": 98.1,
+        "scale": 0.37856,
+        "yaw": 2.94829,
+        "radius": 0.36124,
+        "station": "granary-1"
+      },
+      {
+        "key": "basket",
+        "x": 109.26971,
+        "y": 0,
+        "z": 98.49277,
+        "scale": 0.37302,
+        "yaw": 1.40967,
+        "radius": 0.22826,
+        "station": "granary-1"
+      },
+      {
+        "key": "cart",
+        "x": 108.25,
+        "y": 0,
+        "z": 89.72,
+        "scale": 0.64538,
+        "yaw": 5.55205,
+        "radius": 0.9423,
+        "station": "granary-2"
+      },
+      {
+        "key": "grain",
+        "x": 109.51264,
+        "y": 0,
+        "z": 89.72,
+        "scale": 0.38715,
+        "yaw": 1.32604,
+        "radius": 0.15352,
+        "station": "granary-2"
+      },
+      {
+        "key": "grain",
+        "x": 101.35,
+        "y": 0,
+        "z": 92.7,
+        "scale": 0.3316,
+        "yaw": 5.83108,
+        "radius": 0.1315,
+        "station": "granary-3"
+      },
+      {
+        "key": "basket",
+        "x": 101.02416,
+        "y": 0,
+        "z": 93.08747,
+        "scale": 0.35094,
+        "yaw": 3.41814,
+        "radius": 0.21475,
+        "station": "granary-3"
+      },
+      {
+        "key": "flower",
+        "x": 100.88187,
+        "y": 0,
+        "z": 89.83706,
+        "scale": 0.31977,
+        "yaw": 1.3284,
+        "radius": 0.11511,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 100.21315,
+        "y": 0,
+        "z": 90.58993,
+        "scale": 0.20378,
+        "yaw": 1.89916,
+        "radius": 0.09962,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 100.73823,
+        "y": 0,
+        "z": 89.60753,
+        "scale": 0.16681,
+        "yaw": 0.44971,
+        "radius": 0.08155,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 102.00881,
+        "y": 0,
+        "z": 89.86249,
+        "scale": 0.28187,
+        "yaw": 1.84835,
+        "radius": 0.10147,
+        "station": null
+      },
+      {
+        "key": "stone",
+        "x": 99.8883,
+        "y": 0,
+        "z": 89.86616,
+        "scale": 0.17396,
+        "yaw": 0.89301,
+        "radius": 0.51013,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 99.97447,
+        "y": 0,
+        "z": 90.65543,
+        "scale": 0.23472,
+        "yaw": 5.61729,
+        "radius": 0.0845,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 101.35706,
+        "y": 0,
+        "z": 89.39627,
+        "scale": 0.3069,
+        "yaw": 2.95753,
+        "radius": 0.11048,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 101.70556,
+        "y": 0,
+        "z": 90.72187,
+        "scale": 0.24235,
+        "yaw": 0.18616,
+        "radius": 0.08724,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 100.11062,
+        "y": 0,
+        "z": 90.805,
+        "scale": 0.18081,
+        "yaw": 0.10231,
+        "radius": 0.08839,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 101.54738,
+        "y": 0,
+        "z": 90.49885,
+        "scale": 0.20308,
+        "yaw": 4.83215,
+        "radius": 0.09928,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 100.53553,
+        "y": 0,
+        "z": 89.63376,
+        "scale": 0.17314,
+        "yaw": 5.60774,
+        "radius": 0.08464,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 101.30162,
+        "y": 0,
+        "z": 89.95331,
+        "scale": 0.27344,
+        "yaw": 1.57784,
+        "radius": 0.09844,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 103.08703,
+        "y": 0,
+        "z": 90.02353,
+        "scale": 0.28485,
+        "yaw": 5.27249,
+        "radius": 0.10254,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 103.46158,
+        "y": 0,
+        "z": 89.34118,
+        "scale": 0.14694,
+        "yaw": 4.40333,
+        "radius": 0.07183,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.02474,
+        "y": 0,
+        "z": 89.5483,
+        "scale": 0.2128,
+        "yaw": 5.79857,
+        "radius": 0.10403,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 104.33831,
+        "y": 0,
+        "z": 90.33255,
+        "scale": 0.31748,
+        "yaw": 5.44099,
+        "radius": 0.11429,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 104.69352,
+        "y": 0,
+        "z": 90.22638,
+        "scale": 0.32313,
+        "yaw": 5.88123,
+        "radius": 0.11632,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 104.1762,
+        "y": 0,
+        "z": 89.82363,
+        "scale": 0.21883,
+        "yaw": 3.34556,
+        "radius": 0.10698,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 103.09781,
+        "y": 0,
+        "z": 89.29898,
+        "scale": 0.19334,
+        "yaw": 2.32714,
+        "radius": 0.0696,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 104.74141,
+        "y": 0,
+        "z": 89.77054,
+        "scale": 0.13805,
+        "yaw": 5.443,
+        "radius": 0.06748,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 103.76733,
+        "y": 0,
+        "z": 90.36822,
+        "scale": 0.25347,
+        "yaw": 3.3687,
+        "radius": 0.09124,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 104.85798,
+        "y": 0,
+        "z": 90.05011,
+        "scale": 0.25476,
+        "yaw": 4.72252,
+        "radius": 0.09171,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 103.24368,
+        "y": 0,
+        "z": 90.19742,
+        "scale": 0.14157,
+        "yaw": 4.60587,
+        "radius": 0.06921,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 102.94004,
+        "y": 0,
+        "z": 89.52681,
+        "scale": 0.14867,
+        "yaw": 4.3857,
+        "radius": 0.07268,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 105.33317,
+        "y": 0,
+        "z": 98.68606,
+        "scale": 0.30993,
+        "yaw": 5.48011,
+        "radius": 0.11157,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.542,
+        "y": 0,
+        "z": 98.03657,
+        "scale": 0.14075,
+        "yaw": 6.15407,
+        "radius": 0.06881,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 104.49098,
+        "y": 0,
+        "z": 99.219,
+        "scale": 0.14037,
+        "yaw": 5.44601,
+        "radius": 0.06862,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 105.33056,
+        "y": 0,
+        "z": 99.0224,
+        "scale": 0.2618,
+        "yaw": 4.38327,
+        "radius": 0.09425,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 105.55151,
+        "y": 0,
+        "z": 98.8017,
+        "scale": 0.28503,
+        "yaw": 2.98509,
+        "radius": 0.10261,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 104.60115,
+        "y": 0,
+        "z": 98.76764,
+        "scale": 0.18005,
+        "yaw": 4.09108,
+        "radius": 0.08802,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.88572,
+        "y": 0,
+        "z": 98.02696,
+        "scale": 0.18387,
+        "yaw": 3.29844,
+        "radius": 0.08988,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 104.93658,
+        "y": 0,
+        "z": 98.94401,
+        "scale": 0.20275,
+        "yaw": 2.82218,
+        "radius": 0.07299,
+        "station": null
+      },
+      {
+        "key": "shrub",
+        "x": 106.41754,
+        "y": 0,
+        "z": 99.04076,
+        "scale": 0.2299,
+        "yaw": 3.61298,
+        "radius": 0.65,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.37145,
+        "y": 0,
+        "z": 98.43163,
+        "scale": 0.18273,
+        "yaw": 5.90756,
+        "radius": 0.08933,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 104.8887,
+        "y": 0,
+        "z": 98.20358,
+        "scale": 0.25301,
+        "yaw": 5.44312,
+        "radius": 0.09108,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 105.50676,
+        "y": 0,
+        "z": 97.88366,
+        "scale": 0.12386,
+        "yaw": 2.88818,
+        "radius": 0.06055,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 111.26099,
+        "y": 0,
+        "z": 98.13353,
+        "scale": 0.3257,
+        "yaw": 0.39257,
+        "radius": 0.11725,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 111.40678,
+        "y": 0,
+        "z": 97.5821,
+        "scale": 0.23223,
+        "yaw": 0.96276,
+        "radius": 0.11353,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 111.00057,
+        "y": 0,
+        "z": 98.01187,
+        "scale": 0.16123,
+        "yaw": 3.77108,
+        "radius": 0.07882,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 111.39702,
+        "y": 0,
+        "z": 98.42118,
+        "scale": 0.18409,
+        "yaw": 2.84439,
+        "radius": 0.06627,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 109.86207,
+        "y": 0,
+        "z": 97.29815,
+        "scale": 0.24315,
+        "yaw": 3.86075,
+        "radius": 0.08753,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 109.94706,
+        "y": 0,
+        "z": 97.68609,
+        "scale": 0.29092,
+        "yaw": 1.58972,
+        "radius": 0.10473,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.38771,
+        "y": 0,
+        "z": 97.49501,
+        "scale": 0.22112,
+        "yaw": 3.77314,
+        "radius": 0.1081,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.67054,
+        "y": 0,
+        "z": 98.49657,
+        "scale": 0.19787,
+        "yaw": 6.11063,
+        "radius": 0.07123,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 109.63158,
+        "y": 0,
+        "z": 98.53452,
+        "scale": 0.20729,
+        "yaw": 2.56108,
+        "radius": 0.07462,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 104.2057,
+        "y": 0,
+        "z": 99.91452,
+        "scale": 0.19109,
+        "yaw": 5.0857,
+        "radius": 0.06879,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 109.1424,
+        "y": 0,
+        "z": 90.88809,
+        "scale": 0.29473,
+        "yaw": 1.43594,
+        "radius": 0.1061,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 109.99795,
+        "y": 0,
+        "z": 90.38892,
+        "scale": 0.18333,
+        "yaw": 5.99465,
+        "radius": 0.08962,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 108.93018,
+        "y": 0,
+        "z": 90.96197,
+        "scale": 0.2591,
+        "yaw": 4.11501,
+        "radius": 0.09327,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.20008,
+        "y": 0,
+        "z": 90.53661,
+        "scale": 0.12636,
+        "yaw": 3.5156,
+        "radius": 0.06177,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.40074,
+        "y": 0,
+        "z": 89.76855,
+        "scale": 0.26227,
+        "yaw": 4.20205,
+        "radius": 0.09442,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 109.20623,
+        "y": 0,
+        "z": 90.5349,
+        "scale": 0.31572,
+        "yaw": 3.75755,
+        "radius": 0.11366,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.00006,
+        "y": 0,
+        "z": 89.91622,
+        "scale": 0.13596,
+        "yaw": 0.4139,
+        "radius": 0.06647,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 108.98088,
+        "y": 0,
+        "z": 90.66912,
+        "scale": 0.18724,
+        "yaw": 5.04218,
+        "radius": 0.0674,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 109.44514,
+        "y": 0,
+        "z": 90.34913,
+        "scale": 0.18864,
+        "yaw": 1.09642,
+        "radius": 0.09222,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 110.16548,
+        "y": 0,
+        "z": 90.21379,
+        "scale": 0.326,
+        "yaw": 4.22578,
+        "radius": 0.11735,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 110.57813,
+        "y": 0,
+        "z": 90.21768,
+        "scale": 0.20711,
+        "yaw": 5.90163,
+        "radius": 0.10125,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 98.28636,
+        "y": 0,
+        "z": 95.1161,
+        "scale": 0.26824,
+        "yaw": 0.83371,
+        "radius": 0.09656,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 99.83236,
+        "y": 0,
+        "z": 94.40817,
+        "scale": 0.15922,
+        "yaw": 5.90574,
+        "radius": 0.07784,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 98.61113,
+        "y": 0,
+        "z": 94.75118,
+        "scale": 0.31758,
+        "yaw": 0.66293,
+        "radius": 0.11433,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 99.49928,
+        "y": 0,
+        "z": 95.31931,
+        "scale": 0.18727,
+        "yaw": 4.96014,
+        "radius": 0.09155,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 99.01083,
+        "y": 0,
+        "z": 94.51606,
+        "scale": 0.1432,
+        "yaw": 3.9242,
+        "radius": 0.07001,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 98.78337,
+        "y": 0,
+        "z": 95.44152,
+        "scale": 0.29186,
+        "yaw": 1.47754,
+        "radius": 0.10507,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 98.29676,
+        "y": 0,
+        "z": 94.70773,
+        "scale": 0.19264,
+        "yaw": 2.07897,
+        "radius": 0.09417,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 99.55356,
+        "y": 0,
+        "z": 95.0883,
+        "scale": 0.12486,
+        "yaw": 5.23819,
+        "radius": 0.06104,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 99.05117,
+        "y": 0,
+        "z": 94.79201,
+        "scale": 0.24566,
+        "yaw": 1.67888,
+        "radius": 0.08843,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 98.77484,
+        "y": 0,
+        "z": 95.22264,
+        "scale": 0.14214,
+        "yaw": 3.59634,
+        "radius": 0.06949,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 99.33237,
+        "y": 0,
+        "z": 94.334,
+        "scale": 0.21587,
+        "yaw": 1.35436,
+        "radius": 0.07771,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 98.30886,
+        "y": 0,
+        "z": 95.4085,
+        "scale": 0.18466,
+        "yaw": 2.3321,
+        "radius": 0.06648,
+        "station": null
+      }
+    ],
+    "fields": [
+      {
+        "key": "hoe",
+        "x": 143.85,
+        "y": 0,
+        "z": 108.16,
+        "scale": 0.37065,
+        "yaw": 0.47682,
+        "radius": 0.06254,
+        "station": "fields-1"
+      },
+      {
+        "key": "basket",
+        "x": 144.28731,
+        "y": 0,
+        "z": 108.16,
+        "scale": 0.33664,
+        "yaw": 0.9863,
+        "radius": 0.20599,
+        "station": "fields-1"
+      },
+      {
+        "key": "hoe",
+        "x": 147.9,
+        "y": 0,
+        "z": 108.1,
+        "scale": 0.33555,
+        "yaw": 4.79678,
+        "radius": 0.05662,
+        "station": "fields-3"
+      },
+      {
+        "key": "basket",
+        "x": 147.62236,
+        "y": 0,
+        "z": 108.43016,
+        "scale": 0.32011,
+        "yaw": 3.5924,
+        "radius": 0.19588,
+        "station": "fields-3"
+      },
+      {
+        "key": "flower",
+        "x": 141.15904,
+        "y": 0,
+        "z": 101.80782,
+        "scale": 0.188,
+        "yaw": 2.10366,
+        "radius": 0.06768,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 139.90632,
+        "y": 0,
+        "z": 102.14548,
+        "scale": 0.17775,
+        "yaw": 5.01898,
+        "radius": 0.08689,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 139.23863,
+        "y": 0,
+        "z": 102.57678,
+        "scale": 0.17611,
+        "yaw": 5.36872,
+        "radius": 0.08609,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 139.69323,
+        "y": 0,
+        "z": 102.37455,
+        "scale": 0.24146,
+        "yaw": 2.91317,
+        "radius": 0.08692,
+        "station": null
+      },
+      {
+        "key": "shrub",
+        "x": 139.17029,
+        "y": 0,
+        "z": 101.72727,
+        "scale": 0.2299,
+        "yaw": 2.63093,
+        "radius": 0.65,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 140.71893,
+        "y": 0,
+        "z": 102.00117,
+        "scale": 0.2333,
+        "yaw": 0.21558,
+        "radius": 0.08398,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 139.064,
+        "y": 0,
+        "z": 102.66793,
+        "scale": 0.1515,
+        "yaw": 3.97822,
+        "radius": 0.07406,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 140.70894,
+        "y": 0,
+        "z": 101.48218,
+        "scale": 0.24151,
+        "yaw": 0.91119,
+        "radius": 0.08694,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 140.15434,
+        "y": 0,
+        "z": 102.3481,
+        "scale": 0.15037,
+        "yaw": 1.98614,
+        "radius": 0.07351,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 140.50346,
+        "y": 0,
+        "z": 101.57004,
+        "scale": 0.21503,
+        "yaw": 0.89162,
+        "radius": 0.10512,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 139.85811,
+        "y": 0,
+        "z": 101.35961,
+        "scale": 0.27931,
+        "yaw": 1.30498,
+        "radius": 0.10055,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 140.03053,
+        "y": 0,
+        "z": 101.65836,
+        "scale": 0.15442,
+        "yaw": 6.12982,
+        "radius": 0.07549,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 142.97296,
+        "y": 0,
+        "z": 107.88415,
+        "scale": 0.31872,
+        "yaw": 3.68534,
+        "radius": 0.11474,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 143.68749,
+        "y": 0,
+        "z": 107.72144,
+        "scale": 0.23456,
+        "yaw": 3.00804,
+        "radius": 0.11466,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 143.3907,
+        "y": 0,
+        "z": 108.11394,
+        "scale": 0.20241,
+        "yaw": 1.07393,
+        "radius": 0.07287,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 142.98846,
+        "y": 0,
+        "z": 108.18812,
+        "scale": 0.21049,
+        "yaw": 6.0337,
+        "radius": 0.07577,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 142.38046,
+        "y": 0,
+        "z": 108.03861,
+        "scale": 0.15681,
+        "yaw": 6.13796,
+        "radius": 0.07666,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 143.1612,
+        "y": 0,
+        "z": 107.66299,
+        "scale": 0.12946,
+        "yaw": 1.36529,
+        "radius": 0.06329,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 145.62031,
+        "y": 0,
+        "z": 108.92217,
+        "scale": 0.25694,
+        "yaw": 3.37257,
+        "radius": 0.0925,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 145.84801,
+        "y": 0,
+        "z": 108.91532,
+        "scale": 0.17311,
+        "yaw": 3.50312,
+        "radius": 0.08463,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 145.0825,
+        "y": 0,
+        "z": 108.46995,
+        "scale": 0.21535,
+        "yaw": 3.60283,
+        "radius": 0.10528,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 146.10949,
+        "y": 0,
+        "z": 108.70083,
+        "scale": 0.24334,
+        "yaw": 0.34405,
+        "radius": 0.0876,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 144.93306,
+        "y": 0,
+        "z": 109.29283,
+        "scale": 0.22952,
+        "yaw": 2.41053,
+        "radius": 0.11221,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 145.20227,
+        "y": 0,
+        "z": 109.38198,
+        "scale": 0.14059,
+        "yaw": 2.56992,
+        "radius": 0.06873,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 144.51814,
+        "y": 0,
+        "z": 109.18884,
+        "scale": 0.18131,
+        "yaw": 1.34009,
+        "radius": 0.06527,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 144.75067,
+        "y": 0,
+        "z": 108.54125,
+        "scale": 0.19052,
+        "yaw": 3.92665,
+        "radius": 0.09314,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 144.23239,
+        "y": 0,
+        "z": 108.97114,
+        "scale": 0.19995,
+        "yaw": 5.08449,
+        "radius": 0.09775,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 145.33534,
+        "y": 0,
+        "z": 109.14757,
+        "scale": 0.17281,
+        "yaw": 3.74962,
+        "radius": 0.08448,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 144.68375,
+        "y": 0,
+        "z": 109.36542,
+        "scale": 0.24575,
+        "yaw": 5.70436,
+        "radius": 0.08847,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 148.21439,
+        "y": 0,
+        "z": 107.58529,
+        "scale": 0.20992,
+        "yaw": 1.96163,
+        "radius": 0.07557,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 147.5315,
+        "y": 0,
+        "z": 107.68228,
+        "scale": 0.12351,
+        "yaw": 3.3218,
+        "radius": 0.06038,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 155.05164,
+        "y": 0,
+        "z": 103.94732,
+        "scale": 0.21079,
+        "yaw": 2.92221,
+        "radius": 0.07588,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 153.95292,
+        "y": 0,
+        "z": 103.2743,
+        "scale": 0.22744,
+        "yaw": 4.17745,
+        "radius": 0.11119,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 153.32199,
+        "y": 0,
+        "z": 103.451,
+        "scale": 0.13188,
+        "yaw": 3.03909,
+        "radius": 0.06447,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 155.21177,
+        "y": 0,
+        "z": 102.8031,
+        "scale": 0.28433,
+        "yaw": 3.93422,
+        "radius": 0.10236,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 154.16675,
+        "y": 0,
+        "z": 103.57437,
+        "scale": 0.21953,
+        "yaw": 0.61767,
+        "radius": 0.07903,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 154.01186,
+        "y": 0,
+        "z": 104.18007,
+        "scale": 0.21046,
+        "yaw": 4.25399,
+        "radius": 0.10288,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 154.29566,
+        "y": 0,
+        "z": 103.36459,
+        "scale": 0.24812,
+        "yaw": 5.83797,
+        "radius": 0.08932,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 153.22899,
+        "y": 0,
+        "z": 103.02557,
+        "scale": 0.15319,
+        "yaw": 3.10165,
+        "radius": 0.07489,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 153.42633,
+        "y": 0,
+        "z": 102.96229,
+        "scale": 0.12299,
+        "yaw": 5.90817,
+        "radius": 0.06013,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 153.40588,
+        "y": 0,
+        "z": 103.16543,
+        "scale": 0.32675,
+        "yaw": 4.60079,
+        "radius": 0.11763,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 154.68562,
+        "y": 0,
+        "z": 103.11378,
+        "scale": 0.30946,
+        "yaw": 6.12275,
+        "radius": 0.1114,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 153.45145,
+        "y": 0,
+        "z": 103.8451,
+        "scale": 0.21542,
+        "yaw": 1.58067,
+        "radius": 0.10531,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 164.72704,
+        "y": 0,
+        "z": 100.11078,
+        "scale": 0.29126,
+        "yaw": 0.84088,
+        "radius": 0.10485,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 164.77218,
+        "y": 0,
+        "z": 100.93928,
+        "scale": 0.13618,
+        "yaw": 3.60699,
+        "radius": 0.06657,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 163.92434,
+        "y": 0,
+        "z": 100.979,
+        "scale": 0.19998,
+        "yaw": 3.39673,
+        "radius": 0.07199,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 163.98117,
+        "y": 0,
+        "z": 100.78301,
+        "scale": 0.22395,
+        "yaw": 2.41208,
+        "radius": 0.08062,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 164.0605,
+        "y": 0,
+        "z": 99.89773,
+        "scale": 0.18297,
+        "yaw": 3.45697,
+        "radius": 0.06587,
+        "station": null
+      }
+    ],
+    "northbank": [
+      {
+        "key": "jar",
+        "x": 47.5,
+        "y": 0,
+        "z": 42.05,
+        "scale": 0.39844,
+        "yaw": 0.41047,
+        "radius": 0.189,
+        "station": "northbank-1"
+      },
+      {
+        "key": "basket",
+        "x": 48.06377,
+        "y": 0,
+        "z": 42.05,
+        "scale": 0.34117,
+        "yaw": 5.28001,
+        "radius": 0.20877,
+        "station": "northbank-1"
+      },
+      {
+        "key": "grass",
+        "x": 47.98194,
+        "y": 0,
+        "z": 40.60464,
+        "scale": 0.20413,
+        "yaw": 1.62104,
+        "radius": 0.09979,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 47.81085,
+        "y": 0,
+        "z": 40.78697,
+        "scale": 0.14799,
+        "yaw": 1.29549,
+        "radius": 0.07234,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 47.49106,
+        "y": 0,
+        "z": 40.2785,
+        "scale": 0.16716,
+        "yaw": 1.69867,
+        "radius": 0.08172,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 47.45462,
+        "y": 0,
+        "z": 40.80017,
+        "scale": 0.15421,
+        "yaw": 1.35574,
+        "radius": 0.07539,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 48.6608,
+        "y": 0,
+        "z": 40.89616,
+        "scale": 0.27743,
+        "yaw": 5.50374,
+        "radius": 0.09987,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 48.24862,
+        "y": 0,
+        "z": 40.73883,
+        "scale": 0.23447,
+        "yaw": 0.10611,
+        "radius": 0.08441,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 49.2763,
+        "y": 0,
+        "z": 40.87538,
+        "scale": 0.2404,
+        "yaw": 3.39206,
+        "radius": 0.08654,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 48.20911,
+        "y": 0,
+        "z": 40.29626,
+        "scale": 0.23487,
+        "yaw": 3.55599,
+        "radius": 0.08455,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 48.81793,
+        "y": 0,
+        "z": 40.6432,
+        "scale": 0.28479,
+        "yaw": 6.0239,
+        "radius": 0.10252,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 51.86204,
+        "y": 0,
+        "z": 38.86481,
+        "scale": 0.23169,
+        "yaw": 0.7741,
+        "radius": 0.11326,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 52.34598,
+        "y": 0,
+        "z": 38.90184,
+        "scale": 0.19408,
+        "yaw": 3.15389,
+        "radius": 0.09488,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 53.61832,
+        "y": 0,
+        "z": 39.23186,
+        "scale": 0.25572,
+        "yaw": 5.09861,
+        "radius": 0.09206,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 52.9845,
+        "y": 0,
+        "z": 38.68885,
+        "scale": 0.30842,
+        "yaw": 1.89294,
+        "radius": 0.11103,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 52.50082,
+        "y": 0,
+        "z": 39.05991,
+        "scale": 0.22819,
+        "yaw": 0.10068,
+        "radius": 0.08214,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 53.30004,
+        "y": 0,
+        "z": 39.18814,
+        "scale": 0.21173,
+        "yaw": 1.89775,
+        "radius": 0.10351,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 58.62535,
+        "y": 0,
+        "z": 41.42591,
+        "scale": 0.19377,
+        "yaw": 1.53439,
+        "radius": 0.06976,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 59.83232,
+        "y": 0,
+        "z": 41.71683,
+        "scale": 0.15083,
+        "yaw": 4.70027,
+        "radius": 0.07373,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 58.08691,
+        "y": 0,
+        "z": 41.57486,
+        "scale": 0.12947,
+        "yaw": 0.8374,
+        "radius": 0.06329,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 60.21061,
+        "y": 0,
+        "z": 41.48209,
+        "scale": 0.28101,
+        "yaw": 3.93233,
+        "radius": 0.10116,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 59.61392,
+        "y": 0,
+        "z": 41.32416,
+        "scale": 0.14203,
+        "yaw": 3.95705,
+        "radius": 0.06943,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 59.03968,
+        "y": 0,
+        "z": 41.38948,
+        "scale": 0.2524,
+        "yaw": 3.21744,
+        "radius": 0.09086,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 59.99913,
+        "y": 0,
+        "z": 41.55737,
+        "scale": 0.18511,
+        "yaw": 0.7142,
+        "radius": 0.06664,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 59.40284,
+        "y": 0,
+        "z": 41.69561,
+        "scale": 0.23793,
+        "yaw": 6.08098,
+        "radius": 0.08565,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 59.97019,
+        "y": 0,
+        "z": 41.3093,
+        "scale": 0.24051,
+        "yaw": 3.94983,
+        "radius": 0.08658,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 73.40281,
+        "y": 0,
+        "z": 41.98854,
+        "scale": 0.19226,
+        "yaw": 5.22596,
+        "radius": 0.06921,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 72.85813,
+        "y": 0,
+        "z": 41.54791,
+        "scale": 0.14382,
+        "yaw": 1.52389,
+        "radius": 0.07031,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 73.08286,
+        "y": 0,
+        "z": 41.63266,
+        "scale": 0.23398,
+        "yaw": 6.25132,
+        "radius": 0.11438,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 73.77944,
+        "y": 0,
+        "z": 42.1612,
+        "scale": 0.1609,
+        "yaw": 3.20765,
+        "radius": 0.07866,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 74.00707,
+        "y": 0,
+        "z": 41.87638,
+        "scale": 0.19757,
+        "yaw": 0.53885,
+        "radius": 0.07112,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 73.72193,
+        "y": 0,
+        "z": 41.63483,
+        "scale": 0.20083,
+        "yaw": 1.55682,
+        "radius": 0.09818,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.87025,
+        "y": 0,
+        "z": 37.44742,
+        "scale": 0.30529,
+        "yaw": 5.21586,
+        "radius": 0.1099,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.8595,
+        "y": 0,
+        "z": 36.99019,
+        "scale": 0.1944,
+        "yaw": 0.23327,
+        "radius": 0.09503,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.34755,
+        "y": 0,
+        "z": 36.88846,
+        "scale": 0.20915,
+        "yaw": 0.46721,
+        "radius": 0.10224,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 83.01248,
+        "y": 0,
+        "z": 36.37755,
+        "scale": 0.28966,
+        "yaw": 1.22719,
+        "radius": 0.10427,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.76888,
+        "y": 0,
+        "z": 36.7785,
+        "scale": 0.18566,
+        "yaw": 2.3001,
+        "radius": 0.06684,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.9069,
+        "y": 0,
+        "z": 36.39586,
+        "scale": 0.19908,
+        "yaw": 2.64864,
+        "radius": 0.09732,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.31332,
+        "y": 0,
+        "z": 36.22172,
+        "scale": 0.19367,
+        "yaw": 1.75116,
+        "radius": 0.09468,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 84.29125,
+        "y": 0,
+        "z": 36.30288,
+        "scale": 0.14572,
+        "yaw": 2.38166,
+        "radius": 0.07124,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.71857,
+        "y": 0,
+        "z": 37.58359,
+        "scale": 0.16101,
+        "yaw": 3.88812,
+        "radius": 0.07871,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 84.90076,
+        "y": 0,
+        "z": 36.64671,
+        "scale": 0.25675,
+        "yaw": 3.82543,
+        "radius": 0.09243,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.73926,
+        "y": 0,
+        "z": 36.63025,
+        "scale": 0.22991,
+        "yaw": 4.76522,
+        "radius": 0.1124,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 83.46315,
+        "y": 0,
+        "z": 37.29408,
+        "scale": 0.19603,
+        "yaw": 3.9008,
+        "radius": 0.09583,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 92.99497,
+        "y": 0,
+        "z": 44.34473,
+        "scale": 0.28831,
+        "yaw": 0.1809,
+        "radius": 0.10379,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 92.53446,
+        "y": 0,
+        "z": 44.95505,
+        "scale": 0.12707,
+        "yaw": 0.73411,
+        "radius": 0.06212,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 94.04167,
+        "y": 0,
+        "z": 44.52766,
+        "scale": 0.22647,
+        "yaw": 2.71457,
+        "radius": 0.11071,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 92.28607,
+        "y": 0,
+        "z": 45.70973,
+        "scale": 0.30097,
+        "yaw": 3.04238,
+        "radius": 0.10835,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 93.55135,
+        "y": 0,
+        "z": 45.04649,
+        "scale": 0.18111,
+        "yaw": 2.60116,
+        "radius": 0.0652,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 93.51051,
+        "y": 0,
+        "z": 44.41249,
+        "scale": 0.12933,
+        "yaw": 3.36062,
+        "radius": 0.06322,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 93.78705,
+        "y": 0,
+        "z": 45.06957,
+        "scale": 0.28407,
+        "yaw": 3.09663,
+        "radius": 0.10226,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 92.02345,
+        "y": 0,
+        "z": 45.38337,
+        "scale": 0.28477,
+        "yaw": 3.09909,
+        "radius": 0.10251,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 93.46848,
+        "y": 0,
+        "z": 45.66102,
+        "scale": 0.16695,
+        "yaw": 1.3649,
+        "radius": 0.08162,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 92.86681,
+        "y": 0,
+        "z": 44.56468,
+        "scale": 0.1825,
+        "yaw": 1.00928,
+        "radius": 0.08922,
+        "station": null
+      },
+      {
+        "key": "flower",
+        "x": 92.48166,
+        "y": 0,
+        "z": 45.59827,
+        "scale": 0.24622,
+        "yaw": 5.71961,
+        "radius": 0.08864,
+        "station": null
+      },
+      {
+        "key": "grass",
+        "x": 93.23082,
+        "y": 0,
+        "z": 44.99756,
+        "scale": 0.13396,
+        "yaw": 0.88538,
+        "radius": 0.06549,
+        "station": null
+      },
+      {
+        "key": "lily",
+        "x": 57.73296,
+        "y": -0.095,
+        "z": 50.64841,
+        "scale": 0.10115,
+        "yaw": 2.84187,
+        "radius": 0.2904,
+        "station": null
+      }
+    ]
+  },
+  "sources": {
+    "catalog_arch/3D-FUR-005.glb": "e0d7ebf744efaeea996da1e8134dd6d974ab98f1543b000fccaf7550a77d4b09",
+    "catalog_life/3D-VEG-008.glb": "cfdf77b4342f0def4fed29b547f7a61d2a104d3fa607ab49a2fd2fb910b4d318",
+    "catalog_life/3D-DAY-006.glb": "f36bb8ad5e77bcdc9efd5bcc40e31d0e20065163ed646cb021a121ef87665f49",
+    "catalog_life/3D-VEG-007.glb": "b6fd598f9f748feec82dffa2160516d3530a4aa17e4fb12f3a56a2bc721c4b5c",
+    "catalog_life/3D-VEG-002.glb": "640eef63e7ff88b3f0be6c2d683666175b8406f618ff10ea0ab8059328a19be7",
+    "catalog_life/3D-TRN-008.glb": "be7f5d590bf1b8165ca39801efcd71b963ea52ca71cc157775d328f6616b239a",
+    "catalog_life/3D-VEG-005.glb": "ccb040ed23aa0dbf335a6fb782d01438706f0290737fcdcb1354fbe58b335a34",
+    "catalog_life/3D-DAY-009.glb": "5be1442bb1783f0ac82ba4fb97850dc6b54887bccf55f3424cc8765735e98037",
+    "catalog_life/3D-TOL-001.glb": "44b9392844408ce99ba1fe23e2e5b14b6709ab76a743d297dc57fe107fe0ec42",
+    "catalog_life/3D-DAY-003.glb": "33607494bbd59fe808bae8beda92d4d17129a0dd771d02412a4765afe527d80f",
+    "catalog_life/3D-TRN-007.glb": "fed7977d11e582b3a8754f15480afd7af5e7ff5fbc61cd6329a4250bdf3c5fd6",
+    "catalog_life/3D-VEG-006.glb": "16187f70d10f1aa626e02c021464e75be2672866515e98f9a57a775300d29343",
+    "catalog_life/3D-DAY-004.glb": "e04ca61cb7e29f09ade35fc16b8e4970f5309c511d5713f890822659096169d9",
+    "catalog_life/3D-DAY-002.glb": "ea0ff002d6c663e5de2b95ccabbe60433312d8f5be49cdede2e26c5877b52419",
+    "catalog_life/3D-VEG-004.glb": "be25e6cd69f3a0a05e863991da6dfc730c959b269c6b2d88c44728723f47e9f0"
+  }
+}

@@ -10,6 +10,8 @@ rig=project/'assets/characters/gu_suchuan_rig_v2'
 folders=[root, *((root / name).resolve() for name in search), rig]
 extensions={'.lua','.glb','.efk','.png','.wav','.ttf','.otf','.clip','.ktx','.jpg','.json'}
 subdirs=set('scene_new v6models effects overview quality_models stages v3audio v3models v2models flags memory_props fx ui_assets props motion music sfx hero models Script battle'.split())
+catalog_dirs={'catalog_arch','catalog_battle','catalog_life','scene_dressing','verge_plantings'}
+subdirs.update(catalog_dirs)
 music=tasks/'YC-AUDIO-001A'
 audio_manifest=music/'ASSET_SHA256SUMS.txt'
 if not audio_manifest.is_file():
@@ -30,12 +32,14 @@ retired.update({
  'V4Review.lua', 'V5Review.lua',
 })
 retired.update(json.loads((root/"V6RetiredModels.json").read_text(encoding="utf8")))
-assets={binding_file.name:binding_file}
+title_file=root/'GameTitle.txt'
+assets={binding_file.name:binding_file,title_file.name:title_file}
 for folder in folders:
  for file in sorted(folder.iterdir()):
   candidates=[file] if file.is_file() else sorted(file.rglob('*')) if file.name in subdirs else []
   for p in candidates:
    if file.name=='battle' and not p.is_relative_to(file/'models'):continue
+   if file.name in catalog_dirs and 'review' in p.relative_to(file).parts:continue
    if not p.is_file() or p.suffix.lower() not in extensions:continue
    rel=p.relative_to(folder).as_posix()
    if rel in retired:continue

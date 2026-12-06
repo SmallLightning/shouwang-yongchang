@@ -1,5 +1,5 @@
 local Type=require("ReadableType")
--- 《守望·永昌》Dora SSR 1.10.2 全屏满幅扩展功能界面（严格对齐 HTML 原型 1920x1080 比例与大按钮尺寸）
+-- Dora SSR 1.10.2 全屏满幅扩展功能界面（严格对齐 HTML 原型 1920x1080 比例与大按钮尺寸）
 local D = require("Dora")
 local Style=require("VoxelStyle")
 local Guide=require("ExplorationGuide")
@@ -56,6 +56,8 @@ function M.new(g, uiState, styledBtn)
     }
 
     local prefs=require("UISettings").new(g)
+    st.cfg.resList=prefs.resLabels
+    st.cfg.resIdx=prefs:currentResIndex()
     uiState.settings=prefs;uiState.screen=st
     g.chapterHost.h.r.sens=prefs.sensitivity/55
     local function showToast(msg) st.toast = msg; st.toastT = 2.4 end
@@ -160,7 +162,7 @@ function M.new(g, uiState, styledBtn)
                         st.confirm = { title = "返回声明页？", msg = "将重新开始本章节，确认继续吗？", ok = function() g.chapterHost:title(); uiState.overlay = nil end }
                     end, bw, bh, true)
                     styledBtn("退出游戏", false, function()
-                        st.confirm = { title = "退出《守望·永昌》？", msg = "确认保存并退出程序吗？", ok = function() g:save(); g.chapterHost.exitRequested=true end }
+                        st.confirm = { title = ("退出《%s》？"):format(Style.gameTitle), msg = "确认保存并退出程序吗？", ok = function() g:save(); g.chapterHost.exitRequested=true end }
                     end, bw, bh, true)
                 end)
 
@@ -216,10 +218,22 @@ function M.new(g, uiState, styledBtn)
                         cycleRow("分辨率（修改后应用将触发 15 秒安全倒计时）", st.cfg.resList, "resIdx", rW)
                         Type.text("HD / FHD 采用窗口，匹配桌面像素的档位采用桌面全屏。")
                     elseif st.setTab=="声音设置" then
-                        for _,v in ipairs({{"音乐","music"},{"环境","ambient"},{"音效","effects"}}) do
-                            local changed,n=UI.SliderInt(v[1],math.floor(prefs[v[2]]*100+.5),0,100,"%d%%")
+                        for _,v in ipairs({{"音乐音量","music"},{"环境音量","ambient"},{"音效音量","effects"}}) do
+                            local pct=math.floor(prefs[v[2]]*100+.5)
+                            Type.color(D.Color(0xFFDFBC8B), v[1])
+                            UI.SameLine(px(220))
+                            styledBtn("- 10%##dn_"..v[2], false, function() prefs:volume(v[2], math.max(0, pct-10)) end, px(110), py(46))
+                            UI.SameLine(px(350))
+                            Type.color(D.Color(0xFFF1EEE4), ("%3d%%"):format(pct))
+                            UI.SameLine(px(465))
+                            styledBtn("+ 10%##up_"..v[2], false, function() prefs:volume(v[2], math.min(100, pct+10)) end, px(110), py(46))
+                            UI.SameLine(px(605))
+                            UI.SetNextItemWidth(px(560))
+                            local changed,n=UI.SliderInt("##sl_"..v[2],pct,0,100,"%d%%")
                             if changed then prefs:volume(v[2],n) end
+                            UI.Dummy(D.Vec2(1, py(12)))
                             UI.Separator()
+                            UI.Dummy(D.Vec2(1, py(8)))
                         end
                     elseif st.setTab=="操作设置" then
                         Type.text("WASD 移动 · Shift 奔跑 · 右拖观察 · 滚轮调距 · E 交谈")
@@ -243,7 +257,7 @@ function M.new(g, uiState, styledBtn)
                     Type.text(("当前生效分辨率：%s   ·   UI 缩放：%d%%"):format(tostring(D.App.bufferSize.width).."×"..tostring(D.App.bufferSize.height), st.cfg.uiScale))
                     UI.SameLine(px(1220))
                     styledBtn("恢复默认", false, function()
-                        st.cfg.resIdx=2;for _,k in ipairs({"music","ambient","effects"}) do prefs:volume(k,1) end;prefs.reduce=false;prefs.sensitivity=55;prefs.showQuest=true;g.chapterHost.h.r.sens=1;prefs:save()
+                        st.cfg.resIdx=prefs:defaultResIndex();for _,k in ipairs({"music","ambient","effects"}) do prefs:volume(k,1) end;prefs.reduce=false;prefs.sensitivity=55;prefs.showQuest=true;g.chapterHost.h.r.sens=1;prefs:save()
                         showToast("已恢复默认设置")
                     end, px(176), py(50))
                     UI.SameLine()
@@ -456,9 +470,10 @@ function M.new(g, uiState, styledBtn)
             end
 
             if st.toastT > 0 and st.toast ~= "" then
-                UI.SetNextWindowPos(Style.pos(view,960,60), "Always", D.Vec2(0.5, 0))
+                UI.SetNextWindowPos(Style.pos(view,960,54), "Always", D.Vec2(0.5, 0))
+                UI.SetNextWindowSize(D.Vec2(px(760), py(66)), "Always")
                 UI.SetNextWindowBgAlpha(0)
-                UI.Begin("###ext_toast", { "NoDecoration", "AlwaysAutoResize", "NoSavedSettings", "NoMove", "NoInputs" }, function()
+                UI.Begin("###ext_toast", { "NoDecoration", "NoSavedSettings", "NoMove", "NoInputs", "NoScrollbar" }, function()
                     Type.color(D.Color(0xFFF3D9B0), st.toast)
                 end)
             end

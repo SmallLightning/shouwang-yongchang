@@ -55,7 +55,13 @@ return function(mode,dir,root)
   for step,n in ipairs(Story.nodes) do
    assert(s.step==step,"entry step "..s.step.." expected "..step)
    tick()
-   if c.calendar.active then neutral.skip=true;tick();neutral.skip=false end
+   if c.calendar.active then
+    if step==15 or step==18 or step==21 or step==24 or step==27 then
+     while c.calendar.active do tick() end
+    else
+     neutral.skip=true;tick();neutral.skip=false
+    end
+   end
    if step==32 and s.page=="探索" then tick() end
    if s.page=="探索" then
     assert(g:guide(),"guide unavailable "..step);local target=g:target(n[2]).point;local count=0

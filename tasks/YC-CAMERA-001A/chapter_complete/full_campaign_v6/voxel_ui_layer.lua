@@ -1,5 +1,5 @@
 local Style=require("VoxelStyle")
--- 《守望·永昌》Dora SSR 1.10.2 原生 60fps 体素 UI 渲染层
+-- Dora SSR 1.10.2 原生 60fps 体素 UI 渲染层
 -- 支持：探索 HUD + 升级 1 精修对话（逐帧汇聚/解构、立绘共生漂散、继续块呼吸、选项悬停轮转、点击朱砂压印、残时玉折痕）+ 暂停竖排柱 + 1556 手绘舆图
 local D = require("Dora")
 local Story = require("story")
@@ -128,14 +128,23 @@ end
 
 local function topStatus(parent,s,area,art)
     local dn=D.DrawNode();parent:addChild(dn)
-    Style.plate(dn,36,962,334,88,0xe7392c22,0xb0b89164)
+    -- 左上体素日晷 + 时辰（与右上角同款深褐阶梯框，左右视觉严格统一）
+    Style.plate(dn,36,964,412,86,0xe2392c22,0xb0b89164)
+    local cx, cy, R = 82, 996, 26
+    local lit = s.step==1 and 1 or s.step==12 and 6 or s.step>=13 and 5 or 3
+    for i = 0, 6 do
+        local a = math.pi - (i / 6) * math.pi
+        local col = (i <= lit) and COL.honey or 0x55F1EEE4
+        draw3DCube(dn, cx + math.cos(a) * R - 3, cy + math.sin(a) * R - 3, 7, 7, 3, col, COL.sandal)
+    end
+    makeRect(dn, cx - 28, cy - 9, 56, 3, 0x80F1EEE4)
     local phase=s.step==1 and "清晨" or s.step==12 and "入夜" or s.step==13 and "战前" or s.step==14 and "战后" or "日间"
-    topText(parent,phase,31,54,1021,Style.moon,"phase")
-    Style.button(dn,129,1008,60,28,"active")
-    topText(parent,daySeals[s.day],20,159,1023,Style.moon,"day",.5)
+    topText(parent,phase,34,126,1021,Style.moon,"phase")
+    draw3DCube(dn,208,1008,66,26,4,COL.cinnabar,COL.cinDark)
+    topText(parent,daySeals[s.day],19,241,1021,Style.moon,"day",.5)
     local place=require("CampaignBook").years[s.day].." · "..area.label
-    topText(parent,Style.fit(place,22,304),22,54,985,Style.gold,"place")
-    Style.plate(dn,1532,977,351,72,0xe7392c22,0xb0b89164)
+    topText(parent,Style.fit(place,21,310),21,126,984,Style.gold,"place")
+    Style.plate(dn,1532,977,351,72,0xe2392c22,0xb0b89164)
     local rx=1551
     for i=1,3 do
         local color=i<=s.ap and 0xffc89561 or 0xff67533e
@@ -246,31 +255,27 @@ local function drawVerticalPillar(parent, dn, text, isHero, colX, baseY, maxHeig
     end
 end
 
-function M.drawDialogue(parent,dn,speaker,body,context)
-    local slots=Style.dialogue
-    local y=slots.bottom
-    local left=speaker and slots.bodyX or slots.bodyX-25
-    local width=slots.bodyW
-    local size,leading=32,41
-    local lines=Style.lines(body,size,width-36)
-    local height=math.max(122,52+leading*#lines)
-    Style.plate(dn,left,y,width,height,0xf03c2e25,0xffa07c51)
-    local portrait
+function M.drawDialogue(parent,dn,speaker,body,context,listener)
+    -- 升级 1 精修对话：彻底无矩形框 · 单人焦点立绘 · 竖排活字柱（动画入场） · 通透正文
+    makeRect(dn, 0, 0, 1920, 340, 0x581A140E)
+    makeRect(dn, 0, 0, 1920, 230, 0x621A140E)
+    makeRect(dn, 0, 0, 1920, 130, 0x501A140E)
+    local portrait,pillar
+    if listener and (not speaker or listener.name~=speaker.name) then
+        local lsp=Dialogue.addPortrait(parent,listener,95,-10,430)
+        if lsp then lsp.opacity=.49;lsp.color3=D.Color3(0xb7aca2) end
+    end
     if speaker then
-        portrait=Dialogue.addPortrait(parent,speaker)
-        if portrait then portrait.x=126;portrait.y=108 end
-        local name=Style.fit(speaker.name,25,width-62)
-        local stamp=Style.width(name,25)+23
-        Style.button(dn,left+17,y+height-38,stamp,29,"active")
-        topText(parent,name,25,left+28,y+height-22,Style.moon)
-        if context then
-            topText(parent,Style.fit(context,18,width-stamp-48),18,left+stamp+36,y+height-22,Style.gold)
-        end
+        portrait=Dialogue.addPortrait(parent,speaker,190,-14,640)
+        pillar=D.Node();parent:addChild(pillar)
+        local pdn=D.DrawNode();pillar:addChild(pdn)
+        drawVerticalPillar(pillar,pdn,speaker.name,speaker.hero or speaker.name=="王沛" or speaker.name=="王叔杲",392,92)
     end
-    for i,line in ipairs(lines) do
-        topText(parent,line,size,left+18,y+height-59-(i-1)*leading,Style.moon)
+    if context then
+        addLabel(parent,context,18,480,266,0xD0DFBC8B,0,0.5)
     end
-    return nil,portrait
+    addLabel(parent,body or "",34,480,212,COL.moon,0,1,780)
+    return pillar,portrait
 end
 
 function M.new(g)
@@ -528,11 +533,14 @@ function M.new(g)
     end
 
     local portraitSp = nil
+    local vPillarNode = nil
+    local talkIsHero = false
 
     local function rebuild(s, area, uiState, w, h)
         staticNode:removeAllChildren()
         exploreStatic.visible=false
         portraitSp = nil
+        vPillarNode = nil
 
         local sc = math.min(w / 1920, h / 1080)
         canvas.scaleX = sc
@@ -668,14 +676,16 @@ function M.new(g)
             makeRect(dn,474,340,5,422,COL.cinnabar)
             addLabel(staticNode,uiState.credits and "致　谢" or "全剧终　·　守望纪事",52,960,712,COL.moon,.5,.5)
             addLabel(staticNode,uiState.credits and "献给守护乡土、保存记忆的人们" or ("%s　　累计击退 %d　　救援 %d"):format(s.name,s.kills,s.rescued),32,960,615,COL.honey,.5,.5)
-            addLabel(staticNode,uiState.credits and "《守望·永昌》制作组　　浮风 · 泠朔与协作成员" or ("堡墙合拢　·　木石入库 %d 批　·　文化图鉴 %d / 1"):format(s.materials,s.optional.folk and 1 or 0),26,960,548,COL.moon,.5,.5)
+            addLabel(staticNode,uiState.credits and ("《%s》制作组　　浮风 · 泠朔与协作成员"):format(Style.gameTitle) or ("堡墙合拢　·　木石入库 %d 批　·　文化图鉴 %d / 1"):format(s.materials,s.optional.folk and 1 or 0),26,960,548,COL.moon,.5,.5)
             addLabel(staticNode,s.optional.directEntry and "章节选读 · 数值汇总本次旅程" or "自水乡启程　　于今日重逢",22,960,495,COL.honey,.5,.5)
             return
         elseif ov=="cover" then
             if uiState.titleConfirm then
-                drawSteppedBox(dn,192,287,542,396,0xe42e2924,0x666b5747)
+                local ch=(uiState.titleConfirm=="select" and 568) or (uiState.titleConfirm=="slots" and 548) or 360
+                local cy=684-ch
+                drawSteppedBox(dn,190,cy,556,ch,0xe42e2924,0x666b5747)
             end
-            local names=splitChars("守望永昌")
+            local names=splitChars(Style.gameTitle)
             for i,ch in ipairs(names) do
                 local y=792-i*95
                 draw3DCube(dn,78,y,78,78,7,COL.sandal,COL.ink)
@@ -686,7 +696,7 @@ function M.new(g)
             addLabel(staticNode,"自水乡至永昌堡",33,207,707,COL.moon)
             return
         elseif ov=="deploy" or ov=="live" or ov=="intermission" or ov=="settle" then
-            require("BattleBoard")(g.chapterHost.tactics,staticNode,dn,ov,Style.plate,addLabel,makeRect)
+            require("BattleBoard")(g.chapterHost.tactics,staticNode,dn,ov,drawSteppedBox,addLabel,makeRect)
             return
         end
         if s.page == "探索" and not uiState.roadText then
@@ -703,8 +713,17 @@ function M.new(g)
         elseif (s.page == "交谈" or uiState and uiState.roadText) then
             local speaker,body=Dialogue.resolve(g)
             local context=require("CampaignBook").years[s.day].." · "..area.label
-            local _,portrait=M.drawDialogue(staticNode,dn,speaker,body or "",context)
-            portraitSp=portrait
+            talkIsHero=speaker and (speaker.hero or speaker.name==s.name or speaker.name=="顾溯川") or false
+            local target=Story.nodes[s.step]
+            local listener
+            if talkIsHero then
+                if uiState.roadDialogue then listener={name=uiState.roadDialogue.name,road=uiState.roadDialogue.id,portrait=uiState.roadDialogue.portrait}
+                elseif target then listener=Dialogue.named(s,g:target(target[2]).name) end
+            else
+                listener=Dialogue.named(s,"hero")
+            end
+            local pillar,portrait=M.drawDialogue(staticNode,dn,speaker,body or "",context,listener)
+            vPillarNode,portraitSp=pillar,portrait
         end
     end
 
@@ -732,6 +751,14 @@ function M.new(g)
                     local h=math.floor(34*math.min(1,u*7,(1-u)*7))
                     makeRect(animNode,0,0,1920,h,0xf423211f);makeRect(animNode,0,1080-h,1920,h,0xf423211f)
                 end
+            end
+            drawSteppedBox(animNode,54,857,640,80,0xec342d26,COL.sandal)
+            local spirit=b.spirit or 0
+            makeRect(animNode,70,865,300,7,0xff705e49)
+            makeRect(animNode,70,865,3*spirit,7,spirit>=100 and 0xffb5402f or 0xff6fa597)
+            if spirit>=100 then
+                local alpha=math.floor(148+78*math.sin(D.App.totalTime*3))
+                makeRect(animNode,70,870,300,2,(alpha<<24)|0xeabc72)
             end
             if b.boss and b.boss.hp>0 then
                 drawSteppedBox(animNode,638,912,780,88,0xf42e2924,COL.honey)
@@ -766,7 +793,9 @@ function M.new(g)
              local head=D.Vec2(x,y)
              for _,side in ipairs({-1,1}) do animNode:drawSegment(head,D.Vec2(x-vx*13+side*vy*7,y-vy*13-side*vx*7),2,col) end
             end
-            local path=tactics.unitChosen and (u.eta>0 and u.path or tactics.orderPrompt and not tactics.orderPrompt.jade and require("march")[u.zone][tactics.orderPrompt.zone])
+            local previewZone=(tactics.orderPrompt and not tactics.orderPrompt.jade and tactics.orderPrompt.zone)
+                or (tactics.unitChosen and not tactics.dispatchHero and u and u.eta==0 and tactics.zone~=u.zone and tactics.zone)
+            local path=tactics.unitChosen and u and (u.eta>0 and u.path or (previewZone and require("march")[u.zone] and require("march")[u.zone][previewZone]))
             if path and path.length>.01 then
                 for j=0,3 do
                     local along=((t*.24+j*.25)%1)*path.length
@@ -792,7 +821,92 @@ function M.new(g)
         if s.page == "探索" and not uiState.roadText then
             VillageHUD.markers(g,animNode,makeRect)
         elseif s.page=="交谈" or uiState.roadText then
-            if portraitSp then portraitSp.opacity=math.min(1,.88+talkAge*.3) end
+            -- 聚合进度 p: 0 -> 1（0.45 秒平滑汇聚；减少动画开启时直接为 1）
+            local p = reduce and 1 or math.min(1, talkAge / 0.45)
+            local rewind = uiState and (uiState.rewindTimer or 0) > 0
+
+            if vPillarNode then
+                local fly = 1 - p
+                vPillarNode.position = D.Vec2(-fly * 36, fly * 26)
+                vPillarNode.opacity = math.max(0.1, p)
+            end
+            if portraitSp then
+                local fly = 1 - p
+                portraitSp.position = D.Vec2(190 - fly * 42, -14+2*math.sin(D.App.totalTime*1.8));portraitSp.opacity=.95+.05*p
+            end
+
+            -- 1. 开放式断碎木界栏（16 段逐格从空中汇聚成型！）
+            local rx, ry, rw = 480, 88, 720
+            local segs = 16
+            local segW = rw / segs
+            for i = 0, segs - 1 do
+                local ratio = i / segs
+                local lp = math.max(0, math.min(1, (p * 1.45 - ratio * 0.55) * 2.4))
+                if lp > 0.02 then
+                    local fly = 1 - lp
+                    local sx = rx + i * segW + fly * (42 + (i % 4) * 14)
+                    local sy = ry + fly * (26 + (i % 3) * 16)
+                    local tc = rewind and COL.jade or ((i < 2 and talkIsHero) and COL.cinnabar or COL.honey)
+                    local fc = rewind and COL.jadeDark or ((i < 2 and talkIsHero) and COL.cinDark or COL.sandal)
+                    draw3DCube(animNode, sx, sy, segW + 0.6, 6, 5, tc, fc)
+                end
+            end
+
+            -- 2. 右端 11 颗断碎漂浮小体素（持续呼吸律动）
+            for i = 0, 10 do
+                local lp = math.max(0, math.min(1, (p - 0.15) * 1.4))
+                if lp > 0.05 then
+                    local fly = 1 - lp
+                    local wave = reduce and 0 or math.sin(t * 2.2 + i * 1.1) * 4.5
+                    local dx = rx + rw + 12 + i * 13 + fly * (65 + i * 8)
+                    local dy = ry + ((i % 3) - 1) * 7 + wave + fly * 24
+                    local sz = math.max(4, 9 - math.floor(i / 2))
+                    local tc = rewind and COL.jade or ((i == 1 and talkIsHero) and COL.cinnabar or COL.honeyHi)
+                    local fc = rewind and COL.jadeDark or ((i == 1 and talkIsHero) and COL.cinDark or COL.sandal)
+                    draw3DCube(animNode, dx, dy, sz, sz, 3, tc, fc)
+                end
+            end
+
+            -- 3. 末端上下呼吸的朱砂继续指示块
+            if p > 0.5 then
+                local bob = reduce and 0 or math.sin(t * 3.6) * 5
+                draw3DCube(animNode, rx + rw - 16, ry + 20 + bob, 12, 12, 4, rewind and COL.jade or COL.cinnabar, rewind and COL.jadeDark or COL.cinDark)
+            end
+
+            -- 4. 立绘边缘向活字柱飘散的 8 颗共生微体素
+            if not reduce and p > 0.4 then
+                local heroCols = { 0xFF33416B, COL.cinnabar, COL.jade, COL.moon }
+                for i = 0, 7 do
+                    local life = (t * 0.25 + i * 0.14) % 1
+                    local px = 285 + life * 92 + math.sin(t * 1.8 + i * 2) * 6
+                    local py = 110 + (i % 4) * 52 + life * 40
+                    local sCube = 5 + (i % 2) * 2
+                    local tc = rewind and COL.jade or (talkIsHero and heroCols[(i % #heroCols) + 1] or COL.honey)
+                    local fc = rewind and COL.jadeDark or COL.sandal
+                    draw3DCube(animNode, px, py, sCube, sCube, 2, tc, fc)
+                end
+            end
+
+            -- 5. 右侧选项悬停体素轮转 + 点击朱砂压印闪框
+            local ox,oy,ow,oh=table.unpack(uiState.optRect or {1508,220,340,58})
+            if uiState and uiState.optHovered and not reduce then
+                local perim = 2 * (ow + oh)
+                for i = 0, 9 do
+                    local pos = ((t * 150 + (i / 10) * perim) % perim)
+                    local bx, by
+                    if pos < ow then bx, by = ox + pos, oy + oh + 5
+                    elseif pos < ow + oh then bx, by = ox + ow + 5, oy + oh - (pos - ow)
+                    elseif pos < 2 * ow + oh then bx, by = ox + ow - (pos - ow - oh), oy - 9
+                    else bx, by = ox - 9, oy + (pos - 2 * ow - oh) end
+                    draw3DCube(animNode, bx, by, 6, 6, 3, (i % 3 == 0) and COL.cinnabar or COL.honeyHi, (i % 3 == 0) and COL.cinDark or COL.sandal)
+                end
+            end
+            if uiState and (uiState.stampTimer or 0) > 0 then
+                local k = uiState.stampTimer / 0.28
+                local pad = (1 - k) * 18
+                makeRect(animNode, ox - pad, oy + oh + pad, ow + pad * 2, 3, COL.cinnabar)
+                makeRect(animNode, ox - pad, oy - pad, ow + pad * 2, 3, COL.cinnabar)
+            end
         end
 
         -- 6. 残时玉时空回溯：斜向锯齿玉青体素折痕（按 R 或点击回溯按钮触发）

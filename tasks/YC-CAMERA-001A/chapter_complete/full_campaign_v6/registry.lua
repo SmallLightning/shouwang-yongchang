@@ -15,13 +15,16 @@ function R.new(root,log)
     log(("registry: %d visuals, %d using locally generated gray assets; overrides by catalog ID and variant"):format(self.count,configured))
     return self
 end
-function R:replace(id,path,correction)
+function R:replace(id,path,correction,fallback)
     local item=assert(self.items[id]);local i=item.spec;local v=data.variants[i.variant]
     local n,scale,lift,yaw
     if path then
         local ok,why=pcall(function()
             assert(D.Content:exist(path),"missing")
-            n=assert(D.Model3D(path),"decode")
+            local catalog=package.loaded.CatalogSceneModels
+            if catalog and catalog.isCatalog(path) then n=catalog.read(path)
+            else n=D.Model3D(path) end
+            assert(n,"decode")
             local lo,hi=n:getLocalBoundsMin(),n:getLocalBoundsMax()
             scale,lift,yaw=1,0,0
             if id=="player" and path==v.candidate then
@@ -56,6 +59,7 @@ function R:replace(id,path,correction)
             n=nil
         end
     end
+    if not n and fallback then return self:replace(id,fallback.path,fallback) end
     if not n then n=assert(D.Model3D(v.gray),v.gray);path=v.gray;scale,lift,yaw=1,0,0 end
     if not item.node then self.count=self.count+1 end
     if self.beforeReplace then self.beforeReplace(id) end

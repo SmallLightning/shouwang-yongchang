@@ -7,6 +7,8 @@ local Arch=require("StoneArch")
 local WestBridge=require("WestBridge")
 local FarmGround=require("FarmGround")
 local Collision=require("SceneCollision")
+local Catalog=require("CatalogSceneModels")
+local Life=require("CatalogLifeStage")
 local V=D.Vec3
 local Scene={skipDecor={}}
 for _,id in ipairs(Data.skipDecor) do Scene.skipDecor[id]=true end
@@ -37,7 +39,11 @@ function Scene.install(c)
  end
  local placements,detail={},{}
  local function place(spec)
-  local node=assert(D.Model3D(spec.path),spec.path)
+  local node
+  if spec.optional then
+   node=Catalog.read(spec.path)
+   if not node then return end
+  else node=assert(D.Model3D(spec.path),spec.path) end
   if spec.fit then
    local low,high=node:getLocalBoundsMin(),node:getLocalBoundsMax()
    local w,h,d=table.unpack(spec.fit)
@@ -50,10 +56,11 @@ function Scene.install(c)
    fitted.scale=scale;fitted.pos={x-scale*offsetX,y-scale*low.y,z-scale*offsetZ}
    spec=fitted
   end
+  node,spec=Catalog.fit(node,spec)
   node.position=V(table.unpack(spec.pos));node.angleY=spec.yaw
   node.scale=V(spec.scale,spec.scale,spec.scale)
   graph[spec.zone]:addChild(node)
-  placements[#placements+1]={spec=spec,node=node}
+  placements[#placements+1]={spec=spec.collisionSpec or spec,visualSpec=spec,node=node}
   if spec.id=="main-bridge" then c.stoneArch=node end
   local range=spec.detailRange
   if spec.fit then range=math.max(spec.fit[1],spec.fit[2],spec.fit[3])<1 and 11 or 20 end
@@ -72,6 +79,11 @@ function Scene.install(c)
    fitted.path="scene_new/echoes/echo-mooring.glb"
    echoes[1]={root=place(fitted),reach=1.55,aimHeight=.33,edge=.17}
   else place(spec) end
+ end
+ -- Thin stone facing sits on the existing quay's outer curb, beyond the stair tread.
+ for _,x in ipairs({46.055,47.945}) do
+  place({id="quay-side-facing",path="catalog_arch/3D-WAT-003.glb",pos={x,-.036,56.11},
+   yaw=x<47 and 180 or 0,scale=.80,zone="village",optional=true})
  end
  local wx,wz=WestBridge.point(WestBridge.length*.5,0)
  place({id="west-timber-bridge",path="scene_new/props_r04/west-timber-bridge.glb",
@@ -168,6 +180,26 @@ function Scene.install(c)
  function g.map:waterAt(x,z)
   return not Berth.surface(x,z) and waterAt(self,x,z)
  end
+ c.catalogLife=Life.new(graph.village,g)
+ local plants={}
+ if D.Content:exist("verge_plantings/regions.lua") then
+  for _,region in ipairs(require("verge_plantings.regions")) do
+   local node=Catalog.read(region.file)
+   if node then
+    node.visible=false
+    graph.village:addChild(node)
+    plants[#plants+1]=node
+    detail[#detail+1]={node=node,x=region.x,z=region.z,range=region.range,verge=true}
+   end
+   Startup.checkpoint()
+  end
+ end
+ local rich=require("SceneDressingRich").new(graph.village)
+ local prevClear=g.map.clear
+ function g.map:clear(x,z,foot,ignoreScene,...)
+  if not ignoreScene and not c.tactics.b and (foot or 0)<.85 and rich:blocks(x,z,self.data.actor.radius) then return false end
+  return prevClear(self,x,z,foot,ignoreScene,...)
+ end
  local lastStage,lastFolk
  graph.village.visible=true
  local function update()
@@ -196,19 +228,21 @@ function Scene.install(c)
   if draw and left<=0 then
    left=.10
    local eye=g.cam.node.position
+   Life.update(c.catalogLife,eye,not self.tactics.b and not g.story.film)
+   rich:update(eye,self.tactics.b~=nil)
    local fire=hearth.position
    hearth.visible=not self.tactics.b and furnace.visible and
       (eye.x-fire.x)^2+(eye.y-fire.y)^2+(eye.z-fire.z)^2<7^2
    for _,entry in ipairs(detail) do
     local far=entry.node.visible and entry.range+2 or entry.range
     local distance=(eye.x-entry.x)^2+eye.y^2+(eye.z-entry.z)^2
-    local visible=distance<far^2
+    local visible=distance<far^2 and (not entry.verge or not self.tactics.b)
     if visible~=entry.node.visible then entry.node.visible=visible end
    end
   end
  end
  update()
  assert(c.stoneArch,"missing V6 main bridge")
- c.v6Scene={placements=placements,graph=graph,collision=collision,syncStage=update}
+ c.v6Scene={placements=placements,graph=graph,collision=collision,syncStage=update,plants=plants,rich=rich}
 end
 return Scene

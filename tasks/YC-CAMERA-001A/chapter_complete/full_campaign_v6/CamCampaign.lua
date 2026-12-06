@@ -5,6 +5,7 @@ local Dialogue=require("DialogueActors")
 local C=require("registry_data")
 local dock=require("DockBerth")
 local dockApproach=require("DockApproach")
+local canopy=require("CanopyCamera")
 local Guide=require("ExplorationGuide")
 local Campaign={};Campaign.__index=Campaign
 local function pt(x,z,y)return {x,y or 0,z} end
@@ -74,14 +75,9 @@ function Campaign.new(log,savePath)
  local function angles(index,eye,finish,at)
   local q={table.unpack(require("CamShots").shots[index])};q[6],q[7],q[8]=eye,finish,at;h.dir.variants[index]=q
  end
- angles(1,{7.1,7.1,-16.2},{5.3,6.3,-12.2},{.8,2.0,-2.4})
- h.dir.variants[1][4]="城外远景，敌军围攻闭合的城门"
- angles(2,{-7.6,4.30,9.20},{4.0,3.70,8.70},{.10,2.45,-.40})
- h.dir.variants[2][4]="城内横移，主角和守军守住大门"
- angles(3,{1.62,.92,-1.30},{1.50,.86,-1.18},{.13,.50,.29})
+ angles(3,{1.46,.88,-1.36},{1.34,.80,-1.22},{.06,.48,.14})
  angles(4,{-.49,.35,-.55},{-.46,.33,-.53},{0,.045,0})
- angles(6,{-.42,.26,-.49},{-.38,.23,-.44},{0,.018,0})
- angles(8,{-1.2,1.03,1.70},{.75,1.04,1.72},{0,.58,0})
+ angles(6,{-.36,.23,-.43},{-.33,.21,-.39},{0,.015,0})
  angles(7,{-2.9,1.26,3.65},{-2.35,1.22,3.62},{0,.21,0})
  angles(8,{-1.31,.95,2.12},{-1.29,.95,2.12},{-.12,.64,-.05})
  angles(9,{-1.46,.75,1.85},{-1.55,1.00,2.24},{.12,.43,.18})
@@ -108,7 +104,15 @@ function Campaign.new(log,savePath)
   local future=q[2]<=2;D.Director.clearColor=D.Color(future and 0xff8e9ca9 or 0xffd9d5bf);h.s.root.visible=future;g.root.visible=not future
   if not future then
    local a=h.s.hero;a.x,a.z,a.heading=g.map.x,g.map.y,g.angle;a.floorY=g.map.z
-   if q[1]=="07" then dockApproach.reset(self) end
+   if q[1]=="07" or q[1]=="08" then
+    dockApproach.reset(self)
+    local b=h.s.actors.boatman
+    marks.boatman=pt(b.x,b.z,b.floorY or 0)
+    if self.dressing and self.dressing.actors and self.dressing.actors.boatman then
+     local ba=self.dressing.actors.boatman
+     ba.root.visible=true;ba.root.position=D.Vec3(b.x,b.floorY or 0,b.z);ba.root.angleY=math.deg(b.heading or 0)
+    end
+   end
    if q[1]=="09" then
     local duration=dockApproach.beginIntro(self)
     if duration then
@@ -121,7 +125,8 @@ function Campaign.new(log,savePath)
     marks.boatman=pt(b.x,b.z,b.floorY or 0)
     marks.pair=pt((a.x+b.x)/2,(a.z+b.z)/2);a.heading=math.atan(b.x-a.x,b.z-a.z)
     b.heading=math.atan(a.x-b.x,a.z-b.z);h.s:tickActor(b,"listen",0)
-    local e=boatDialogueEye(b.x-a.x,b.z-a.z,q[1]=="11")
+    local frame=self:contactPose(true)
+    local e=frame and {frame[1]-marks.pair[1],frame[2],frame[3]-marks.pair[3]} or boatDialogueEye(b.x-a.x,b.z-a.z,q[1]=="11")
     local shot={table.unpack(q)}
     shot[6]=e;shot[7]={e[1]*.98,e[2]-.025,e[3]*.98};shot[8]={0,.77,0}
     h.dir.shot=shot
@@ -192,13 +197,8 @@ function Campaign:contactPose(useBoatFrame)
  if distance<.12 or distance>4.4 then return end
  local x,z=(root.x+g.map.x)*.5,(root.z+g.map.y)*.5
  local floor=(root.y+g.map.z)*.5
- if useBoatFrame then
-  local e=boatDialogueEye(dx,dz,false)
-  return {x+e[1],floor+e[2],z+e[3],x,floor+.77,z}
- end
  local fx,fz=dx/distance,dz/distance
- local current=self.h.r.pose
- local radius=math.max(2.58,distance*1.02)
+ local sx,sz=-fz,fx
  local best,score
  local function crosses(n,clearance,ex,ez,px,pz)
   if n==root or not n.visible then return false end
@@ -208,19 +208,73 @@ function Campaign:contactPose(useBoatFrame)
  end
  local nearby={self.templeKin,self.dialogueGuest,self.worksiteGuard}
  for _,n in pairs(self.dressing.actors) do nearby[#nearby+1]=n end
- for _,side in ipairs({-1,1}) do
-  local ex,ey,ez=x-fz*radius*side-fx*.58,floor+1.42,z+fx*radius*side-fz*.58
-  if not g.native:hit(ex,ey,ez,root.x,root.y+.86,root.z)
-   and not g.native:hit(ex,ey,ez,g.map.x,g.map.z+.88,g.map.y) then
-   local change=(current[1]-ex)^2+(current[3]-ez)^2
+ local trees={}
+ for id,item in pairs(g.registry.items) do
+  if item.node and item.node.visible and (id:find("tree",1,true) or id:find("willow",1,true) or id:find("canopy",1,true)) then
+   trees[#trees+1]=item.node
+  end
+ end
+ -- Fixed unobstructed two-shot candidates independent of the player's exploration camera angle.
+ local candidates={
+  { 1, 2.35, .42, 1.38,  0},
+  {-1, 2.35, .42, 1.38,  2},
+  { 1, 1.95, .36, 1.36,  6},
+  {-1, 1.95, .36, 1.36,  8},
+  { 1, 2.15, -.45, 1.44, 14},
+  {-1, 2.15, -.45, 1.44, 16},
+  { 1, 1.60, .28, 1.38, 24},
+  {-1, 1.60, .28, 1.38, 26},
+ }
+ -- Decorative tree canopies have no gameplay colliders. Check the actual
+ -- head/chest sightlines and the end of the short dolly on the dock.
+ local function canopyClear(ax,ay,az,ex,ey,ez)
+  local dx,dy,dz=ex-ax,ey-ay,ez-az
+  local d=math.sqrt(dx*dx+dy*dy+dz*dz)
+  return d<.001 or canopy.limit(ax,ay,az,dx/d,dy/d,dz/d,d)>=d-.001
+ end
+ local function boatSightlines(ex,ey,ez)
+  return canopyClear(root.x,root.y+.87,root.z,ex,ey,ez)
+   and canopyClear(g.map.x,g.map.z+.87,g.map.y,ex,ey,ez)
+   and canopyClear(x,floor+.77,z,ex,ey,ez)
+ end
+ local function canFrame(ex,ey,ez)
+  if g.native:hit(ex,ey,ez,root.x,root.y+.86,root.z)
+   or g.native:hit(ex,ey,ez,g.map.x,g.map.z+.88,g.map.y)
+   or g.native:hit(ex,ey,ez,x,floor+.95,z) then return false end
+  return not useBoatFrame or (boatSightlines(ex,ey,ez)
+   and boatSightlines(x+(ex-x)*.98,ey-.025,z+(ez-z)*.98))
+ end
+ local radiusScale=math.max(1,distance/2.4)
+ for _,cand in ipairs(candidates) do
+  local side,rad,shift,eyeH,basePenalty=table.unpack(cand)
+  local r=rad*radiusScale
+  local ex,ey,ez=x+sx*r*side-fx*shift,floor+eyeH,z+sz*r*side-fz*shift
+  if canFrame(ex,ey,ez) then
+   local pen=basePenalty
    for _,n in ipairs(nearby) do
-    if crosses(n.root,.36,ex,ez,root.x,root.z) or crosses(n.root,.36,ex,ez,g.map.x,g.map.y) then change=change+80 end
+    if crosses(n.root,.42,ex,ez,root.x,root.z) or crosses(n.root,.42,ex,ez,g.map.x,g.map.y) then pen=pen+120 end
+   end
+   for _,tr in ipairs(trees) do
+    if (tr.x-ex)^2+(tr.z-ez)^2<2.25^2 or crosses(tr,1.35,ex,ez,x,z) then pen=pen+600 end
    end
    local board=self.dialogueBoard
-   if board and (crosses(board.node,board.radius,ex,ez,root.x,root.z)
-    or crosses(board.node,board.radius,ex,ez,g.map.x,g.map.y)) then change=change+500 end
-   if not score or change<score then best,score={ex,ey,ez,x,floor+.75,z},change end
+   if board and (crosses(board.node,board.radius+.12,ex,ez,root.x,root.z)
+    or crosses(board.node,board.radius+.12,ex,ez,g.map.x,g.map.y)) then pen=pen+500 end
+   if not score or pen<score then best,score={ex,ey,ez,x,floor+.82,z},pen end
   end
+ end
+ if not best and useBoatFrame then
+  -- Prefer a slightly higher or tighter double shot over a foliage-heavy side.
+  for _,height in ipairs({1.63,1.88}) do
+   for _,range in ipairs({2.25,-2.25,1.65,-1.65}) do
+    local ex,ey,ez=x+sx*range-fx*.25,floor+height,z+sz*range-fz*.25
+    if canFrame(ex,ey,ez) then return {ex,ey,ez,x,floor+.82,z} end
+   end
+  end
+ end
+ if not best then
+  -- Safe close elevated fallback so dialogue never stays stuck behind a wall at the player's exploration view.
+  best={x+sx*1.45-fx*.25,floor+1.62,z+sz*1.45-fz*.25,x,floor+.82,z}
  end
  return best
 end

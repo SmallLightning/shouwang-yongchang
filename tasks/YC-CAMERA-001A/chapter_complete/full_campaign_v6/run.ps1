@@ -20,6 +20,10 @@ foreach($file in 'Dora.exe','Font/sarasa-mono-sc-regular.ttf','gamecontrollerdb.
 $baseLua=$base.Replace('\','/')
 $luaOut=$out
 $playModes='play','campaign','homestead','chapter1','chapter2','chapter3','chapter4','epilogue','chapter','battle'
+if($Mode -in $playModes){
+ $titleFile=if($portable){'playdata/GameTitle.txt'}else{'GameTitle.txt'}
+ $gameTitle=(Get-Content -LiteralPath (Join-Path $base $titleFile) -Raw -Encoding UTF8).Trim()
+}
 if(($InputCheck -or ($Mode -notin $playModes -and $Mode -ne 'entrySmoke')) -and $out -cmatch '[^\x00-\x7f]'){
  # Dora's native screenshot writer needs an ASCII path on Windows. Reuse
  # a junction to the evidence directory so screenshots stay in the project.
@@ -68,6 +72,13 @@ if(Test-Path -LiteralPath $rigSpec){
 }
 Add-Type -AssemblyName System.Windows.Forms
 $screen=[Windows.Forms.Screen]::FromPoint([Windows.Forms.Cursor]::Position)
+if(-not $PSBoundParameters.ContainsKey('Width')){
+ $ww=$screen.WorkingArea.Width;$wh=$screen.WorkingArea.Height
+ if($ww -ge 2576 -and $wh -ge 1482){$Width=2560}
+ elseif($ww -ge 1936 -and $wh -ge 1122){$Width=1920}
+ elseif($ww -ge 1616 -and $wh -ge 942){$Width=1600}
+ else{$Width=1280}
+}
 $dm="return {width=$($screen.Bounds.Width),height=$($screen.Bounds.Height),workWidth=$($screen.WorkingArea.Width),workHeight=$($screen.WorkingArea.Height)}"
 [IO.File]::WriteAllText("$cache/Script/DesktopMetrics.lua",$dm)
 [IO.File]::WriteAllText("$cache/Script/LaunchOptions.lua",("return {width=$Width,input="+($InputCheck.IsPresent.ToString().ToLower())+",audioReview='"+$AudioReview+"'}"))
@@ -135,6 +146,7 @@ public static class WindowFrameV5 {
  [DllImport("user32.dll")] static extern int GetWindowLong(IntPtr h,int key);
  [DllImport("user32.dll")] static extern int SetWindowLong(IntPtr h,int key,int style);
  [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h,IntPtr after,int x,int y,int w,int z,uint flags);
+ [DllImport("user32.dll",CharSet=CharSet.Unicode)] public static extern bool SetWindowText(IntPtr h,string text);
  delegate bool EnumCallback(IntPtr h,IntPtr data);
  [DllImport("user32.dll")] static extern bool EnumWindows(EnumCallback callback,IntPtr data);
  [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr h,out uint pid);
@@ -161,10 +173,15 @@ public static class WindowFrameV5 {
  }
 }
 "@
+ $namedWindow=[IntPtr]::Zero
  for($i=0;$i -lt 120 -and -not $proc.HasExited;$i++){
   $proc.Refresh()
   $ownedWindow=[WindowFrameV5]::OwnedWindow($proc.Id)
-  if((Test-Path "$out/window-ready.txt") -and $ownedWindow -ne [IntPtr]::Zero){[WindowFrameV5]::Lock($ownedWindow);break}
+  if((Test-Path "$out/window-ready.txt") -and $ownedWindow -ne [IntPtr]::Zero){
+   [WindowFrameV5]::Lock($ownedWindow)
+   if([WindowFrameV5]::SetWindowText($ownedWindow,$gameTitle)){$namedWindow=$ownedWindow}
+   break
+  }
   Start-Sleep -Milliseconds 75
  }
 }
@@ -179,7 +196,10 @@ if($Mode -in $playModes){
  while(!$proc.WaitForExit(750)){
   $proc.Refresh()
   $ownedWindow=[WindowFrameV5]::OwnedWindow($proc.Id)
-  if($ownedWindow -ne [IntPtr]::Zero){[WindowFrameV5]::Lock($ownedWindow)}
+  if($ownedWindow -ne [IntPtr]::Zero){
+   [WindowFrameV5]::Lock($ownedWindow)
+   if($ownedWindow -ne $namedWindow -and [WindowFrameV5]::SetWindowText($ownedWindow,$gameTitle)){$namedWindow=$ownedWindow}
+  }
  }
 }else{
  $sw=[Diagnostics.Stopwatch]::StartNew()

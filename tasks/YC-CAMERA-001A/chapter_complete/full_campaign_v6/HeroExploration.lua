@@ -5,7 +5,7 @@ local Layer={}
 Layer.__index=Layer
 
 local parts="motion/exploration/"
-local stride={Walk=.8167,Run=.8515,water_walk=1.47}
+local stride={Walk=1.88,Run=2.72,water_walk=2.45}
 local single={Start=.12,Stop=.28,Turn=.40}
 local swingDuration=.38
 local upper={
@@ -293,9 +293,10 @@ function Layer:update(dt)
    self.fullTime=nil
   end
   self.recovery=nil
-  local time=full=="Jump" and jumpTime(c.airAge) or (.16-g.dashTime)/.16*.34
+  local time=full=="Jump" and jumpTime(c.airAge) or clamp((.16-g.dashTime)/.16)*.56
   sample(full,time,self.sampled)
-  mix(self.pose,self.fullFrom,self.sampled,ease(self.fullFade/.08))
+  local fadeDur=full=="dodge_jade" and .03 or .08
+  mix(self.pose,self.fullFrom,self.sampled,ease(self.fullFade/fadeDur))
   self.fullFade=self.fullFade+dt
   if full=="Jump" and self.fullTime and self.fullTime<8/30 and time>=8/30 then
    self.hero:events(self.fullTime,8/30,"Jump")

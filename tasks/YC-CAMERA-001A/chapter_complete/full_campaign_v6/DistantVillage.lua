@@ -1,5 +1,6 @@
 local D=require("Dora")
 local Startup=require("CampaignStartup")
+local Catalog=require("CatalogSceneModels")
 local standing=require("V6BattleScene")
 local Groups={}
 Groups.__index=Groups

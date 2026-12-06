@@ -166,9 +166,11 @@ function D.beginIntro(c)
  local move=D.begin(c,false)
  if not move then return end
  local finalStart=math.max(.78,move.walkEnd-finalCycles*1.16)/move.rate
- if finalStart<=departureTime then return move.duration+4.8 end
- move.edit={phase="depart",elapsed=0,finalStart=finalStart}
- return departureTime+closeTime+move.duration-finalStart
+ -- Start directly at the continuous approach shot so the boatman walks smoothly in without pausing or teleporting.
+ move.time=finalStart
+ move.edit={phase="arrive",elapsed=0,finalStart=finalStart,placed=true,restart=true}
+ D.step(c,0)
+ return move.duration-finalStart
 end
 
 function D.stepIntro(c,dt)
@@ -176,32 +178,15 @@ function D.stepIntro(c,dt)
  local edit=move and move.edit
  if not edit then D.step(c,dt);return end
  edit.elapsed=edit.elapsed+dt
- if edit.phase=="depart" then
-  if edit.elapsed<departureTime then D.step(c,dt)
-  else edit.phase="wake" end
- elseif edit.phase=="wake" then
-  if not edit.placed and edit.elapsed>=departureTime+.25 then
-   -- This time cut belongs to the hero close-up. The renderer hides the boatman
-   -- before his route cursor jumps and restarts the planted gait on the reveal.
-   edit.placed=true
-   move.time=edit.finalStart
-   D.step(c,0)
-  end
-  if edit.elapsed>=departureTime+closeTime then
-   edit.phase="arrive"
-   edit.restart=true
-  end
- else
-  D.step(c,dt)
-  if move.done then
-   local boat=c.h.s.actors.boatman
-   local spawn=require("registry_data").spawn
-   local target=math.atan(spawn[1]-boat.x,spawn[2]-boat.z)
-   local delta=angleDelta(boat.heading,target)
-   local limit=math.pi*dt
-   boat.heading=boat.heading+math.max(-limit,math.min(limit,delta))
-   edit.facingHero=math.abs(delta)<=limit
-  end
+ D.step(c,dt)
+ if move.done then
+  local boat=c.h.s.actors.boatman
+  local spawn=require("registry_data").spawn
+  local target=math.atan(spawn[1]-boat.x,spawn[2]-boat.z)
+  local delta=angleDelta(boat.heading,target)
+  local limit=math.pi*dt
+  boat.heading=boat.heading+math.max(-limit,math.min(limit,delta))
+  edit.facingHero=math.abs(delta)<=limit
  end
 end
 

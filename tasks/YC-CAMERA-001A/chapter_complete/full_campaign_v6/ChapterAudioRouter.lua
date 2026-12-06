@@ -44,6 +44,7 @@ local function record(c,id,reason)
 end
 local function isOneShotMusic(id)
  return id=="MUS_THEME_JADE_CHARGE" or id=="MUS_THEME_JADE_RELEASE" or id=="MUS_THEME_JADE_TAIL"
+  or id=="MUS_THEME_WATER_TOWN_LOOP" or id=="MUS_THEME_WATER_TOWN_LOOP_B"
 end
 local function lane(c,key,id)
  local a=state(c);local old=a.lanes[key]
@@ -71,7 +72,14 @@ local function lane(c,key,id)
   record(c,id,status)
   if not n then return status end
  end
- if old and old.n then old.n:stop(.85);a.voices[#a.voices+1]=old.n end
+ if key=="music" and a.fadingMusic and a.fadingMusic~=old and a.fadingMusic.playing then
+  a.fadingMusic:stop(.18);a.fadingMusic=nil
+ end
+ if old and old.n then
+  old.n:stop(.85)
+  if key=="music" then a.fadingMusic=old.n end
+  a.voices[#a.voices+1]=old.n
+ end
  trace(c,key,id,0)
  a.lanes[key]={id=id,n=n,age=0,path=path}
  return status or "silence"
@@ -131,21 +139,30 @@ function R.update(c,dt,zone)
  if shot=="06" and c.h.dir.elapsed>c.h.dir.shot[5]*.58 and a.lanes.music and a.lanes.music.id=="MUS_THEME_JADE_RELEASE" then
   lane(c,"music","MUS_THEME_JADE_TAIL")
  end
- -- Never allow music to drop into permanent silence if a track ends.
+ -- Alternate ONLY the two daily water-town tracks (ours + teammate's) cleanly & never drop to silence.
  local ml=a.lanes.music
  if ml and ml.id and ml.n and not ml.n.playing then
-  local fallback=c.theme and c.theme~="SILENCE" and ("MUS_THEME_"..c.theme) or "MUS_THEME_WATER_TOWN_LOOP"
-  if isOneShotMusic(fallback) then fallback="MUS_THEME_WATER_TOWN_LOOP" end
+  local fallback
+  if ml.id=="MUS_THEME_WATER_TOWN_LOOP" then fallback="MUS_THEME_WATER_TOWN_LOOP_B"
+  elseif ml.id=="MUS_THEME_WATER_TOWN_LOOP_B" then fallback="MUS_THEME_WATER_TOWN_LOOP"
+  else
+   fallback=c.theme and c.theme~="SILENCE" and ("MUS_THEME_"..c.theme) or "MUS_THEME_WATER_TOWN_LOOP"
+   if isOneShotMusic(fallback) and fallback~="MUS_THEME_WATER_TOWN_LOOP" and fallback~="MUS_THEME_WATER_TOWN_LOOP_B" then
+    fallback="MUS_THEME_WATER_TOWN_LOOP"
+   end
+  end
   lane(c,"music",fallback)
  end
  lane(c,"rewind",shot=="05" and "SFX_REWIND_LOOP" or nil)
- local duck=c.h.dir.active or c.g.story.page=="交谈"
  local gain=c.mix or {music=1,ambient=1,effects=1}
- local music=(duck and .35 or .7)*gain.music
+ -- Do not cut or heavily duck BGM during normal daily dialogue; gentle duck only on major cutscenes.
+ local duckScale=c.h.dir.active and .62 or (c.g.story.page=="交谈" and .84 or 1.0)
+ local music=duckScale*gain.music
  if a.musicLevel~=music then a.musicLevel=music;a.musicBus:fadeVolume(.35,music);trace(c,"music_gain","",music) end
  if a.fxLevel~=gain.effects then a.fxLevel=gain.effects;a.fxBus:fadeVolume(.12,.66*gain.effects) end
  local indoors=zone=="ANCESTRAL_HALL_IN"
- local level=(duck and .5 or 1)*(indoors and .13 or .53)*gain.ambient
+ local ambDuck=c.h.dir.active or c.g.story.page=="交谈"
+ local level=(ambDuck and .5 or 1)*(indoors and .13 or .53)*gain.ambient
  if a.bedLevel~=level then a.bedLevel=level;trace(c,"bed_gain","",level);a.bedBus:fadeVolume(.55,level) end
  local villageSound=c.g.story.page~="声明" and not zone:find("BATTLE") and (not shot or tonumber(shot)>=7)
  local bed=villageSound and (beds[zone] or "AMB_VILLAGE_FAR") or nil

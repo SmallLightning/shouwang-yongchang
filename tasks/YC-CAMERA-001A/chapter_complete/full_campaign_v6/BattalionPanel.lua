@@ -27,8 +27,10 @@ return function(c,pane,button,k)
   if not edit.buffer then edit.buffer=D.Buffer(64);edit.buffer.text=M.name(e,id) end
   T.color(D.Color(0xffdfbc8b),"编辑营名（1-8字）")
   UI.SetNextItemWidth(330*k)
-  UI.PushStyleVar("FramePadding",D.Vec2(12*k,12*k),function()
-   UI.PushStyleColor("FrameBg",D.Color(0xff6d5c4c),function()UI.InputText("##camp_name",edit.buffer)end)
+  UI.PushStyleVar("FramePadding",D.Vec2(12*k,14*k),function()
+   UI.PushStyleColor("FrameBg",D.Color(0xff6d5c4c),function()
+    UI.PushStyleColor("Text",D.Color(0),function()UI.InputText("##camp_name",edit.buffer)end)
+   end)
   end)
   local a,b=UI.GetItemRectMin(),UI.GetItemRectMax()
   local state=c.g.uiState
