@@ -15,7 +15,7 @@ function A.surface(c,zone)
  local g=c.g
  local m=g.map
  local _,bridge=m:bridgeHeight(m.x,m.y)
- if bridge=="main_bridge" then return "STONE" end
+ if bridge=="main_bridge" or g.inside=="smith-main" then return "STONE" end
  if bridge or g.inside then return "WOOD" end
  if m:waterAt(m.x,m.y) then return "WATER" end
  if zone=="DOCK" then return "WOOD" end

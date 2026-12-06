@@ -1,11 +1,15 @@
 local D=require("Dora")
+local Startup=require("CampaignStartup")
 local V=D.Vec3
 local dock=require("DockBerth")
 local boatStation=dock.station
 local A=require("APackActors")
 local Rigid=require("RigidLocomotion")
+local Props=require("RoadProps")
 local Dialogue=require("DialogueActors")
 local book=require("CampaignBook")
+local battleScene=require("V6BattleScene")
+local battleEffect={drill=true,night=true,final=true,fight2=true,fight3=true}
 local Q={};Q.__index=Q
 local scene=require("V6Scene")
 local function mesh(parent,name)
@@ -32,6 +36,7 @@ function Q.new(c)
    if spec.owner then self.trim[#self.trim+1]={n=n,item=assert(c.g.registry.items[spec.owner.."_"..spec.role]),mat=n:getMaterial(0)} end
    if spec.role=="ember" then self.ember=n end
   end
+  Startup.checkpoint()
  end
  self.nodes["moored-skiff"].position=V(table.unpack(dock.skiff))
  for name,a in pairs(c.h.s.actors) do
@@ -42,40 +47,98 @@ function Q.new(c)
  end
  for j,pos in ipairs({{61.9,74.7,"vendor"},{62.0,77.85,"resident"},{64.55,78.7,"farmer"},{146.1,37.2,"instructor"},{146.9,37.6,"instructor"},{147.7,38,"instructor"}}) do
   local a=citizen(c.g.root,pos[3]);a.base=pos;a.root.position=V(pos[1],.03,pos[2]);self.extras[j]=a
-  if j>=4 then
-   local function prop(x,y,z,w,h,d,col)return c.h.s:part(a.right,x,y,z,w,h,d,col) end
-   if j==4 then prop(0,-.28,.04,.024,.49,.04,0x8a623d).angleZ=-15
-   elseif j==5 then prop(0,-.25,0,.035,1.1,.035,0x705942)
-   else prop(0,-.21,.03,.22,.30,.045,0x74624a) end
-  end
+  local prop=({"practice-bow","practice-pole","practice-shield"})[j-3]
+  if prop then a.roadProp=Props.practice(a,prop) end
  end
  self.staticWorld=require("StaticWorld").new(self)
  self.distant=require("DistantVillage").new(self)
  c.log("quality village: A pack named actors; instructor and trainees use their existing render meshes")
  return self
 end
-function Q:battleMode(enable)
- local c=self.c;local b=require("V6BattleScene")
+function Q:prepareBattle()
+ if self.tacticalLoading then return end
+ local state=D.Cache:getLoadState(battleScene.path)
+ if self.tacticalModel or state=="ready" then
+  self.staticWorld:prepareOverview()
+ elseif state=="none" then
+  self.tacticalLoading=true
+  D.thread(function()
+   -- Attach the battle's main batch before starting the optional far variants.
+   D.Cache:loadAsync(battleScene.path)
+   D.sleep()
+   self.tacticalLoading=false
+   self.staticWorld:prepareOverview()
+  end)
+  self.staticWorld:prepareOverview("floor")
+ elseif state=="failed" or state=="cancelled" then
+  self.staticWorld:prepareOverview()
+ end
+end
+local function hideForBattle(self,node)
+ self.saved[#self.saved+1]={node,node.visible}
+ node.visible=false
+end
+function Q:attachTacticalMap()
+ local c=self.c
+ self.distant:update(nil,c.g.map)
+ if not self.tacticalModel then self.tacticalModel=assert(D.Model3D(battleScene.path),battleScene.path) end
+ for _,id in ipairs(battleScene.registry) do hideForBattle(self,c.g.registry.items[id].node) end
+ for _,id in ipairs(battleScene.decor) do hideForBattle(self,self.nodes[id]) end
+ self.batched=self.tacticalModel
+ c.g.root:addChild(self.batched)
+end
+function Q:battleMode(enable,stream)
+ local c=self.c
  if enable then
-  if self.batched then return end
-  self.distant:update(nil,c.g.map)
-  if not self.tacticalModel then self.tacticalModel=assert(D.Model3D(b.path),b.path) end
-  self.batched=self.tacticalModel;c.g.root:addChild(self.batched)
+  if self.inBattle then return end
+  self.inBattle=true
+  self.streamingBattle=stream~=false
   self.saved={}
-  local function hide(n) self.saved[#self.saved+1]={n,n.visible};n.visible=false end
-  for _,id in ipairs(b.registry) do hide(c.g.registry.items[id].node) end
-  for _,id in ipairs(b.decor) do hide(self.nodes[id]) end
-  for _,n in ipairs(self.extras) do hide(n.root) end
-  hide(c.actorRoot)
- elseif self.batched then
-  self.batched:removeFromParent(false);self.batched=nil
+  for _,n in ipairs(self.extras) do hideForBattle(self,n.root) end
+  hideForBattle(self,c.actorRoot)
+  if self.streamingBattle then self:prepareBattle() end
+  if not self.streamingBattle or self.tacticalModel or D.Cache:getLoadState(battleScene.path)=="ready" then
+   self:attachTacticalMap()
+  end
+ elseif self.inBattle then
+  self.distant:update(nil,c.g.map)
+  if self.batched then self.batched:removeFromParent(false);self.batched=nil end
   for _,p in ipairs(self.saved) do p[1].visible=p[2] end
   self.saved=nil
+  self.inBattle=false
+  self.streamingBattle=false
+ end
+end
+function Q:prepareUpcomingBattle()
+ if self.tacticalModel or self.tacticalPreload then return end
+ local s=self.c.g.story
+ if s.page~="探索" and s.page~="交谈" then return end
+ for step=s.step,s.step+2 do
+  local node=s.nodes[step]
+  if node and battleEffect[node[5]] then
+   self.tacticalPreload=true
+   require("BattleField").prepareAssets()
+   self:prepareBattle()
+   return
+  end
  end
 end
 function Q:tick(dt)
- if self.batched then return end
+ if self.inBattle then
+  -- Deployment already has the resident exploration geometry. Replace it
+  -- only after the engine finishes streaming the tactical render batch.
+  if not self.batched then
+   if D.Cache:getLoadState(battleScene.path)=="ready" then self:attachTacticalMap()
+   else
+    local lod=self.c.tactics.lod
+    self.distant:update(self.c.h.r.pose,self.c.g.map,lod and lod.active)
+   end
+  end
+  if self.staticWorld.overviewPending then self.staticWorld:setOverview(true,true) end
+  return
+ end
  local c=self.c;local d=c.h.dir;self.clock=self.clock+dt
+ self:prepareUpcomingBattle()
  self.acc=self.acc+dt
  if self.acc<1/24 and not d.active and not c.dockMove and not c.dockPlaced then return end
  local elapsed=self.acc;self.acc=0;c.dockPlaced=nil

@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "harbor": {
+      "frames": 100,
+      "median_ms": 15.471,
+      "p95_ms": 15.736,
+      "longer_than_33_4": 0,
+      "draws": 49,
+      "triangles": 152749
+    },
+    "orchard": {
+      "frames": 100,
+      "median_ms": 15.502,
+      "p95_ms": 15.766,
+      "longer_than_33_4": 0,
+      "draws": 216,
+      "triangles": 262327
+    },
+    "market": {
+      "frames": 100,
+      "median_ms": 15.51,
+      "p95_ms": 15.708,
+      "longer_than_33_4": 0,
+      "draws": 34,
+      "triangles": 100859
+    },
+    "yard": {
+      "frames": 100,
+      "median_ms": 15.616,
+      "p95_ms": 15.788,
+      "longer_than_33_4": 0,
+      "draws": 120,
+      "triangles": 136225
+    }
+  },
+  "after": {
+    "harbor": {
+      "frames": 100,
+      "median_ms": 15.502,
+      "p95_ms": 15.786,
+      "longer_than_33_4": 0,
+      "draws": 49,
+      "triangles": 171889
+    },
+    "orchard": {
+      "frames": 100,
+      "median_ms": 15.536,
+      "p95_ms": 15.768,
+      "longer_than_33_4": 0,
+      "draws": 216,
+      "triangles": 283453
+    },
+    "market": {
+      "frames": 100,
+      "median_ms": 15.567,
+      "p95_ms": 15.792,
+      "longer_than_33_4": 0,
+      "draws": 34,
+      "triangles": 106601
+    },
+    "yard": {
+      "frames": 100,
+      "median_ms": 15.471,
+      "p95_ms": 15.859,
+      "longer_than_33_4": 0,
+      "draws": 120,
+      "triangles": 160150
+    }
+  }
+}

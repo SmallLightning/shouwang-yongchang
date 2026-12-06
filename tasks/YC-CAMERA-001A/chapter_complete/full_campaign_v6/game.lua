@@ -12,14 +12,11 @@ local function windowPose(part,opened)
     part.node.angleY=part.spec.yaw+part.yaw+(opened and 90 or 0)
 end
 
-local function fadeFacade(self,facade,weight,hidden,inside,cx,cz)
+local function fadeFacade(self,facade,weight,occluded)
     local fading=false
-    local goalAlpha=inside and .08 or .22
     for _,record in ipairs(facade.parts) do
         local role,part=record.role,record.part
-        local near=hidden and (role=="roof" or (role=="front" or role=="door" or role=="window") and cz>0
-            or role=="rear" and cz<0 or role=="left" and cx<0 or role=="right" and cx>0)
-        local goal=near and goalAlpha or 1
+        local goal=occluded and occluded[role] and (role=="door" and .36 or .18) or 1
         local a=part.alpha or 1
         a=a+(goal-a)*weight
         if math.abs(a-goal)<.005 then a=goal end
@@ -33,10 +30,111 @@ local function fadeFacade(self,facade,weight,hidden,inside,cx,cz)
             record.material.baseColor=D.Color((math.floor(a*255)<<24)|0xffffff)
             part.alpha=a
         end
-        if role=="front" then self.doorwork:fadeFrame(facade.id,a,true) end
+        fading=fading or a<1
+    end
+    local frame=self.doorwork.frames[facade.id]
+    if frame then
+        local goal=occluded and occluded.frame and .42 or 1
+        local a=frame.alpha+(goal-frame.alpha)*weight
+        if math.abs(a-goal)<.005 then a=goal end
+        self.doorwork:fadeFrame(facade.id,a,true)
         fading=fading or a<1
     end
     self.facadesFading[facade]=fading or nil
+end
+
+local wallPlanes={{"front",false,1},{"rear",false,-1},{"left",true,-1},{"right",true,1}}
+local actorSamples={.43,.69,.93}
+local roofSides={-1,1}
+local noWallPlanes={}
+local openPostRoles={{"front",1,1},{"left",-1,1},{"rear",-1,-1},{"right",1,-1}}
+
+local function slab(origin,delta,lo,hi)
+    if math.abs(delta)<.00001 then
+        if origin<lo or origin>hi then return math.huge,-math.huge end
+        return -math.huge,math.huge
+    end
+    local a,b=(lo-origin)/delta,(hi-origin)/delta
+    return math.min(a,b),math.max(a,b)
+end
+
+local function traceOpenFrame(b,u,v,dx,dz,p,eye,marks)
+    -- Open roofs have a separate mesh for each corner post.
+    local spanX,spanZ=b.width*.5-.08,b.depth*.5-.08
+    for _,post in ipairs(openPostRoles) do
+        local x,z=spanX*post[2],spanZ*post[3]
+        local ax,bx=slab(u,dx,x-.07,x+.07)
+        local az,bz=slab(v,dz,z-.07,z+.07)
+        local enter,leave=math.max(0,ax,az),math.min(1,bx,bz)
+        if enter<leave then
+            for _,offset in ipairs(actorSamples) do
+                local y=p.y+offset
+                local ay,by=slab(y,eye.y-y,b.plinth,b.eave)
+                if math.max(enter,ay)<math.min(leave,by) then
+                    marks[post[1]]=true
+                    break
+                end
+            end
+        end
+    end
+end
+
+local enclosedGables={["court-main"]=true,["court-side"]=true,house=true,hall=true,smith=true,grain=true,tool=true}
+
+local function cameraOcclusion(self,b,u,v,p,eye)
+    local cx,cz=self.map:localPoint(b,eye.x,eye.z)
+    local dx,dz=cx-u,cz-v
+    local halfW,halfD=b.width*.5,b.depth*.5
+    local across=b.ridgeAxis=="across"
+    local slope=(b.ridge-b.eave)/((across and halfD or halfW)+b.overhang)
+    local door=self.doorwork.byId[b.id]
+    local marks={}
+    local openFrame=b.family=="landing" or b.family=="stall"
+    if openFrame then traceOpenFrame(b,u,v,dx,dz,p,eye,marks) end
+    for _,offset in ipairs(actorSamples) do
+        local y0=p.y+offset
+        local dy=eye.y-y0
+        for _,plane in ipairs(openFrame and noWallPlanes or wallPlanes) do
+            local role,side,sign=table.unpack(plane)
+            local origin,delta,edge=v,dz,halfD
+            local other,otherDelta,limit=u,dx,halfW
+            if side then origin,delta,edge,other,otherDelta,limit=u,dx,halfW,v,dz,halfD end
+            if math.abs(delta)>.00001 then
+                local t=(sign*edge-origin)/delta
+                local cross=other+otherDelta*t
+                local y=y0+dy*t
+                if t>0 and t<1 and math.abs(cross)<=limit and y>=b.plinth then
+                    if y<=b.eave then
+                        local openingTop=door and door.base+door.height or b.plinth+b.doorHeight
+                        if role=="front" and (door or b.family=="tool") and math.abs(cross)<=b.doorWidth*.5 and y<openingTop then
+                            if door and (math.abs(cross)>b.doorWidth*.5-.095 or y>openingTop-.075) then marks.frame=true end
+                        else
+                            marks[role]=true
+                        end
+                    elseif side==across and enclosedGables[b.family] and y<b.ridge-slope*math.abs(cross) then
+                        -- The restored gables share the roof material and fade in the same pass.
+                        marks.roof=true
+                    end
+                end
+            end
+        end
+        local base,run=u,dx
+        if across then base,run=v,dz end
+        for _,sign in ipairs(roofSides) do
+            local denominator=dy+slope*sign*run
+            if math.abs(denominator)>.00001 then
+                local t=(b.ridge-y0-slope*sign*base)/denominator
+                if t>0 and t<1 and (base+run*t)*sign>=0
+                    and math.abs(u+dx*t)<=halfW+b.overhang and math.abs(v+dz*t)<=halfD+b.overhang then
+                    marks.roof=true
+                end
+            end
+        end
+        if door and not marks.door and self.doorwork:trace(p.x,y0,p.z,eye.x,eye.y,eye.z,b.id) then
+            marks.door=true
+        end
+    end
+    return next(marks) and marks
 end
 
 function Game.new(log,savePath)
@@ -141,7 +239,16 @@ function Game:restore()
         x,z=nx,nz
     end
     local foot=map:elevation(x,z)
-    local clear=map:clear(x,z,foot,true)
+    local deck=phase and map.fortDeck and map:fortDeck(x,z)
+    local clear
+    if deck and math.abs(deck-foot)<.001 then
+        -- Loading a saved wall walk has no climb from the current spawn.
+        -- The saved deck must still leave space beneath solid towers and piers.
+        local solid=require("FortWallPhysics").solid(phase,x,z)
+        clear=not solid or solid<=deck+.38
+    else
+        clear=map:clear(x,z,foot,true)
+    end
     if clear and scene then
         local actor=map.data.actor
         if scene:blocker(x,z,foot,actor.radius,actor.height,phase) then
@@ -194,10 +301,22 @@ function Game:doorBuilding()
     local m=self.map
     local nearest,closest=nil,2.4
     for _,b in ipairs(m:buildingCandidates(m.x,m.y)) do
-        if self.doorwork.byId[b.id] then
+        local door=self.doorwork.byId[b.id]
+        if door then
             local x,z=m:entry(b)
             local distance=dist(m.x,m.y,x,z)
-            if distance<=closest then nearest,closest=b,distance end
+            if distance<=closest and math.abs(m.z-door.base)<.55 then
+                -- Test across the full depth of the doorway. A ray that ends
+                -- at the threshold can miss the facade at a grazing angle.
+                local _,front=m:localPoint(b,m.x,m.y)
+                local tx,tz=m:entry(b,front<b.depth*.5 and .36 or -.36)
+                local blocked=false
+                self.native.world:raycast(V(m.x,m.z+.88,m.y),V(tx,door.base+.88,tz),function()
+                    blocked=true
+                    return true
+                end)
+                if not blocked then nearest,closest=b,distance end
+            end
         end
     end
     return nearest
@@ -211,10 +330,16 @@ function Game:operate(feature,doorId,waitForHand)
         return true,b.id,waiting
     end
     local m=self.map;local b=m:closest(m.x,m.y)
-    if not b or not self.registry.items[b.id.."_"..feature] then return false end
-    local ax,az=m:entry(b);if dist(m.x,m.y,ax,az)>2.4 then return false end
+    local part=b and self.registry.items[b.id.."_"..feature]
+    if not part then return false end
+    local ax,az=m:entry(b)
+    if feature=="window" then
+        local hinge=part.spec.position
+        ax,az=hinge[1],hinge[3]
+    end
+    if dist(m.x,m.y,ax,az)>2.4 then return false end
     self.windows[b.id]=not self.windows[b.id]
-    windowPose(self.registry.items[b.id.."_"..feature],self.windows[b.id])
+    windowPose(part,self.windows[b.id])
     return true
 end
 function Game:interact()
@@ -228,27 +353,27 @@ function Game:interact()
     if s.page=="探索" and d<=1.65 and s:act(who) then self.route=nil;return true end
     return false
 end
-function Game:guide(destination)
-    local node=Story.nodes[self.story.step];if not node or self.story.page~="探索" then return false end
+function Game:planGuide(destination,pause)
+    local node=Story.nodes[self.story.step];if not node or self.story.page~="探索" then return nil,false end
     local id=destination or node[2]
     local m=self.map;local target=self:target(id).point
+    local x,z=m.x,m.y
     local path=require("VillagePath")
     if id=="scout" and self.story.step==10 then
         local _,bridge=m:bridgeHeight(m.x,m.y)
-        if bridge=="main_bridge" and dist(m.x,m.y,target[1],target[2])<1.15 then self.route=nil;return true end
-        local points=path.bridgeContact(m,target)
-        self.route=points and {points=points,i=1}
-        return self.route~=nil
+        if bridge=="main_bridge" and dist(x,z,target[1],target[2])<1.15 then return nil,true end
+        local points=path.bridgeContact(m,target,pause)
+        return points and {points=points,i=1},points~=nil
     end
-    if dist(m.x,m.y,target[1],target[2])<1.15 then self.route=nil;return true end
+    if dist(x,z,target[1],target[2])<1.15 then return nil,true end
     local stop=self.story.step<=14 and Stops.key(self.story.step,id)
     if self.story.step>=15 and id=="uncle" and target==C.targets.pei.point then id="pei" end
     local direct=path.walkingSegment
-    if direct(m,m.x,m.y,target[1],target[2]) then self.route={points={target},i=1};return true end
+    if direct(m,x,z,target[1],target[2],pause) then return {points={target},i=1},true end
     if stop then
-        local authored=Stops.guide(m,stop)
-        self.route=authored and path.walkingRoute(m,authored.points,authored.i) or path.walkingRoute(m,{target})
-        return self.route~=nil
+        local authored=Stops.guide(m,stop,pause)
+        local route=authored and path.walkingRoute(m,authored.points,authored.i,pause) or path.walkingRoute(m,{target},nil,pause)
+        return route,route~=nil
     end
     local best,cost
     for _,routes in pairs(Paths) do
@@ -262,21 +387,30 @@ function Game:guide(destination)
         local remaining=0
         for i=#path,1,-1 do
             local a=path[i];if i<#path then remaining=remaining+dist(a[1],a[2],path[i+1][1],path[i+1][2]) end
-            local d=dist(m.x,m.y,a[1],a[2])
-            if d<14 and (not cost or d+remaining<cost) and direct(m,m.x,m.y,a[1],a[2]) then
+            local d=dist(x,z,a[1],a[2])
+            if d<14 and (not cost or d+remaining<cost) and direct(m,x,z,a[1],a[2],pause) then
                 cost=d+remaining;best={points=path,i=i}
             end
         end
     end
-    self.route=best and path.walkingRoute(m,best.points,best.i) or path.walkingRoute(m,{target})
-    return self.route~=nil
+    local route=best and path.walkingRoute(m,best.points,best.i,pause) or path.walkingRoute(m,{target},nil,pause)
+    return route,route~=nil
+end
+function Game:guide(destination)
+    if self.story.page~="探索" or not Story.nodes[self.story.step] then return false end
+    local route,found=self:planGuide(destination)
+    self.route=route
+    return found
 end
 function Game:tick(dt,dx,dz)
     local m,s=self.map,self.story;self.ticks=self.ticks+1
     self.doorwork:update(dt)
     if dx~=0 or dz~=0 then self.route=nil end
     if self.route then
-        local r=self.route;local a=r.points[r.i];local distance=dist(m.x,m.y,a[1],a[2])
+        local r=self.route
+        local road=self.chapterHost and self.chapterHost.road
+        if road then road:detour(r) end
+        local a=r.points[r.i];local distance=dist(m.x,m.y,a[1],a[2])
         local nextPoint=r.points[r.i+1]
         local bypass=nextPoint and distance<.83 and m.waypointOccupied and m:waypointOccupied(a[1],a[2])
             and require("VillagePath").walkingSegment(m,m.x,m.y,nextPoint[1],nextPoint[2])
@@ -330,31 +464,16 @@ function Game:tick(dt,dx,dz)
         if inside then self.inside=b.id end
         local facade=self.facades[b.id]
         facade.checked=self.ticks
-        local cx,cz
-        local hidden=inside
+        local occluded
         if inside or (math.abs(u)<b.width/2+5 and math.abs(v)<b.depth/2+5) then
-            cx,cz=m:localPoint(b,cam.node.position.x,cam.node.position.z)
-            -- Evaluate the actual pitched roof at each footprint sample.
-            if not inside then
-                local across=b.ridgeAxis=="across"
-                local run=(across and b.depth or b.width)/2+b.overhang
-                local slope=(b.ridge-b.eave)/run
-                for i=1,18 do
-                    local ratio=i*.014
-                    local px,pz=u+(cx-u)*ratio,v+(cz-v)*ratio
-                    local y=p.y+.64+(cam.node.position.y-p.y-.64)*ratio
-                    local ridgeDistance=math.abs(across and pz or px)
-                    local roofY=b.ridge-slope*ridgeDistance
-                    if y<roofY and math.abs(px)<b.width/2 and math.abs(pz)<b.depth/2 then hidden=true;break end
-                end
-            end
+            occluded=cameraOcclusion(self,b,u,v,p,cam.node.position)
         end
-        if hidden or self.facadesFading[facade] then
-            fadeFacade(self,facade,weight,hidden,inside,cx,cz)
+        if occluded or self.facadesFading[facade] then
+            fadeFacade(self,facade,weight,occluded)
         end
     end
     for facade in pairs(self.facadesFading) do
-        if facade.checked~=self.ticks then fadeFacade(self,facade,weight,false,false) end
+        if facade.checked~=self.ticks then fadeFacade(self,facade,weight) end
     end
     local old=s.page;s:tick(dt);if old=="演练" and s.page~="演练" then self:save() end
 end

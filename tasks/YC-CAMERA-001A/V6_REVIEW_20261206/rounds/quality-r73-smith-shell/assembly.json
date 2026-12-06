@@ -1,0 +1,76 @@
+{
+  "walls": {
+    "front": {
+      "triangle_count": 284,
+      "bounds_delta_H": [
+        4.7683715642676816e-08,
+        2.6822089826961104e-09,
+        3.814697269177714e-08,
+        -4.7683715642676816e-08,
+        0.0,
+        -4.7683715642676816e-08
+      ]
+    },
+    "left": {
+      "triangle_count": 612,
+      "bounds_delta_H": [
+        4.7683715642676816e-08,
+        2.6822089826961104e-09,
+        -3.814697269177714e-08,
+        -3.814697269177714e-08,
+        0.0,
+        3.814697269177714e-08
+      ]
+    },
+    "right": {
+      "triangle_count": 348,
+      "bounds_delta_H": [
+        3.814697269177714e-08,
+        2.6822089826961104e-09,
+        -3.814697269177714e-08,
+        -4.7683715642676816e-08,
+        0.0,
+        3.814697269177714e-08
+      ]
+    },
+    "rear": {
+      "triangle_count": 672,
+      "bounds_delta_H": [
+        4.7683715642676816e-08,
+        2.6822089826961104e-09,
+        4.7683715642676816e-08,
+        -4.7683715642676816e-08,
+        0.0,
+        -3.814697269177714e-08
+      ]
+    }
+  },
+  "opening_H": {
+    "door": [
+      1.46,
+      1.65
+    ],
+    "vent": [
+      0.5,
+      0.3800000000000001
+    ],
+    "open_section_samples": 1130
+  },
+  "removed_blind_shutters": 360,
+  "batches": {
+    "scene_new/explore-outlying-buildings.glb": {
+      "removed_triangles": 90,
+      "inserted_triangles": 758,
+      "removed_trim_triangles": 360,
+      "atlas_tile_pixels": 384,
+      "preserved_other_triangles": true
+    },
+    "scene_new/tactical-scene.glb": {
+      "removed_triangles": 90,
+      "inserted_triangles": 758,
+      "removed_trim_triangles": 360,
+      "atlas_tile_pixels": 112,
+      "preserved_other_triangles": true
+    }
+  }
+}

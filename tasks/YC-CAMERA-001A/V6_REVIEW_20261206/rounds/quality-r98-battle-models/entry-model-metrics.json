@@ -1,0 +1,2580 @@
+{
+  "results": {
+    "approach-before": {
+      "cold_cache": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 29
+      },
+      "first_approach": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 16.6667,
+          "max": 16.6674
+        },
+        "lua_ms": {
+          "median": 1.0888,
+          "p95": 1.631,
+          "max": 7.3753
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 0.0007,
+          "p95": 0.0011,
+          "max": 0.0017
+        },
+        "frames_over_33_4": 0
+      },
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 51.6907,
+          "p95": 51.6907,
+          "max": 51.6907
+        },
+        "lua_ms": {
+          "median": 39.3927,
+          "p95": 39.3927,
+          "max": 39.3927
+        },
+        "model_ms": {
+          "median": 14.9246,
+          "p95": 14.9246,
+          "max": 14.9246
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 26.0403,
+          "p95": 26.0403,
+          "max": 26.0403
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 91.244,
+          "p95": 91.244,
+          "max": 91.244
+        },
+        "lua_ms": {
+          "median": 86.6222,
+          "p95": 86.6222,
+          "max": 86.6222
+        },
+        "model_ms": {
+          "median": 20.6708,
+          "p95": 20.6708,
+          "max": 20.6708
+        },
+        "overview_ms": {
+          "median": 11.0926,
+          "p95": 11.0926,
+          "max": 11.0926
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 58.7821,
+          "p95": 58.7821,
+          "max": 58.7821
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 26.6849,
+          "p95": 29.6299,
+          "max": 29.6299
+        },
+        "lua_ms": {
+          "median": 3.6015,
+          "p95": 5.8696,
+          "max": 5.8696
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 1.5843,
+          "max": 1.5843
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 1.5843,
+          "max": 1.5843
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 2.9249,
+          "p95": 5.1793,
+          "max": 5.1793
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 29.6171,
+          "max": 36.975
+        },
+        "lua_ms": {
+          "median": 3.3343,
+          "p95": 5.5123,
+          "max": 10.2069
+        },
+        "frames_over_33_4": 2
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "51.69070",
+          "lua_ms": "39.39270",
+          "panel_ms": "8.08260",
+          "voxel_ms": "1.95180",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "14.92460",
+          "models": "98",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "26.04030"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "91.24400",
+          "lua_ms": "86.62220",
+          "panel_ms": "18.13290",
+          "voxel_ms": "14.20410",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "20.67080",
+          "models": "98",
+          "overview_ms": "11.09260",
+          "overview_models": "61",
+          "tactics_ms": "58.78210"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "9.56870",
+          "panel_ms": "0.50160",
+          "voxel_ms": "0.40960",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.48020",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "8.57130"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.73210",
+          "lua_ms": "45.78210",
+          "panel_ms": "1.01570",
+          "voxel_ms": "0.79260",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.66130",
+          "models": "99",
+          "overview_ms": "1.48350",
+          "overview_models": "61",
+          "tactics_ms": "42.13870"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "9.95230",
+          "panel_ms": "0.56090",
+          "voxel_ms": "0.45220",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.40990",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "8.56220"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.47250",
+          "lua_ms": "45.31280",
+          "panel_ms": "1.11740",
+          "voxel_ms": "0.93540",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.88460",
+          "models": "99",
+          "overview_ms": "1.79160",
+          "overview_models": "61",
+          "tactics_ms": "43.08520"
+        }
+      ]
+    },
+    "cache-isolation": {
+      "cold_cache": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "first_approach": null,
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 46.0654,
+          "p95": 46.0654,
+          "max": 46.0654
+        },
+        "lua_ms": {
+          "median": 43.0164,
+          "p95": 43.0164,
+          "max": 43.0164
+        },
+        "model_ms": {
+          "median": 16.5954,
+          "p95": 16.5954,
+          "max": 16.5954
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 128.0,
+          "p95": 128.0,
+          "max": 128.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 29.5338,
+          "p95": 29.5338,
+          "max": 29.5338
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 80.8389,
+          "p95": 80.8389,
+          "max": 80.8389
+        },
+        "lua_ms": {
+          "median": 76.0632,
+          "p95": 76.0632,
+          "max": 76.0632
+        },
+        "model_ms": {
+          "median": 15.1998,
+          "p95": 15.1998,
+          "max": 15.1998
+        },
+        "overview_ms": {
+          "median": 3.6028,
+          "p95": 3.6028,
+          "max": 3.6028
+        },
+        "models": {
+          "median": 97.0,
+          "p95": 97.0,
+          "max": 97.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 55.4747,
+          "p95": 55.4747,
+          "max": 55.4747
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 26.3581,
+          "p95": 29.5221,
+          "max": 29.5221
+        },
+        "lua_ms": {
+          "median": 4.5249,
+          "p95": 6.3183,
+          "max": 6.3183
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.421,
+          "max": 0.421
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.421,
+          "max": 0.421
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.4494,
+          "p95": 5.4251,
+          "max": 5.4251
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 17.5366,
+          "p95": 25.7038,
+          "max": 35.5987
+        },
+        "lua_ms": {
+          "median": 3.3488,
+          "p95": 5.3993,
+          "max": 9.2894
+        },
+        "frames_over_33_4": 1
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "manual-cache",
+          "frame": "0",
+          "frame_ms": "0",
+          "lua_ms": "116.20360",
+          "panel_ms": "0",
+          "voxel_ms": "0",
+          "cache": "ready",
+          "batch": "false",
+          "model_ms": "0",
+          "models": "0",
+          "overview_ms": "0",
+          "overview_models": "0",
+          "tactics_ms": "0"
+        },
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "46.06540",
+          "lua_ms": "43.01640",
+          "panel_ms": "8.73730",
+          "voxel_ms": "2.09820",
+          "cache": "none",
+          "batch": "false",
+          "model_ms": "16.59540",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "29.53380"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "80.83890",
+          "lua_ms": "76.06320",
+          "panel_ms": "10.43530",
+          "voxel_ms": "8.82000",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "15.19980",
+          "models": "97",
+          "overview_ms": "3.60280",
+          "overview_models": "61",
+          "tactics_ms": "55.47470"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.95240",
+          "panel_ms": "0.50840",
+          "voxel_ms": "0.41560",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "3.44250",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.97720"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "49.28430",
+          "lua_ms": "45.80500",
+          "panel_ms": "0.96740",
+          "voxel_ms": "0.79390",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "2.99710",
+          "models": "99",
+          "overview_ms": "1.51080",
+          "overview_models": "61",
+          "tactics_ms": "43.34480"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "11.40260",
+          "panel_ms": "0.53220",
+          "voxel_ms": "0.42800",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.46280",
+          "models": "129",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "10.39630"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.66210",
+          "lua_ms": "45.68770",
+          "panel_ms": "0.95940",
+          "voxel_ms": "0.78450",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.20080",
+          "models": "99",
+          "overview_ms": "2.05510",
+          "overview_models": "61",
+          "tactics_ms": "43.56770"
+        }
+      ]
+    },
+    "approach-candidate": {
+      "cold_cache": {
+        "before-entry": 6,
+        "before-combat": 6,
+        "after-first-frame": 29
+      },
+      "first_approach": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 16.6667,
+          "max": 16.6848
+        },
+        "lua_ms": {
+          "median": 0.9868,
+          "p95": 1.6147,
+          "max": 8.2154
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 0.0007,
+          "p95": 0.0012,
+          "max": 0.0027
+        },
+        "frames_over_33_4": 0
+      },
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 52.1384,
+          "p95": 52.1384,
+          "max": 52.1384
+        },
+        "lua_ms": {
+          "median": 40.6201,
+          "p95": 40.6201,
+          "max": 40.6201
+        },
+        "model_ms": {
+          "median": 15.3584,
+          "p95": 15.3584,
+          "max": 15.3584
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 28.158,
+          "p95": 28.158,
+          "max": 28.158
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 86.8197,
+          "p95": 86.8197,
+          "max": 86.8197
+        },
+        "lua_ms": {
+          "median": 82.334,
+          "p95": 82.334,
+          "max": 82.334
+        },
+        "model_ms": {
+          "median": 20.7941,
+          "p95": 20.7941,
+          "max": 20.7941
+        },
+        "overview_ms": {
+          "median": 10.2835,
+          "p95": 10.2835,
+          "max": 10.2835
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 63.1717,
+          "p95": 63.1717,
+          "max": 63.1717
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 25.588,
+          "p95": 33.3782,
+          "max": 33.3782
+        },
+        "lua_ms": {
+          "median": 3.9299,
+          "p95": 6.1201,
+          "max": 6.1201
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 1.5265,
+          "max": 1.5265
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 1.5265,
+          "max": 1.5265
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.0989,
+          "p95": 5.1146,
+          "max": 5.1146
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 26.6798,
+          "max": 33.5443
+        },
+        "lua_ms": {
+          "median": 3.3205,
+          "p95": 5.2449,
+          "max": 9.9747
+        },
+        "frames_over_33_4": 1
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "52.13840",
+          "lua_ms": "40.62010",
+          "panel_ms": "7.18870",
+          "voxel_ms": "1.85930",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "15.35840",
+          "models": "98",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "28.15800"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "86.81970",
+          "lua_ms": "82.33400",
+          "panel_ms": "10.70050",
+          "voxel_ms": "8.96950",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "20.79410",
+          "models": "98",
+          "overview_ms": "10.28350",
+          "overview_models": "61",
+          "tactics_ms": "63.17170"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "9.98230",
+          "panel_ms": "0.49250",
+          "voxel_ms": "0.39830",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.68090",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "8.96190"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "55.80960",
+          "lua_ms": "51.71150",
+          "panel_ms": "0.95870",
+          "voxel_ms": "0.76930",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.77960",
+          "models": "99",
+          "overview_ms": "1.65600",
+          "overview_models": "61",
+          "tactics_ms": "49.45400"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "11.08150",
+          "panel_ms": "0.53260",
+          "voxel_ms": "0.43500",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.14580",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "10.01130"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "47.84130",
+          "lua_ms": "44.78760",
+          "panel_ms": "1.13730",
+          "voxel_ms": "0.96230",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.85820",
+          "models": "99",
+          "overview_ms": "1.72790",
+          "overview_models": "61",
+          "tactics_ms": "42.61740"
+        }
+      ]
+    },
+    "approach-batch": {
+      "cold_cache": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "first_approach": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 16.6667,
+          "max": 21.405
+        },
+        "lua_ms": {
+          "median": 1.0743,
+          "p95": 1.6267,
+          "max": 16.4582
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 0.0007,
+          "p95": 0.0012,
+          "max": 0.0037
+        },
+        "frames_over_33_4": 0
+      },
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 44.676,
+          "p95": 44.676,
+          "max": 44.676
+        },
+        "lua_ms": {
+          "median": 42.2808,
+          "p95": 42.2808,
+          "max": 42.2808
+        },
+        "model_ms": {
+          "median": 16.0044,
+          "p95": 16.0044,
+          "max": 16.0044
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 28.0432,
+          "p95": 28.0432,
+          "max": 28.0432
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 73.6968,
+          "p95": 73.6968,
+          "max": 73.6968
+        },
+        "lua_ms": {
+          "median": 68.3492,
+          "p95": 68.3492,
+          "max": 68.3492
+        },
+        "model_ms": {
+          "median": 12.2714,
+          "p95": 12.2714,
+          "max": 12.2714
+        },
+        "overview_ms": {
+          "median": 1.842,
+          "p95": 1.842,
+          "max": 1.842
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 49.985,
+          "p95": 49.985,
+          "max": 49.985
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 26.1005,
+          "p95": 31.1956,
+          "max": 31.1956
+        },
+        "lua_ms": {
+          "median": 3.4056,
+          "p95": 4.8533,
+          "max": 4.8533
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.421,
+          "max": 0.421
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.421,
+          "max": 0.421
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 2.8012,
+          "p95": 4.0973,
+          "max": 4.0973
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 27.6829,
+          "max": 36.038
+        },
+        "lua_ms": {
+          "median": 3.4229,
+          "p95": 5.3279,
+          "max": 9.2355
+        },
+        "frames_over_33_4": 2
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "44.67600",
+          "lua_ms": "42.28080",
+          "panel_ms": "8.96570",
+          "voxel_ms": "3.51820",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "16.00440",
+          "models": "98",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "28.04320"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "73.69680",
+          "lua_ms": "68.34920",
+          "panel_ms": "9.76900",
+          "voxel_ms": "7.96560",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "12.27140",
+          "models": "98",
+          "overview_ms": "1.84200",
+          "overview_models": "61",
+          "tactics_ms": "49.98500"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.19800",
+          "panel_ms": "0.51730",
+          "voxel_ms": "0.42130",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.88730",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.15930"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "47.84080",
+          "lua_ms": "45.01200",
+          "panel_ms": "0.93400",
+          "voxel_ms": "0.75480",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.94270",
+          "models": "99",
+          "overview_ms": "1.88310",
+          "overview_models": "61",
+          "tactics_ms": "43.04320"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.04160",
+          "panel_ms": "0.51200",
+          "voxel_ms": "0.41670",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.58950",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.05420"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "50.08970",
+          "lua_ms": "47.08560",
+          "panel_ms": "1.04100",
+          "voxel_ms": "0.78480",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.88560",
+          "models": "99",
+          "overview_ms": "1.61520",
+          "overview_models": "61",
+          "tactics_ms": "43.33270"
+        }
+      ]
+    },
+    "approach-repeat": {
+      "cold_cache": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 29
+      },
+      "first_approach": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 16.6723,
+          "max": 19.3704
+        },
+        "lua_ms": {
+          "median": 1.1396,
+          "p95": 2.8677,
+          "max": 8.9565
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 0.0008,
+          "p95": 0.0018,
+          "max": 0.0025
+        },
+        "frames_over_33_4": 0
+      },
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 48.0169,
+          "p95": 48.0169,
+          "max": 48.0169
+        },
+        "lua_ms": {
+          "median": 36.1258,
+          "p95": 36.1258,
+          "max": 36.1258
+        },
+        "model_ms": {
+          "median": 14.1384,
+          "p95": 14.1384,
+          "max": 14.1384
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 24.9096,
+          "p95": 24.9096,
+          "max": 24.9096
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 83.2667,
+          "p95": 83.2667,
+          "max": 83.2667
+        },
+        "lua_ms": {
+          "median": 79.3334,
+          "p95": 79.3334,
+          "max": 79.3334
+        },
+        "model_ms": {
+          "median": 22.2552,
+          "p95": 22.2552,
+          "max": 22.2552
+        },
+        "overview_ms": {
+          "median": 12.6074,
+          "p95": 12.6074,
+          "max": 12.6074
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 61.8513,
+          "p95": 61.8513,
+          "max": 61.8513
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 26.1118,
+          "p95": 30.6682,
+          "max": 30.6682
+        },
+        "lua_ms": {
+          "median": 3.9226,
+          "p95": 6.5656,
+          "max": 6.5656
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 2.3436,
+          "max": 2.3436
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 2.3436,
+          "max": 2.3436
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.2515,
+          "p95": 5.8211,
+          "max": 5.8211
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 28.2605,
+          "max": 35.2496
+        },
+        "lua_ms": {
+          "median": 3.2678,
+          "p95": 5.4082,
+          "max": 10.6563
+        },
+        "frames_over_33_4": 3
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "48.01690",
+          "lua_ms": "36.12580",
+          "panel_ms": "6.77870",
+          "voxel_ms": "1.60240",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "14.13840",
+          "models": "98",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "24.90960"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "83.26670",
+          "lua_ms": "79.33340",
+          "panel_ms": "9.14390",
+          "voxel_ms": "7.16370",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "22.25520",
+          "models": "98",
+          "overview_ms": "12.60740",
+          "overview_models": "61",
+          "tactics_ms": "61.85130"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.81750",
+          "panel_ms": "0.50440",
+          "voxel_ms": "0.40720",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.16470",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.70350"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "49.04720",
+          "lua_ms": "45.64180",
+          "panel_ms": "1.04960",
+          "voxel_ms": "0.86850",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.74690",
+          "models": "99",
+          "overview_ms": "1.64450",
+          "overview_models": "61",
+          "tactics_ms": "43.55320"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.63410",
+          "panel_ms": "0.49440",
+          "voxel_ms": "0.39550",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.66160",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.62810"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.12440",
+          "lua_ms": "44.78620",
+          "panel_ms": "0.98120",
+          "voxel_ms": "0.80660",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.53650",
+          "models": "99",
+          "overview_ms": "1.49550",
+          "overview_models": "61",
+          "tactics_ms": "42.66470"
+        }
+      ]
+    },
+    "fast-before": {
+      "cold_cache": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 29
+      },
+      "first_approach": null,
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 53.0625,
+          "p95": 53.0625,
+          "max": 53.0625
+        },
+        "lua_ms": {
+          "median": 38.8818,
+          "p95": 38.8818,
+          "max": 38.8818
+        },
+        "model_ms": {
+          "median": 15.542,
+          "p95": 15.542,
+          "max": 15.542
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 128.0,
+          "p95": 128.0,
+          "max": 128.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 27.6175,
+          "p95": 27.6175,
+          "max": 27.6175
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 80.5474,
+          "p95": 80.5474,
+          "max": 80.5474
+        },
+        "lua_ms": {
+          "median": 75.9586,
+          "p95": 75.9586,
+          "max": 75.9586
+        },
+        "model_ms": {
+          "median": 20.9532,
+          "p95": 20.9532,
+          "max": 20.9532
+        },
+        "overview_ms": {
+          "median": 12.3073,
+          "p95": 12.3073,
+          "max": 12.3073
+        },
+        "models": {
+          "median": 97.0,
+          "p95": 97.0,
+          "max": 97.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 59.8087,
+          "p95": 59.8087,
+          "max": 59.8087
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 21.83,
+          "p95": 26.5297,
+          "max": 26.5297
+        },
+        "lua_ms": {
+          "median": 4.0318,
+          "p95": 7.1293,
+          "max": 7.1293
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 1.565,
+          "max": 1.565
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 1.565,
+          "max": 1.565
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.3187,
+          "p95": 6.3807,
+          "max": 6.3807
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 23.3563,
+          "max": 28.0642
+        },
+        "lua_ms": {
+          "median": 3.2298,
+          "p95": 5.7263,
+          "max": 9.5259
+        },
+        "frames_over_33_4": 0
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "53.06250",
+          "lua_ms": "38.88180",
+          "panel_ms": "6.78160",
+          "voxel_ms": "1.63010",
+          "cache": "none",
+          "batch": "false",
+          "model_ms": "15.54200",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "27.61750"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "80.54740",
+          "lua_ms": "75.95860",
+          "panel_ms": "8.74430",
+          "voxel_ms": "7.23240",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "20.95320",
+          "models": "97",
+          "overview_ms": "12.30730",
+          "overview_models": "61",
+          "tactics_ms": "59.80870"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "13.39860",
+          "panel_ms": "0.52100",
+          "voxel_ms": "0.41150",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "5.63170",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "12.42370"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "47.77490",
+          "lua_ms": "44.49840",
+          "panel_ms": "0.94150",
+          "voxel_ms": "0.76740",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "3.02780",
+          "models": "99",
+          "overview_ms": "1.74030",
+          "overview_models": "61",
+          "tactics_ms": "42.52100"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "11.58960",
+          "panel_ms": "0.49480",
+          "voxel_ms": "0.38950",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.70850",
+          "models": "129",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "10.65580"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "49.89990",
+          "lua_ms": "43.84310",
+          "panel_ms": "0.98900",
+          "voxel_ms": "0.79600",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.65890",
+          "models": "99",
+          "overview_ms": "1.59050",
+          "overview_models": "61",
+          "tactics_ms": "41.67780"
+        }
+      ]
+    },
+    "fast-candidate": {
+      "cold_cache": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 29
+      },
+      "first_approach": null,
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 52.2442,
+          "p95": 52.2442,
+          "max": 52.2442
+        },
+        "lua_ms": {
+          "median": 38.1506,
+          "p95": 38.1506,
+          "max": 38.1506
+        },
+        "model_ms": {
+          "median": 14.5467,
+          "p95": 14.5467,
+          "max": 14.5467
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 128.0,
+          "p95": 128.0,
+          "max": 128.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 26.0039,
+          "p95": 26.0039,
+          "max": 26.0039
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 84.3296,
+          "p95": 84.3296,
+          "max": 84.3296
+        },
+        "lua_ms": {
+          "median": 79.8244,
+          "p95": 79.8244,
+          "max": 79.8244
+        },
+        "model_ms": {
+          "median": 21.8127,
+          "p95": 21.8127,
+          "max": 21.8127
+        },
+        "overview_ms": {
+          "median": 12.9043,
+          "p95": 12.9043,
+          "max": 12.9043
+        },
+        "models": {
+          "median": 97.0,
+          "p95": 97.0,
+          "max": 97.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 61.787,
+          "p95": 61.787,
+          "max": 61.787
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 24.3057,
+          "p95": 26.7902,
+          "max": 26.7902
+        },
+        "lua_ms": {
+          "median": 4.2637,
+          "p95": 6.4506,
+          "max": 6.4506
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 2.0197,
+          "max": 2.0197
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 2.0197,
+          "max": 2.0197
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.5394,
+          "p95": 5.7561,
+          "max": 5.7561
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 23.3556,
+          "max": 29.8544
+        },
+        "lua_ms": {
+          "median": 3.3763,
+          "p95": 5.3155,
+          "max": 9.3376
+        },
+        "frames_over_33_4": 0
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "52.24420",
+          "lua_ms": "38.15060",
+          "panel_ms": "6.96820",
+          "voxel_ms": "1.39260",
+          "cache": "none",
+          "batch": "false",
+          "model_ms": "14.54670",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "26.00390"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "84.32960",
+          "lua_ms": "79.82440",
+          "panel_ms": "9.20340",
+          "voxel_ms": "7.34420",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "21.81270",
+          "models": "97",
+          "overview_ms": "12.90430",
+          "overview_models": "61",
+          "tactics_ms": "61.78700"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "12.03580",
+          "panel_ms": "0.50600",
+          "voxel_ms": "0.39950",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "4.10250",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "11.01070"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.71930",
+          "lua_ms": "44.81130",
+          "panel_ms": "0.96020",
+          "voxel_ms": "0.78110",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "2.63060",
+          "models": "98",
+          "overview_ms": "1.55320",
+          "overview_models": "61",
+          "tactics_ms": "42.73490"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "12.37000",
+          "panel_ms": "0.52300",
+          "voxel_ms": "0.42060",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "4.17550",
+          "models": "129",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "11.41830"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.71140",
+          "lua_ms": "45.32380",
+          "panel_ms": "1.20990",
+          "voxel_ms": "1.03270",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.77400",
+          "models": "99",
+          "overview_ms": "1.55530",
+          "overview_models": "61",
+          "tactics_ms": "42.98930"
+        }
+      ]
+    },
+    "fast-batch": {
+      "cold_cache": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 29
+      },
+      "first_approach": null,
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 55.2495,
+          "p95": 55.2495,
+          "max": 55.2495
+        },
+        "lua_ms": {
+          "median": 40.2822,
+          "p95": 40.2822,
+          "max": 40.2822
+        },
+        "model_ms": {
+          "median": 14.2854,
+          "p95": 14.2854,
+          "max": 14.2854
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 128.0,
+          "p95": 128.0,
+          "max": 128.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 28.3397,
+          "p95": 28.3397,
+          "max": 28.3397
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 82.2139,
+          "p95": 82.2139,
+          "max": 82.2139
+        },
+        "lua_ms": {
+          "median": 78.0596,
+          "p95": 78.0596,
+          "max": 78.0596
+        },
+        "model_ms": {
+          "median": 20.7348,
+          "p95": 20.7348,
+          "max": 20.7348
+        },
+        "overview_ms": {
+          "median": 11.7583,
+          "p95": 11.7583,
+          "max": 11.7583
+        },
+        "models": {
+          "median": 97.0,
+          "p95": 97.0,
+          "max": 97.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 60.158,
+          "p95": 60.158,
+          "max": 60.158
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 21.9541,
+          "p95": 24.81,
+          "max": 24.81
+        },
+        "lua_ms": {
+          "median": 4.2501,
+          "p95": 5.5633,
+          "max": 5.5633
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 1.5498,
+          "max": 1.5498
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 1.5498,
+          "max": 1.5498
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.324,
+          "p95": 4.8345,
+          "max": 4.8345
+        },
+        "frames_over_33_4": 0
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 23.6497,
+          "max": 30.2615
+        },
+        "lua_ms": {
+          "median": 3.3058,
+          "p95": 5.4972,
+          "max": 11.8878
+        },
+        "frames_over_33_4": 0
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "55.24950",
+          "lua_ms": "40.28220",
+          "panel_ms": "7.62270",
+          "voxel_ms": "1.90930",
+          "cache": "none",
+          "batch": "false",
+          "model_ms": "14.28540",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "28.33970"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "82.21390",
+          "lua_ms": "78.05960",
+          "panel_ms": "10.34360",
+          "voxel_ms": "8.50210",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "20.73480",
+          "models": "97",
+          "overview_ms": "11.75830",
+          "overview_models": "61",
+          "tactics_ms": "60.15800"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "11.39570",
+          "panel_ms": "0.47440",
+          "voxel_ms": "0.37990",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "3.56330",
+          "models": "128",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "10.46900"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.45410",
+          "lua_ms": "45.31070",
+          "panel_ms": "0.97830",
+          "voxel_ms": "0.80830",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "2.90120",
+          "models": "98",
+          "overview_ms": "1.76870",
+          "overview_models": "61",
+          "tactics_ms": "43.13190"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "13.47380",
+          "panel_ms": "0.49220",
+          "voxel_ms": "0.39270",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.30090",
+          "models": "129",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "12.58520"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "50.70760",
+          "lua_ms": "47.49290",
+          "panel_ms": "0.99040",
+          "voxel_ms": "0.81960",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.92270",
+          "models": "99",
+          "overview_ms": "2.57320",
+          "overview_models": "61",
+          "tactics_ms": "45.12260"
+        }
+      ]
+    },
+    "visual-before": {
+      "cold_cache": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 29
+      },
+      "first_approach": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 16.6667,
+          "max": 16.6667
+        },
+        "lua_ms": {
+          "median": 1.0383,
+          "p95": 1.8501,
+          "max": 6.6724
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 0.0007,
+          "p95": 0.0011,
+          "max": 0.0014
+        },
+        "frames_over_33_4": 0
+      },
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 50.388,
+          "p95": 50.388,
+          "max": 50.388
+        },
+        "lua_ms": {
+          "median": 38.3103,
+          "p95": 38.3103,
+          "max": 38.3103
+        },
+        "model_ms": {
+          "median": 15.3775,
+          "p95": 15.3775,
+          "max": 15.3775
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 26.5685,
+          "p95": 26.5685,
+          "max": 26.5685
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 86.3311,
+          "p95": 86.3311,
+          "max": 86.3311
+        },
+        "lua_ms": {
+          "median": 79.8075,
+          "p95": 79.8075,
+          "max": 79.8075
+        },
+        "model_ms": {
+          "median": 21.9438,
+          "p95": 21.9438,
+          "max": 21.9438
+        },
+        "overview_ms": {
+          "median": 11.7498,
+          "p95": 11.7498,
+          "max": 11.7498
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 61.2931,
+          "p95": 61.2931,
+          "max": 61.2931
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 26.7443,
+          "p95": 33.8308,
+          "max": 33.8308
+        },
+        "lua_ms": {
+          "median": 3.6544,
+          "p95": 6.4655,
+          "max": 6.4655
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 2.6957,
+          "max": 2.6957
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 2.6957,
+          "max": 2.6957
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.0503,
+          "p95": 5.8342,
+          "max": 5.8342
+        },
+        "frames_over_33_4": 1
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 28.4644,
+          "max": 34.4866
+        },
+        "lua_ms": {
+          "median": 3.2393,
+          "p95": 5.436,
+          "max": 11.388
+        },
+        "frames_over_33_4": 2
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "50.38800",
+          "lua_ms": "38.31030",
+          "panel_ms": "7.34450",
+          "voxel_ms": "1.85550",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "15.37750",
+          "models": "98",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "26.56850"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "86.33110",
+          "lua_ms": "79.80750",
+          "panel_ms": "10.56420",
+          "voxel_ms": "8.00160",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "21.94380",
+          "models": "98",
+          "overview_ms": "11.74980",
+          "overview_models": "61",
+          "tactics_ms": "61.29310"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.29420",
+          "panel_ms": "0.66270",
+          "voxel_ms": "0.55220",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.72310",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.07710"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "52.47170",
+          "lua_ms": "49.17840",
+          "panel_ms": "1.13260",
+          "voxel_ms": "0.96060",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.25480",
+          "models": "99",
+          "overview_ms": "1.50950",
+          "overview_models": "61",
+          "tactics_ms": "46.84720"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.08760",
+          "panel_ms": "0.53990",
+          "voxel_ms": "0.43440",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.69150",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.04750"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "49.32930",
+          "lua_ms": "46.01560",
+          "panel_ms": "1.03090",
+          "voxel_ms": "0.79780",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.95260",
+          "models": "99",
+          "overview_ms": "1.49890",
+          "overview_models": "61",
+          "tactics_ms": "43.82880"
+        }
+      ]
+    },
+    "visual-installed": {
+      "cold_cache": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "first_approach": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 16.6667,
+          "max": 20.7564
+        },
+        "lua_ms": {
+          "median": 1.0806,
+          "p95": 1.8503,
+          "max": 15.5045
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 0.0007,
+          "p95": 0.001,
+          "max": 0.0013
+        },
+        "frames_over_33_4": 0
+      },
+      "cold_set_up": {
+        "frame_ms": {
+          "median": 40.7493,
+          "p95": 40.7493,
+          "max": 40.7493
+        },
+        "lua_ms": {
+          "median": 37.9999,
+          "p95": 37.9999,
+          "max": 37.9999
+        },
+        "model_ms": {
+          "median": 14.9414,
+          "p95": 14.9414,
+          "max": 14.9414
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "models": {
+          "median": 98.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "tactics_ms": {
+          "median": 25.6748,
+          "p95": 25.6748,
+          "max": 25.6748
+        },
+        "frames_over_33_4": 1
+      },
+      "cold_engagement": {
+        "frame_ms": {
+          "median": 72.5125,
+          "p95": 72.5125,
+          "max": 72.5125
+        },
+        "lua_ms": {
+          "median": 67.7,
+          "p95": 67.7,
+          "max": 67.7
+        },
+        "model_ms": {
+          "median": 11.638,
+          "p95": 11.638,
+          "max": 11.638
+        },
+        "overview_ms": {
+          "median": 2.0016,
+          "p95": 2.0016,
+          "max": 2.0016
+        },
+        "models": {
+          "median": 97.0,
+          "p95": 97.0,
+          "max": 97.0
+        },
+        "overview_models": {
+          "median": 61.0,
+          "p95": 61.0,
+          "max": 61.0
+        },
+        "tactics_ms": {
+          "median": 50.6643,
+          "p95": 50.6643,
+          "max": 50.6643
+        },
+        "frames_over_33_4": 1
+      },
+      "next_nine": {
+        "frame_ms": {
+          "median": 29.5165,
+          "p95": 37.3674,
+          "max": 37.3674
+        },
+        "lua_ms": {
+          "median": 4.2282,
+          "p95": 5.5145,
+          "max": 5.5145
+        },
+        "model_ms": {
+          "median": 0.0,
+          "p95": 0.4689,
+          "max": 0.4689
+        },
+        "overview_ms": {
+          "median": 0.0,
+          "p95": 0.4689,
+          "max": 0.4689
+        },
+        "models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "overview_models": {
+          "median": 0.0,
+          "p95": 8.0,
+          "max": 8.0
+        },
+        "tactics_ms": {
+          "median": 3.4208,
+          "p95": 4.7324,
+          "max": 4.7324
+        },
+        "frames_over_33_4": 2
+      },
+      "all_battle": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 28.4344,
+          "max": 40.0178
+        },
+        "lua_ms": {
+          "median": 3.3047,
+          "p95": 5.5007,
+          "max": 9.2938
+        },
+        "frames_over_33_4": 8
+      },
+      "all_entry": [
+        {
+          "round": "1",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "40.74930",
+          "lua_ms": "37.99990",
+          "panel_ms": "7.66070",
+          "voxel_ms": "1.51320",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "14.94140",
+          "models": "98",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "25.67480"
+        },
+        {
+          "round": "1",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "72.51250",
+          "lua_ms": "67.70000",
+          "panel_ms": "9.27680",
+          "voxel_ms": "7.52310",
+          "cache": "loading",
+          "batch": "false",
+          "model_ms": "11.63800",
+          "models": "97",
+          "overview_ms": "2.00160",
+          "overview_models": "61",
+          "tactics_ms": "50.66430"
+        },
+        {
+          "round": "2",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "11.79670",
+          "panel_ms": "0.57860",
+          "voxel_ms": "0.46130",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.37970",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "10.42270"
+        },
+        {
+          "round": "2",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "48.15930",
+          "lua_ms": "44.73220",
+          "panel_ms": "0.96270",
+          "voxel_ms": "0.78380",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.72550",
+          "models": "99",
+          "overview_ms": "1.57970",
+          "overview_models": "61",
+          "tactics_ms": "42.68400"
+        },
+        {
+          "round": "3",
+          "stage": "setup",
+          "frame": "1",
+          "frame_ms": "16.66670",
+          "lua_ms": "10.34060",
+          "panel_ms": "0.48490",
+          "voxel_ms": "0.39140",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "2.81940",
+          "models": "99",
+          "overview_ms": "0.00000",
+          "overview_models": "0",
+          "tactics_ms": "9.26670"
+        },
+        {
+          "round": "3",
+          "stage": "start",
+          "frame": "1",
+          "frame_ms": "49.45130",
+          "lua_ms": "46.55220",
+          "panel_ms": "1.15260",
+          "voxel_ms": "0.82820",
+          "cache": "ready",
+          "batch": "true",
+          "model_ms": "3.16930",
+          "models": "99",
+          "overview_ms": "1.62040",
+          "overview_models": "61",
+          "tactics_ms": "44.23830"
+        }
+      ]
+    }
+  },
+  "matched_combat_frames": {
+    "approach-before:approach-candidate": 555,
+    "approach-repeat:approach-batch": 555,
+    "fast-before:cache-isolation": 555,
+    "fast-before:fast-candidate": 555,
+    "fast-before:fast-batch": 555,
+    "visual-before:visual-installed": 555
+  }
+}

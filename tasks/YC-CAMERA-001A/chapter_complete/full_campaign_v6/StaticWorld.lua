@@ -1,7 +1,12 @@
 -- Immutable visual batches share the collision/interaction registry with their source nodes.
 local D = require("Dora")
+local Startup = require("CampaignStartup")
 local StaticWorld = {}
 StaticWorld.__index = StaticWorld
+local overviewPaths = {
+ ["scene_new/static-decor.glb"] = "scene_new/overview-static-decor.glb",
+ ["scene_new/static-floor.glb"] = "scene_new/overview-static-floor.glb",
+}
 
 function StaticWorld:originals(enabled)
  for _,group in ipairs(self.groups) do
@@ -20,6 +25,46 @@ function StaticWorld:compound(root,name,parts)
  root:addChild(mesh)
  self.groups[#self.groups+1] = {mesh=mesh,nodes=parts,intact=true}
  for _,n in ipairs(parts) do n.visible=false end
+end
+
+function StaticWorld:prepareOverview(only)
+ for _,group in ipairs(self.groups) do
+  local path = group.overviewPath
+  if path and (not only or path==overviewPaths["scene_new/static-"..only..".glb"])
+   and D.Cache:getLoadState(path) == "none" then
+   D.thread(function() D.Cache:loadAsync(path) end)
+  end
+ end
+end
+
+function StaticWorld:setOverview(enabled,deferred)
+ local pending=false
+ for _,group in ipairs(self.groups) do
+  if group.intact and group.overviewPath then
+   if enabled and not group.overview then
+    local state=D.Cache:getLoadState(group.overviewPath)
+    if not deferred or state=="ready" then
+     local model = D.Model3D(group.overviewPath)
+     if model then
+      model.visible = false
+      group.source.parent:addChild(model)
+      group.overview = model
+     else
+      group.overviewPath = nil
+     end
+    else
+     pending=pending or state=="none" or state=="loading"
+    end
+   end
+   local mesh = (enabled and group.overview) or group.source
+   if mesh ~= group.mesh then
+    mesh.visible = group.mesh.visible
+    group.mesh.visible = false
+    group.mesh = mesh
+   end
+  end
+ end
+ self.overviewPending=pending
 end
 
 function StaticWorld.new(dressing)
@@ -41,7 +86,9 @@ function StaticWorld.new(dressing)
    local mesh = D.Model3D(spec.path)
    if mesh then
     reg.root:addChild(mesh)
-    local group = {mesh=mesh,nodes=nodes,intact=true}
+    local path = overviewPaths[spec.path]
+    local group = {mesh=mesh,nodes=nodes,intact=true,source=mesh,
+                   overviewPath=path and D.Content:exist(path) and path or nil}
     self.groups[#self.groups+1] = group
     for i,n in ipairs(nodes) do
      n.visible = false
@@ -49,6 +96,7 @@ function StaticWorld.new(dressing)
     end
    end
   end
+  Startup.checkpoint()
  end
  reg.beforeReplace = function(id)
   local group = self.byId[id]

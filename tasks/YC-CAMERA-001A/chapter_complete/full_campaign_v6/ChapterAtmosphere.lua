@@ -1,5 +1,7 @@
 local D=require("Dora")
+local Startup=require("CampaignStartup")
 local V=D.Vec3
+local FortSurface=require("FortSurface")
 local W={}
 local HALO_NEAR,HALO_FAR=32,64
 
@@ -34,6 +36,7 @@ function W.install(c)
  local lighting=require("NaturalLighting").install(c,root)
  c.sky=skyLayer;c.hazeNode=veil;c.weatherRoot=root
  local roofSmoke=require("RoofSmoke").install(c,root)
+ Startup.checkpoint()
  local birds,lamps={},{}
  local farWater=mesh("river-far",0,0,0,1);farWater.visible=true
  for i=1,3 do birds[i]=mesh("bird",55,8,64,1.2) end
@@ -41,12 +44,14 @@ function W.install(c)
  local function lamp(x,y,z,id,tags)
   local n=mesh(id,x,y,z,1.4);n.visible=false
   local glow=mesh("lamplight",x,y+.05,z+.09,1.3);glow.visible=false
-  local mount
+  local mount,wallCell
   if tags=="wall" then
-   mount=assert(D.Model3D("PLACEHOLDER_unit.glb"));root:addChild(mount);mount.scale=V(.13,.52,.13)
-   mount:getMaterial(0).baseColor=D.Color(0xff74513c)
+   mount=assert(D.Model3D("scene_new/props_r04/fort-torch-support.glb"))
+   root:addChild(mount)
+   -- Each support belongs to the same wall section throughout construction.
+   wallCell=assert(FortSurface.nearest(x,z,"fort"))
   end
-  lamps[#lamps+1]={n=n,tags=tags,kind=id,glow=glow,x=x,z=z,mount=mount}
+  lamps[#lamps+1]={n=n,tags=tags,kind=id,glow=glow,x=x,z=z,mount=mount,wallCell=wallCell}
  end
  for j=-2,2 do lamp(estate.x+j*1.28,1.1,estate.z+1.2,"lantern","home") end
  for _,j in ipairs({-2,-1,1,2}) do lamp(estate.x+j*1.38,1.22,estate.z+.39,"casement","home") end
@@ -107,10 +112,12 @@ function W.install(c)
   for _,l in ipairs(lamps) do
    local n=l.n;n.visible=glow>.08 and (l.tags=="home" and home or l.tags=="wall" and not home)
    if l.tags=="wall" and stage~=l.stage then
-    l.stage=stage;local geom=require("FortSurface");local cell=geom.nearest(l.x,l.z,stage)
-    l.mounted=cell~=nil
-    if cell then
-     local floor=geom.height(cell,stage);l.mount.position=V(cell[1],floor+.26,cell[2])
+    l.stage=stage
+    local cell=l.wallCell
+    local floor=FortSurface.height(cell,stage)
+    l.mounted=floor~=nil
+    if floor then
+     l.mount.position=V(cell[1],floor,cell[2])
      n.position=V(cell[1],floor+.58,cell[2]);l.glow.position=V(n.x,n.y+.18,n.z)
     end
    end

@@ -2,6 +2,7 @@ local Type=require("ReadableType")
 -- 《守望·永昌》Dora SSR 1.10.2 全屏满幅扩展功能界面（严格对齐 HTML 原型 1920x1080 比例与大按钮尺寸）
 local D = require("Dora")
 local Style=require("VoxelStyle")
+local Guide=require("ExplorationGuide")
 local UI = require("ImGui")
 
 local M = {}
@@ -335,7 +336,7 @@ function M.new(g, uiState, styledBtn)
                         if st.codexIdx==1 then Type.wrap("史事与演绎 · 王沛、王德殉国与筑堡结局固定。")
                         elseif st.codexIdx==2 then Type.wrap(g.story.optional.folk and "已解锁 · 宁村来客的巡游、拼字龙灯与百家宴。宁村所城另有历史脉络。" or "第四章听宁村来客讲述独立信俗。汤和并非永昌堡建造者。")
                         elseif st.codexIdx==3 then
-                            for i,echo in ipairs(require("VillageStories").echoes) do if (g.story.estate or {})["echo"..i] then Type.wrap(echo[1].." · "..echo[3]) end end
+                            for i,echo in ipairs(require("VillageStories").echoes) do if (g.story.estate or {})["echo"..i] then Type.wrap(echo[1].." · "..echo[2]) end end
                         end
                     else
                     if st.codexTab == "兵书" then
@@ -411,12 +412,9 @@ function M.new(g, uiState, styledBtn)
                         local destPt=require("Atlas").point(g,uiState.nav)
                         local id=require("Atlas").links[uiState.nav] or uiState.nav
                         if uiState.nav=="market" or uiState.nav=="restaurant" or uiState.nav=="villa" or uiState.nav=="shop" or g.story.optional.atHome then
-                            if destPt then
-                                local route=require("VillagePath").find(g.map,g.map.x,g.map.y,destPt[1],destPt[2])
-                                g.route=route and {points=route,i=1} or {points={{g.map.x,g.map.y},{destPt[1],destPt[2]}},i=1}
-                                g.chapterHost.heldRoute=nil
-                            end
-                        elseif require("registry_data").targets[id] then g:guide(id) end
+                            if destPt then Guide.request(g.chapterHost,nil,destPt) end
+                        elseif require("registry_data").targets[id] then Guide.request(g.chapterHost,id)
+                        elseif destPt then Guide.request(g.chapterHost,nil,destPt) end
                         g.chapterHost.h.ui:setPage("hud");uiState.overlay=nil
                     end, px(396), py(50))
                 end)

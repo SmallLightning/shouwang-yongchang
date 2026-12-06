@@ -1,0 +1,10 @@
+case	pass	detail
+push-pull-wheel-grip	true	path 0.5300 to 2.1700 H; max wheel error 0.000005 rad; grip offset error 0.000002 H
+moving-camera	false	matching native ray hits 0/20
+grips	false	visible handle 94.6502 49.1920
+ahead-clearance	false	nearest bed gap -0.1260 H (player radius 0.2700 H)
+obstruction-capture	true	captured cart and stationary player from the common camera
+restart	true	cart displacement after player left 1.0117 H
+guide-round-grips	true	waypoints=3 guide-cleared=true distance=1.0036 H
+carter-action	true	rope check is offered beside the worker
+inactive-no-ghost	true	neither the cart nor its collider remains on day 8

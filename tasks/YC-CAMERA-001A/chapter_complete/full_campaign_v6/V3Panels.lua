@@ -18,9 +18,9 @@ function P.draw(c,pane,button,k)
  elseif menu=="decor" then
   pane("garden_tray",180,894,1570,178,function()
    for j,set in ipairs(studio.groups) do if j>1 then UI.SameLine() end;btn(set[1],function()h.category=j;h.piece=set[2][1];h.moveFrom=nil end,207,(h.category or 1)==j) end
-   UI.SameLine();btn("收回",function()studio.furn(c,"recover")end,136);UI.SameLine();btn("撤销",function()studio.furn(c,"undo")end,136);UI.SameLine();btn("保存退出",function()c.g:save();c.homeMenu=nil end,172)
+   UI.SameLine();btn("收回",function()studio.furn(c,"recover")end,136);UI.SameLine();btn("撤销",function()studio.furn(c,"undo")end,136);UI.SameLine();btn("保存退出",function()if studio.save(c) then c.homeMenu=nil end end,172)
    for n,id in ipairs(studio.groups[h.category or 1][2]) do if n>1 then UI.SameLine() end;btn(E.furniture[id].." ×"..(e["furn"..id] or 0),function()h.piece=id;h.moveFrom=nil end,180,h.piece==id) end
-   T.text((h.moveFrom and "移动家具" or "点击放置或选取家具").."　R 旋转　WASD 平移　右键环视　滚轮缩放")
+   T.text(h.message or (h.moveFrom and "移动家具" or "点击放置或选取家具").."　R 旋转　WASD 平移　右键环视　滚轮缩放")
   end);return true
  elseif menu=="restaurant" then
   pane("kitchen",1240,80,656,640,function()
@@ -51,7 +51,10 @@ function P.draw(c,pane,button,k)
   pane("village_board",1240,80,656,476,function()
    T.color(D.Color(0xffdfbc8b),menu=="board" and "水乡告示栏" or stories.jobs[h.pick][1])
    if menu=="board" then for j,v in ipairs(stories.jobs) do local state=e["job"..j] or 0
-    btn(v[1].."　"..({"揭榜","已应约","已结","已结"})[state+1],function()if state==0 then e["job"..j]=1;c.g:save() end;h.message=v[3] end)
+    btn(v[1].."　"..({"揭榜","已应约","已结","已结"})[state+1],function()
+     if state==0 and not stories.accept(c,j) then h.message="暂未能记下这条委托。";return end
+     h.message=v[3]
+    end)
    end else local j=h.pick;T.wrap(stories.jobs[j][3]);if e["job"..j]==1 then for k,opt in ipairs(stories.jobs[j][4]) do btn(opt[1],function()stories.choose(c,j,k)end) end end end
    if h.message then T.wrap(h.message) end;btn("收起",function()c.homeMenu=nil end)
   end);return true

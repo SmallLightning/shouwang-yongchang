@@ -1,0 +1,18 @@
+case	pass	detail
+first-bed	true	closest reachable bed selected from the aisle
+courtyard-wall	false	the west wall is between the player and plot 1
+high-foot	false	player feet 1.80 H above the bed
+bed-interior	false	player overlaps the physical bed foundation
+solid-blocker	false	actual Dora physics box obscures plot 1
+return-aisle	true	valid option after clearing the line
+stale-offer	false	cached action invoked after leaving the garden
+open-menu	true	opened plot 1 from an unobstructed aisle
+sow	true	sowed Chinese greens in plot 1
+water	true	watering schedules ripeness
+unripe	true	premature harvest refused
+failed-checkpoint	false	failed save leaves the crop and inventory intact
+stale-menu	false	existing garden menu does not act after leaving
+harvest	true	ripe crop harvested once, inventory credited
+reload	true	saved and restored actual harvest
+walk-row-aisle	true	player movement across the aisle 88.790 target 88.730; lateral deviation 0.000
+walk-column-aisle	true	player movement across the aisle 40.802 target 40.780; lateral deviation 0.000

@@ -1,0 +1,29 @@
+{
+  "render_check": {
+    "source_isolated_pixels": 735,
+    "matching_removed_geometry": 735
+  },
+  "paths": {
+    "walk_passes": 12,
+    "dry_ticks": 4708,
+    "maximum_rise_H": 0.030887,
+    "maximum_lane_drift_H": 0.197641,
+    "ferry_route_samples": 1081,
+    "main_channel_samples": 20,
+    "west_channel_samples": 25
+  },
+  "baseline": {
+    "frames": 100,
+    "p95_ms": 16.01293,
+    "draws": 77.0,
+    "triangles": 190435,
+    "over_33_4_ms": 0
+  },
+  "after": {
+    "frames": 100,
+    "p95_ms": 15.84701,
+    "draws": 77.0,
+    "triangles": 189923,
+    "over_33_4_ms": 0
+  }
+}

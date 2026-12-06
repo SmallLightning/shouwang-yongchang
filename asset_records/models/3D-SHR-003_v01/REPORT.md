@@ -27,6 +27,6 @@ NPC-009 v08 的六个成品槽位仍用原定义。本地候选提取人体模�
 - 五套均在 Dora 1.10.2.7 中独立加载。统一 1H、鞋底 Y=0、视觉朝向运行 +Z。带具近景播放中立、屈肘及转腕。方杆随右腕，浅盘水平。松手走步按 NPC-009 v08 的 0.48276H/s 实际前移约 1.3H。卸具两套完成加载和 WristFit 播放检查。带具走步、其他体型以及正式地图接入尚待验。
 - 方杆与浅盘是触点试具。手部模块的肤底沿用母体，原木贴图仅用于可拆卸试具。
 
-[模块目录](modules/README.md) · [R1 装配检查](ASSEMBLY_QA.json) · [GLB 检查](GLB_QA.json) · [Dora 运行记录](evidence\dora-r01/DORA_RUNTIME.json) · [实机演示](evidence\dora-r01/DORA_DEMO.mp4) · [参考分板和提示词](reference/REFERENCE_PROMPT.md)
+[模块目录](modules/README.md) · [R1 装配检查](ASSEMBLY_QA.json) · [GLB 检查](GLB_QA.json) · [Dora 运行记录](evidence\dora-r01/DORA_RUNTIME.json) · [Dora 手持道具定帧](evidence/dora-r01/frames/DORA_PROPS.png) · [参考分板和提示词](reference/REFERENCE_PROMPT.md)
 
 [手型库可编辑源](source/HandLibrary.bbmodel) · [腕袖及握持近景](evidence/blockbench/WRIST_FIT.png) · [复装说明](r1_fit/README.md) · [来源与授权](PROVENANCE.md) · [文件 SHA-256](SHA256SUMS.txt)

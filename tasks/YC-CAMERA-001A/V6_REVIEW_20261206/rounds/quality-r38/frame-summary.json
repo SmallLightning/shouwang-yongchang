@@ -1,0 +1,94 @@
+{
+  "canopy-before": {
+    "yard-turn": {
+      "frames": 230,
+      "frame_p95_ms": 23.211,
+      "lua_p95_ms": 1.551,
+      "over_33_4_ms": 0,
+      "median_draws": 224.0
+    },
+    "yard-ground-turn": {
+      "frames": 230,
+      "frame_p95_ms": 16.669,
+      "lua_p95_ms": 1.34,
+      "over_33_4_ms": 0,
+      "median_draws": 65.0
+    },
+    "dock-turn": {
+      "frames": 230,
+      "frame_p95_ms": 16.668,
+      "lua_p95_ms": 2.001,
+      "over_33_4_ms": 0,
+      "median_draws": 95.0
+    }
+  },
+  "canopy-after": {
+    "yard-turn": {
+      "frames": 230,
+      "frame_p95_ms": 22.751,
+      "lua_p95_ms": 1.546,
+      "over_33_4_ms": 0,
+      "median_draws": 215.5
+    },
+    "yard-ground-turn": {
+      "frames": 230,
+      "frame_p95_ms": 16.667,
+      "lua_p95_ms": 1.365,
+      "over_33_4_ms": 0,
+      "median_draws": 65.0
+    },
+    "dock-turn": {
+      "frames": 230,
+      "frame_p95_ms": 16.667,
+      "lua_p95_ms": 1.751,
+      "over_33_4_ms": 0,
+      "median_draws": 94.0
+    }
+  },
+  "bench-before": {
+    "dock": {
+      "frames": 480,
+      "frame_p95_ms": 16.667,
+      "lua_p95_ms": 1.733,
+      "over_33_4_ms": 0,
+      "median_draws": 88.0
+    },
+    "market": {
+      "frames": 480,
+      "frame_p95_ms": 16.667,
+      "lua_p95_ms": 1.812,
+      "over_33_4_ms": 0,
+      "median_draws": 122.0
+    },
+    "siege": {
+      "frames": 555,
+      "frame_p95_ms": 23.498,
+      "lua_p95_ms": 10.237,
+      "over_33_4_ms": 0,
+      "median_draws": 269
+    }
+  },
+  "bench-after": {
+    "dock": {
+      "frames": 480,
+      "frame_p95_ms": 16.667,
+      "lua_p95_ms": 1.91,
+      "over_33_4_ms": 0,
+      "median_draws": 88.0
+    },
+    "market": {
+      "frames": 480,
+      "frame_p95_ms": 16.667,
+      "lua_p95_ms": 1.91,
+      "over_33_4_ms": 0,
+      "median_draws": 122.0
+    },
+    "siege": {
+      "frames": 555,
+      "frame_p95_ms": 22.565,
+      "lua_p95_ms": 9.8,
+      "over_33_4_ms": 0,
+      "median_draws": 269
+    }
+  }
+}

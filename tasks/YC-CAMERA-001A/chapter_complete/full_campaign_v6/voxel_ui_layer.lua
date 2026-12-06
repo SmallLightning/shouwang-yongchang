@@ -60,9 +60,13 @@ local function drawSteppedBox(dn, x, y, w, h, argb, hiCol)
     end
 end
 
+local function boardFontSize(view, size)
+    local base=math.min(view.width/1920,view.height/1080)
+    return math.floor(size*(size<=26 and 1.36 or 1.08)*math.max(1,.75/base)+.5)
+end
+
 local function addLabel(parent, text, size, x, y, argb, anchorX, anchorY, maxW)
-    local base=math.min(D.View.size.width/1920,D.View.size.height/1080)
-    size=math.floor(size*(size<=26 and 1.36 or 1.08)*math.max(1,.75/base)+.5)
+    size=boardFontSize(D.View.size,size)
     local sh = D.Label("sarasa-mono-sc-regular", size)
     sh.text = text
     sh.color = D.Color(0xB0140E08)
@@ -478,6 +482,51 @@ function M.new(g)
     local lastKey = ""
     local lastPage = ""
     local talkAge = 1.0
+    local warmKey,warmJobs,warmIndex,warmLabel,warmSize
+    -- A detached label puts a few glyphs per frame into Dora's font cache.
+    local function warmBattleText(view,tactics,name)
+        local battle=tactics.b
+        if not battle then return end
+        local heading=boardFontSize(view,27)
+        local stamina=boardFontSize(view,25)
+        local control=boardFontSize(view,19)
+        local jade=boardFontSize(view,18)
+        local zones=table.concat(battle.zones)
+        local key=("%d/%d/%d/%d/%s/%s"):format(heading,stamina,control,jade,name,zones)
+        if warmKey~=key then
+            warmKey,warmJobs,warmIndex,warmLabel,warmSize=key,{},1,nil,nil
+            local numbers="0123456789"
+            local function queue(size, sample)
+                local seen,chunk,length={},"",0
+                for _,cp in utf8.codes(sample) do
+                    if not seen[cp] then
+                        seen[cp]=true
+                        chunk,length=chunk..utf8.char(cp),length+1
+                        if length==6 then
+                            warmJobs[#warmJobs+1]={size,chunk}
+                            chunk,length="",0
+                        end
+                    end
+                end
+                if length>0 then warmJobs[#warmJobs+1]={size,chunk} end
+            end
+            queue(heading,"第 / 波 · 回溯交战击退敌情"..zones..numbers)
+            queue(stamina,"战术观察 · 体力"..name..numbers)
+            queue(control,"Shift 闪步·空格跳跃·Alt 操作界面")
+            queue(jade,"残时玉 [Y]")
+            queue(40,"众志成城启用守具切换视角援护查看主角派遣到防区战略图调动所选队伍压力门破敌占MTabVHomeFGQ. ·%…s"..zones..name..numbers)
+        end
+        local job=warmJobs[warmIndex]
+        if not job then return end
+        if warmSize~=job[1] then
+            warmSize=job[1]
+            warmLabel=D.Label(Style.font,warmSize)
+        end
+        if warmLabel then warmLabel.text=job[2] end
+        warmIndex=warmIndex+1
+        if warmIndex>#warmJobs then warmLabel=nil end
+    end
+
     local portraitSp = nil
 
     local function rebuild(s, area, uiState, w, h)
@@ -829,6 +878,9 @@ function M.new(g)
             end
             g.transitionPhase=transitionAge
             villageHUD:update(dt,s.page=="探索" and not uiState.overlay and not uiState.roadText,uiState)
+            if (ov=="deploy" or ov=="intermission") and not uiState.modal and transitionAge>=.24 then
+                warmBattleText(vs,tac,s.name)
+            end
         end,
         replayTalk = function() talkAge = 0 end,
         close = function() root:removeFromParent() end,

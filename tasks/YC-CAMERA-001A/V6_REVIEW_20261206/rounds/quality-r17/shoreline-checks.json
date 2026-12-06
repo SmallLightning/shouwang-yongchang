@@ -1,0 +1,63 @@
+{
+  "water_seam_gap_H": [
+    0.0,
+    0.0
+  ],
+  "mouth_triangles": 88,
+  "before": {
+    "samples": 2520,
+    "terrain_above_water": 1302,
+    "triangles": 12736
+  },
+  "installed": {
+    "samples": 2520,
+    "terrain_above_water": 0,
+    "triangles": 13792
+  },
+  "runtime": {
+    "FerryRowPose.lua": {
+      "bytes": 1902,
+      "sha256": "d697e8e44877cfc0fe3c387064d0910406da154987bbd6132ddf5142a537d2db"
+    },
+    "v3models/water/ferry-oar.glb": {
+      "bytes": 307644,
+      "sha256": "4cba983ec103b56c5bf49647a38cf7d8e73594645fd231b53823bcebcd3b707b"
+    },
+    "v3models/water/ferry-row-seat.glb": {
+      "bytes": 230928,
+      "sha256": "0781b60a3a878c98245acfb096215231ce8115becdb536476c33ca0fa1c8a79e"
+    },
+    "motion/ferry/pilot.glb": {
+      "bytes": 819084,
+      "sha256": "4514d7715a4c534c297a47055b3792886f013a152a10c897a0c6c726e9e8ce4b"
+    },
+    "motion/ferry/raider.glb": {
+      "bytes": 822524,
+      "sha256": "1da8406ce7b9eb20d97c54f21a4d14e379a81b4d9c31129065eecf2b9cbe9425"
+    },
+    "motion/ferry/pilot-overview.glb": {
+      "bytes": 90948,
+      "sha256": "02a8ddd87257d0aa50113a7d7b3e7e05d71996f743e992bb1b481bbc84cdd702"
+    },
+    "motion/ferry/raider-overview.glb": {
+      "bytes": 89400,
+      "sha256": "b4eae75f003a37051a0df57e9dd9ef2bbba91ed51ab4f5316bb4e00d932168a9"
+    },
+    "landscape.glb": {
+      "bytes": 288320,
+      "sha256": "c310b676805b322238bdb1c6f54cfc5524604c2893de0d220ba2b141d85bac7c"
+    },
+    "v3models/water/river-mouths.glb": {
+      "bytes": 3213032,
+      "sha256": "d0e083043a454048b02e65d317226c8ce94983f1694b2f9677d78da7dbe19293"
+    },
+    "quality_models/river.glb": {
+      "bytes": 3206652,
+      "sha256": "e1091e2a0e7ce4eab65d2be91a498d09ff2029f2e05c30448addc08e78250351"
+    },
+    "quality_models/land.glb": {
+      "bytes": 5820516,
+      "sha256": "fe06f2ad3635bbe13df5c81206ab9b853abade44bc0425ee6aab5feb212ffb26"
+    }
+  }
+}

@@ -6,7 +6,7 @@ TEAM-ASSET-001-A · P1 · Issue #1 · **待复核**。柯（Octidote）负责，
 
 第一章 P1 居民母体候选。制作范围为已获批的直裤和短前围片版。六个模块按 R1 工具装配，交付同版可编辑源和单文件 GLB。
 
-[Dora 实机演示](evidence\dora-npc010-r01/DORA_DEMO.mp4) · [装配源 BBMODEL](3D-NPC-010_v01.bbmodel) · [GLB](3D-NPC-010_v01.glb)
+[Dora 走步定帧](evidence/dora-npc010-r01/frames/PREVIEW_WALK.png) · [装配源 BBMODEL](3D-NPC-010_v01.bbmodel) · [GLB](3D-NPC-010_v01.glb)
 
 ## R1 模块与骨架
 

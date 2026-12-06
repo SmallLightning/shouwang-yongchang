@@ -1,0 +1,71 @@
+{
+  "bench-before": {
+    "dock": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_33_4_ms": 0,
+      "draws": 88,
+      "triangles": 154964
+    },
+    "market": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_33_4_ms": 0,
+      "draws": 123,
+      "triangles": 133337
+    },
+    "siege": {
+      "samples": 555,
+      "p95_ms": 26.458,
+      "longer_33_4_ms": 7,
+      "draws": 261,
+      "triangles": 276275
+    },
+    "third_wave_peaks": [
+      191,
+      191,
+      191
+    ]
+  },
+  "bench-after": {
+    "dock": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_33_4_ms": 0,
+      "draws": 88,
+      "triangles": 158665
+    },
+    "market": {
+      "samples": 480,
+      "p95_ms": 16.667,
+      "longer_33_4_ms": 0,
+      "draws": 123,
+      "triangles": 137038
+    },
+    "siege": {
+      "samples": 555,
+      "p95_ms": 26.302,
+      "longer_33_4_ms": 3,
+      "draws": 261,
+      "triangles": 279976
+    },
+    "third_wave_peaks": [
+      191,
+      191,
+      191
+    ]
+  },
+  "relationship_results": {
+    "PASS": 31
+  },
+  "seam_luminance_8bit": {
+    "before": {
+      "darkest_horizontal_row": 90.22,
+      "row": 83
+    },
+    "after": {
+      "darkest_horizontal_row": 109.6,
+      "row": 83
+    }
+  }
+}

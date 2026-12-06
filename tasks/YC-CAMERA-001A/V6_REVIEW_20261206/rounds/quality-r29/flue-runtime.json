@@ -1,0 +1,88 @@
+{
+  "market": {
+    "outlet_shift_H": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "before": {
+      "site": "market",
+      "model": "v6models/roof-chimney.glb",
+      "local_x": "-0.949997",
+      "local_y": "2.390000",
+      "local_z": "2.449997",
+      "scale_y": "1.050000",
+      "mouth_world_x": "64.171165",
+      "mouth_world_y": "3.440000",
+      "mouth_world_z": "72.447540",
+      "visible_smoke": "8",
+      "min_center_above_mouth": "0.163687",
+      "far_roof_detail_visible": "false",
+      "far_stack_visible": "false",
+      "far_puffs": "0",
+      "extreme_distance_puffs": "0",
+      "near_return": "true"
+    },
+    "after": {
+      "site": "market",
+      "model": "scene_new/props_r04/market-roof-flue.glb",
+      "local_x": "-0.949997",
+      "local_y": "2.390000",
+      "local_z": "2.449997",
+      "scale_y": "1.000000",
+      "mouth_world_x": "64.171165",
+      "mouth_world_y": "3.440000",
+      "mouth_world_z": "72.447540",
+      "visible_smoke": "8",
+      "min_center_above_mouth": "0.163687",
+      "far_roof_detail_visible": "false",
+      "far_stack_visible": "true",
+      "far_puffs": "4",
+      "extreme_distance_puffs": "0",
+      "near_return": "true"
+    }
+  },
+  "smith": {
+    "outlet_shift_H": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "before": {
+      "site": "smith",
+      "model": "v6models/roof-chimney.glb",
+      "local_x": "-1.708008",
+      "local_y": "2.040000",
+      "local_z": "-1.659004",
+      "scale_y": "1.250000",
+      "mouth_world_x": "121.146034",
+      "mouth_world_y": "3.290000",
+      "mouth_world_z": "47.272667",
+      "visible_smoke": "8",
+      "min_center_above_mouth": "0.174562",
+      "far_roof_detail_visible": "false",
+      "far_stack_visible": "false",
+      "far_puffs": "0",
+      "extreme_distance_puffs": "0",
+      "near_return": "true"
+    },
+    "after": {
+      "site": "smith",
+      "model": "scene_new/props_r04/smith-roof-flue.glb",
+      "local_x": "-1.708008",
+      "local_y": "2.040000",
+      "local_z": "-1.659004",
+      "scale_y": "1.000000",
+      "mouth_world_x": "121.146034",
+      "mouth_world_y": "3.290000",
+      "mouth_world_z": "47.272667",
+      "visible_smoke": "8",
+      "min_center_above_mouth": "0.174562",
+      "far_roof_detail_visible": "false",
+      "far_stack_visible": "true",
+      "far_puffs": "4",
+      "extreme_distance_puffs": "0",
+      "near_return": "true"
+    }
+  }
+}

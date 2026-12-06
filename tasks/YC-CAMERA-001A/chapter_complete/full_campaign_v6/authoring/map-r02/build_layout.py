@@ -133,6 +133,8 @@ def segment(geo,a,b,width,y,color):
 
 def ground(geo, layout, additions):
     for row in layout["landscape"]:
+        if row.get("surface")=="base-land":
+            continue
         geo.polygon(row["polygon"],.012,{"grove":"72825c","orchard":"7d8a5b","meadow":"8c8d67","reeds":"78866a"}[row["kind"]])
     for row in layout["plots"]:
         tint={"paving":"afa38c","courtyard":"a78e71","canopy":"a78e71","garden":"77845b"}[row["kind"]]
@@ -159,6 +161,9 @@ def perimeter(geo, layout):
     cuts=[]
     for row in layout["cuts"]:
         pts=row["polygon"]
+        cuts.append(pts)
+        if row.get("surface")=="base-land":
+            continue
         x,z=(sum(p[i] for p in pts)/len(pts) for i in (0,1))
         # The cut footprint is visible as a low layered slope, with a flat toe.
         for t, y0, y1, color in [(0,.006,.74,"798356"),(.22,.74,1.7,"697951"),(.53,1.7,3.28,"677855")]:
@@ -170,7 +175,6 @@ def perimeter(geo, layout):
                 j=(i+1)%len(pts)
                 geo.face((lo[i],hi[i],hi[j],lo[j]),color)
         geo.polygon([[(1-.78)*a+.78*x,(1-.78)*b+.78*z] for a,b in pts],3.28,"677855")
-        cuts.append(pts)
     return cuts
 
 
@@ -208,7 +212,7 @@ def placements(group, additions):
     for p in additions["placements"]:
         pid=p["id"]
         x,z=p["center"]
-        spec={"id":pid,"pos":[x,0,z],"yaw":-p["yaw"],"zone":"village","scale":1}
+        spec={"id":pid,"pos":[x,p.get("base_y", 0),z],"yaw":-p["yaw"],"zone":"village","scale":1}
         if p["mode"]=="现成件占位":
             spec.update(path=p["source"],fit=p["size"],reuse=reused[p["source"].split("/")[-1][:2]])
         else:
@@ -220,7 +224,7 @@ def placements(group, additions):
             geo.export(ASSETS/(pid+".glb"))
             bbmodel(AUTHORING/(pid+".bbmodel"),p["name"],boxes)
             group.append(geo,spec["pos"],spec["yaw"])
-            spec.update(path=path,boxes=[values[1:] for values in boxes])
+            spec.update(path=path,boxes=p.get("collision",[values[1:] for values in boxes]))
         rows.append(spec)
     return rows
 

@@ -1,0 +1,186 @@
+{
+  "local_walls": {
+    "models/south-house-01_front.glb": {
+      "map_source": "south-house-01",
+      "texture_px": [
+        [
+          768,
+          768
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "triangles": 516
+    },
+    "models/south-house-01_left.glb": {
+      "map_source": "south-house-01",
+      "texture_px": [
+        [
+          768,
+          660
+        ],
+        [
+          384,
+          330
+        ],
+        [
+          512,
+          440
+        ]
+      ],
+      "triangles": 372
+    },
+    "models/south-house-01_right.glb": {
+      "map_source": "south-house-01",
+      "texture_px": [
+        [
+          756,
+          654
+        ],
+        [
+          378,
+          327
+        ],
+        [
+          504,
+          436
+        ]
+      ],
+      "triangles": 372
+    },
+    "models/south-house-01_rear.glb": {
+      "map_source": "south-house-01",
+      "texture_px": [
+        [
+          768,
+          768
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "triangles": 456
+    },
+    "models/south-house-02_front.glb": {
+      "map_source": "south-house-02",
+      "texture_px": [
+        [
+          768,
+          768
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "triangles": 384
+    },
+    "models/south-house-02_left.glb": {
+      "map_source": "south-house-02",
+      "texture_px": [
+        [
+          768,
+          660
+        ],
+        [
+          384,
+          330
+        ],
+        [
+          512,
+          440
+        ]
+      ],
+      "triangles": 372
+    },
+    "models/south-house-02_right.glb": {
+      "map_source": "south-house-02",
+      "texture_px": [
+        [
+          768,
+          654
+        ],
+        [
+          384,
+          327
+        ],
+        [
+          512,
+          436
+        ]
+      ],
+      "triangles": 372
+    },
+    "models/south-house-02_rear.glb": {
+      "map_source": "south-house-02",
+      "texture_px": [
+        [
+          768,
+          768
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "triangles": 456
+    },
+    "models/south-house-03_front.glb": {
+      "source": "south-house-02",
+      "shared_mesh": "models/south-house-02_front.glb"
+    },
+    "models/south-house-03_left.glb": {
+      "source": "south-house-02",
+      "shared_mesh": "models/south-house-02_left.glb"
+    },
+    "models/south-house-03_right.glb": {
+      "source": "south-house-02",
+      "shared_mesh": "models/south-house-02_right.glb"
+    },
+    "models/south-house-03_rear.glb": {
+      "source": "south-house-02",
+      "shared_mesh": "models/south-house-02_rear.glb"
+    }
+  },
+  "batches": {
+    "scene_new/explore-south-homes.glb": {
+      "removed": 210,
+      "inserted": 1480,
+      "retained_draw_count": 3,
+      "atlas_tile_pixels": {
+        "south-house-01": 192,
+        "south-house-02": 192
+      },
+      "retained_triangle_attributes_identical": true
+    },
+    "scene_new/tactical-scene.glb": {
+      "removed": 210,
+      "inserted": 1480,
+      "retained_draw_count": 3,
+      "atlas_tile_pixels": {
+        "south-house-01": 192,
+        "south-house-02": 192
+      },
+      "retained_triangle_attributes_identical": true
+    }
+  }
+}

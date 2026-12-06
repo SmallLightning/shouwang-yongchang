@@ -1,0 +1,108 @@
+{
+  "before": {
+    "bytes": 2572356,
+    "triangles": 2240,
+    "draw_groups": 1,
+    "min": [
+      -0.22173108160495758,
+      0.0,
+      -0.6424568891525269
+    ],
+    "max": [
+      0.22173108160495758,
+      0.6627438068389893,
+      0.6440728902816772
+    ],
+    "span": [
+      0.44346216320991516,
+      0.6627438068389893,
+      1.286529779434204
+    ]
+  },
+  "after": {
+    "bytes": 858792,
+    "triangles": 1664,
+    "draw_groups": 1,
+    "min": [
+      -0.20100000500679016,
+      0.0,
+      -0.637499988079071
+    ],
+    "max": [
+      0.20100000500679016,
+      0.6479604840278625,
+      0.637499988079071
+    ],
+    "span": [
+      0.4020000100135803,
+      0.6479604840278625,
+      1.274999976158142
+    ]
+  },
+  "minimum_actor_clearance_h": [
+    0.683743,
+    0.7011609
+  ],
+  "festival_pose": {
+    "id": "festival",
+    "x": "74.3000031",
+    "y": "0.0000000",
+    "z": "80.8399963",
+    "ground": "0.0000000",
+    "loX": "73.7645035",
+    "loY": "0.0000000",
+    "loZ": "80.6711578",
+    "hiX": "74.8355026",
+    "hiY": "0.5442868",
+    "hiZ": "81.0088348",
+    "visible": "true",
+    "dry": "true",
+    "clear": "true"
+  },
+  "before_film": {
+    "procession": {
+      "frames": 70,
+      "p95_ms": 21.163,
+      "over_33_4_ms": 2,
+      "draws_median": 250.0,
+      "triangle_median": 442422.0
+    },
+    "glyph": {
+      "frames": 79,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "draws_median": 92,
+      "triangle_median": 237613
+    },
+    "feast": {
+      "frames": 74,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "draws_median": 68.0,
+      "triangle_median": 214967.0
+    }
+  },
+  "after_film": {
+    "procession": {
+      "frames": 70,
+      "p95_ms": 21.508,
+      "over_33_4_ms": 2,
+      "draws_median": 250.0,
+      "triangle_median": 442422.0
+    },
+    "glyph": {
+      "frames": 79,
+      "p95_ms": 16.884,
+      "over_33_4_ms": 0,
+      "draws_median": 92,
+      "triangle_median": 237613
+    },
+    "feast": {
+      "frames": 74,
+      "p95_ms": 16.667,
+      "over_33_4_ms": 0,
+      "draws_median": 68.0,
+      "triangle_median": 214391.0
+    }
+  }
+}

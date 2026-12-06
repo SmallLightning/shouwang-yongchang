@@ -26,8 +26,32 @@ function E.pack(s)
 end
 function E.unpack(s,txt)
  if txt=="" then return true end
- local h={};for term in txt:gmatch("[^;]+") do local k,v=term:match("^(%a+%d*)=([^;|]+)$");if not k then return false end;if k:match("^campname[1-6]$") then h[k]=v elseif v:match("^%d+$") then h[k]=tonumber(v)/100 else return false end end
- if not h.coins or not h.clock or not h.nextRaid then return false end;s.estate=h;return true
+ local h,legacyInventory={},{}
+ local function number(v)
+  local n=tonumber(v)
+  return n%100==0 and n//100 or n/100
+ end
+ for term in txt:gmatch("[^;]+") do
+  local k,v=term:match("^(%a+%d*)=([^;|]+)$")
+  if k then
+   if k:match("^campname[1-6]$") then h[k]=v
+   elseif v:match("^%d+$") then h[k]=number(v)
+   else return false end
+  else
+   -- Older decoders produced float IDs. Returning furniture or harvesting
+   -- after a reload could add stock at keys such as furn1.0 or food2.0.
+   k,v=term:match("^(%a+%d+)%.0=(%d+)$")
+   if not k then return false end
+   local furniture=tonumber(k:match("^furn(%d+)$"))
+   local crop=tonumber(k:match("^food(%d+)$"))
+   if not (furniture and furniture>=1 and furniture<=#E.ids or crop and crop>=1 and crop<=#E.crops) then return false end
+   legacyInventory[k]=(legacyInventory[k] or 0)+number(v)
+  end
+ end
+ for k,v in pairs(legacyInventory) do h[k]=(h[k] or 0)+v end
+ if not h.coins or not h.clock or not h.nextRaid then return false end
+ s.estate=h
+ return true
 end
 function E.act(s,k,i,v)
  local h=E.state(s)

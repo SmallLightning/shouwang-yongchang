@@ -1,0 +1,34 @@
+{
+  "central": {
+    "pairs": 6,
+    "before": {
+      "median_rgb_channels": 22.037037037037038,
+      "p75_rgb_channels": 28.416666666666664
+    },
+    "after": {
+      "median_rgb_channels": 2.000000000000005,
+      "p75_rgb_channels": 6.518518518518524
+    }
+  },
+  "reverse": {
+    "pairs": 63,
+    "before": {
+      "median_rgb_channels": 12.888888888888891,
+      "p75_rgb_channels": 31.57407407407407
+    },
+    "after": {
+      "median_rgb_channels": 11.81481481481481,
+      "p75_rgb_channels": 26.42592592592593
+    }
+  },
+  "dock-deck": {
+    "pixels": 127500,
+    "mean_rgb_change": 0.016949019607843136,
+    "fraction_channels_over_10": 0.0002745098039215686
+  },
+  "dock-character": {
+    "pixels": 30000,
+    "mean_rgb_change": 0.0,
+    "fraction_channels_over_10": 0.0
+  }
+}

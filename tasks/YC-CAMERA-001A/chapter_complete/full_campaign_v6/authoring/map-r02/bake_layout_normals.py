@@ -9,10 +9,10 @@ import bpy
 
 
 def mesh_object(data,collection):
-    vertices,faces,groups = [],[],{}
+    vertices,faces,groups = [],[],[]
     for part in data["parts"]:
         start=len(vertices)
-        groups[part["name"]]=list(range(start,start+len(part["vertices"])))
+        groups.append((part["name"],list(range(start,start+len(part["vertices"])))))
         vertices.extend((x,-z,y) for x,y,z in part["vertices"])
         faces.extend([i+start for i in face] for face in part["faces"])
     mesh=bpy.data.meshes.new(data["id"]+" Mesh")
@@ -20,7 +20,7 @@ def mesh_object(data,collection):
     mesh.update()
     obj=bpy.data.objects.new(data["id"],mesh)
     collection.objects.link(obj)
-    for name,indices in groups.items():
+    for name,indices in groups:
         obj.vertex_groups.new(name=name).add(indices,1,"REPLACE")
     layer=mesh.uv_layers.new(name="Packed UV")
     pairs = (uv for part in data["parts"] for uv in part["uvs"])

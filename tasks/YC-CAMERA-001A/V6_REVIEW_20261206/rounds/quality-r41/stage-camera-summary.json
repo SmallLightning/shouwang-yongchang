@@ -1,0 +1,107 @@
+{
+  "camera-before": {
+    "lowering": {
+      "phase_mismatch_frames": 16,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 16,
+      "arm_min_H": 0.13,
+      "max_outward_step_H": 0.337413,
+      "arm_when_fade_clears_H": 3.035878,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    },
+    "raising": {
+      "phase_mismatch_frames": 16,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    },
+    "stable-works": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    }
+  },
+  "camera-candidate": {
+    "lowering": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    },
+    "raising": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    },
+    "stable-works": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    }
+  },
+  "camera-after": {
+    "lowering": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    },
+    "raising": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    },
+    "stable-works": {
+      "phase_mismatch_frames": 0,
+      "collider_height_mismatch_frames": 0,
+      "foot_height_mismatch_frames": 0,
+      "stair_hits_first_45": 0,
+      "arm_min_H": 4.35,
+      "max_outward_step_H": 0,
+      "arm_when_fade_clears_H": 4.35,
+      "frame_p95_ms": 16.6667,
+      "long_frames": 0
+    }
+  }
+}

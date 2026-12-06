@@ -1,0 +1,62 @@
+{
+  "near": {
+    "baseline": {
+      "frames": 120,
+      "p50_ms": 16.654,
+      "p95_ms": 17.15,
+      "max_ms": 17.825
+    },
+    "after": {
+      "frames": 120,
+      "p50_ms": 16.66,
+      "p95_ms": 17.176,
+      "max_ms": 18.027
+    }
+  },
+  "overview": {
+    "baseline": {
+      "frames": 120,
+      "p50_ms": 16.663,
+      "p95_ms": 17.101,
+      "max_ms": 21.998
+    },
+    "after": {
+      "frames": 120,
+      "p50_ms": 16.662,
+      "p95_ms": 17.135,
+      "max_ms": 20.295
+    }
+  },
+  "dock_channel_diff": {
+    "mean": 0.0143,
+    "pixels_exact": 893790
+  },
+  "vertical_bank_pixels": {
+    "count": 21,
+    "mean_rgb_before": [
+      166.71,
+      190.48,
+      130.43
+    ],
+    "mean_rgb_after": [
+      134.38,
+      138.19,
+      107.71
+    ]
+  },
+  "bank_pixels": {
+    "count": 210,
+    "mean_rgb": {
+      "before": [
+        125.72,
+        138.95,
+        99.46
+      ],
+      "after": [
+        122.98,
+        134.19,
+        97.38
+      ]
+    }
+  }
+}

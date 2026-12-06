@@ -3,7 +3,9 @@ local fort=require("FutureFortSolids")
 local G={}
 
 function G.install(stage)
- stage.gate.visible=false
+ local structure=assert(D.Model3D("motion/future-gate-set.glb"))
+ stage.root:addChild(structure)
+ structure.x=90
  local leaves={}
  for i,hinge in ipairs(fort.hinges) do
   local pivot=D.Node3D()

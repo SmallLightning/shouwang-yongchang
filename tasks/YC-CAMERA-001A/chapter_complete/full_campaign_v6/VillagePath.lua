@@ -6,18 +6,19 @@ local function segment(map,x,z,tx,tz,pause,maxStep)
  for i=1,n do
   if pause and i%16==0 then pause() end
   local px,pz=x+(tx-x)*i/n,z+(tz-z)*i/n
-  if not map:clear(px,pz) then return false end
+  local nextHeight=maxStep and map:elevation(px,pz)
+  if not map:clear(px,pz,nextHeight) then return false end
   if maxStep then
-   local nextHeight=map:elevation(px,pz)
    if math.abs(nextHeight-height)>maxStep then return false end
    height=nextHeight
   end
  end
  return true
 end
-function P.find(map,x,z,tx,tz,pause,maxStep)
+function P.find(map,x,z,tx,tz,pause,maxStep,maxVisits)
  if segment(map,x,z,tx,tz,pause,maxStep) then return {{tx,tz}} end
  local size=.85
+ local directDistance=math.sqrt((x-tx)^2+(z-tz)^2)
  local function key(a,b)return a..":"..b end
  local function make(a,b,parent)
   local wx,wz=x+a*size,z+b*size
@@ -37,34 +38,37 @@ function P.find(map,x,z,tx,tz,pause,maxStep)
    if open[j].f>=tail.f then break end;open[i]=open[j];i=j end;open[i]=tail end
   return v
  end
- for count=1,19000 do
-  if pause and count%6==0 then pause() end
+ for count=1,maxVisits or 19000 do
+  if pause then pause() end
   if #open==0 then break end
   local p=pop()
   if p.g<=best[key(p.a,p.b)] then
-   if (p.x-tx)^2+(p.z-tz)^2<2 and segment(map,p.x,p.z,tx,tz,pause,maxStep) then
+   local remaining2=(p.x-tx)^2+(p.z-tz)^2
+   -- Finish early only when a clear straight connection stays close to the shortest possible length.
+   local shortcut=maxStep and directDistance>12 and count%24==0 and p.g+math.sqrt(remaining2)<=directDistance*1.05
+   if (remaining2<2 or shortcut) and segment(map,p.x,p.z,tx,tz,pause,maxStep) then
     local path={{tx,tz}};while p.parent do table.insert(path,1,{p.x,p.z});p=p.parent end
     local smooth={};local sx,sz=x,z;local i=1
     while i<=#path do local j=i;while j<#path and segment(map,sx,sz,path[j+1][1],path[j+1][2],pause,maxStep) do j=j+1 end
      smooth[#smooth+1]=path[j];sx,sz=table.unpack(path[j]);i=j+1 end;return smooth
    end
    for _,d in ipairs(dirs) do local v=make(p.a+d[1],p.b+d[2],p);local k=key(v.a,v.b)
-    if v.x>=0 and v.z>=0 and v.x<=180 and v.z<=120 and (not best[k] or v.g+.0001<best[k]) and segment(map,p.x,p.z,v.x,v.z) then best[k]=v.g;push(v) end
+    if v.x>=0 and v.z>=0 and v.x<=180 and v.z<=120 and (not best[k] or v.g+.0001<best[k]) and segment(map,p.x,p.z,v.x,v.z,nil,maxStep) then best[k]=v.g;push(v) end
    end
   end
  end
 end
-function P.walkingSegment(map,x,z,tx,tz)
- return segment(map,x,z,tx,tz,nil,map.data.actor.stepHeight+.000001)
+function P.walkingSegment(map,x,z,tx,tz,pause)
+ return segment(map,x,z,tx,tz,pause,map.data.actor.stepHeight+.000001)
 end
 
-function P.walkingRoute(map,points,first)
+function P.walkingRoute(map,points,first,pause)
  local route={}
  local x,z=map.x,map.y
  local maxStep=map.data.actor.stepHeight+.000001
  for i=first or 1,#points do
   local tx,tz=points[i][1],points[i][2]
-  local leg=P.find(map,x,z,tx,tz,nil,maxStep)
+  local leg=P.find(map,x,z,tx,tz,pause,maxStep)
   if not leg then return end
   for _,point in ipairs(leg) do route[#route+1]=point end
   x,z=tx,tz
@@ -72,13 +76,13 @@ function P.walkingRoute(map,points,first)
  return {points=route,i=1}
 end
 
-function P.bridgeContact(map,target)
+function P.bridgeContact(map,target,pause)
  local arch=require("StoneArch")
  local x,z=map.x,map.y
  local tx,tz=target[1],target[2]
  local maxStep=map.data.actor.stepHeight+.000001
  local _,bridge=map:bridgeHeight(x,z)
- if bridge=="main_bridge" and segment(map,x,z,tx,tz,nil,maxStep) then return {target} end
+ if bridge=="main_bridge" and segment(map,x,z,tx,tz,pause,maxStep) then return {target} end
 
  -- The bank and the crown are joined at the ends, with a tall drop along the sides.
  local along,lateral=arch.localPoint(x,z)
@@ -86,7 +90,7 @@ function P.bridgeContact(map,target)
  local approach=side*(arch.half+.85)
  local ax,az=arch.world(approach,0)
  local ex,ez=arch.world(side*(arch.half-.70),0)
- if not segment(map,ax,az,ex,ez,nil,maxStep) or not segment(map,ex,ez,tx,tz,nil,maxStep) then return end
+ if not segment(map,ax,az,ex,ez,pause,maxStep) or not segment(map,ex,ez,tx,tz,pause,maxStep) then return end
  local route
  local edge=arch.width*.5
  if math.abs(along)<arch.half and math.abs(lateral)>=edge and math.abs(lateral)<edge+.66 then
@@ -94,10 +98,10 @@ function P.bridgeContact(map,target)
   local outside=(lateral>=0 and 1 or -1)*(edge+.66)
   local fx,fz=arch.world(along,outside)
   local bx,bz=arch.world(approach,outside)
-  if segment(map,x,z,fx,fz,nil,maxStep) and segment(map,fx,fz,bx,bz,nil,maxStep)
-    and segment(map,bx,bz,ax,az,nil,maxStep) then route={{fx,fz},{bx,bz},{ax,az}} end
+  if segment(map,x,z,fx,fz,pause,maxStep) and segment(map,fx,fz,bx,bz,pause,maxStep)
+    and segment(map,bx,bz,ax,az,pause,maxStep) then route={{fx,fz},{bx,bz},{ax,az}} end
  end
- route=route or P.find(map,x,z,ax,az,nil,maxStep)
+ route=route or P.find(map,x,z,ax,az,pause,maxStep)
  if route then route[#route+1]={ex,ez};route[#route+1]=target end
  return route
 end

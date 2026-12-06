@@ -26,7 +26,7 @@ r01 本地候选，整批待审。
 
 同一版本目录并列保存 model.bbmodel、albedo.png 与 module.json。样件目录的 packing.json 记录图集和覆盖删除。
 
-[Dora 试景日志](../../../tasks/TEAM-ASSET-001/A/review-r02/dora/scene/DORA_RUNTIME.json) · [Dora 实机视频](../../../tasks/TEAM-ASSET-001/A/review-r02/dora/DORA_DEMO.mp4)
+[Dora 试景日志](../../../tasks/TEAM-ASSET-001/A/review-r02/dora/scene/DORA_RUNTIME.json) · Dora 实机视频（旧版归档）
 
 [SHA-256 清单](SHA256SUMS.txt)
 

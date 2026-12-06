@@ -1,0 +1,90 @@
+{
+  "placement_before": {
+    "A-NET": {
+      "boot": 0.0,
+      "terrain_min": 0.03400000184774399,
+      "terrain_max": 0.03400000184774399,
+      "samples": 42
+    },
+    "net-rack": {
+      "boot": 0.035,
+      "terrain_min": 0.03500000014901161,
+      "terrain_max": 0.03500000014901161,
+      "samples": 42
+    },
+    "A-BASKET": {
+      "boot": -0.0,
+      "terrain_min": 0.03400000184774399,
+      "terrain_max": 0.03400000184774399,
+      "samples": 21
+    },
+    "sack": {
+      "boot": 0.08,
+      "terrain_min": 0.07999999821186066,
+      "terrain_max": 0.07999999821186066,
+      "samples": 21
+    }
+  },
+  "placement_after": {
+    "A-NET": {
+      "boot": 0.034,
+      "terrain_min": 0.03400000184774399,
+      "terrain_max": 0.03400000184774399,
+      "samples": 42
+    },
+    "net-rack": {
+      "boot": 0.035,
+      "terrain_min": 0.03500000014901161,
+      "terrain_max": 0.03500000014901161,
+      "samples": 42
+    },
+    "A-BASKET": {
+      "boot": 0.034,
+      "terrain_min": 0.03400000184774399,
+      "terrain_max": 0.03400000184774399,
+      "samples": 21
+    },
+    "sack": {
+      "boot": 0.08,
+      "terrain_min": 0.07999999821186066,
+      "terrain_max": 0.07999999821186066,
+      "samples": 21
+    }
+  },
+  "frames_before": {
+    "A-NET": {
+      "samples": 120,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6738,
+      "over_33_4ms": 0,
+      "native_static_bodies": 424
+    },
+    "net-rack": {
+      "samples": 120,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6667,
+      "over_33_4ms": 0,
+      "native_static_bodies": 424
+    }
+  },
+  "frames_after": {
+    "A-NET": {
+      "samples": 120,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6923,
+      "over_33_4ms": 0,
+      "native_static_bodies": 420
+    },
+    "net-rack": {
+      "samples": 120,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6783,
+      "over_33_4ms": 0,
+      "native_static_bodies": 420
+    }
+  }
+}

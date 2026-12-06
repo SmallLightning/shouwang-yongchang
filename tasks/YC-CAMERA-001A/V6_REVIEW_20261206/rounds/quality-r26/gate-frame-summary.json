@@ -1,0 +1,34 @@
+{
+  "gate-bench-before": {
+    "1": {
+      "samples": 144,
+      "p95": 16.669,
+      "draws": 18,
+      "triangles": 132559,
+      "over33_4": 0
+    },
+    "2": {
+      "samples": 144,
+      "p95": 16.667,
+      "draws": 21,
+      "triangles": 135185,
+      "over33_4": 0
+    }
+  },
+  "gate-bench-after": {
+    "1": {
+      "samples": 144,
+      "p95": 16.667,
+      "draws": 18,
+      "triangles": 135262,
+      "over33_4": 0
+    },
+    "2": {
+      "samples": 144,
+      "p95": 16.667,
+      "draws": 20,
+      "triangles": 139412,
+      "over33_4": 0
+    }
+  }
+}

@@ -1,4 +1,5 @@
 local D = require("Dora")
+local Startup = require("CampaignStartup")
 local Doors = {}
 Doors.__index = Doors
 
@@ -70,6 +71,24 @@ local function pose(door, phase)
     door.item.node.angleY = yaw + door.item.yaw
 end
 
+-- Closed-frame cross section from build_village_doors.frame.
+local function frameColliders(x, y, z, yaw, c, s, width, height)
+    local function collider(left, right, low, high, near, far)
+        local v = (near + far) / 2
+        return {
+            x = x + left * c + v * s, z = z - left * s + v * c,
+            y = y + (low + high) / 2, width = right - left, h = high - low,
+            halfDepth = (far - near) / 2, cosine = c, sine = s, yaw = yaw,
+        }
+    end
+    return {
+        collider(-.005, .042, 0, height, .016, .064),
+        collider(.041, .068, 0, height - .010, .039, .063),
+        collider(width - .020, width + .011, 0, height - .010, .039, .080),
+        collider(-.014, width + .014, height - .024, height + .016, .039, .079),
+    }
+end
+
 function Doors.new(game)
     local self = setmetatable({game = game, byId = {}, frames = {}}, Doors)
     local registry = game.registry
@@ -100,8 +119,7 @@ function Doors.new(game)
                 game.root:addChild(leaf)
                 item.node:removeFromParent()
                 item.node, item.path, item.lift, item.yaw = leaf, leafPath, 0, 0
-                -- Fixed hinge stile, measured in the same frame as the visible trim.
-                local stileX, stileV = -.005, .040
+
                 local corner = math.atan(leafHalfDepth, width)
                 local door = {
                     id = id, item = item, x = hx, z = hz, base = spec.profile.plinth,
@@ -109,25 +127,28 @@ function Doors.new(game)
                     target = 0, lockedCue = false, blocked = false,
                     cornerRadius = math.sqrt(width * width + leafHalfDepth * leafHalfDepth),
                     sweepAngles = {0, pi / 2, pi, 3 * pi / 2, corner, -corner, pi + corner, pi - corner},
-                    jamb = {
-                        x = x + stileX * cosine + stileV * sine,
-                        z = z - stileX * sine + stileV * cosine,
-                        width = .047, halfDepth = .024, cosine = cosine, sine = sine,
-                    },
+                    frame = frameColliders(x, spec.profile.plinth, z, yaw, cosine, sine, spec.opening[1], height),
                 }
                 self.byId[id] = door
                 pose(door, 0)
             end
         end
+        Startup.checkpoint()
     end
     return self
 end
 
 function Doors:installJambs(native)
     for _, door in pairs(self.byId) do
-        local jamb = door.jamb
-        native:box(jamb.x + jamb.width / 2 * jamb.cosine, door.base + door.height / 2,
-            jamb.z - jamb.width / 2 * jamb.sine, jamb.width, door.height, 2 * jamb.halfDepth, door.yaw)
+        local parts = {}
+        for _, piece in ipairs(door.frame) do
+            parts[#parts + 1] = {
+                x = piece.x + piece.width / 2 * piece.cosine, y = piece.y,
+                z = piece.z - piece.width / 2 * piece.sine,
+                w = piece.width, h = piece.h, d = 2 * piece.halfDepth, yaw = piece.yaw,
+            }
+        end
+        native:compound(door.x, door.base, door.z, door.yaw, parts)
     end
 end
 
@@ -201,9 +222,11 @@ end
 
 function Doors:blocks(x, z, radius)
     for _, door in pairs(self.byId) do
-        local jamb = door.jamb
-        if overlaps(door, x, z, radius, door.cosine, door.sine)
-            or overlaps(jamb, x, z, radius, jamb.cosine, jamb.sine) then return true end
+        if overlaps(door, x, z, radius, door.cosine, door.sine) then return true end
+        for index = 1, 3 do
+            local jamb = door.frame[index]
+            if overlaps(jamb, x, z, radius, jamb.cosine, jamb.sine) then return true end
+        end
     end
     return false
 end
@@ -218,11 +241,11 @@ local function clip(begin, delta, lo, hi, near, far)
     if near <= far then return near, far end
 end
 
-function Doors:trace(ax, ay, az, bx, by, bz)
+function Doors:trace(ax, ay, az, bx, by, bz, onlyId)
     local left, right = math.min(ax,bx), math.max(ax,bx)
     local rear, front = math.min(az,bz), math.max(az,bz)
     local closest
-    for _, door in pairs(self.byId) do
+    local function traceDoor(door)
         local radius=door.width+leafHalfDepth
         if left<=door.x+radius and right>=door.x-radius and rear<=door.z+radius and front>=door.z-radius then
             local near, far = clip(ay, by - ay, door.base, door.base + door.height, 0, 1)
@@ -237,6 +260,12 @@ function Doors:trace(ax, ay, az, bx, by, bz)
                 end
             end
         end
+    end
+    if onlyId then
+        local door=self.byId[onlyId]
+        if door then traceDoor(door) end
+    else
+        for _,door in pairs(self.byId) do traceDoor(door) end
     end
     return closest
 end

@@ -1,0 +1,34 @@
+case	pass	detail
+placeholder-node-count	true	loaded placeholder cubes before combat starts: 0
+errand2-approach	true	reachable source on the original placement
+errand2-actor-at-source	true	actor visible=true; source offset 0.000 H
+errand2-old-action	true	cached action rejects range change
+errand2-height	true	cannot act from elevated floor
+errand2-solid	true	native solid between player and source
+errand2-failed-write	true	failed write leaves source available
+errand2-proof	true	proof saved exactly once
+errand2-handoff	true	handoff opens at reachable recipient
+errand2-old-menu	true	old menu cannot grant a reward after leaving
+errand2-reward-write	true	write exception reverses reward and completion
+errand2-reward	true	reward only granted once
+errand3-approach	true	reachable source on the original placement
+errand3-actor-at-source	true	actor visible=true; source offset 0.000 H
+errand3-old-action	true	cached action rejects range change
+errand3-height	true	cannot act from elevated floor
+errand3-solid	true	native solid between player and source
+errand3-failed-write	true	failed write leaves source available
+errand3-proof	true	proof saved exactly once
+errand3-handoff	true	handoff opens at reachable recipient
+errand3-old-menu	true	old menu cannot grant a reward after leaving
+errand3-reward-write	true	write exception reverses reward and completion
+errand3-reward	true	reward only granted once
+persist	true	actual slot reload
+living-recipient	true	late handoff uses the already placed living caretaker
+late-handoff	true	after the time jump the book can still be delivered
+late-handoff-reward	true	late delivery earns the original choice of rewards
+single-ground-cue	true	one guide appears at the source floor
+no-obsolete-cue	true	finished source no longer leaves a world cue
+no-unrelated-action	true	expired explicit selection does not use another offer
+paper-regression	true	paper can still be retrieved from the original road
+boatman-regression	true	the original letter can still be handed to the boatman
+stale-gate-guide	true	cached stair bypass cannot start far from the apron

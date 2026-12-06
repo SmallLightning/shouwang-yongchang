@@ -1,0 +1,247 @@
+{
+  "frames": {
+    "stage-before": {
+      "01": {
+        "frames": 66,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.8317,
+        "draws_median": 112.0,
+        "triangles_median": 107619.0
+      },
+      "02": {
+        "frames": 59,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.542,
+        "draws_median": 104,
+        "triangles_median": 104840
+      },
+      "03": {
+        "frames": 84,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.6971,
+        "draws_median": 63.0,
+        "triangles_median": 104996.0
+      },
+      "04": {
+        "frames": 35,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 2.1893,
+        "draws_median": 36,
+        "triangles_median": 96218
+      },
+      "05": {
+        "frames": 68,
+        "frame_p95_ms": 16.6684,
+        "lua_p95_ms": 2.3923,
+        "draws_median": 69.0,
+        "triangles_median": 103754.0
+      },
+      "06": {
+        "frames": 30,
+        "frame_p95_ms": 16.6716,
+        "lua_p95_ms": 1.1657,
+        "draws_median": 36.0,
+        "triangles_median": 100164.0
+      },
+      "07": {
+        "frames": 53,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.0385,
+        "draws_median": 127,
+        "triangles_median": 112575
+      },
+      "08": {
+        "frames": 53,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 0.8382,
+        "draws_median": 114,
+        "triangles_median": 103823
+      },
+      "09": {
+        "frames": 335,
+        "frame_p95_ms": 24.394,
+        "lua_p95_ms": 0.9396,
+        "draws_median": 207,
+        "triangles_median": 158106
+      },
+      "18": {
+        "frames": 55,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.1091,
+        "draws_median": 67,
+        "triangles_median": 85311
+      },
+      "19": {
+        "frames": 61,
+        "frame_p95_ms": 16.6681,
+        "lua_p95_ms": 0.8158,
+        "draws_median": 138,
+        "triangles_median": 107848
+      }
+    },
+    "stage-after": {
+      "01": {
+        "frames": 66,
+        "frame_p95_ms": 16.6692,
+        "lua_p95_ms": 1.6076,
+        "draws_median": 111.0,
+        "triangles_median": 107613.0
+      },
+      "02": {
+        "frames": 59,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.2938,
+        "draws_median": 103,
+        "triangles_median": 104816
+      },
+      "03": {
+        "frames": 84,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.4903,
+        "draws_median": 51.0,
+        "triangles_median": 104852.0
+      },
+      "04": {
+        "frames": 35,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.8876,
+        "draws_median": 32,
+        "triangles_median": 96154
+      },
+      "05": {
+        "frames": 68,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.9511,
+        "draws_median": 69.0,
+        "triangles_median": 103754.0
+      },
+      "06": {
+        "frames": 30,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 3.281,
+        "draws_median": 32.0,
+        "triangles_median": 100116.0
+      },
+      "07": {
+        "frames": 53,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 0.956,
+        "draws_median": 127,
+        "triangles_median": 112575
+      },
+      "08": {
+        "frames": 53,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 0.8683,
+        "draws_median": 114,
+        "triangles_median": 103823
+      },
+      "09": {
+        "frames": 332,
+        "frame_p95_ms": 24.2888,
+        "lua_p95_ms": 0.9314,
+        "draws_median": 207.0,
+        "triangles_median": 158106.0
+      },
+      "18": {
+        "frames": 55,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 0.7667,
+        "draws_median": 67,
+        "triangles_median": 85311
+      },
+      "19": {
+        "frames": 61,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 0.8059,
+        "draws_median": 138,
+        "triangles_median": 107848
+      }
+    },
+    "bench-before": {
+      "dock": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.9317,
+        "draws_median": 95.0,
+        "triangles_median": 116718.0
+      },
+      "market": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.7028,
+        "draws_median": 124.0,
+        "triangles_median": 103105.0
+      },
+      "siege": {
+        "frames": 555,
+        "frame_p95_ms": 23.9598,
+        "lua_p95_ms": 7.7657,
+        "draws_median": 289,
+        "triangles_median": 251206
+      }
+    },
+    "bench-after": {
+      "dock": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.7395,
+        "draws_median": 95.0,
+        "triangles_median": 116718.0
+      },
+      "market": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.789,
+        "draws_median": 124.0,
+        "triangles_median": 103105.0
+      },
+      "siege": {
+        "frames": 555,
+        "frame_p95_ms": 23.4808,
+        "lua_p95_ms": 7.9887,
+        "draws_median": 289,
+        "triangles_median": 251206
+      }
+    }
+  },
+  "pixels": {
+    "01": {
+      "mean_channel_delta": 0.1069,
+      "pixels_with_channel_delta_gt8_percent": 0.2303
+    },
+    "02": {
+      "mean_channel_delta": 0.0655,
+      "pixels_with_channel_delta_gt8_percent": 0.1433
+    },
+    "03": {
+      "mean_channel_delta": 0.1589,
+      "pixels_with_channel_delta_gt8_percent": 0.283
+    },
+    "05": {
+      "mean_channel_delta": 0.0011,
+      "pixels_with_channel_delta_gt8_percent": 0.0012
+    },
+    "07": {
+      "mean_channel_delta": 0.001,
+      "pixels_with_channel_delta_gt8_percent": 0.0015
+    },
+    "09": {
+      "mean_channel_delta": 0.0781,
+      "pixels_with_channel_delta_gt8_percent": 0.1242
+    },
+    "19": {
+      "mean_channel_delta": 0.0474,
+      "pixels_with_channel_delta_gt8_percent": 0.0959
+    }
+  },
+  "max_abs_sampled_position_delta_H": {
+    "01": 0.003700000000000009,
+    "02": 9.999999999998899e-05,
+    "03": 0.0,
+    "05": 0.0,
+    "07": 0.0,
+    "09": 0.0005999999999999894,
+    "19": 0.0
+  }
+}

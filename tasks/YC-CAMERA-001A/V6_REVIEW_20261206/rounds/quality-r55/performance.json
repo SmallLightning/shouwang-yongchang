@@ -1,0 +1,106 @@
+{
+  "orchard-before": {
+    "far": {
+      "frames": 120,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7053,
+      "over_33_4": 0,
+      "draws_median": 88.0,
+      "triangles_median": 157550.0
+    },
+    "overview": {
+      "frames": 120,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6783,
+      "over_33_4": 0,
+      "draws_median": 136.0,
+      "triangles_median": 153990.0
+    },
+    "close": {
+      "frames": 120,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7018,
+      "over_33_4": 0,
+      "draws_median": 175.0,
+      "triangles_median": 174482.0
+    }
+  },
+  "orchard-after": {
+    "far": {
+      "frames": 120,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6742,
+      "over_33_4": 0,
+      "draws_median": 88.0,
+      "triangles_median": 160657.0
+    },
+    "overview": {
+      "frames": 120,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6723,
+      "over_33_4": 0,
+      "draws_median": 136.0,
+      "triangles_median": 157097.0
+    },
+    "close": {
+      "frames": 120,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7134,
+      "over_33_4": 0,
+      "draws_median": 175.0,
+      "triangles_median": 177589.0
+    }
+  },
+  "bench-before": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 26.975,
+      "over_33_4": 0,
+      "draws_median": 89.0,
+      "triangles_median": 138617.0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7137,
+      "over_33_4": 0,
+      "draws_median": 123.0,
+      "triangles_median": 122096.0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 18.4423,
+      "max_ms": 22.8179,
+      "over_33_4": 0,
+      "draws_median": 237,
+      "triangles_median": 254762
+    }
+  },
+  "bench-after": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 21.6052,
+      "over_33_4": 0,
+      "draws_median": 89.0,
+      "triangles_median": 141724.0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7755,
+      "over_33_4": 0,
+      "draws_median": 123.0,
+      "triangles_median": 122089.0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 18.0243,
+      "max_ms": 21.2899,
+      "over_33_4": 0,
+      "draws_median": 237,
+      "triangles_median": 257869
+    }
+  }
+}

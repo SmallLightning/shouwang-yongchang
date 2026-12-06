@@ -1,5 +1,11 @@
 # 《守望·永昌》音频素材来源与授权清单（YC-AUDIO-001A）
 
+## v0.3 本机 ACE-Step 生成记录（2026-12-05）
+
+V6 当前母带使用本机便携版 ACE-Step 1.5 Turbo、配套 VAE 和 Qwen3-Embedding-0.6B。便携运行包附带 MIT 许可，模型发布清单标为 MIT。配乐使用项目场景的文字提示。使用参考音频的音效以项目既有素材为输入，由模型重新生成素材，再按事件原时长切片。各母带的原件哈希、模型输出哈希、设置和种子见 [ACE_STEP_V03.json](ACE_STEP_V03.json)。
+
+以下为旧版音频来源记录。
+
 > 版本：v0.1  
 > 日期：2026-11-28（北京时间）  
 > 适用范围：`tasks/YC-AUDIO-001A/` 内全部 53 个 WAV 音频文件（13 首音乐母版/变体 + 40 条独立音效）。
@@ -49,4 +55,4 @@
 | 生成平台与引擎 | 本机 `ACE-Step Studio 3.8.5` / `acestep.cpp 9eb75e8`（`http://127.0.0.1:8089` 本地离线推理） |
 | 使用模型 | `acestep-5Hz-lm-1.7B-Q8_0.gguf` + `acestep-v15-turbo-Q8_0.gguf` + `vae-BF16.gguf` |
 | 模型开源协议 | **Apache License 2.0**（ACE-Step 官方开源权重允许商业游戏使用与二次加工） |
-| 复现与追溯 | 完整提示词、负向提示词、BPM、调式与随机种子均记录于 `scripts/generate_music_acestep_v02.py` 与 `logs/acestep_v02_generation.json`，原始生成文件留存于 `music/raw_acestep_v02/` |
+| 复现与追溯 | 完整提示词、负向提示词、BPM、调式与随机种子均记录于 `scripts/generate_music_acestep_v02.py`。历史运行记录和旧版原轨可从 Git 追溯。原轨见 [v0.2 提交中的原始生成文件](https://github.com/SmallLightning/shouwang-yongchang/tree/4613206793af11f41c8e2fc766f15b6a845bb9ea/tasks/YC-AUDIO-001A/music/raw_acestep_v02) |

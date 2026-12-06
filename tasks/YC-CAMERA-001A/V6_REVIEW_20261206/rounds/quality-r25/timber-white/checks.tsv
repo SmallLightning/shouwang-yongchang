@@ -1,0 +1,16 @@
+case	pass	detail
+runtime-one-bridge	true	the active geometry has a unique owner
+lane--1.08-1	true	382 samples, 0 wet, drift 0.0000 H, vertical step 0.0215 H
+lane--1.08--1	true	382 samples, 0 wet, drift 0.0000 H, vertical step 0.0215 H
+lane-0-1	true	382 samples, 0 wet, drift 0.0000 H, vertical step 0.0215 H
+lane-0--1	true	382 samples, 0 wet, drift 0.0000 H, vertical step 0.0215 H
+lane-1.08-1	true	382 samples, 0 wet, drift 0.0000 H, vertical step 0.0215 H
+lane-1.08--1	true	382 samples, 0 wet, drift 0.0000 H, vertical step 0.0215 H
+truss-solid-and-open	true	8/8 diagonal rays hit; 8/8 open sightlines
+guard-protects-walker	true	8/8 outward walks stopped at the guard
+removed-transition-posts	true	4/4 rays clear at the retired transition posts
+central-deck	true	live central foot 1.4380 H
+battle-west-placement	true	raised bridge updates visible feet while preserving the original combat rule height
+old-xy-still-valid	true	normal checkpoint uses the original coordinates
+scheduled-ferry	true	scheduled crossing: 59 samples, 30 central, min vertical 0.209 H, min lateral 1.843 H, 0 solid hits, passage 26.421 65.945
+deck-native-underbody	true	native deck catches camera rays; water channel below is open

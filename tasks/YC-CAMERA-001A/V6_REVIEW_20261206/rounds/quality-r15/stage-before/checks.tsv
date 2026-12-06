@@ -1,0 +1,9 @@
+test	pass	details
+prototype-build-cost	true	construction_ms=7481.1431 stage_cube_models=374 stage_static_bodies=72 other_stage_factory_models=26
+campaign-camera-world	true	exploration uses actual map raycasts and door geometry
+real-actors	true	production hero and boatman are separate from pose nodes
+formal-fort	true	one formal fort shell, courtyard, two leaves and eight cut-stone fragments; shell load count=1
+starts-prologue	true	normal campaign entry
+all-prologue-shots	true	missing=
+no-skip-wake	true	full prologue transitions to naming with the exploration world visible
+training-cut	true	training cut completes and camera returns

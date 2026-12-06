@@ -1,4 +1,5 @@
 local D=require("Dora");local center=require("RiverTrack");local March=require("march")
+local Signals=require("FieldSignals")
 local S={}
 function S.weak(b)
  local count={0,0,0};for _,u in ipairs(b.units) do if u.zone<4 and u.eta<=0 then count[u.zone]=count[u.zone]+u.count end end
@@ -16,7 +17,8 @@ local function advanceBoat(boat,clock)
  local f=(distance-from.distance)/math.max(.001,to.distance-from.distance)
  boat.x=from[1]+(to[1]-from[1])*f
  boat.z=from[2]+(to[2]-from[2])*f
- boat.yaw=math.deg(math.atan(to[1]-from[1],to[2]-from[2]))+(t>=6.4 and 180 or 0)
+ boat.yaw=math.deg(math.atan(to[1]-from[1],to[2]-from[2]))+Signals.turn(t,5.76,.64)
+ boat.stroke=t>=5 and t<6.4 and .55 or 1.16
  boat.active=t>=0 and t<11.4
 end
 local function board(s,e,clock)
@@ -115,14 +117,38 @@ function S.draw(field,b)
   if on and not field[key] then local n=assert(D.Model3D("v2models/"..id..".glb"));field.root:addChild(n);field[key]=n end
   if field[key] then field[key].visible=not not on end;return field[key]
  end
- local used=0
- if visible then for _,v in ipairs(s.boats) do if v.active then
-  used=used+1;local n=model("boatNode"..used,"MIL-ENEMY-BOAT-01",true);n.position=D.Vec3(v.x,0,v.z);n.angleY=v.yaw
-  field.crew=field.crew or {};if not field.crew[used] then local body,oar=require("FieldSignals").crew(n,true);body.position=D.Vec3(0,.34,-.96);field.crew[used]=oar end
-  field.crew[used].angleX=19*math.sin(b.clock*3.6)
- end end end
- for j=used+1,(field.boatCount or 0) do field["boatNode"..j].visible=false end
- field.boatCount=used
+ field.boatOwners=field.boatOwners or {}
+ field.crew=field.crew or {}
+ local owners=field.boatOwners
+ for i,boat in ipairs(owners) do
+  if boat and (not visible or field.boatWave~=s or not boat.active) then
+   owners[i]=false
+   field["boatNode"..i].visible=false
+   Signals.pause(field.crew[i])
+  end
+ end
+ field.boatWave=s
+ local active=0
+ if visible then
+  for _,boat in ipairs(s.boats) do
+   if boat.active then
+    local slot,free
+    for i,owner in ipairs(owners) do
+     if owner==boat then slot=i;break end
+     if not owner and not free then free=i end
+    end
+    -- Other vessels keep their hull and rowing phase when one vessel leaves.
+    slot=slot or free or (#owners+1)
+    owners[slot]=boat
+    local n=model("boatNode"..slot,"MIL-ENEMY-BOAT-01",true)
+    if not field.crew[slot] then field.crew[slot]=Signals.crew(n,true) end
+    n.position=D.Vec3(boat.x,0,boat.z);n.angleY=boat.yaw
+    Signals.row(field.crew[slot],boat.stroke,field.remote)
+    active=active+1
+   end
+  end
+ end
+ field.boatCount=active
  for i=1,3 do
   local l=visible and s.ladders[i];local ladder=model("ladderNode"..i,"MIL-SIEGE-LADDER-01",l)
   if l then

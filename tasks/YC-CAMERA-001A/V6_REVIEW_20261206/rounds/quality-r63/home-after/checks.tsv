@@ -1,0 +1,18 @@
+case	pass	detail
+villa-floor	true	map=0.1400 visible brick floor=.1400
+preview-floor	true	preview min=0.1410, visible floor=.1400
+placed-floor	true	placed=true bottom=0.1400
+camera-contact-table	true	Dora ray crosses the real tabletop and hits its own moveable collider
+villa-enter	true	walked to z=34.8117, player foot 0.1400 H
+save-false-rollback	true	returned=false inventory=1 cell=nil
+save-error-rollback	true	pcall=true returned=false inventory=1
+move-rollback	true	failed move keeps the original, selection, and undo
+move-contacts	true	moving updates the native fixture and rotates the placed item
+undo-rollback	true	failed undo leaves the saved placement untouched
+undo-and-load	true	save and reload rebuild the table and the native collider at the original cell
+recover-rollback	true	failed recovery cannot duplicate inventory
+recover-cleanup	true	recovered=true nodeStillPresent=false inventory=2 expected=2
+catalogue-ground-and-contacts	true	grounded=13 blocks=13 registered=13 of 13
+legacy-inventory-repair	true	old fractional-key stock merges into its canonical slot; harvest and re-save remain readable
+stove-effect-anchor	true	effect 60.9000 0.8100 61.9230
+home-phase-cleanup	true	outside the estate stage, dynamic camera bodies and props are absent

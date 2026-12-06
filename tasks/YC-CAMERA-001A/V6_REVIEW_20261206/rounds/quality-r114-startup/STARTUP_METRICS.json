@@ -1,0 +1,141 @@
+{
+  "engine": "1.10.2.7",
+  "launch": {
+    "launch-baseline": {
+      "resolution": [
+        2560,
+        1440
+      ],
+      "events_ms": {
+        "constructor-start": 354.1575,
+        "constructor-finish": 10123.0949,
+        "first-tick": 10299.3942,
+        "cover-content": 10325.5616,
+        "cover-visible": 10325.7185
+      },
+      "max_ms": {
+        "before-cover": 9791.4409,
+        "cover": 2902.2358
+      },
+      "over_200_ms": {
+        "before-cover": 1,
+        "cover": 1
+      }
+    },
+    "launch-after": {
+      "resolution": [
+        2560,
+        1440
+      ],
+      "events_ms": {
+        "loading-visible": 363.3432,
+        "constructor-start": 371.0694,
+        "constructor-finish": 9836.8247,
+        "first-tick": 9974.0894,
+        "cover-content": 9988.4955,
+        "cover-visible": 9988.6537
+      },
+      "max_ms": {
+        "before-cover": 18.1304,
+        "loading": 222.466,
+        "cover": 133.2383
+      },
+      "over_200_ms": {
+        "before-cover": 0,
+        "loading": 4,
+        "cover": 0
+      }
+    },
+    "launch-intro": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "events_ms": {
+        "loading-visible": 366.4882,
+        "constructor-start": 374.1074,
+        "constructor-finish": 9866.2882,
+        "first-tick": 10001.5344,
+        "cover-content": 10014.9937,
+        "cover-visible": 10015.1439,
+        "开始新章": 10018.0778,
+        "进入序章": 10041.271,
+        "prologue-director-started": 10095.4576
+      },
+      "max_ms": {
+        "before-cover": 18.0153,
+        "loading": 215.5452,
+        "cover": 130.3893
+      },
+      "over_200_ms": {
+        "before-cover": 0,
+        "loading": 2,
+        "cover": 0
+      }
+    },
+    "launch-continue": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "events_ms": {
+        "loading-visible": 368.187,
+        "constructor-start": 374.8632,
+        "constructor-finish": 10038.2361,
+        "first-tick": 10176.9648,
+        "cover-content": 10190.3677,
+        "cover-visible": 10190.6976,
+        "继续存档": 10193.0099,
+        "继续自动检查点": 10212.1139,
+        "stored-story-and-coordinate-restored": 10212.3588
+      },
+      "max_ms": {
+        "before-cover": 18.1168,
+        "loading": 209.05,
+        "cover": 133.6644
+      },
+      "over_200_ms": {
+        "before-cover": 0,
+        "loading": 2,
+        "cover": 0
+      }
+    },
+    "launch-legacy": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "events_ms": {
+        "loading-visible": 366.8236,
+        "constructor-start": 373.5459,
+        "constructor-finish": 9846.5087,
+        "first-tick": 9984.6654,
+        "cover-content": 9997.0255,
+        "cover-visible": 9997.174,
+        "继续存档": 10001.0989,
+        "继续自动检查点": 10020.294,
+        "stored-story-and-coordinate-restored": 10020.5344
+      },
+      "max_ms": {
+        "before-cover": 20.7771,
+        "loading": 213.1111,
+        "cover": 129.4699
+      },
+      "over_200_ms": {
+        "before-cover": 0,
+        "loading": 3,
+        "cover": 0
+      }
+    }
+  },
+  "zero_draw_longest_frame": {
+    "stage": "hidden_world",
+    "frame": "2",
+    "cpu_ms": "1.2209",
+    "wall_ms": "1075.7244",
+    "draws": "0",
+    "triangles": "0",
+    "world_visible": "false"
+  },
+  "checks": 31
+}

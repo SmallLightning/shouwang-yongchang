@@ -10,5 +10,5 @@
 <!-- R1_RESULT -->
 ## R1 现用登记
 
-382 个逻辑记录。已加载的主角仅到 scene_verified；代理与灰模均为 not_replaced。替换必须复测尺寸、原点、走道、开门/显隐、动作与相机，浮风验收后才使用 gameplay_accepted。逐栋开口与实际入室覆盖见 [buildings.csv](chapter_complete/delivery_r1/buildings.csv)。
+382 个逻辑记录。已加载的主角仅到 scene_verified；代理与灰模均为 not_replaced。替换必须复测尺寸、原点、走道、开门/显隐、动作与相机，浮风验收后才使用 gameplay_accepted。逐栋开口与实际入室覆盖见 buildings.csv（旧版归档）。
 <!-- /R1_RESULT -->

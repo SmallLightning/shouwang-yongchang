@@ -1,6 +1,6 @@
 # 三位职业居民 · R1 装配与 Dora 独立验收 r01
 
-[实机演示 MP4](DORA_DEMO.mp4) · [同尺度实机截图](DORA_PREVIEW.png) · [实机记录](DORA_RUNTIME.json) · [原始引擎日志](DORA_ENGINE.txt)
+[Dora 走步定帧](frames/PREVIEW_WalkCheck.png) · [同尺度实机截图](DORA_PREVIEW.png) · [实机记录](DORA_RUNTIME.json) · [原始引擎日志](DORA_ENGINE.txt)
 
 | 角色 | 模块数 | 装配源与运行候选 | 记录 |
 | --- | ---: | --- | --- |

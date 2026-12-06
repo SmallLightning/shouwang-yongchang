@@ -1,0 +1,19 @@
+case	pass	detail
+west-walk-1-1	true	348 steps, 0 wet frames, max step 0.005 H, max drift 0.000 H
+west-walk-1--1	true	348 steps, 0 wet frames, max step 0.005 H, max drift 0.000 H
+west-walk-2-1	true	348 steps, 0 wet frames, max step 0.005 H, max drift 0.000 H
+west-walk-2--1	true	348 steps, 0 wet frames, max step 0.005 H, max drift 0.000 H
+main-walk-1-1	true	389 steps, 0 wet frames, max step 0.031 H, max drift 0.000 H
+main-walk-1--1	true	389 steps, 0 wet frames, max step 0.031 H, max drift 0.000 H
+main-walk-2-1	true	389 steps, 0 wet frames, max step 0.031 H, max drift 0.000 H
+main-walk-2--1	true	389 steps, 0 wet frames, max step 0.031 H, max drift 0.000 H
+west-top-rail	true	the actual upper handrail stops a ray; open space above stays clear
+main-upper-post	true	main bridge centre post matches mesh cap
+main-post-gap	true	native scene leaves the high gap between two posts open
+main-rail-height	true	between posts the ray crosses the coping at .387 H and clears it at .43 H
+main-posts-all	true	38/38 post crowns hit, 36/36 gaps clear
+west-handrails-all	true	14/14 rail rays hit, overhead clear on those rays
+west-deck-height	true	live foot 0.1780 H; GLB 0.1780 H
+west-battle-surface	true	ordinary soldier gets render contact without changing combat-height rules
+west-battle-exit	true	leaving the bridge releases its render offset on the bank
+west-saved-position	true	checkpoint retains bridge position and recomputes the actual deck height

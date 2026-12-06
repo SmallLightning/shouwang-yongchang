@@ -14,7 +14,7 @@
 
 全图批次由地表和摆件两套不透明材质组成，涵盖 12 处铺地、两条院巷和三处外围坡脚。浅渠沿原地表标高表达。校场器械架从 X=151.45 H 移至 152.80 H，原 Z、朝向和分件盒尺寸沿用，树干至架体碰撞盒最小横向净距 0.855 H。现有桥面、门轴、任务点和人物配置按原地图运行。
 
-[可编辑 Blender 源目录](authoring/map-r02/finished) · [运行资产](scene_new/layout_r02) · [格局与摆件输入](authoring/map-r02/layout-r02-additions.json) · [Dora 整图复验与同机位对照](evidence/map-r03/整图建模验收.md)
+[可编辑 Blender 源目录](authoring/map-r02/finished) · [运行资产](scene_new/layout_r02) · [格局与摆件输入](authoring/map-r02/layout-r02-additions.json) · [Dora 整图复验与同机位对照](../../V6_REVIEW_20261206/rounds/map-r03/REPORT.md)
 
 重建使用带 NumPy、Pillow 的 Python 与 Blender 5.2.2。三个步骤分别生成 UV 与材质底稿、做高模法线投射、导出供 Dora 读取的 GLB。
 
@@ -24,6 +24,10 @@ python authoring/map-r02/finish_layout.py prepare --work $work
 blender -b --factory-startup --python-exit-code 2 --python authoring/map-r02/bake_layout_normals.py -- --work $work --output authoring/map-r02/finished
 python authoring/map-r02/finish_layout.py finish --work $work --output scene_new/layout_r02
 ```
+
+## 整图摆位复查
+
+街市运货巷的树移至路侧空地，挡在南岸门前的水井移回井院，粮仓手推车沿卸货场边侧停放。逐条核对道路、门前及两条新增院巷，保留原有进出路线。北岸竹丛移至院内房屋西侧；铁砧落到工作台面，磨石放回铁匠铺室内地板；码头鱼篓的底面贴合木板。现代河埠的独立导览牌移到棚东侧，和碑及展架之间留出视线与通道。带碰撞的资产同步更新了可见模型与碰撞的位置。
 
 ## 场景碰撞
 

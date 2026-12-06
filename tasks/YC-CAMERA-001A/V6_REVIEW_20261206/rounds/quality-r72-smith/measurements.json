@@ -1,0 +1,72 @@
+{
+  "before": {
+    "orbit": {
+      "samples": 220,
+      "forge_crossings": 57,
+      "first_crossing": "19",
+      "max_camera_arm_step_H": 0.030177
+    },
+    "fixed": {
+      "samples": 10,
+      "forge_crossings": 3,
+      "first_crossing": "side-1"
+    }
+  },
+  "after": {
+    "orbit": {
+      "samples": 220,
+      "forge_crossings": 0,
+      "first_crossing": null,
+      "max_camera_arm_step_H": 0.105033
+    },
+    "fixed": {
+      "samples": 10,
+      "forge_crossings": 0,
+      "first_crossing": null
+    }
+  },
+  "frame_performance": {
+    "dock": {
+      "bench-before": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "longer_than_33_4_ms": 0,
+        "median_draws": 89.0
+      },
+      "bench-after": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "longer_than_33_4_ms": 0,
+        "median_draws": 89.0
+      }
+    },
+    "market": {
+      "bench-before": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "longer_than_33_4_ms": 0,
+        "median_draws": 123.0
+      },
+      "bench-after": {
+        "samples": 480,
+        "p95_ms": 16.667,
+        "longer_than_33_4_ms": 0,
+        "median_draws": 123.0
+      }
+    },
+    "siege": {
+      "bench-before": {
+        "samples": 555,
+        "p95_ms": 17.937,
+        "longer_than_33_4_ms": 0,
+        "median_draws": 237
+      },
+      "bench-after": {
+        "samples": 555,
+        "p95_ms": 18.128,
+        "longer_than_33_4_ms": 0,
+        "median_draws": 237
+      }
+    }
+  }
+}

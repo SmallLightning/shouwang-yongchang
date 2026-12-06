@@ -24,7 +24,7 @@
 6. **自由家园“温州风物”轻循环闭环** — **PASS**
    - `review/v6-homestead-wenzhou-loop-QHD.png` 实视通过：`永昌鱼丸 / 温州麦饼 / 金脆灯盏糕 / 鲜腌江蟹生` 四道温州名菜 + 铜钱/民心/家园雅致度闭环（雅致度达 3/9 解锁食谱与荷影宫灯并跨存档持久化）。
 7. **68 秒 1080p 有声参赛宣传片 & 绿色独立分发包** — **PASS**
-   - `review/v6-competition-trailer.mp4`（26.6 MB，68.03 秒，1920×1080 @ 30fps H.264 + 48kHz 立体声 AAC，混入项目 ACE-Step 原声 `MUS_THEME_WATER_TOWN.wav` 与 `MUS_THEME_BATTLE_high.wav`，均值 `-17.9 dB`、峰值 `-1.4 dBFS` 零爆音）；
+   - 有声参赛片（本地视频已清理，原验收规格为 26.6 MB，68.03 秒，1920×1080 @ 30fps H.264 + 48kHz 立体声 AAC，混入项目 ACE-Step 原声 `MUS_THEME_WATER_TOWN.wav` 与 `MUS_THEME_BATTLE_high.wav`，均值 `-17.9 dB`、峰值 `-1.4 dBFS` 零爆音）；
    - 独立分发包（`882` 文件，ZIP SHA-256 `28ca596e...fee59`）已在纯隔离解压环境跑通 `entrySmoke / journey / reload / v6Rules` 全部 PASS。
 8. **FHD 第四章终战百人同屏性能 & 基线守卫** — **PASS**
    - `performance.csv`（1920×1080 原生缓冲）：

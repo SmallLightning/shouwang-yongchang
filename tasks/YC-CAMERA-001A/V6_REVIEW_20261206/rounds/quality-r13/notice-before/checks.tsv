@@ -1,0 +1,13 @@
+test	pass	details
+notice-out-of-range	true	open path beyond the interaction range
+notice-rear	false	on the reverse side within the old radius
+notice-front-read	true	front reading spot reachable on foot
+notice-opens-village-panel	true	real board action opens the existing task panel
+notice-stale-offer	false	the earlier front-side offer cannot open the panel from behind
+notice-occluded	false	temporary native solid between reader and board
+notice-physical-collision	true	native walk stops before passing into the board
+notice-walk-around	true	walk along the side to the back
+notice-grounded	true	post shoes touch the village ground
+memory-menu	true	family memory menu still opens
+memory-dedicated-source	false	stages/stele.glb
+memory-footprint	true	historic family path remains open beside the solid stone plinth

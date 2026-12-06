@@ -1,0 +1,102 @@
+{
+  "market": {
+    "roof": "market-row-01",
+    "original_origin_local": [
+      -0.949997,
+      2.39,
+      2.449997
+    ],
+    "mouth_local": [
+      0,
+      1.05,
+      0
+    ],
+    "roof_samples_local": [
+      0.2420771250036522,
+      0.18519986339895214,
+      0.1326490664662231,
+      0.2420771250036522,
+      0.18519986339895214,
+      0.1326490664662231,
+      0.2420771250036522,
+      0.1851998633989521,
+      0.1326490664662231
+    ],
+    "base_local": -0.025,
+    "slope_x_z": [
+      0.0,
+      -0.22797512195297714
+    ],
+    "flashing_top_clearance_H": 0.016,
+    "flashing_bottom_overlap_H": 0.023,
+    "aperture_H": [
+      0.19,
+      0.152
+    ],
+    "parts": 144,
+    "roof_through_cut": {
+      "affected_original_faces": 5,
+      "original_faces": 794,
+      "output_faces": 812,
+      "open_aperture_probes": 9
+    }
+  },
+  "smith": {
+    "roof": "smith-main",
+    "original_origin_local": [
+      -1.708008,
+      2.04,
+      -1.659004
+    ],
+    "mouth_local": [
+      0,
+      1.25,
+      0
+    ],
+    "roof_samples_local": [
+      0.6734576530429534,
+      0.6734576530429534,
+      0.6734576530429534,
+      0.7331503281695995,
+      0.7331503281695995,
+      0.7331503281695995,
+      0.7928430032962456,
+      0.7928430032962456,
+      0.7928430032962456
+    ],
+    "base_local": -0.025,
+    "slope_x_z": [
+      0.22108398195054127,
+      -1.8885277159868305e-16
+    ],
+    "flashing_top_clearance_H": 0.016,
+    "flashing_bottom_overlap_H": 0.023,
+    "aperture_H": [
+      0.19,
+      0.152
+    ],
+    "parts": 88,
+    "roof_through_cut": {
+      "affected_original_faces": 10,
+      "original_faces": 954,
+      "output_faces": 982,
+      "open_aperture_probes": 9
+    }
+  },
+  "market_end_wall_lips": {
+    "market-row-01_left": {
+      "vertices": 9,
+      "outer_top_before_H": 1.725,
+      "outer_top_after_H": 1.702,
+      "gable_tile_edge_H": 1.709,
+      "preserved_model_aabb": true
+    },
+    "market-row-03_right": {
+      "vertices": 9,
+      "outer_top_before_H": 1.725,
+      "outer_top_after_H": 1.702,
+      "gable_tile_edge_H": 1.709,
+      "preserved_model_aabb": true
+    }
+  }
+}

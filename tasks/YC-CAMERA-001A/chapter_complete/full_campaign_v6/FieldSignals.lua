@@ -1,11 +1,98 @@
 local D=require("Dora")
 local S={}
+local V=D.Vec3
+local rowing=require("FerryRowPose")
+local bodyScale=16/33.52
 local function mesh(parent,name)
  local n=assert(D.Model3D("v3models/"..name..".glb"));parent:addChild(n);return n
 end
+local function rower(parent,role)
+ local model=assert(D.Model3D("motion/ferry/"..role..".glb"))
+ parent:addChild(model)
+ model.position=V(table.unpack(rowing.origin))
+ model.angleY=180
+ model.scale=V(bodyScale,bodyScale,bodyScale)
+ assert(model:play(model:getAnimationName(0),true)>0)
+ return model
+end
+
 function S.crew(parent,hostile)
- local body=mesh(parent,hostile and "raider-oarsman" or "boatman")
- local oar=mesh(body,"oar");oar.position=D.Vec3(.32,.72,0);return body,oar
+ local role=hostile and "raider" or "pilot"
+ local body=rower(parent,role)
+ local oar=mesh(parent,"water/ferry-oar")
+ oar.position=V(table.unpack(rowing.lock))
+ local crew={body=body,active=body,oar=oar,seat=mesh(parent,"water/ferry-row-seat"),
+  parent=parent,role=role}
+ S.row(crew,1)
+ return crew
+end
+
+local handoffTolerance=.024
+local maxCatchup=6
+
+local function playback(body,rate)
+ if body.speed~=rate then body.speed=rate end
+ if body.paused then body:resume() end
+end
+
+function S.pause(crew)
+ crew.active:pause()
+ if crew.synchronizing then
+  crew.synchronizing:pause()
+  crew.synchronizing=nil
+ end
+end
+
+local function selectRower(crew,rate,remote)
+ if remote and not crew.far then
+  crew.far=rower(crew.parent,crew.role.."-overview")
+  crew.far.visible=false
+  crew.far:pause()
+ end
+ local target=remote and crew.far or crew.body
+ local active=crew.active
+ if target==active then
+  if crew.synchronizing then
+   crew.synchronizing:pause()
+   crew.synchronizing=nil
+  end
+  return active
+ end
+ -- Model3D exposes elapsed time as read-only. Advance the hidden rig until
+ -- its native clip agrees with the visible one before transferring the oar.
+ local gap=(active.elapsed-target.elapsed)%rowing.seconds
+ if math.min(gap,rowing.seconds-gap)>handoffTolerance then
+  crew.synchronizing=target
+  if rowing.seconds-gap<.16 then
+   target:pause()
+  else
+   local horizon=math.max(.055,D.App.deltaTime*1.45)
+   playback(target,rate+math.min(maxCatchup,gap/horizon))
+  end
+  return active
+ end
+ active:pause()
+ active.visible=false
+ target.visible=true
+ crew.active=target
+ crew.synchronizing=nil
+ return target
+end
+
+function S.row(crew,rate,remote)
+ local body=selectRower(crew,rate,remote)
+ playback(body,rate)
+ local angles=rowing.angles
+ local phase=(body.elapsed%rowing.seconds)/rowing.seconds*(#angles-1)
+ local i=math.floor(phase)
+ local a,b,w=angles[i+1],angles[i+2],phase-i
+ crew.oar.angleY=a[1]+(b[1]-a[1])*w
+ crew.oar.angleZ=a[2]+(b[2]-a[2])*w
+end
+
+function S.turn(t,start,duration)
+ local f=math.max(0,math.min(1,(t-start)/duration))
+ return 180*f*f*(3-2*f)
 end
 function S.update(field,b,part,line,group)
  field.captureRings=field.captureRings or {}

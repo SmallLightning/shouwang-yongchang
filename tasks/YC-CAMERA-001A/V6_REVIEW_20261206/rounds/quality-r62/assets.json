@@ -1,0 +1,92 @@
+{
+  "restaurant-stove": {
+    "path": "v2models/stove.glb",
+    "runtime_sha256": "2af8bb89651a1c4eda4626f5ad48ba356d7933503928758b0c09a79c702e32f8",
+    "before_sha256": "b8925b7d464be4985fd115eb3a81008bb73bdc8a056b569583fb14a14a3021a4",
+    "before_bytes": 245416,
+    "runtime_bytes": 709024,
+    "reference_sha256": "001f5e16245ed538caf1d2913e7b32d14eedeb37a1455403bfdc24a4a9b3ff69",
+    "topology": {
+      "low_triangles": 1404,
+      "high_polygons": 387072,
+      "editable_parts": 97,
+      "cage_extrusion_H": 0.013,
+      "max_ray_distance_H": 0.025
+    },
+    "uv": {
+      "density_px_per_H": 148,
+      "occupied_pixels_percent": 45.5,
+      "max_stretch_ratio": 1.0000000000000429,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        768,
+        768
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 224816,
+      "baked_xy_change_gt_2_texels": 43206
+    }
+  },
+  "storefront-awning": {
+    "path": "v2models/shop-awning.glb",
+    "runtime_sha256": "3184e0eaaaf21e53ae1ac42784d9ef4b42590a9fd30f39c2028f2b815a293d75",
+    "before_sha256": "b3181abc5a2c160d314617b30a407ce1c43d9796fdd1937f6e3680d696307cfc",
+    "before_bytes": 216476,
+    "runtime_bytes": 558804,
+    "reference_sha256": "98b38ea244c72019b6dad57d17491420b0f1f5f3df406fcb5e001fe351c2cbe4",
+    "topology": {
+      "low_triangles": 1020,
+      "high_polygons": 286848,
+      "editable_parts": 77,
+      "cage_extrusion_H": 0.01,
+      "max_ray_distance_H": 0.018
+    },
+    "uv": {
+      "density_px_per_H": 120,
+      "occupied_pixels_percent": 43.02,
+      "max_stretch_ratio": 1.000000000000059,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        768,
+        768
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 204140,
+      "baked_xy_change_gt_2_texels": 14189
+    }
+  },
+  "training-target": {
+    "path": "scene_new/55-yard-target.glb",
+    "runtime_sha256": "e61fde82ead27009630e8801e7cb79c44c899042ce068a340a39507869864419",
+    "before_sha256": "098af6e7bd4e322ee718e3577fdb9914318aa49de6c607b686118811530b26cd",
+    "before_bytes": 191344,
+    "runtime_bytes": 327736,
+    "reference_sha256": "a76ccaaf4bcb8ee705254d516b22c4420cd6691c24e5b146a77aac2a885dee15",
+    "topology": {
+      "low_triangles": 216,
+      "high_polygons": 62208,
+      "editable_parts": 18,
+      "cage_extrusion_H": 0.01,
+      "max_ray_distance_H": 0.018
+    },
+    "uv": {
+      "density_px_per_H": 160,
+      "occupied_pixels_percent": 43.26,
+      "max_stretch_ratio": 1.00000000000001,
+      "overlap_pixels": 0
+    },
+    "bake": {
+      "atlas": [
+        512,
+        512
+      ],
+      "covered_fraction": 1.0,
+      "checked_interior_texels": 94144,
+      "baked_xy_change_gt_2_texels": 16669
+    }
+  }
+}

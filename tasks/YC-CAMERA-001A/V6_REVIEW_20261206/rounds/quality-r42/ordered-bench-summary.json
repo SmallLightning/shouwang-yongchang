@@ -1,0 +1,152 @@
+{
+  "dock": {
+    "before": {
+      "samples": 960,
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6667,
+        "total": 16001.7762
+      },
+      "lua_ms": {
+        "median": 1.2242,
+        "p95": 2.2706,
+        "total": 1312.0525
+      },
+      "median_draws": 88.0,
+      "long_frames": 0,
+      "per_round_p95": [
+        16.6667,
+        16.6667,
+        16.6667,
+        16.6667,
+        16.6667,
+        16.6667
+      ],
+      "median_round_p95": 16.6667
+    },
+    "after": {
+      "samples": 960,
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6705,
+        "total": 16096.2564
+      },
+      "lua_ms": {
+        "median": 1.2801,
+        "p95": 3.0688,
+        "total": 1509.0659
+      },
+      "median_draws": 88.0,
+      "long_frames": 1,
+      "per_round_p95": [
+        16.6667,
+        16.6694,
+        17.2165,
+        16.6696,
+        16.6667,
+        16.6667
+      ],
+      "median_round_p95": 16.6681
+    }
+  },
+  "market": {
+    "before": {
+      "samples": 960,
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6667,
+        "total": 16000.6293
+      },
+      "lua_ms": {
+        "median": 1.2156,
+        "p95": 2.1837,
+        "total": 1274.4048
+      },
+      "median_draws": 122.0,
+      "long_frames": 0,
+      "per_round_p95": [
+        16.6667,
+        16.6667,
+        16.6667,
+        16.6667,
+        16.6667,
+        16.672
+      ],
+      "median_round_p95": 16.6667
+    },
+    "after": {
+      "samples": 960,
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6667,
+        "total": 16002.1624
+      },
+      "lua_ms": {
+        "median": 1.1992,
+        "p95": 1.9205,
+        "total": 1231.6565
+      },
+      "median_draws": 122.0,
+      "long_frames": 0,
+      "per_round_p95": [
+        16.6667,
+        16.6667,
+        16.6667,
+        16.6819,
+        16.6667,
+        16.6667
+      ],
+      "median_round_p95": 16.6667
+    }
+  },
+  "siege": {
+    "before": {
+      "samples": 1110,
+      "frame_ms": {
+        "median": 17.3786,
+        "p95": 22.4859,
+        "total": 20514.4333
+      },
+      "lua_ms": {
+        "median": 3.6717,
+        "p95": 9.943,
+        "total": 5232.3862
+      },
+      "median_draws": 266.0,
+      "long_frames": 0,
+      "per_round_p95": [
+        24.5122,
+        22.2561,
+        23.1429,
+        22.1508,
+        21.3778,
+        22.2444
+      ],
+      "median_round_p95": 22.2503
+    },
+    "after": {
+      "samples": 1110,
+      "frame_ms": {
+        "median": 17.7368,
+        "p95": 22.6306,
+        "total": 20749.8331
+      },
+      "lua_ms": {
+        "median": 3.8004,
+        "p95": 6.7885,
+        "total": 4686.7239
+      },
+      "median_draws": 266.0,
+      "long_frames": 2,
+      "per_round_p95": [
+        22.3569,
+        22.1918,
+        27.6404,
+        24.1176,
+        22.0985,
+        21.5064
+      ],
+      "median_round_p95": 22.2743
+    }
+  }
+}

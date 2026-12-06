@@ -1,0 +1,166 @@
+{
+  "dora": "1.10.2.7",
+  "silent": true,
+  "walks": [
+    {
+      "route": "west-shed-approach",
+      "passed": "true",
+      "points": "4/4",
+      "steps": "160",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.036667"
+    },
+    {
+      "route": "east-entry-paving",
+      "passed": "true",
+      "points": "4/4",
+      "steps": "131",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.041919"
+    },
+    {
+      "route": "east-fence-west",
+      "passed": "true",
+      "points": "3/3",
+      "steps": "51",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.044571"
+    },
+    {
+      "route": "east-fence-east",
+      "passed": "true",
+      "points": "3/3",
+      "steps": "51",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.034651"
+    },
+    {
+      "route": "north-lane",
+      "passed": "true",
+      "points": "5/5",
+      "steps": "585",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.044909"
+    }
+  ],
+  "asset_sha256": {
+    "greens-1.glb": "884da970c83c6d0eedb13833ca5b624a49251e9408f62efe3d427c622de7e874",
+    "greens-2.glb": "5781a42c1cd5663bf5a81881adae189c349e29a6a2e997b3c2c61e024e4d37d7"
+  },
+  "frame_samples": {
+    "ground-before": {
+      "east-bed": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.666925,
+        "max_ms": 16.7551,
+        "long_frames": 0
+      },
+      "east-entry": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.667,
+        "long_frames": 0
+      },
+      "north-overview": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "long_frames": 0
+      },
+      "west-bed": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6935,
+        "long_frames": 0
+      }
+    },
+    "installed": {
+      "east-bed": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.666745,
+        "max_ms": 16.7009,
+        "long_frames": 0
+      },
+      "east-entry": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6816,
+        "long_frames": 0
+      },
+      "north-overview": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.67323,
+        "max_ms": 16.6877,
+        "long_frames": 0
+      },
+      "west-bed": {
+        "frames": 72,
+        "p50_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6762,
+        "long_frames": 0
+      }
+    }
+  },
+  "paired": {
+    "after": {
+      "frames": 384,
+      "p50_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7669,
+      "long_frames": 0,
+      "draw_calls_p50": 71.0,
+      "triangles_p50": 146668.0
+    },
+    "before": {
+      "frames": 384,
+      "p50_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "max_ms": 20.5218,
+      "long_frames": 0,
+      "draw_calls_p50": 71.0,
+      "triangles_p50": 140512.0
+    }
+  },
+  "siege_full_fixture": false,
+  "siege_wave3": {
+    "after": {
+      "high": {
+        "frames": 384,
+        "p50_ms": 21.3371,
+        "p95_ms": 22.90616,
+        "max_ms": 30.9824,
+        "long_frames": 0,
+        "draw_calls_p50": 298.0,
+        "triangles_p50": 351882.0
+      }
+    },
+    "before": {
+      "high": {
+        "frames": 384,
+        "p50_ms": 21.51815,
+        "p95_ms": 23.706669999999995,
+        "max_ms": 35.4023,
+        "long_frames": 1,
+        "draw_calls_p50": 298.0,
+        "triangles_p50": 345726.0
+      }
+    }
+  },
+  "scene_cases": 31,
+  "nodes": 32,
+  "waves": 18,
+  "official_autosave_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802"
+}

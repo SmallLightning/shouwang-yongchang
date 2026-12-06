@@ -1,0 +1,70 @@
+{
+  "scaffold-before": {
+    "n": 405,
+    "median_ms": 16.6667,
+    "p95_ms": 16.6667,
+    "over_33_4_ms": 0,
+    "draws_median": 94,
+    "triangles_median": 149697
+  },
+  "scaffold-after": {
+    "n": 405,
+    "median_ms": 16.6667,
+    "p95_ms": 16.6667,
+    "over_33_4_ms": 0,
+    "draws_median": 94,
+    "triangles_median": 152457
+  },
+  "bench-before": {
+    "dock": {
+      "n": 480,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "over_33_4_ms": 0,
+      "draws_median": 88.0,
+      "triangles_median": 125410.0
+    },
+    "market": {
+      "n": 480,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "over_33_4_ms": 0,
+      "draws_median": 122.0,
+      "triangles_median": 109257.0
+    },
+    "siege": {
+      "n": 555,
+      "median_ms": 16.6667,
+      "p95_ms": 22.0126,
+      "over_33_4_ms": 3,
+      "draws_median": 268,
+      "triangles_median": 239433
+    }
+  },
+  "bench-after": {
+    "dock": {
+      "n": 480,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "over_33_4_ms": 0,
+      "draws_median": 88.0,
+      "triangles_median": 125410.0
+    },
+    "market": {
+      "n": 480,
+      "median_ms": 16.6667,
+      "p95_ms": 16.6667,
+      "over_33_4_ms": 0,
+      "draws_median": 122.0,
+      "triangles_median": 109257.0
+    },
+    "siege": {
+      "n": 555,
+      "median_ms": 16.6667,
+      "p95_ms": 21.5532,
+      "over_33_4_ms": 3,
+      "draws_median": 268,
+      "triangles_median": 239433
+    }
+  }
+}

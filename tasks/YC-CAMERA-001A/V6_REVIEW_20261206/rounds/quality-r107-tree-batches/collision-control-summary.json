@@ -1,0 +1,70 @@
+{
+  "originalColliderControl": [
+    188,
+    188,
+    188
+  ],
+  "before": {
+    "dock": {
+      "frames": 480,
+      "median_ms": 16.667,
+      "p95_ms": 16.667,
+      "over_33_4": 0,
+      "draws": 87,
+      "triangles": 161029
+    },
+    "market": {
+      "frames": 480,
+      "median_ms": 16.667,
+      "p95_ms": 16.667,
+      "over_33_4": 0,
+      "draws": 124,
+      "triangles": 139664
+    },
+    "siege": {
+      "frames": 555,
+      "median_ms": 16.667,
+      "p95_ms": 22.545,
+      "over_33_4": 2,
+      "draws": 242,
+      "triangles": 282316,
+      "peak_actors": [
+        188,
+        188,
+        188
+      ]
+    }
+  },
+  "firstFit": {
+    "dock": {
+      "frames": 480,
+      "median_ms": 16.667,
+      "p95_ms": 16.667,
+      "over_33_4": 0,
+      "draws": 87,
+      "triangles": 180169
+    },
+    "market": {
+      "frames": 480,
+      "median_ms": 16.667,
+      "p95_ms": 16.667,
+      "over_33_4": 0,
+      "draws": 124,
+      "triangles": 149234
+    },
+    "siege": {
+      "frames": 555,
+      "median_ms": 16.667,
+      "p95_ms": 22.032,
+      "over_33_4": 0,
+      "draws": 236,
+      "triangles": 284401,
+      "peak_actors": [
+        187,
+        187,
+        187
+      ]
+    }
+  },
+  "journeyFirstFit": "node=32 day=10 stage=modern cumulative_waves=18 kills=1378 rescued=43"
+}

@@ -34,7 +34,13 @@ return function(mode,dir,root,probe)
  if sizes[mode] then A.winSize=D.Size(table.unpack(sizes[mode]));D.sleep(.45) end
  local slot=D.Path(root,mode=="chapter" and "campaign-v6-autosave.sav" or browserTest and "battle-browser-test.sav" or mode=="battleTest" and "battle-acceptance.sav" or mode=="battle" and "battle-practice.sav" or (mode=="campaignTest" or mode=="chapterFilm" or mode=="continueTest") and "chapter-acceptance.sav" or (mode.."-test.sav"))
  if YC_INPUT_PROBE then slot=D.Path(dir,"operator-check.sav") end
- local c=require("CamCampaign").new(note,slot)
+ local create=require("CamCampaign").new
+ local c
+ if mode=="chapter" or mode=="battle" then
+  c=require("CampaignStartup").build(create,note,slot)
+ else
+  c=create(note,slot)
+ end
  c.audioReview=options.audioReview
  local pointer=require("ActionMouse")
  local focusNode=D.Node();D.Director.ui:addChild(focusNode)

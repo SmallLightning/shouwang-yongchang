@@ -76,11 +76,6 @@ function Lighting.install(c,root)
   if node then node:getMaterial(0).roughness=value end
  end
  local nodes=c.dressing.nodes
- local waterMaterial=g.registry.items.river.node:getMaterial(0)
- if waterMaterial then
-  waterMaterial.metallic=0
-  waterMaterial.roughness=.34
- end
  roughness(g.registry.items.bank.node,.90)
  roughness(nodes["dock-landing-front-joinery"],.82)
  roughness(nodes["dock-landing-rear-joinery"],.82)

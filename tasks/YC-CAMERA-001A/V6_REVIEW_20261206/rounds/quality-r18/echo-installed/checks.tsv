@@ -1,0 +1,42 @@
+site	test	pass	detail
+1	placement	true	x=52.100 y=0.035 z=52.200 floor=0.035, 0:0.04/-/true/false/true 1:0.04/-/true/false/true 2:0.04/-/true/false/true 3:0.04/-/true/false/true 4:0.04/-/true/false/true 5:0.04/-/true/false/true 6:0.04/-/true/false/true 7:0.04/-/true/false/true 8:0.10/-/true/false/true 9:0.00/-/false/true/false 10:0.00/-/false/true/false 11:0.00/-/false/true/false 12:0.00/-/false/true/true 13:0.00/-/false/true/true 14:0.00/-/false/true/true 15:0.00/-/false/true/true
+1	vertical	true	attempted from 2 H above
+1	occluded	true	solid obstruction injected into the native line test
+1	reachable	true	walkable point with an actual interaction
+1	native-obstacle	true	tested with an actual Dora static body
+1	stale	true	cached action invoked after moving away
+1	rejected-save	true	save rejects acquisition
+1	write-error	true	failed write rolls back acquisition
+1	collect-once	true	collect, keep the physical object, requery and invoke old action
+2	placement	true	x=115.430 y=0.216 z=32.597 floor=0.216, 0:0.00/building/false/false/false 1:0.00/-/true/false/true 2:0.00/-/true/false/true 3:0.00/-/true/false/true 4:0.00/-/true/false/true 5:0.00/-/true/false/true 6:0.00/-/true/false/true 7:0.00/-/true/false/true 8:0.00/building/false/false/false 9:0.27/-/false/false/false 10:0.27/-/false/false/true 11:0.27/-/false/false/true 12:0.27/-/false/false/true 13:0.27/-/false/false/true 14:0.27/-/false/false/true 15:0.27/-/false/false/false
+2	vertical	true	attempted from 2 H above
+2	occluded	true	solid obstruction injected into the native line test
+2	reachable	true	walkable point with an actual interaction
+2	native-obstacle	true	tested with an actual Dora static body
+2	stale	true	cached action invoked after moving away
+2	rejected-save	true	save rejects acquisition
+2	write-error	true	failed write rolls back acquisition
+2	collect-once	true	collect, keep the physical object, requery and invoke old action
+3	placement	true	x=147.210 y=0.000 z=33.560 floor=0.000, 0:0.00/-/true/false/true 1:0.00/-/true/false/true 2:0.00/-/true/false/true 3:0.00/-/true/false/true 4:0.00/-/true/false/true 5:0.00/-/true/false/true 6:0.00/-/true/false/true 7:0.00/-/true/false/true 8:0.00/-/true/false/true 9:0.00/-/true/false/true 10:0.00/-/true/false/true 11:0.19/-/true/false/true 12:0.00/-/true/false/true 13:0.00/-/true/false/true 14:0.00/-/true/false/true 15:0.00/-/true/false/true
+3	vertical	true	attempted from 2 H above
+3	occluded	true	solid obstruction injected into the native line test
+3	reachable	true	walkable point with an actual interaction
+3	native-obstacle	true	tested with an actual Dora static body
+3	stale	true	cached action invoked after moving away
+3	rejected-save	true	save rejects acquisition
+3	write-error	true	failed write rolls back acquisition
+3	collect-once	true	collect, keep the physical object, requery and invoke old action
+4	placement	true	x=80.568 y=1.634 z=67.675 floor=1.635, 0:1.89/-/false/false/true 1:0.00/-/false/false/true 2:0.00/-/false/false/true 3:0.00/-/false/false/true 4:1.26/-/false/false/false 5:1.17/-/true/false/true 6:1.15/-/true/false/true 7:1.22/-/true/false/true 8:1.35/-/true/false/true 9:1.52/-/true/false/true 10:1.69/-/true/false/true 11:1.85/-/true/false/true 12:1.96/-/true/false/true 13:2.03/-/true/false/true 14:2.04/-/true/false/true 15:1.99/-/true/false/true
+4	vertical	true	attempted from 2 H above
+4	occluded	true	solid obstruction injected into the native line test
+4	reachable	true	walkable point with an actual interaction
+4	native-obstacle	true	tested with an actual Dora static body
+4	stale	true	cached action invoked after moving away
+4	rejected-save	true	save rejects acquisition
+4	write-error	true	failed write rolls back acquisition
+4	collect-once	true	collect, keep the physical object, requery and invoke old action
+0	persistent-codex	true	four legacy echo keys written by the actual save entry
+0	reload-codex	true	actual Game:restore loads all four journal entries; load=true
+0	stale-key	true	an expired echo key cannot trigger a different nearby interaction
+3	foundation-collider	true	finished datum blocks its own volume
+3	preconstruction	true	preconstruction hides prop and removes its collider

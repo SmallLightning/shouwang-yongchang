@@ -1,0 +1,34 @@
+{
+  "bridge-before": {
+    "west": {
+      "matched_steps": 324,
+      "average_signed_H": -0.018001,
+      "p95_abs_H": 0.01801,
+      "max_abs_H": 0.018048
+    },
+    "main": {
+      "matched_steps": 368,
+      "average_signed_H": 0.00133,
+      "p95_abs_H": 0.003725,
+      "max_abs_H": 0.004233
+    }
+  },
+  "bridge-after": {
+    "west": {
+      "matched_steps": 324,
+      "average_signed_H": -1e-06,
+      "p95_abs_H": 4.2e-05,
+      "max_abs_H": 4.8e-05
+    },
+    "main": {
+      "matched_steps": 368,
+      "average_signed_H": 0.00133,
+      "p95_abs_H": 0.003725,
+      "max_abs_H": 0.004233
+    }
+  },
+  "geometry_sha256": {
+    "west": "b5c0b7e58c1a0567280c2ccbe4992e2b934891348a59125cc20e5c4136a77751",
+    "main": "5dccc9c9d0d8b305fd7a1c489a8044557cc11d27a104629d264ef18e7a37f9db"
+  }
+}

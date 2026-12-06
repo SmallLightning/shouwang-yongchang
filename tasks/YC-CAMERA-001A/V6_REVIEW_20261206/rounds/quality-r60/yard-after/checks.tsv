@@ -1,0 +1,18 @@
+case	pass	detail
+works-moving-camera-fixtures	true	50/50 matching native ray hits
+works-yard-gap	true	static=6000 AABB overlaps=0 cart overlaps=0 gap=0.2554
+works-idle-routes	true	cart max excursions 2.170 2.512 2.512 1.490 2.385
+works-body-block	true	cart position 29.385 84.000
+works-camera-ray	true	cross-cart ray at 29.385 0.460 84.000
+works-player-detour	true	manual movement delta 0.000 -1.266 H
+works-wait-for-player	true	minimum signed centre-to-bed gap 0.2750 H
+works-resume	true	cart travelled 2.0304 H
+raised-moving-camera-fixtures	true	50/50 matching native ray hits
+raised-yard-gap	true	static=6000 AABB overlaps=0 cart overlaps=0 gap=0.2554
+raised-idle-routes	true	cart max excursions 1.560 2.776 2.776 1.461 2.273
+raised-body-block	true	cart position 29.364 84.000
+raised-camera-ray	true	cross-cart ray at 29.364 0.460 84.000
+raised-player-detour	true	manual movement delta 0.000 -1.266 H
+raised-wait-for-player	true	minimum signed centre-to-bed gap 0.2887 H
+raised-resume	true	cart travelled 1.7864 H
+stage-inactive	true	stage=fort active carts=0 stale colliders=0

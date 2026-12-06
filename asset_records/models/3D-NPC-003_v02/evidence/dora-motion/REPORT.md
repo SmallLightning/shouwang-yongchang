@@ -4,10 +4,10 @@
 
 | 本地轮次 | 实机视频 | 对照与数值 | 重播入口 |
 |---|---|---|---|
-| v02 走步接地 | [Dora 视频](01-walk-grounding/DORA_DEMO.mp4) | [定帧](01-walk-grounding/stills/story_feet.png) · [数据](01-walk-grounding/GROUNDING_QA.json) · [抽样 CSV](01-walk-grounding/sole_y.csv) | [init.lua](01-walk-grounding/scene/init.lua) · [引擎日志](01-walk-grounding/DORA_ENGINE.txt) · [配对记录](01-walk-grounding/DORA_QA.json) |
-| v03 八份独立屈膝 | [Dora 视频](02-bend-knee/DORA_DEMO.mp4) | [定帧](02-bend-knee/stills/history_back.png) · [数据](02-bend-knee/BENDKNEE_QA.json) · [抽样 CSV](02-bend-knee/sole_samples.csv) | [init.lua](02-bend-knee/scene/init.lua) · [引擎日志](02-bend-knee/DORA_ENGINE.txt) · [配对记录](02-bend-knee/DORA_QA.json) |
-| v04 长衣内覆片 | [Dora 视频](03-inner-lining/DORA_DEMO.mp4) | [定帧](03-inner-lining/stills/inner_lining.png) · [数据](03-inner-lining/HEM_CLEARANCE_QA.json) · [抽样 CSV](03-inner-lining/contact_samples.csv) | [init.lua](03-inner-lining/scene/init.lua) · [引擎日志](03-inner-lining/DORA_ENGINE.txt) · [配对记录](03-inner-lining/DORA_QA.json) |
-| v05 左侧外摆下层 | [Dora 视频](04-left-outer-hem/DORA_DEMO.mp4) | [定帧](04-left-outer-hem/stills/outer_hem_inside.png) · [数据](04-left-outer-hem/SIDE_HEM_QA.json) · [抽样 CSV](04-left-outer-hem/contact_samples.csv) | [init.lua](04-left-outer-hem/scene/init.lua) · [引擎日志](04-left-outer-hem/DORA_ENGINE.txt) · [配对记录](04-left-outer-hem/DORA_QA.json) |
+| v02 走步接地 | Dora 视频（旧版归档） | [定帧](01-walk-grounding/stills/story_feet.png) · [数据](01-walk-grounding/GROUNDING_QA.json) · [抽样 CSV](01-walk-grounding/sole_y.csv) | [init.lua](01-walk-grounding/scene/init.lua) · [引擎日志](01-walk-grounding/DORA_ENGINE.txt) · [配对记录](01-walk-grounding/DORA_QA.json) |
+| v03 八份独立屈膝 | Dora 视频（旧版归档） | [定帧](02-bend-knee/stills/history_back.png) · [数据](02-bend-knee/BENDKNEE_QA.json) · [抽样 CSV](02-bend-knee/sole_samples.csv) | [init.lua](02-bend-knee/scene/init.lua) · [引擎日志](02-bend-knee/DORA_ENGINE.txt) · [配对记录](02-bend-knee/DORA_QA.json) |
+| v04 长衣内覆片 | Dora 视频（旧版归档） | [定帧](03-inner-lining/stills/inner_lining.png) · [数据](03-inner-lining/HEM_CLEARANCE_QA.json) · [抽样 CSV](03-inner-lining/contact_samples.csv) | [init.lua](03-inner-lining/scene/init.lua) · [引擎日志](03-inner-lining/DORA_ENGINE.txt) · [配对记录](03-inner-lining/DORA_QA.json) |
+| v05 左侧外摆下层 | Dora 视频（旧版归档） | [定帧](04-left-outer-hem/stills/outer_hem_inside.png) · [数据](04-left-outer-hem/SIDE_HEM_QA.json) · [抽样 CSV](04-left-outer-hem/contact_samples.csv) | [init.lua](04-left-outer-hem/scene/init.lua) · [引擎日志](04-left-outer-hem/DORA_ENGINE.txt) · [配对记录](04-left-outer-hem/DORA_QA.json) |
 
 ## 验收结果
 

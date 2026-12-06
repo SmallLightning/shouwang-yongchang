@@ -1,0 +1,14 @@
+case	pass	detail
+base -1.65 -0.70	true	mapFoot=0.00000 H originFoot=0.00000 H
+base -1.65 0.70	true	mapFoot=0.00000 H originFoot=0.00000 H
+base 0.00 -0.70	true	mapFoot=0.00000 H originFoot=0.00000 H
+base 0.00 0.70	true	mapFoot=0.00000 H originFoot=0.00000 H
+base 1.65 -0.70	true	mapFoot=0.00000 H originFoot=0.00000 H
+base 1.65 0.70	true	mapFoot=0.00000 H originFoot=0.00000 H
+base 1.65 -0.28	true	mapFoot=0.00000 H originFoot=0.00000 H
+base 1.65 0.28	true	mapFoot=0.00000 H originFoot=0.00000 H
+low-cross-tie	false	native=false blocker=none at 34.682 0.258 90.800
+side-diagonal	false	native=false blocker=none at 35.436 0.423 91.444
+ladder-rung	false	native=false blocker=none at 37.640 0.681 90.800
+cart-clearance	true	active samples=2400 min planar AABB gap 0.3018 H
+yard-detour	true	walked 6.452 H final 38.299 90.244

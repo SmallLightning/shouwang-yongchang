@@ -1,0 +1,70 @@
+{
+  "boat": {
+    "before": {
+      "ferry": {
+        "frames": 135,
+        "p95_ms": 16.6667,
+        "median_ms": 16.6667,
+        "median_draws": 95,
+        "median_triangles": 163501
+      }
+    },
+    "after": {
+      "ferry": {
+        "frames": 135,
+        "p95_ms": 16.6667,
+        "median_ms": 16.6667,
+        "median_draws": 97,
+        "median_triangles": 168045
+      }
+    }
+  },
+  "map": {
+    "before": {
+      "dock": {
+        "frames": 480,
+        "p95_ms": 16.6667,
+        "median_ms": 16.6667,
+        "median_draws": 95.0,
+        "median_triangles": 116718.0
+      },
+      "market": {
+        "frames": 480,
+        "p95_ms": 16.6667,
+        "median_ms": 16.6667,
+        "median_draws": 124.0,
+        "median_triangles": 103105.0
+      },
+      "siege": {
+        "frames": 555,
+        "p95_ms": 25.3729,
+        "median_ms": 19.1444,
+        "median_draws": 289,
+        "median_triangles": 251206
+      }
+    },
+    "after": {
+      "dock": {
+        "frames": 480,
+        "p95_ms": 16.6667,
+        "median_ms": 16.6667,
+        "median_draws": 96.0,
+        "median_triangles": 117862.0
+      },
+      "market": {
+        "frames": 480,
+        "p95_ms": 16.6667,
+        "median_ms": 16.6667,
+        "median_draws": 125.0,
+        "median_triangles": 104249.0
+      },
+      "siege": {
+        "frames": 555,
+        "p95_ms": 25.1073,
+        "median_ms": 19.6899,
+        "median_draws": 291,
+        "median_triangles": 254612
+      }
+    }
+  }
+}

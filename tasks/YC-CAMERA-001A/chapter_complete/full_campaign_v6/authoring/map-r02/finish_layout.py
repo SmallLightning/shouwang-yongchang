@@ -47,7 +47,7 @@ def local_projection(vertices):
     return planar-planar.min(0)
 
 
-def prop_uvs(asset):
+def prop_uvs(asset, densities=(150,120,96,72,56,44,36,30,24),packer=None):
     charts = []
     for part in asset.parts:
         xyz = np.array(part["vertices"])
@@ -57,9 +57,14 @@ def prop_uvs(asset):
         part["uvs"] = [None] * len(part["faces"])
 
     # The packing rectangles include a margin on each side of each unique island.
-    for density in (150,120,96,72,56,44,36,30,24):
+    for density in densities:
         widths = {i: (np.ceil(uv.max(0)*density)+2*PAD+2).astype(int)
                   for i,(_,_,uv) in enumerate(charts)}
+        if packer:
+            packing=packer(widths,PROP_ATLAS)
+            if len(packing)==len(charts):
+                break
+            continue
         x = y = height = 0
         packing = {}
         for i in sorted(widths,key=lambda item: tuple(widths[item][::-1]),reverse=True):
@@ -174,6 +179,8 @@ def ground_faces(layout,additions):
     rows = []
     for key,height in (("landscape",.012),("plots",.018),("new_paths",.026)):
         for row in layout[key]:
+            if row.get("surface")=="base-land":
+                continue
             polygon = row["polygon"] if key != "new_paths" else path_boundary(row["points"],row["width"])
             rows.append((polygon,height,row.get("kind","lane")))
     rows.extend((row["polygon"],.034,row["kind"]) for row in additions["surfaces"])
@@ -213,7 +220,8 @@ def ground_texture(layout,rows,work):
     stone_tone = (mortar-.8)*16 + 4*np.sin(np.floor((x+.30*np.mod(row_index,2))/.63)*123.5+row_index*83)
     planted = .5+.5*np.cos(x*math.tau/.58)
     growth = planted**3 * (broad+.6)
-    all_rows = [(row["polygon"],0,"slope") for row in layout["cuts"]]+rows
+    all_rows = [(row["polygon"],0,"slope") for row in layout["cuts"]
+                if row.get("surface")!="base-land"]+rows
     for points,_,kind in all_rows:
         shape = Image.new("L",(MAP_ATLAS,MAP_ATLAS),0)
         ImageDraw.Draw(shape).polygon([(px*MAP_ATLAS/MAP_WIDTH,pz*MAP_ATLAS/MAP_DEPTH)

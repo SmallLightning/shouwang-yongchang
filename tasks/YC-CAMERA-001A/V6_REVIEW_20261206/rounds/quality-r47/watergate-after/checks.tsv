@@ -1,0 +1,16 @@
+case	pass	detail
+installed-detail	true	2 current junctions and 0 legacy piers instantiated
+one-camera-body	true	one native static compound for both gate assemblies
+west-wing-1	true	wing deck=2.25, impost=3.075, camera ray=true
+west-deck-step-1	true	0.882 H approach, 19 move samples, 0 off wall-walk, actual 14.474 86.575, goal 14.483 86.585, active ascent false, clear true
+west-wing-2	true	wing deck=2.25, impost=3.075, camera ray=true
+west-deck-step-2	true	0.916 H approach, 19 move samples, 0 off wall-walk, actual 13.876 69.122, goal 13.868 69.141, active ascent false, clear true
+west-real-track-ferry	true	60 live samples, vertical 1.184 H, bank 3.085 H, 0 native hits
+east-wing-1	true	wing deck=2.25, impost=3.075, camera ray=true
+east-deck-step-1	true	1.388 H approach, 27 move samples, 0 off wall-walk, actual 161.697 44.633, goal 161.692 44.655, active ascent false, clear true
+east-wing-2	true	wing deck=2.25, impost=3.075, camera ray=true
+east-deck-step-2	true	2.138 H approach, 40 move samples, 0 off wall-walk, actual 162.278 61.998, goal 162.284 61.993, active ascent false, clear true
+east-real-track-ferry	true	49 live samples, vertical 1.445 H, bank 5.178 H, 0 native hits
+resume-wall-walk	true	4/4 checkpoints restored on the walk without displacing their X/Z
+resume-rejects-solid-impost	true	a synthetic checkpoint inside solid stone cannot place an actor there
+fort-phase-release	true	close detail and the compound release outside the fortified stages

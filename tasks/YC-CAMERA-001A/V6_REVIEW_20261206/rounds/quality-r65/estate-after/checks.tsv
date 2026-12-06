@@ -1,0 +1,18 @@
+case	pass	measurement
+paver-support	true	sixth paver; actor foot=0.075, stone top=.075
+gallery-support	true	gallery; actor foot=0.150, platform top=.150
+restaurant-threshold	true	actual entrance walk to z+1.517, foot=0.140; slab top=.140
+restaurant-table-floor-relation	true	tabletop ray at y=.532 after floor offset
+furniture-shop-threshold	true	player walked through center to z+0.554, foot=0.140, lateral shoulder blocked=true
+restaurant-menu-sight	true	restaurant menu is available through the doorway and cannot be used through the wall
+shop-menu-sight	true	shop menu is available at the entrance and cannot be used from behind the wall
+gate-jamb-clearance	true	actor radius .270; inside edge x=1.30; x=1.10 blocked
+villa-jamb-clearance	true	visible inside edge x=1.06; lateral sample x=.84 blocked
+gallery-pillar-stops-player	true	column right edge x=-2.65, actor center x=-2.373
+continuous-yard-to-room	true	straight gate-to-room walk=10.004 H, surface y range 0.075-0.150, finish y=0.140
+gallery-physical-contact	true	column=true passage=false
+boundary-wall-and-opening	true	wall=true opening=false
+pond-rim-physical-water-clear	true	rim=true air over water=false
+pond-walk-stops-at-rim	true	actor stopped at z+4.449
+west-plot-access	true	fourth plot can be tended from its adjacent footpath
+phase-deactivation	true	inactive wall=false, inactive paver elevation=0.000

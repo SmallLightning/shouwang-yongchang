@@ -1,0 +1,41 @@
+{
+  "ground": {
+    "paving_first_edge_z_H": 32.3588,
+    "stair_first_riser_z_H": 32.345,
+    "stair_joint_gap_H": 0.013800000000003365,
+    "homestead_pond_xz_H": [
+      2.2,
+      5.2,
+      2.85,
+      4.17
+    ]
+  },
+  "water_gate_geometry": [
+    {
+      "center": [
+        13.68992,
+        77.78034
+      ],
+      "cross_section_H": [
+        -3.065536480716769,
+        3.7832020066765097
+      ],
+      "swept_asset_top_H": 1.505605838176455,
+      "clearance_H": 0.5626289087307002,
+      "section_samples": 181
+    },
+    {
+      "center": [
+        162.05495,
+        53.27433
+      ],
+      "cross_section_H": [
+        -0.7711919874421067,
+        1.1772798811338454
+      ],
+      "swept_asset_top_H": 1.505605838176455,
+      "clearance_H": 0.9534866537251938,
+      "section_samples": 181
+    }
+  ]
+}

@@ -42,6 +42,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 -Mode campaign
 
 ## 本地回归
 
+[近期场景、交互、性能和音频验收汇总](../../V6_REVIEW_20261206/REPORT.md)
+
 运行 entrySmoke 检查试玩入口，运行 journey 后另起 Dora 进程运行 reload 检查回归存档。v6B2 可检查石拱桥和宗祠，v6Static 可检查合批视图。启动器在证据目录重新生成当前轮次的输出。
 
 

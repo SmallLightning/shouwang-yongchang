@@ -1,6 +1,7 @@
 local Scale=require("Script.Chapter01.BuildingScaleModel")
 local Family=require("Script.Chapter01.BuildingFamilyModelV02")
 local arch=require("StoneArch")
+local westBridge=require("WestBridge")
 local layout=require("LayoutR02Data")
 local Model={}
 Model.__index=Model
@@ -161,6 +162,10 @@ function Model:bridgeHeight(x,y)
                 local d,t=segment(x,y,bridge.line[i-1],bridge.line[i])
                 if d<best then best,at=d,total+t*bridge.segments[i] end
                 total=total+bridge.segments[i]
+            end
+            if bridge.id=="second_bridge" then
+                local measured=westBridge.localPoint(x,y)
+                return westBridge.tread(measured),bridge.id,westBridge.deck(at,bridge.total)
             end
             return .16*math.min(1,at/2,(bridge.total-at)/2),bridge.id
         end

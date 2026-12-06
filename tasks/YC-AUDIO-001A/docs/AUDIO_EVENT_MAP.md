@@ -20,8 +20,8 @@
 | `MUS_THEME_JADE_CHARGE` | `music/MUS_THEME_JADE_charge.wav` | 2D Stereo | 否 | 95 | -5 dB | 回溯蓄能过渡（C001-08） |
 | `MUS_THEME_JADE_RELEASE` | `music/MUS_THEME_JADE_release.wav` | 2D Stereo | 否 | 98 | -4 dB | 时空逆流释放（C001-09–12） |
 | `MUS_THEME_JADE_TAIL` | `music/MUS_THEME_JADE_tail.wav` | 2D Stereo | 否 | 90 | -6 dB | 切入 1556 河面余音（C001-13–14） |
-| `MUS_THEME_WANG` | `music/MUS_THEME_WANG_draft.wav` | 2D Stereo | 否（P1初稿） | 85 | -8 dB | 王氏宗祠（C001-26–33，待定型） |
-| `MUS_THEME_BATTLE` | `music/MUS_THEME_BATTLE_draft.wav` | 2D Stereo | 否（P1初稿） | 90 | -6 dB | 守城战基础草案（待战斗系统冻结） |
+| `MUS_THEME_WANG` | `music/MUS_THEME_WANG.wav` | 2D Stereo | 是（V6） | 85 | -8 dB | 王氏宗祠（C001-26–33） |
+| `MUS_THEME_BATTLE` | `music/MUS_THEME_BATTLE.wav` | 2D Stereo | 是（V6） | 90 | -6 dB | 守城战主题 |
 
 ---
 

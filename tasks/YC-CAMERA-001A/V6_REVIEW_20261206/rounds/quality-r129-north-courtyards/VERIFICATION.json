@@ -1,0 +1,133 @@
+{
+  "engine": "1.10.2.7",
+  "silent": true,
+  "routes": [
+    {
+      "route": "west-shed-approach",
+      "passed": "true",
+      "points": "4/4",
+      "steps": "160",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.036667"
+    },
+    {
+      "route": "east-entry-paving",
+      "passed": "true",
+      "points": "4/4",
+      "steps": "131",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.041919"
+    },
+    {
+      "route": "east-fence-west",
+      "passed": "true",
+      "points": "3/3",
+      "steps": "51",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.044571"
+    },
+    {
+      "route": "east-fence-east",
+      "passed": "true",
+      "points": "3/3",
+      "steps": "51",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.034651"
+    },
+    {
+      "route": "north-lane",
+      "passed": "true",
+      "points": "5/5",
+      "steps": "585",
+      "wet_frames": "0",
+      "max_step_H": "0.000000",
+      "target_error_H": "0.044909"
+    }
+  ],
+  "preview_frames_before": {
+    "east-entry": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.7112,
+      "long_frames": 0
+    },
+    "east-fence": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6756,
+      "long_frames": 0
+    },
+    "east-bed": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6935,
+      "long_frames": 0
+    },
+    "west-shed": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6836,
+      "long_frames": 0
+    },
+    "north-overview": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6707,
+      "long_frames": 0
+    }
+  },
+  "preview_frames_after": {
+    "east-entry": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6667,
+      "long_frames": 0
+    },
+    "east-fence": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6863,
+      "long_frames": 0
+    },
+    "east-bed": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6759,
+      "long_frames": 0
+    },
+    "west-shed": {
+      "frames": 72,
+      "p95_ms": 37.949430000000014,
+      "max_ms": 82.0781,
+      "long_frames": 5
+    },
+    "north-overview": {
+      "frames": 72,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6748,
+      "long_frames": 0
+    }
+  },
+  "west_shed_same_process": {
+    "before": {
+      "frames": 384,
+      "p95_ms": 16.6667,
+      "max_ms": 16.6942,
+      "long_frames": 0
+    },
+    "after": {
+      "frames": 384,
+      "p95_ms": 16.6667,
+      "max_ms": 17.4484,
+      "long_frames": 0
+    }
+  },
+  "scene_relationships": 31,
+  "campaign_nodes": 32,
+  "battle_waves": 18,
+  "official_autosave_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802"
+}

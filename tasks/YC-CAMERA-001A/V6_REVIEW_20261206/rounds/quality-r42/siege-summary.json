@@ -1,0 +1,302 @@
+{
+  "simulation_sha256": "9804a49eb18fa02b112e6898adb62d3a732fe6183ae281af41606127a49ce7a4",
+  "profile-before": {
+    "frame_ms": {
+      "median": 16.8468,
+      "p95": 22.2152,
+      "total": 3374.0831
+    },
+    "lua_ms": {
+      "median": 3.791,
+      "p95": 9.9922,
+      "total": 884.5289
+    },
+    "combat_ms": {
+      "median": 2.424,
+      "p95": 8.1218,
+      "total": 598.7375
+    },
+    "field_ms": {
+      "median": 0.2235,
+      "p95": 0.3678,
+      "total": 46.2258
+    },
+    "lod_ms": {
+      "median": 0.0011,
+      "p95": 0.7732,
+      "total": 35.2608
+    },
+    "gate_queries": {
+      "median": 245.0,
+      "p95": 2976.0,
+      "total": 122188.0
+    },
+    "wall_queries": {
+      "median": 255.0,
+      "p95": 2875.6,
+      "total": 121577.0
+    },
+    "draws": {
+      "median": 261.0,
+      "p95": 306.0,
+      "total": 50288.0
+    },
+    "triangles": {
+      "median": 239701.0,
+      "p95": 254550.6,
+      "total": 44643849.0
+    },
+    "transparent": {
+      "median": 8.0,
+      "p95": 27.0,
+      "total": 2258.0
+    },
+    "collect_us": {
+      "median": 576.0,
+      "p95": 909.6,
+      "total": 115032.0
+    },
+    "submit_us": {
+      "median": 754.0,
+      "p95": 1007.0,
+      "total": 145285.0
+    },
+    "pixel_diff_percent_over_10": 0.0,
+    "long_frames": 0,
+    "peak_population": 189
+  },
+  "profile-candidate": {
+    "frame_ms": {
+      "median": 16.6667,
+      "p95": 23.3644,
+      "total": 3395.8999
+    },
+    "lua_ms": {
+      "median": 3.749,
+      "p95": 6.9514,
+      "total": 785.635
+    },
+    "combat_ms": {
+      "median": 2.4616,
+      "p95": 4.5853,
+      "total": 502.4913
+    },
+    "field_ms": {
+      "median": 0.2092,
+      "p95": 0.3877,
+      "total": 45.7521
+    },
+    "lod_ms": {
+      "median": 0.0011,
+      "p95": 0.6783,
+      "total": 36.397
+    },
+    "gate_queries": {
+      "median": 245.0,
+      "p95": 959.8,
+      "total": 66261.0
+    },
+    "wall_queries": {
+      "median": 255.0,
+      "p95": 897.2,
+      "total": 66265.0
+    },
+    "draws": {
+      "median": 261.0,
+      "p95": 306.0,
+      "total": 50286.0
+    },
+    "triangles": {
+      "median": 239701.0,
+      "p95": 254550.6,
+      "total": 44642827.0
+    },
+    "transparent": {
+      "median": 8.0,
+      "p95": 27.0,
+      "total": 2258.0
+    },
+    "collect_us": {
+      "median": 558.0,
+      "p95": 815.4,
+      "total": 111890.0
+    },
+    "submit_us": {
+      "median": 763.0,
+      "p95": 1016.0,
+      "total": 147721.0
+    },
+    "pixel_diff_percent_over_10": 0.0022,
+    "long_frames": 0,
+    "peak_population": 189
+  },
+  "profile-after": {
+    "frame_ms": {
+      "median": 16.9265,
+      "p95": 25.15,
+      "total": 3476.9625
+    },
+    "lua_ms": {
+      "median": 3.7207,
+      "p95": 7.7054,
+      "total": 822.5452
+    },
+    "combat_ms": {
+      "median": 2.4506,
+      "p95": 5.2579,
+      "total": 522.7929
+    },
+    "field_ms": {
+      "median": 0.2248,
+      "p95": 0.4847,
+      "total": 49.1158
+    },
+    "lod_ms": {
+      "median": 0.0015,
+      "p95": 0.8948,
+      "total": 37.2903
+    },
+    "gate_queries": {
+      "median": 245.0,
+      "p95": 959.8,
+      "total": 66261.0
+    },
+    "wall_queries": {
+      "median": 255.0,
+      "p95": 897.2,
+      "total": 66265.0
+    },
+    "draws": {
+      "median": 261.0,
+      "p95": 306.0,
+      "total": 50289.0
+    },
+    "triangles": {
+      "median": 239701.0,
+      "p95": 254550.6,
+      "total": 44644335.0
+    },
+    "transparent": {
+      "median": 8.0,
+      "p95": 27.0,
+      "total": 2258.0
+    },
+    "collect_us": {
+      "median": 592.0,
+      "p95": 1151.0,
+      "total": 123171.0
+    },
+    "submit_us": {
+      "median": 758.0,
+      "p95": 1032.8,
+      "total": 148086.0
+    },
+    "pixel_diff_percent_over_10": 0.0044,
+    "long_frames": 0,
+    "peak_population": 189
+  },
+  "ablations": {
+    "frozen-full": {
+      "frame_ms": {
+        "median": 16.942,
+        "p95": 18.7611,
+        "total": 2486.0097
+      },
+      "draws": {
+        "median": 262.0,
+        "p95": 262.0,
+        "total": 37728.0
+      },
+      "triangles": {
+        "median": 238683.0,
+        "p95": 238683.0,
+        "total": 34370352.0
+      }
+    },
+    "no-field": {
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6667,
+        "total": 2400.0578
+      },
+      "draws": {
+        "median": 175.0,
+        "p95": 175.0,
+        "total": 25200.0
+      },
+      "triangles": {
+        "median": 227023.0,
+        "p95": 227023.0,
+        "total": 32691312.0
+      }
+    },
+    "no-buildings": {
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 18.3655,
+        "total": 2452.7825
+      },
+      "draws": {
+        "median": 259.0,
+        "p95": 259.0,
+        "total": 37296.0
+      },
+      "triangles": {
+        "median": 196495.0,
+        "p95": 196495.0,
+        "total": 28295280.0
+      }
+    },
+    "no-ground-batches": {
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6667,
+        "total": 2400.1272
+      },
+      "draws": {
+        "median": 211.0,
+        "p95": 211.0,
+        "total": 30384.0
+      },
+      "triangles": {
+        "median": 188876.0,
+        "p95": 188876.0,
+        "total": 27198144.0
+      }
+    },
+    "no-world": {
+      "frame_ms": {
+        "median": 16.6667,
+        "p95": 16.6667,
+        "total": 2400.1223
+      },
+      "draws": {
+        "median": 5.0,
+        "p95": 5.0,
+        "total": 720.0
+      },
+      "triangles": {
+        "median": 6592.0,
+        "p95": 6592.0,
+        "total": 949248.0
+      }
+    },
+    "no-ui": {
+      "frame_ms": {
+        "median": 16.8803,
+        "p95": 19.0218,
+        "total": 2483.5889
+      },
+      "draws": {
+        "median": 262.0,
+        "p95": 262.0,
+        "total": 37728.0
+      },
+      "triangles": {
+        "median": 238683.0,
+        "p95": 238683.0,
+        "total": 34370352.0
+      }
+    }
+  }
+}

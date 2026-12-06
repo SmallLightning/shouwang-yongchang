@@ -1,0 +1,128 @@
+{
+  "ground-before": {
+    "checks": {
+      "bay-front-back": "0.00000",
+      "bay-west-east": "0.00006",
+      "post--0.690--0.435": "true",
+      "post--0.690-+0.435": "true",
+      "post-+0.690--0.435": "true",
+      "post-+0.690-+0.435": "true",
+      "ridge-top": "1.80000",
+      "roof-near-eave": "1.63800",
+      "clear-under-ridge": "1.65000",
+      "native-shape-bodies": "6"
+    },
+    "timings": {
+      "front": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6946,
+        "above_33_4_ms": 0,
+        "static_bodies": 420
+      },
+      "end": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.66714,
+        "max_ms": 19.7311,
+        "above_33_4_ms": 0,
+        "static_bodies": 420
+      },
+      "high": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.670209999999997,
+        "max_ms": 16.755,
+        "above_33_4_ms": 0,
+        "static_bodies": 420
+      }
+    }
+  },
+  "ground-after": {
+    "checks": {
+      "bay-front-back": "0.00000",
+      "bay-west-east": "0.00006",
+      "post--0.690--0.435": "true",
+      "post--0.690-+0.435": "true",
+      "post-+0.690--0.435": "true",
+      "post-+0.690-+0.435": "true",
+      "ridge-top": "1.83400",
+      "roof-near-eave": "1.58747",
+      "clear-under-ridge": "clear",
+      "native-shape-bodies": "1"
+    },
+    "timings": {
+      "front": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.679,
+        "above_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "end": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.7504,
+        "above_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "high": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.6667,
+        "above_33_4_ms": 0,
+        "static_bodies": 415
+      }
+    }
+  },
+  "installed": {
+    "checks": {
+      "bay-front-back": "0.00000",
+      "bay-west-east": "0.00006",
+      "post--0.690--0.435": "true",
+      "post--0.690-+0.435": "true",
+      "post-+0.690--0.435": "true",
+      "post-+0.690-+0.435": "true",
+      "ridge-top": "1.83400",
+      "roof-near-eave": "1.58747",
+      "clear-under-ridge": "clear",
+      "native-shape-bodies": "1"
+    },
+    "timings": {
+      "front": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.7147,
+        "above_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "end": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.7134,
+        "above_33_4_ms": 0,
+        "static_bodies": 415
+      },
+      "high": {
+        "frames": 90,
+        "median_ms": 16.6667,
+        "p95_ms": 16.6667,
+        "max_ms": 16.7334,
+        "above_33_4_ms": 0,
+        "static_bodies": 415
+      }
+    }
+  },
+  "official_save_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802",
+  "regressions": {
+    "scene_relationships": 31,
+    "story_nodes": 32,
+    "combat_waves": 18
+  }
+}

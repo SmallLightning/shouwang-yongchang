@@ -26,5 +26,5 @@
 <!-- R1_RESULT -->
 ## R1 本机结果
 
-[battleTest](chapter_complete/evidence/battleTest-99c54cff/chapter.log) 完成预备队行军、两令、援护、三波、离场与结算单次；[battleFilm](chapter_complete/evidence/battleFilm-280dd03a/web-checks.json) 验证原型点击。均保留波间暂停与在途排除。验收另看低中高机位原图、交战录像及 [第三波采样](chapter_complete/delivery_r1/performance.csv)。
+[battleTest](chapter_complete/evidence/battleTest-99c54cff/chapter.log) 完成预备队行军、两令、援护、三波、离场与结算单次；[battleFilm](chapter_complete/evidence/battleFilm-280dd03a/web-checks.json) 验证原型点击。均保留波间暂停与在途排除。验收另看低中高机位原图、交战录像及 第三波采样（旧版归档）。
 <!-- /R1_RESULT -->

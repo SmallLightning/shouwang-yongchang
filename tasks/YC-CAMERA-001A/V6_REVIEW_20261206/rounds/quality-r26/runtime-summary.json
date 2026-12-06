@@ -1,0 +1,49 @@
+{
+  "paths": 614,
+  "call_sites": 632,
+  "model_creations": 5201,
+  "load_failures": 0,
+  "paths_active": 518,
+  "paths_intersecting_sample_camera": 409,
+  "sample_views": 30,
+  "gate_junctions": [
+    {
+      "path": "scene_new/props_r04/east-water-gate-junction.glb",
+      "source": "CampaignWorld",
+      "line": "59",
+      "created": "2",
+      "results": "2",
+      "first_position": "162.0549 0.0000 53.2743",
+      "bounds_min": "-5.6943 -0.0340 -8.8593",
+      "bounds_max": "4.7476 3.0860 9.3327",
+      "states": "battle-29-1|battle-29-2|battle-29-3|closure|folk|fort|homestead|modern|patrol",
+      "in_camera": "battle-29-1|battle-29-2|battle-29-3|closure|east-water-gate|east-water-gate-crown"
+    },
+    {
+      "path": "scene_new/props_r04/west-water-gate-junction.glb",
+      "source": "CampaignWorld",
+      "line": "59",
+      "created": "2",
+      "results": "2",
+      "first_position": "13.6899 0.0000 77.7803",
+      "bounds_min": "-2.5934 -0.0340 -9.8602",
+      "bounds_max": "1.4574 3.0860 9.2198",
+      "states": "battle-29-1|battle-29-2|battle-29-3|closure|folk|fort|homestead|modern|patrol",
+      "in_camera": "folk|fort|west-water-gate|west-water-gate-crown"
+    }
+  ],
+  "obsolete_water_gate_piers": [],
+  "primitive_effect_sources": [
+    {
+      "file": "CamStage",
+      "line": 48,
+      "cameras": [
+        "intro-01",
+        "intro-02",
+        "intro-03",
+        "intro-05",
+        "intro-06"
+      ]
+    }
+  ]
+}

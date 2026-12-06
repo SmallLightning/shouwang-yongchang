@@ -1,0 +1,9 @@
+part	check	pass	observed
+gate	stair-bypass	true	crossed to 1.609 H; visited 4/4 turns
+gate	open-leaf-body-1	true	10/10 leaf-axis samples blocked, doorway center clear=true, player radius=0.270
+gate	open-leaf-body-2	true	10/10 leaf-axis samples blocked, doorway center clear=true, player radius=0.270
+gate	open-leaf-body-3	true	10/10 leaf-axis samples blocked, doorway center clear=true, player radius=0.270
+gate	live-sweep-hold	true	initial ground clear=true, closing held=1.000, after exit=0.0000
+gate	closed-center	true	closed center remains impassable
+dock	walk-to-boat-and-back	true	boat z=51.2146 y=0.1558, exit z=53.1048 y=0.0350, traverse yMin=0.0350 yMax=0.2415, largest adjacent change=0.0209
+yard	notice-separation-and-approach	true	instructor to notice bounds 0.886 H, approach clear=true, training menu=true

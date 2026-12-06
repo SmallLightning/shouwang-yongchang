@@ -1,0 +1,273 @@
+{
+  "canopy-before": {
+    "yard-high": {
+      "frames": 1,
+      "eye_inside": 1,
+      "ray_crossing": 1,
+      "focus_inside": 0,
+      "min_arm": 6.15,
+      "max_arm": 6.15,
+      "max_arm_step": 0
+    },
+    "yard-low": {
+      "frames": 1,
+      "eye_inside": 1,
+      "ray_crossing": 1,
+      "focus_inside": 0,
+      "min_arm": 4.35,
+      "max_arm": 4.35,
+      "max_arm_step": 0
+    },
+    "yard-ground": {
+      "frames": 1,
+      "eye_inside": 1,
+      "ray_crossing": 1,
+      "focus_inside": 0,
+      "min_arm": 3.34,
+      "max_arm": 3.34,
+      "max_arm_step": 0
+    },
+    "dry-yard": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.4,
+      "max_arm": 4.4,
+      "max_arm_step": 0
+    },
+    "dock": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.18,
+      "max_arm": 4.18,
+      "max_arm_step": 0
+    },
+    "market": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.3,
+      "max_arm": 4.3,
+      "max_arm_step": 0
+    },
+    "yard-turn": {
+      "frames": 230,
+      "eye_inside": 42,
+      "ray_crossing": 42,
+      "focus_inside": 0,
+      "min_arm": 6.15,
+      "max_arm": 6.15,
+      "max_arm_step": 0
+    },
+    "yard-ground-turn": {
+      "frames": 230,
+      "eye_inside": 62,
+      "ray_crossing": 62,
+      "focus_inside": 0,
+      "min_arm": 3.34,
+      "max_arm": 3.34,
+      "max_arm_step": 0
+    },
+    "dock-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 0.9644,
+      "max_arm": 4.18,
+      "max_arm_step": 0.2562
+    }
+  },
+  "canopy-candidate": {
+    "yard-high": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.8392,
+      "max_arm": 4.8392,
+      "max_arm_step": 0
+    },
+    "yard-low": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 3.3771,
+      "max_arm": 3.3771,
+      "max_arm_step": 0
+    },
+    "yard-ground": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 2.6253,
+      "max_arm": 2.6253,
+      "max_arm_step": 0
+    },
+    "dry-yard": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.4,
+      "max_arm": 4.4,
+      "max_arm_step": 0
+    },
+    "dock": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.18,
+      "max_arm": 4.18,
+      "max_arm_step": 0
+    },
+    "market": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.3,
+      "max_arm": 4.3,
+      "max_arm_step": 0
+    },
+    "yard-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.665,
+      "max_arm": 6.15,
+      "max_arm_step": 0.1036
+    },
+    "yard-ground-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 2.5818,
+      "max_arm": 3.34,
+      "max_arm_step": 0.1555
+    },
+    "dock-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 0.9644,
+      "max_arm": 4.18,
+      "max_arm_step": 0.2562
+    }
+  },
+  "canopy-after": {
+    "yard-high": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.8392,
+      "max_arm": 4.8392,
+      "max_arm_step": 0
+    },
+    "yard-low": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 3.3771,
+      "max_arm": 3.3771,
+      "max_arm_step": 0
+    },
+    "yard-ground": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 2.6253,
+      "max_arm": 2.6253,
+      "max_arm_step": 0
+    },
+    "dry-yard": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.4,
+      "max_arm": 4.4,
+      "max_arm_step": 0
+    },
+    "dock": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.18,
+      "max_arm": 4.18,
+      "max_arm_step": 0
+    },
+    "market": {
+      "frames": 1,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.3,
+      "max_arm": 4.3,
+      "max_arm_step": 0
+    },
+    "yard-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 4.665,
+      "max_arm": 6.15,
+      "max_arm_step": 0.1036
+    },
+    "yard-ground-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 2.5818,
+      "max_arm": 3.34,
+      "max_arm_step": 0.1555
+    },
+    "dock-turn": {
+      "frames": 230,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 0.9644,
+      "max_arm": 4.18,
+      "max_arm_step": 0.2562
+    }
+  },
+  "canopy-walk-before": {
+    "walk": {
+      "frames": 235,
+      "eye_inside": 20,
+      "ray_crossing": 47,
+      "focus_inside": 0,
+      "min_arm": 4.35,
+      "max_arm": 4.35,
+      "max_arm_step": 0
+    }
+  },
+  "canopy-walk-after": {
+    "walk": {
+      "frames": 235,
+      "eye_inside": 0,
+      "ray_crossing": 0,
+      "focus_inside": 0,
+      "min_arm": 2.4165,
+      "max_arm": 4.35,
+      "max_arm_step": 0.3981
+    }
+  }
+}

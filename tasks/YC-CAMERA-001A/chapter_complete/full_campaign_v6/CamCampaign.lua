@@ -1,9 +1,11 @@
 local D=require("Dora")
+local Startup=require("CampaignStartup")
 local Story=require("story")
 local Dialogue=require("DialogueActors")
 local C=require("registry_data")
 local dock=require("DockBerth")
 local dockApproach=require("DockApproach")
+local Guide=require("ExplorationGuide")
 local Campaign={};Campaign.__index=Campaign
 local function pt(x,z,y)return {x,y or 0,z} end
 local function boatDialogueEye(dx,dz,close)
@@ -20,8 +22,11 @@ end
 function Campaign.new(log,savePath)
  local h=require("CamHost").new(log)
  require("FutureGate").install(h.s)
+ Startup.checkpoint()
  require("FutureCourtyard").install(h.s)
+ Startup.checkpoint()
  require("SiegeDressing").install(h.s)
+ Startup.checkpoint()
  h.chapter=true
  local self=setmetatable({h=h,log=log,played={},menu=false},Campaign)
  local scenery=require("V6Scene")
@@ -43,7 +48,8 @@ function Campaign.new(log,savePath)
  self.actorRoot=D.Node3D();D.Director.entry:addChild(self.actorRoot)
  for _,a in pairs(h.s.actors) do a.root:removeFromParent(false);self.actorRoot:addChild(a.root) end
  h.s.root.visible=false
- self.labWorld=h.s.world;h.r.stage={hero=h.s.hero,blocks={},world=g.native.world,doors=g.doorwork}
+ h.r.stage={hero=h.s.hero,blocks={},world=g.native.world,doors=g.doorwork,
+  cameraFloor=function(x,z) return g.map:elevation(x,z) end}
  local names={boatman="boat",pei="pei",de="de",uncle="uncle",vendor="merchant",smith="smith",farmer="farmer",resident="keeper",instructor="de"}
  for key,id in pairs(names) do
   local a=h.s.actors[key];local pos=key=="boatman" and dock.station or C.targets[id].point
@@ -150,14 +156,24 @@ function Campaign.new(log,savePath)
  self.tactics=require("BattleTactics").new(self);h.battleTactics=self.tactics
  h.r.goal.yaw=2.8;h.r.yaw=2.8;h.r.auto=false;h.r.pitch=.275;h.r.goal.pitch=.275;h.r.offset=.72;h.r.dist=3.9;h.r.goal.dist=3.9
  g:tick(0,0,0);g.registry.items.player.node.visible=false
+ Startup.phase("布置场景")
  require("ChapterIntegration").install(self)
+ Startup.checkpoint()
  require("CampaignWorld").install(self)
+ Startup.checkpoint()
  require("Homestead").install(self)
+ Startup.checkpoint()
  require("V3World").install(self)
+ Startup.checkpoint()
  self.fx=require("EffekManager").new()
  require("V5Site").install(self)
+ Startup.checkpoint()
  require("ChapterAtmosphere").install(self)
+ Startup.checkpoint()
  scenery.install(self)
+ -- These small models are shared by every battle. Leave the large tactical map on demand.
+ require("BattleField").prepareAssets()
+ Startup.phase("准备交互")
  require("VillageBodies").install(self)
  return self
 end
@@ -320,7 +336,7 @@ function Campaign:tick(dt,i,draw)
  local dx,dy,w,r,f=h.ui:consume(i)
  if not world or g.uiState.roadText or (s.page~="探索" and s.page~="演练") then dx,dy,w,r,f=0,0,0,0,0 end
  if world and not g.uiState.roadText and (s.page=="探索" or s.page=="演练") then
-  if i.guide then if g.route then g.route=nil else g:guide() end end
+  if i.guide then Guide.toggle(self) end
   if i.reset then h.r.goal.yaw=g.angle+math.pi;h.r.inactive=0 end
   if i.window then g:operate("window") end
   if i.aid and s.battle then s.battle:intent(g.sector or 1) end
@@ -334,6 +350,7 @@ function Campaign:tick(dt,i,draw)
  h.r:input(dx,dy,w);local x,z=h.r:axis(r,f)
  if not h.ui:ownsWorld() and g.route then self.heldRoute=g.route;g.route=nil
  elseif h.ui:ownsWorld() and self.heldRoute then g.route=self.heldRoute;self.heldRoute=nil end
+ Guide.update(self,x,z,world and not g.uiState.roadText)
  g:tick(dt,x,z);g.registry.items.player.node.visible=false
  if s.page=="探索" and not self.played.bridge and (g.map.x-77.24727)^2+(g.map.y-70.05123)^2<6 then
   self.played.bridge=true -- Bankside activity is visible without taking control.
@@ -363,7 +380,7 @@ function Campaign:title()
  if self.homeOriginal and not self.memoryReturn then self.g.savePath=self.homeOriginal;self.homeOriginal=nil end
  if self.memoryReturn then self.g.savePath=self.memoryReturn;self.memoryReturn=nil end
  self.homeMenu=nil;self.replayEnds=nil;self.returnAfterFilm=nil;self.returnAfterBattle=nil
- self.menu=false;self.heldRoute=nil;local g=self.g
+ self.menu=false;self.heldRoute=nil;Guide.cancel(self);local g=self.g
  g:setOpenParts({},{});g.angle=0;g.route=nil;g.vx,g.vz=0,0;g.story=Story.new();g.map.x,g.map.y=table.unpack(C.spawn);g.map.z=g.map:elevation(g.map.x,g.map.y)
  dockApproach.reset(self)
  self.h.ui:setPage("hud");self.h.ui:flush()
@@ -372,7 +389,7 @@ function Campaign:close()
  self.fx:close()
  if self.tactics.b then self.tactics:finish() end
  local g,h=self.g,self.h
- -- Game.close owns the active camera removal; the lab shell owns its own static world.
+ -- Game.close releases the shared campaign camera.
  g:close();h.caption.node:removeFromParent();h.listener:removeFromParent();h.s:close();self.actorRoot:removeFromParent()
  D.View.fieldOfView,D.View.nearPlaneDistance,D.View.farPlaneDistance,D.Director.clearColor=table.unpack(h.old)
 end

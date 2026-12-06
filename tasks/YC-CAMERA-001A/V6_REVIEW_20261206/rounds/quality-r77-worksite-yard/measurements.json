@@ -1,0 +1,92 @@
+{
+  "ray_classification_mismatches": {
+    "before": 2,
+    "after": 0
+  },
+  "performance": {
+    "dock": {
+      "bench-before": {
+        "frames": 480,
+        "p95_ms": 16.667,
+        "draws_median": 89.0,
+        "over_33_4_ms": 0
+      },
+      "bench-after": {
+        "frames": 480,
+        "p95_ms": 16.667,
+        "draws_median": 89.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "market": {
+      "bench-before": {
+        "frames": 480,
+        "p95_ms": 16.667,
+        "draws_median": 123.0,
+        "over_33_4_ms": 0
+      },
+      "bench-after": {
+        "frames": 480,
+        "p95_ms": 16.667,
+        "draws_median": 123.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "siege": {
+      "bench-before": {
+        "frames": 555,
+        "p95_ms": 17.982,
+        "draws_median": 237,
+        "over_33_4_ms": 0
+      },
+      "bench-after": {
+        "frames": 555,
+        "p95_ms": 18.51,
+        "draws_median": 237,
+        "over_33_4_ms": 0
+      }
+    },
+    "drill-post": {
+      "before": {
+        "frames": 180,
+        "p95_ms": 16.667,
+        "draws_median": 115.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "frames": 180,
+        "p95_ms": 16.667,
+        "draws_median": 115.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "survey-pole": {
+      "before": {
+        "frames": 180,
+        "p95_ms": 16.667,
+        "draws_median": 87.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "frames": 180,
+        "p95_ms": 16.667,
+        "draws_median": 87.0,
+        "over_33_4_ms": 0
+      }
+    },
+    "barricade": {
+      "before": {
+        "frames": 180,
+        "p95_ms": 16.667,
+        "draws_median": 81.0,
+        "over_33_4_ms": 0
+      },
+      "after": {
+        "frames": 180,
+        "p95_ms": 16.667,
+        "draws_median": 81.0,
+        "over_33_4_ms": 0
+      }
+    }
+  }
+}

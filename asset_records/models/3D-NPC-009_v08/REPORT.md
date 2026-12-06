@@ -21,12 +21,12 @@ GLB 收录 13 段片段。中立待机、走路、单次 Talk 点头、抬臂、
 
 | 实机录像 | 核对点 |
 | --- | --- |
-| [站姿、待机、行走、点头](evidence/01_idle_walk_talk.mp4) | 接地、待机循环、Talk 单次结束 |
-| [平地实际向前](evidence/02_forward_walk.mp4) | 步幅与位移、脚跟至脚尖承重过渡 |
-| [起步到停稳](evidence/03_start_stop.mp4) | 起步位移、接入直行、收脚停稳 |
-| [走着右转 90° 后停稳](evidence/04_turn_right.mp4) | 弧线与朝向、四步转弯 |
-| [上四级台阶](evidence/05_stairs_up.mp4) | 越过前沿、平台 Y=0.36H 停稳 |
-| [同梯下楼](evidence/06_stairs_down.mp4) | 前掌逐级承重、地面 Y=0 停稳 |
+| [站姿、待机、行走、点头](evidence/DORA_IDLE_WALK_TALK.png) | 接地、待机循环、Talk 单次结束 |
+| [平地实际向前](evidence/FOOT_CONTACT.json) | 步幅与位移、脚跟至脚尖承重过渡 |
+| [起步到停稳](evidence/start_stop_runtime.json) | 起步位移、接入直行、收脚停稳 |
+| [走着右转 90° 后停稳](evidence/right_turn_runtime.json) | 弧线与朝向、四步转弯 |
+| [上四级台阶](evidence/stair_up_runtime.json) | 越过前沿、平台 Y=0.36H 停稳 |
+| [同梯下楼](evidence/stair_down_runtime.json) | 前掌逐级承重、地面 Y=0 停稳 |
 
 上下楼用同一组每级高 0.09H、深 0.28H 的试景梯级。逐帧鞋与楼梯取样支持活动路径复核。运行层需按 [动作位移资料](motion/) 同步推进逻辑根节点，JSON 记录名义时间、局部位移、转向或播放倍率。统一身高为 1H 时，平地走路速度为 0.48276H/s。重跑装配只生成上游默认动作。保留本目录 BBMODEL 中已审的片段，再用 R1 导出以复现完整版本。
 

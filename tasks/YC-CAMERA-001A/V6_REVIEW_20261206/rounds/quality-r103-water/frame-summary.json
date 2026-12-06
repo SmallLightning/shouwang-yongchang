@@ -1,0 +1,44 @@
+{
+  "near": {
+    "baseline": {
+      "count": 120,
+      "median_ms": 16.662,
+      "p95_ms": 17.016,
+      "max_ms": 17.712
+    },
+    "after": {
+      "count": 120,
+      "median_ms": 16.668,
+      "p95_ms": 17.099,
+      "max_ms": 17.684
+    }
+  },
+  "overview": {
+    "baseline": {
+      "count": 120,
+      "median_ms": 16.668,
+      "p95_ms": 17.036,
+      "max_ms": 19.779
+    },
+    "after": {
+      "count": 120,
+      "median_ms": 16.663,
+      "p95_ms": 17.086,
+      "max_ms": 20.847
+    }
+  },
+  "river_high": {
+    "water_pixels": 22724,
+    "baseline": {
+      "luma_ripple_rms": 1.3092
+    },
+    "after": {
+      "luma_ripple_rms": 1.0505
+    }
+  },
+  "dock": {
+    "overlay_mask_pixels": 20701,
+    "mean_abs_rgb_error": 0.0,
+    "exact_pct": 100.0
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "frame_timing": {
+    "road-before": {
+      "porter": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.3474,
+        "draws_median": 93
+      },
+      "sack": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.3616,
+        "draws_median": 102
+      },
+      "evacuees": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.5601,
+        "draws_median": 111
+      },
+      "training": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.5828,
+        "draws_median": 202
+      },
+      "carter": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.5151,
+        "draws_median": 40
+      },
+      "yard": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.3491,
+        "draws_median": 71
+      }
+    },
+    "road-after": {
+      "porter": {
+        "frames": 85,
+        "frame_p95_ms": 16.6706,
+        "lua_p95_ms": 1.5896,
+        "draws_median": 91
+      },
+      "sack": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.4023,
+        "draws_median": 98
+      },
+      "evacuees": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.385,
+        "draws_median": 109
+      },
+      "training": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.4229,
+        "draws_median": 191
+      },
+      "carter": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.4584,
+        "draws_median": 39
+      },
+      "yard": {
+        "frames": 85,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.2664,
+        "draws_median": 71
+      },
+      "baskets": {
+        "frames": 85,
+        "frame_p95_ms": 16.6678,
+        "lua_p95_ms": 1.4253,
+        "draws_median": 69
+      }
+    },
+    "bench-before": {
+      "dock": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.8591,
+        "draws_median": 95.0
+      },
+      "market": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.7074,
+        "draws_median": 124.0
+      },
+      "siege": {
+        "frames": 555,
+        "frame_p95_ms": 24.3617,
+        "lua_p95_ms": 7.7412,
+        "draws_median": 289
+      }
+    },
+    "bench-after": {
+      "dock": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 2.0431,
+        "draws_median": 95.0
+      },
+      "market": {
+        "frames": 480,
+        "frame_p95_ms": 16.6667,
+        "lua_p95_ms": 1.6724,
+        "draws_median": 124.0
+      },
+      "siege": {
+        "frames": 555,
+        "frame_p95_ms": 23.9785,
+        "lua_p95_ms": 7.7509,
+        "draws_median": 289
+      }
+    }
+  },
+  "motion": {
+    "road-before": {
+      "porter": {
+        "frames": 120,
+        "span_H": [
+          1.63996,
+          0.0,
+          0.0
+        ]
+      },
+      "sack": {
+        "frames": 120,
+        "span_H": [
+          1.10072,
+          0.0,
+          0.0
+        ]
+      },
+      "evacuees": {
+        "frames": 120,
+        "span_H": [
+          1.10492,
+          0.0,
+          0.0
+        ]
+      },
+      "training": {
+        "frames": 120,
+        "span_H": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "carter": {
+        "frames": 120,
+        "span_H": [
+          1.34101,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "road-after": {
+      "porter": {
+        "frames": 120,
+        "span_H": [
+          1.63996,
+          0.0,
+          0.0
+        ]
+      },
+      "sack": {
+        "frames": 120,
+        "span_H": [
+          1.10072,
+          0.0,
+          0.0
+        ]
+      },
+      "evacuees": {
+        "frames": 120,
+        "span_H": [
+          1.10492,
+          0.0,
+          0.0
+        ]
+      },
+      "training": {
+        "frames": 120,
+        "span_H": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "carter": {
+        "frames": 120,
+        "span_H": [
+          1.34101,
+          0.0,
+          0.0
+        ],
+        "max_vehicle_height_delta_H": 0.0,
+        "min_lead_H": 1.34999,
+        "max_lead_H": 1.35
+      },
+      "baskets": {
+        "frames": 120,
+        "span_H": [
+          1.1017,
+          0.14436,
+          0.0
+        ]
+      }
+    }
+  }
+}

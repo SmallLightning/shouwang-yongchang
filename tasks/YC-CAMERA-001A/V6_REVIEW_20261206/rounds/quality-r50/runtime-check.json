@@ -1,0 +1,46 @@
+{
+  "before": {
+    "contacts": {
+      "samples": 810,
+      "min_H": 0.061736,
+      "median_H": 0.1081355,
+      "max_H": 0.146213,
+      "below_floor": 0
+    },
+    "frames": {
+      "first_shot": {
+        "samples": 91,
+        "p95_ms": 16.6667,
+        "over_33_4": 2
+      },
+      "siege": {
+        "samples": 472,
+        "p95_ms": 16.6667,
+        "over_33_4": 2
+      }
+    }
+  },
+  "after": {
+    "contacts": {
+      "samples": 810,
+      "min_H": 0.003418,
+      "median_H": 0.015001,
+      "max_H": 0.024505,
+      "below_floor": 0
+    },
+    "frames": {
+      "first_shot": {
+        "samples": 91,
+        "p95_ms": 16.6667,
+        "over_33_4": 2
+      },
+      "siege": {
+        "samples": 472,
+        "p95_ms": 16.6667,
+        "over_33_4": 2
+      }
+    }
+  },
+  "same_siege_camera_and_hero_rows": 472,
+  "same_horizontal_soldier_rows": 810
+}

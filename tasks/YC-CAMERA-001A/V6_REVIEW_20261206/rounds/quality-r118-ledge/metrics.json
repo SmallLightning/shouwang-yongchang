@@ -1,0 +1,95 @@
+{
+  "pairs": 1238,
+  "fall_cases": {
+    "stair_inner_east": {
+      "before": {
+        "air_frames": 25,
+        "worst_vertical_step": 1.8750000000000002,
+        "min_arm": 0.13,
+        "hits": 12,
+        "dry": true,
+        "end_altitude": 0.0
+      },
+      "after": {
+        "air_frames": 25,
+        "worst_vertical_step": 0.14687499999999998,
+        "min_arm": 3.9,
+        "hits": 0,
+        "dry": true,
+        "end_altitude": 0.0
+      }
+    },
+    "stair_outer_west": {
+      "before": {
+        "air_frames": 22,
+        "worst_vertical_step": 1.5000000000000002,
+        "min_arm": 0.13,
+        "hits": 12,
+        "dry": true,
+        "end_altitude": 0.0
+      },
+      "after": {
+        "air_frames": 22,
+        "worst_vertical_step": 0.12812499999999993,
+        "min_arm": 3.9,
+        "hits": 0,
+        "dry": true,
+        "end_altitude": 0.0
+      }
+    },
+    "stair_east_release": {
+      "before": {
+        "air_frames": 25,
+        "worst_vertical_step": 1.8750000000000002,
+        "min_arm": 0.13,
+        "hits": 21,
+        "dry": true,
+        "end_altitude": 0.0
+      },
+      "after": {
+        "air_frames": 25,
+        "worst_vertical_step": 0.14687499999999998,
+        "min_arm": 3.9,
+        "hits": 0,
+        "dry": true,
+        "end_altitude": 0.0
+      }
+    },
+    "stair_outer_west_30hz": {
+      "before": {
+        "air_frames": 11,
+        "worst_vertical_step": 1.5000000000000002,
+        "min_arm": 0.13,
+        "hits": 6,
+        "dry": true,
+        "end_altitude": 0.0
+      },
+      "after": {
+        "air_frames": 11,
+        "worst_vertical_step": 0.25,
+        "min_arm": 3.9,
+        "hits": 0,
+        "dry": true,
+        "end_altitude": 0.0
+      }
+    },
+    "stair_inner_east_120hz": {
+      "before": {
+        "air_frames": 49,
+        "worst_vertical_step": 1.8750000000000002,
+        "min_arm": 0.13,
+        "hits": 23,
+        "dry": true,
+        "end_altitude": 0.0
+      },
+      "after": {
+        "air_frames": 49,
+        "worst_vertical_step": 0.07500000000000007,
+        "min_arm": 3.9,
+        "hits": 0,
+        "dry": true,
+        "end_altitude": 0.0
+      }
+    }
+  }
+}

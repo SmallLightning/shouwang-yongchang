@@ -1,0 +1,34 @@
+{
+  "wall-bench-before": {
+    "west": {
+      "samples": 144,
+      "P95_ms": 23.184,
+      "calls": 305,
+      "triangles": 359292,
+      "above_33_4": 0
+    },
+    "east": {
+      "samples": 144,
+      "P95_ms": 19.411,
+      "calls": 277,
+      "triangles": 327615,
+      "above_33_4": 0
+    }
+  },
+  "wall-bench-after": {
+    "west": {
+      "samples": 144,
+      "P95_ms": 24.54,
+      "calls": 307,
+      "triangles": 314496,
+      "above_33_4": 0
+    },
+    "east": {
+      "samples": 144,
+      "P95_ms": 20.391,
+      "calls": 279,
+      "triangles": 283955,
+      "above_33_4": 0
+    }
+  }
+}

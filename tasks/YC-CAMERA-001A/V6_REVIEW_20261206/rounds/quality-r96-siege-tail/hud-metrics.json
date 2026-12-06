@@ -1,0 +1,372 @@
+{
+  "runs": [
+    {
+      "before": "visual-before",
+      "candidate": "visual-after",
+      "matching_frames": 555,
+      "before_total": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 24.1005,
+          "max": 33.2452
+        },
+        "lua_ms": {
+          "median": 3.2568,
+          "p95": 5.4044,
+          "max": 18.9858
+        },
+        "panel_ms": {
+          "median": 0.5224,
+          "p95": 0.9292,
+          "max": 13.3136
+        },
+        "voxel_ms": {
+          "median": 0.339,
+          "p95": 0.5784,
+          "max": 10.0941
+        },
+        "long_frames": 0,
+        "labels": 471,
+        "drawnodes": 54
+      },
+      "candidate_total": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 24.6625,
+          "max": 35.4564
+        },
+        "lua_ms": {
+          "median": 3.4849,
+          "p95": 5.5304,
+          "max": 20.5295
+        },
+        "panel_ms": {
+          "median": 0.52,
+          "p95": 1.4196,
+          "max": 16.0039
+        },
+        "voxel_ms": {
+          "median": 0.3343,
+          "p95": 0.6154,
+          "max": 11.995
+        },
+        "long_frames": 1,
+        "labels": 63,
+        "drawnodes": 6
+      },
+      "before_cold": {
+        "frame_ms": {
+          "median": 18.9644,
+          "p95": 26.0939,
+          "max": 33.2452
+        },
+        "lua_ms": {
+          "median": 3.2192,
+          "p95": 5.7404,
+          "max": 18.9858
+        },
+        "panel_ms": {
+          "median": 0.519,
+          "p95": 0.8227,
+          "max": 13.3136
+        },
+        "voxel_ms": {
+          "median": 0.3381,
+          "p95": 0.5846,
+          "max": 10.0941
+        },
+        "long_frames": 0,
+        "labels": 157,
+        "drawnodes": 18
+      },
+      "candidate_cold": {
+        "frame_ms": {
+          "median": 19.835,
+          "p95": 26.6072,
+          "max": 35.4564
+        },
+        "lua_ms": {
+          "median": 3.5624,
+          "p95": 5.601,
+          "max": 20.5295
+        },
+        "panel_ms": {
+          "median": 0.5185,
+          "p95": 1.2119,
+          "max": 16.0039
+        },
+        "voxel_ms": {
+          "median": 0.3354,
+          "p95": 0.687,
+          "max": 11.995
+        },
+        "long_frames": 1,
+        "labels": 21,
+        "drawnodes": 2
+      },
+      "before_warm": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 17.457,
+          "max": 22.8771
+        },
+        "lua_ms": {
+          "median": 3.1784,
+          "p95": 4.9673,
+          "max": 5.9268
+        },
+        "panel_ms": {
+          "median": 0.5143,
+          "p95": 0.7637,
+          "max": 2.2065
+        },
+        "voxel_ms": {
+          "median": 0.3338,
+          "p95": 0.501,
+          "max": 1.7986
+        },
+        "long_frames": 0,
+        "labels": 157,
+        "drawnodes": 18
+      },
+      "candidate_warm": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 18.4244,
+          "max": 19.4249
+        },
+        "lua_ms": {
+          "median": 3.0684,
+          "p95": 5.3205,
+          "max": 6.3986
+        },
+        "panel_ms": {
+          "median": 0.5141,
+          "p95": 1.1298,
+          "max": 2.1199
+        },
+        "voxel_ms": {
+          "median": 0.3293,
+          "p95": 0.5673,
+          "max": 1.8566
+        },
+        "long_frames": 0,
+        "labels": 21,
+        "drawnodes": 2
+      },
+      "number_of_matched_redraw_frames": 51,
+      "old_redraw_voxel_ms_median_delta": -0.1153
+    },
+    {
+      "before": "repeat-before",
+      "candidate": "repeat-candidate",
+      "matching_frames": 555,
+      "before_total": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 23.9324,
+          "max": 32.5695
+        },
+        "lua_ms": {
+          "median": 3.2421,
+          "p95": 5.4346,
+          "max": 17.6341
+        },
+        "panel_ms": {
+          "median": 0.5191,
+          "p95": 1.5314,
+          "max": 13.498
+        },
+        "voxel_ms": {
+          "median": 0.3379,
+          "p95": 0.6856,
+          "max": 9.9312
+        },
+        "long_frames": 0,
+        "labels": 471,
+        "drawnodes": 54
+      },
+      "candidate_total": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 24.3798,
+          "max": 35.5345
+        },
+        "lua_ms": {
+          "median": 3.3566,
+          "p95": 5.4311,
+          "max": 19.156
+        },
+        "panel_ms": {
+          "median": 0.5214,
+          "p95": 0.8489,
+          "max": 14.1383
+        },
+        "voxel_ms": {
+          "median": 0.3376,
+          "p95": 0.5455,
+          "max": 10.6183
+        },
+        "long_frames": 1,
+        "labels": 63,
+        "drawnodes": 6
+      },
+      "before_cold": {
+        "frame_ms": {
+          "median": 19.7803,
+          "p95": 25.854,
+          "max": 32.5695
+        },
+        "lua_ms": {
+          "median": 3.4368,
+          "p95": 5.8012,
+          "max": 17.6341
+        },
+        "panel_ms": {
+          "median": 0.5276,
+          "p95": 1.6276,
+          "max": 13.498
+        },
+        "voxel_ms": {
+          "median": 0.3407,
+          "p95": 0.7153,
+          "max": 9.9312
+        },
+        "long_frames": 0,
+        "labels": 157,
+        "drawnodes": 18
+      },
+      "candidate_cold": {
+        "frame_ms": {
+          "median": 19.2787,
+          "p95": 26.2309,
+          "max": 35.5345
+        },
+        "lua_ms": {
+          "median": 3.4796,
+          "p95": 5.5517,
+          "max": 19.156
+        },
+        "panel_ms": {
+          "median": 0.523,
+          "p95": 0.8123,
+          "max": 14.1383
+        },
+        "voxel_ms": {
+          "median": 0.3373,
+          "p95": 0.5418,
+          "max": 10.6183
+        },
+        "long_frames": 1,
+        "labels": 21,
+        "drawnodes": 2
+      },
+      "before_warm": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 18.3962,
+          "max": 20.8223
+        },
+        "lua_ms": {
+          "median": 3.1064,
+          "p95": 5.0075,
+          "max": 6.9994
+        },
+        "panel_ms": {
+          "median": 0.5288,
+          "p95": 1.1374,
+          "max": 2.6295
+        },
+        "voxel_ms": {
+          "median": 0.3405,
+          "p95": 0.6514,
+          "max": 2.4485
+        },
+        "long_frames": 0,
+        "labels": 157,
+        "drawnodes": 18
+      },
+      "candidate_warm": {
+        "frame_ms": {
+          "median": 16.6667,
+          "p95": 17.9419,
+          "max": 20.504
+        },
+        "lua_ms": {
+          "median": 3.4399,
+          "p95": 5.3728,
+          "max": 8.2283
+        },
+        "panel_ms": {
+          "median": 0.5206,
+          "p95": 0.8003,
+          "max": 1.8946
+        },
+        "voxel_ms": {
+          "median": 0.3376,
+          "p95": 0.4856,
+          "max": 1.6736
+        },
+        "long_frames": 0,
+        "labels": 21,
+        "drawnodes": 2
+      },
+      "number_of_matched_redraw_frames": 51,
+      "old_redraw_voxel_ms_median_delta": -0.1165
+    }
+  ],
+  "same_controls_visual_states": 3,
+  "pixel_probe": {
+    "wave-3": {
+      "heading": {
+        "baseline_pixels": 48,
+        "candidate_pixels": 48,
+        "overlap": 1.0
+      },
+      "status": {
+        "baseline_pixels": 44,
+        "candidate_pixels": 44,
+        "overlap": 1.0
+      },
+      "health": {
+        "baseline_pixels": 424,
+        "candidate_pixels": 424,
+        "overlap": 1.0
+      }
+    },
+    "changed": {
+      "heading": {
+        "baseline_pixels": 48,
+        "candidate_pixels": 48,
+        "overlap": 1.0
+      },
+      "status": {
+        "baseline_pixels": 38,
+        "candidate_pixels": 38,
+        "overlap": 1.0
+      },
+      "health": {
+        "baseline_pixels": 188,
+        "candidate_pixels": 188,
+        "overlap": 1.0
+      }
+    },
+    "depleted": {
+      "heading": {
+        "baseline_pixels": 48,
+        "candidate_pixels": 48,
+        "overlap": 1.0
+      },
+      "status": {
+        "baseline_pixels": 49,
+        "candidate_pixels": 49,
+        "overlap": 1.0
+      },
+      "health": {
+        "baseline_pixels": 0,
+        "candidate_pixels": 0,
+        "overlap": 1
+      }
+    }
+  }
+}

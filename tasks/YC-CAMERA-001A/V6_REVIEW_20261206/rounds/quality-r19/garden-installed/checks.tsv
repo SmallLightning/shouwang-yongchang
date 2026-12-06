@@ -1,0 +1,25 @@
+case	pass	detail
+first-bed	true	closest reachable bed selected from the aisle
+ground-hint	true	one selected-bed hint is drawn at the walking surface
+courtyard-wall	true	the west wall is between the player and plot 1
+high-foot	true	player feet 1.80 H above the bed
+bed-interior	true	player overlaps the physical bed foundation
+solid-blocker	true	actual Dora physics box obscures plot 1
+return-aisle	true	valid option after clearing the line
+stale-offer	true	cached action invoked after leaving the garden
+stale-key	true	retired bed key does not activate courtyard scenery
+open-menu	true	opened plot 1 from an unobstructed aisle
+sow	true	sowed Chinese greens in plot 1
+water	true	watering schedules ripeness
+seedling-transition	true	watering replaces one rooted seedling mesh with the growing crop
+unripe	true	premature harvest refused
+ripe-transition	true	the existing crop timer selects the sculpted mature foliage
+failed-checkpoint	true	failed save leaves the crop and inventory intact
+write-error	true	write exception restores the plant and inventory
+stale-menu	true	existing garden menu does not act after leaving
+harvest	true	ripe crop harvested once, inventory credited
+harvest-mesh	true	the soil bed remains and the harvested plant disappears
+reload	true	saved and restored actual harvest
+visual-stages	true	three identifiable crops at all three growth stages
+walk-row-aisle	true	player movement across the aisle 88.790 target 88.730; lateral deviation 0.000
+walk-column-aisle	true	player movement across the aisle 40.802 target 40.780; lateral deviation 0.000

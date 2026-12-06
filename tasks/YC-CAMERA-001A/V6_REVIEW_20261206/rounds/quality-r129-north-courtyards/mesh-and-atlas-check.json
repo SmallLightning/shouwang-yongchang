@@ -1,0 +1,75 @@
+{
+  "charts": {
+    "west-yard": {
+      "density_pixels_per_H": 60,
+      "atlas_xy_px": [
+        272,
+        432
+      ],
+      "atlas_wh_px": [
+        582,
+        474
+      ],
+      "triangles": 8,
+      "surfaces": {
+        "C1": {
+          "material_pixels": 32922,
+          "protected_boundary_pixels": 220458
+        },
+        "03-1": {
+          "material_pixels": 154725,
+          "protected_boundary_pixels": 76841
+        }
+      }
+    },
+    "east-yard": {
+      "density_pixels_per_H": 60,
+      "atlas_xy_px": [
+        976,
+        800
+      ],
+      "atlas_wh_px": [
+        662,
+        498
+      ],
+      "triangles": 8,
+      "surfaces": {
+        "03-2": {
+          "material_pixels": 154622,
+          "protected_boundary_pixels": 135867
+        },
+        "03-5": {
+          "material_pixels": 16833,
+          "protected_boundary_pixels": 303234
+        },
+        "C2": {
+          "material_pixels": 28000,
+          "protected_boundary_pixels": 293522
+        }
+      }
+    },
+    "west-bed": {
+      "density_pixels_per_H": 60,
+      "atlas_xy_px": [
+        992,
+        256
+      ],
+      "atlas_wh_px": [
+        478,
+        218
+      ],
+      "triangles": 3,
+      "surfaces": {
+        "03-4": {
+          "material_pixels": 39447,
+          "protected_boundary_pixels": 49898
+        }
+      }
+    }
+  },
+  "selected_faces": 19,
+  "draw_primitives": 2,
+  "before_bytes": 4012432,
+  "after_bytes": 4581932,
+  "terrain_positions_normals_tangents_and_all_props_unchanged": true
+}

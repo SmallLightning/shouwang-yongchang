@@ -1,0 +1,36 @@
+{
+  "paths": 613,
+  "call_sites": 631,
+  "model_creations": 5207,
+  "load_failures": 0,
+  "paths_active": 517,
+  "paths_intersecting_sample_camera": 408,
+  "sample_views": 30,
+  "west_bridge": [
+    {
+      "path": "scene_new/props_r04/west-timber-bridge.glb",
+      "source": "V6Scene",
+      "line": "33",
+      "created": "2",
+      "results": "2",
+      "first_position": "26.6547 0.0000 66.1595",
+      "bounds_min": "-11.7076 -1.1400 -1.6290",
+      "bounds_max": "11.7076 2.0100 1.6290",
+      "states": "alert|battle-12-1|battle-13-1|battle-13-2|battle-13-3|battle-17-1|battle-17-2|battle-18-1|battle-18-2|battle-18-3|battle-23-1|battle-23-2|battle-25-1|battle-25-2|battle-25-3|battle-29-1|battle-29-2|battle-29-3|battle-6-1|closure|folk|fort|homestead|intro-07|intro-08|intro-09|modern|open|patrol|raised|sacrifice|survey|works",
+      "in_camera": "alert|bridge|closure|dock|folk|fort|landing-mat|landing-reeds|market|modern|modern-exhibit|open|raised|sacrifice|survey|west-timber-bridge|west-water-gate-crown|works|worksite-stakes"
+    }
+  ],
+  "primitive_effect_sources": [
+    {
+      "file": "CamStage",
+      "line": 48,
+      "cameras": [
+        "intro-01",
+        "intro-02",
+        "intro-03",
+        "intro-05",
+        "intro-06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "local_walls": {
+    "models/market-row-01_front.glb": {
+      "side": "front",
+      "party_wall": false,
+      "triangles": 384,
+      "texture_px": [
+        [
+          576,
+          768
+        ],
+        [
+          288,
+          384
+        ],
+        [
+          384,
+          512
+        ]
+      ]
+    },
+    "models/market-row-01_left.glb": {
+      "side": "left",
+      "party_wall": false,
+      "triangles": 396,
+      "texture_px": [
+        [
+          768,
+          660
+        ],
+        [
+          384,
+          330
+        ],
+        [
+          512,
+          440
+        ]
+      ]
+    },
+    "models/market-row-01_right.glb": {
+      "side": "right",
+      "party_wall": true,
+      "triangles": 24,
+      "texture_px": [
+        [
+          720,
+          684
+        ],
+        [
+          360,
+          342
+        ],
+        [
+          480,
+          456
+        ]
+      ]
+    },
+    "models/market-row-01_rear.glb": {
+      "side": "rear",
+      "party_wall": false,
+      "triangles": 216,
+      "texture_px": [
+        [
+          762,
+          564
+        ],
+        [
+          381,
+          282
+        ],
+        [
+          508,
+          376
+        ]
+      ]
+    },
+    "models/market-row-02_front.glb": {
+      "side": "front",
+      "party_wall": false,
+      "triangles": 384,
+      "texture_px": [
+        [
+          546,
+          768
+        ],
+        [
+          273,
+          384
+        ],
+        [
+          364,
+          512
+        ]
+      ]
+    },
+    "models/market-row-02_left.glb": {
+      "side": "left",
+      "party_wall": true,
+      "triangles": 24,
+      "texture_px": [
+        [
+          654,
+          708
+        ],
+        [
+          327,
+          354
+        ],
+        [
+          436,
+          472
+        ]
+      ]
+    },
+    "models/market-row-02_right.glb": {
+      "side": "right",
+      "party_wall": true,
+      "triangles": 24,
+      "texture_px": [
+        [
+          762,
+          606
+        ],
+        [
+          381,
+          303
+        ],
+        [
+          508,
+          404
+        ]
+      ]
+    },
+    "models/market-row-02_rear.glb": {
+      "side": "rear",
+      "party_wall": false,
+      "triangles": 216,
+      "texture_px": [
+        [
+          768,
+          576
+        ],
+        [
+          384,
+          288
+        ],
+        [
+          512,
+          384
+        ]
+      ]
+    },
+    "models/market-row-03_front.glb": {
+      "side": "front",
+      "party_wall": false,
+      "triangles": 240,
+      "texture_px": [
+        [
+          576,
+          762
+        ],
+        [
+          288,
+          381
+        ],
+        [
+          384,
+          508
+        ]
+      ]
+    },
+    "models/market-row-03_left.glb": {
+      "side": "left",
+      "party_wall": true,
+      "triangles": 24,
+      "texture_px": [
+        [
+          720,
+          630
+        ],
+        [
+          360,
+          315
+        ],
+        [
+          480,
+          420
+        ]
+      ]
+    },
+    "models/market-row-03_right.glb": {
+      "side": "right",
+      "party_wall": false,
+      "triangles": 396,
+      "texture_px": [
+        [
+          768,
+          714
+        ],
+        [
+          384,
+          357
+        ],
+        [
+          512,
+          476
+        ]
+      ]
+    },
+    "models/market-row-03_rear.glb": {
+      "side": "rear",
+      "party_wall": false,
+      "triangles": 216,
+      "texture_px": [
+        [
+          768,
+          726
+        ],
+        [
+          384,
+          363
+        ],
+        [
+          512,
+          484
+        ]
+      ]
+    }
+  },
+  "batches": {
+    "scene_new/explore-market.glb": {
+      "removed": 240,
+      "inserted": 848,
+      "retained_draw_count": 3,
+      "atlas_tile_pixels": {
+        "market-row-01": 192,
+        "market-row-02": 192,
+        "market-row-03": 192
+      },
+      "retained_triangle_attributes_identical": true
+    },
+    "scene_new/tactical-scene.glb": {
+      "removed": 240,
+      "inserted": 848,
+      "retained_draw_count": 3,
+      "atlas_tile_pixels": {
+        "market-row-01": 192,
+        "market-row-02": 192,
+        "market-row-03": 192
+      },
+      "retained_triangle_attributes_identical": true
+    }
+  }
+}

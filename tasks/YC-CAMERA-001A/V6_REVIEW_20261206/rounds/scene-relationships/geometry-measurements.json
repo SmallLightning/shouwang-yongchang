@@ -1,0 +1,168 @@
+{
+  "smith_anvil": {
+    "bottom": 0.699999988079071,
+    "bench_top": 0.6999999833106995,
+    "crossing_slices_with_bellows": []
+  },
+  "smith_grindstone": {
+    "bottom": 0.11999999731779099,
+    "workbench_crossings": []
+  },
+  "basket": {
+    "centre": [
+      53.68000030517578,
+      53.79999923706055
+    ],
+    "bounds_min": [
+      53.4300526588981,
+      0.03496000061273574,
+      53.552333196601495
+    ],
+    "bounds_max": [
+      53.929947951453464,
+      0.3162199908035994,
+      54.0476652775196
+    ],
+    "deck_at_centre": 0.03500000014901161,
+    "model_top_at_centre": 0.07022000150263308
+  },
+  "A-BASKET": {
+    "centre": [
+      38.650001525878906,
+      65.63999938964844
+    ],
+    "bounds_min": [
+      38.382629157267836,
+      -9.932479283492057e-10,
+      65.37016387290116
+    ],
+    "bounds_max": [
+      38.91737389448998,
+      0.3036393209163286,
+      65.90983490639572
+    ],
+    "deck_at_centre": null,
+    "model_top_at_centre": 0.03806557226327589
+  },
+  "net-rack": {
+    "centre": [
+      53.75,
+      54.650001525878906
+    ],
+    "bounds_min": [
+      53.711749997407196,
+      0.03500000014901161,
+      54.303626517176625
+    ],
+    "bounds_max": [
+      53.788250002592804,
+      0.8595000475943095,
+      54.99637653458119
+    ],
+    "deck_at_centre": 0.03500000014901161,
+    "model_top_at_centre": 0.8085000441372401
+  },
+  "A-NET": {
+    "centre": [
+      38.95000076293945,
+      64.6500015258789
+    ],
+    "bounds_min": [
+      38.49398843014288,
+      0.0,
+      64.46857819465609
+    ],
+    "bounds_max": [
+      39.40601309573603,
+      1.099999982376687,
+      64.83142485710172
+    ],
+    "deck_at_centre": null,
+    "model_top_at_centre": 1.0319587456565529
+  },
+  "gangplank": {
+    "centre": [
+      50.53499938547611,
+      52.085000302642584
+    ],
+    "bounds_min": [
+      50.17999938130379,
+      0.03500000014901161,
+      51.620000302791595
+    ],
+    "bounds_max": [
+      50.88999938964844,
+      0.33748698234558105,
+      52.55000030249357
+    ],
+    "deck_at_centre": 0.03500000014901161,
+    "model_top_at_centre": 0.2166518655720774
+  },
+  "stone-quay-steps": {
+    "centre": [
+      47.0,
+      56.08261689543724
+    ],
+    "bounds_min": [
+      45.97500002384186,
+      -0.2800000011920929,
+      55.011986553668976
+    ],
+    "bounds_max": [
+      48.02499997615814,
+      0.12600000202655792,
+      57.153247237205505
+    ],
+    "deck_at_centre": null,
+    "model_top_at_centre": 0.12600000202655792
+  },
+  "third_cart": {
+    "barricade": 0,
+    "raised_mesh": 0,
+    "samples": 240
+  },
+  "water_corridor_geometry": [
+    {
+      "x_z": [
+        13.68992,
+        77.78034
+      ],
+      "route_local_z_range_H": [
+        -3.0804225041380984,
+        3.779026738731646
+      ],
+      "boat_crew_oar_envelope_top_H": 1.5050000286102296,
+      "before_minimum_vertical_clearance_H": 0.6540982014023098,
+      "after_minimum_vertical_clearance_H": 0.6866306549836159,
+      "minimum_section_delta_H": 0.03012378397876203
+    },
+    {
+      "x_z": [
+        162.05495,
+        53.27433
+      ],
+      "route_local_z_range_H": [
+        -0.7711919874421067,
+        1.1821073102488526
+      ],
+      "boat_crew_oar_envelope_top_H": 1.5050000286102296,
+      "before_minimum_vertical_clearance_H": 0.9282995396488323,
+      "after_minimum_vertical_clearance_H": 0.96010722971827,
+      "minimum_section_delta_H": 0.03016862632952133
+    }
+  ],
+  "scope": {
+    "stages": {
+      "alert": 38,
+      "fort": 38,
+      "modern": 39,
+      "open": 38,
+      "raised": 39,
+      "works": 41
+    },
+    "phase_rows": 264,
+    "sampled_broadphase_pairs": 0,
+    "crossing_pairs": 0,
+    "purpose": "AABB candidate and sampled shell crossing; no camera visibility judgment or full containment proof."
+  }
+}

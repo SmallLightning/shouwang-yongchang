@@ -46,7 +46,13 @@ def frame(mesh, width, height, family, operable):
     mesh.box(-trim, width + trim, height + .006, height + trim, .022, .115, 42)
     mesh.box(-trim, width + trim, -.055, 0, -.106, .135, 8)
     if operable:
-        mesh.box(-.005, .042, 0, height, .016, .064, 42)
+        mesh.box(-.005, .042, 0, height, .016, .064, 42, "Hinge stile")
+        # The leaf swings inward, towards negative local Z. Leave a physical
+        # reveal behind these fixed stops so the wood does not cross its arc.
+        mesh.box(.041, .068, 0, height - .010, .039, .063, 42, "Hinge rebate")
+        mesh.box(width - .020, width + .011, 0, height - .010, .039, .080, 42, "Latch rebate")
+        mesh.box(-.014, width + .014, height - .024, height + .016,
+                 .039, .079, 42, "Head rebate")
 
 
 def build(output):

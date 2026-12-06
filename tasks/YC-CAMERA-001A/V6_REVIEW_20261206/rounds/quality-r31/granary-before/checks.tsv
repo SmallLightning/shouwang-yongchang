@@ -1,0 +1,9 @@
+case	pass	detail
+handle-1	false	world=103.2564,0.5196,92.3616 ray=false blocker=none
+handle-2	false	world=103.6436,0.5196,92.3616 ray=false blocker=none
+cart-bed	true	world cart bed 103.4500,93.1800
+wheel-1	true	ray=true blocker=cart-frame
+wheel-2	true	ray=true blocker=cart-frame
+loading-lane	true	walked=1.8783 H in the existing yard
+warehouse-door	true	closed=true opened=true travel=10.331 maxStepY=0.0700
+retired-stocks	false	former duplicate loose sacks and crates loaded=true

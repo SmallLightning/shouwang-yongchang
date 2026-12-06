@@ -1,0 +1,84 @@
+{
+  "raw_and_native_cache": {
+    "solo": {
+      "read_s": 0.0184,
+      "prepare_s": 4.253616,
+      "attach_s": 0.00015
+    },
+    "parallel": {
+      "read_s": 0.018441,
+      "prepare_s": 5.369413,
+      "attach_s": 0.000118
+    }
+  },
+  "runs": {
+    "game-before": {
+      "visible_s": 9.992756,
+      "all_s": 9.993360000000001,
+      "frames": 481,
+      "p95_ms": 23.8311,
+      "long_frames": 0,
+      "early_draws": 303,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    },
+    "game-after": {
+      "visible_s": 9.267049,
+      "all_s": 10.637349,
+      "frames": 405,
+      "p95_ms": 24.72008,
+      "long_frames": 0,
+      "early_draws": 303,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    },
+    "game-before-b": {
+      "visible_s": 10.327348,
+      "all_s": 10.329557999999999,
+      "frames": 481,
+      "p95_ms": 24.2121,
+      "long_frames": 0,
+      "early_draws": 303,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    },
+    "game-after-b": {
+      "visible_s": 9.377318,
+      "all_s": 10.747751000000001,
+      "frames": 405,
+      "p95_ms": 24.9596,
+      "long_frames": 0,
+      "early_draws": 303,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    },
+    "game-staged": {
+      "visible_s": 7.3098160000000005,
+      "all_s": 8.323893,
+      "frames": 427,
+      "p95_ms": 18.88941,
+      "long_frames": 0,
+      "early_draws": 263,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    },
+    "game-staged-b": {
+      "visible_s": 7.281630000000001,
+      "all_s": 8.295881999999999,
+      "frames": 427,
+      "p95_ms": 18.58206,
+      "long_frames": 0,
+      "early_draws": 263,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    },
+    "installed": {
+      "visible_s": 7.1853929999999995,
+      "all_s": 8.199878,
+      "frames": 427,
+      "p95_ms": 17.58792,
+      "long_frames": 0,
+      "early_draws": 263,
+      "stage": "stage=fort hero=148.29050000 34.61564000 wave=1 phase=部署 allies=144"
+    }
+  },
+  "exit_check": "low camera restored detail; after battle exit both caches loaded without reattaching",
+  "scene_relationships": 31,
+  "journey_nodes": 32,
+  "journey_waves": 18,
+  "save_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802"
+}

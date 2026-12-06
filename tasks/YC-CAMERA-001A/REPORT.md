@@ -15,7 +15,7 @@
 
 三档缓冲均连续行走约 555.16H，覆盖十区及两桥，逐个检查终点区域或桥面高度。六处建筑独立验证关门阻挡、开门进屋、恢复室内检查点、淡出、原路离开和关门；6/6 通过。包含宗祠、铁匠铺、粮仓、上下岸民居和街铺，尚未对其余建筑逐栋完整走查。见 [walk.csv](chapter_complete/evidence/auditFHD-d823e650/walk.csv)、[interiors.csv](chapter_complete/evidence/interiors-b8e78da8/interiors.csv)。
 
-顾溯川采用模型组交付 ACT-R1。Dora 枚举 28 段动作，移动、接触、对话、倒地、回溯、苏醒均有运行绑定。初拍时两个玉佩特写落在空地，定位到空节点转换给出的目标未跟随实际角色。现以源骨架逐帧采样的关节位置和原生 clip.elapsed 定位；复拍近景可见断环，Rewind F41 与 Wake F39 实际触发。船镜头后撤以容纳近岸和船体。宗祠、街市、码头、训练及章末机位均在真实地图运行。见 [修正后特写](chapter_complete/delivery/intro-06.png)。
+顾溯川采用模型组交付 ACT-R1。Dora 枚举 28 段动作，移动、接触、对话、倒地、回溯、苏醒均有运行绑定。初拍时两个玉佩特写落在空地，定位到空节点转换给出的目标未跟随实际角色。现以源骨架逐帧采样的关节位置和原生 clip.elapsed 定位；复拍近景可见断环，Rewind F41 与 Wake F39 实际触发。船镜头后撤以容纳近岸和船体。宗祠、街市、码头、训练及章末机位均在真实地图运行。见 修正后特写（旧版归档）。
 
 ## UI 与交接
 
@@ -58,8 +58,8 @@ Edge 实际点击 Antigravity 原型并核对 Dora 状态回传，章节页 11 �
 
 ## 原生证据
 
-- review/chapter-route-4x.mp4 为完整测试路线录像。共 1,415 张连续抽样的 Dora 原生帧，片中包括引路、领取/交付、对白、布阵、各波与章末。采样按模拟时钟，关键页面短暂停留；以四倍时序编码，约 100 秒。不能据此推算玩家单章时长。
-- review/camera-rehearsal.mp4 为独立镜头场的连续原生采样。包括自由环绕、移动回正、城破到校场的连播、对白确认和自由观察。约 64 秒、318 张原生帧。各帧时间戳与镜号见对应 frames.csv。
+- 已清理的引路录像记录了完整测试路线。共 1,415 张连续抽样的 Dora 原生帧，片中包括引路、领取/交付、对白、布阵、各波与章末。采样按模拟时钟，关键页面短暂停留；以四倍时序编码，约 100 秒。不能据此推算玩家单章时长。
+- 已清理的独立镜头场录像采用 Dora 连续原生采样。包括自由环绕、移动回正、城破到校场的连播、对白确认和自由观察。约 64 秒、318 张原生帧。各帧时间戳与镜号见对应 frames.csv。
 - review/campaign-014-cinema-12.png 为船家双人构图，review/campaign-022-cinema-16.png 为真实宗祠内反打，review/campaign-042-ending.png 为结算。review/chapter-contact.jpg 是四张实机图的缩略拼版。
 - review/capture-manifest.json 逐张登记原始 TGA 与无损 RGB 转 PNG 的校验值。运行目录映射见 review/runs.json。两段 MP4 为 H.264、无声。归档工具为 Python 3.12.10、Pillow 13.0.0、imageio-ffmpeg 0.8.2 和 FFmpeg 9.0.2。
 - 实验场 HD / FHD / QHD 和章节完整回归均从独立进程启动。另在 evidence/entryTest-7d6897cb 中按工作空间解析路径执行实际 chapter.lua，连续更新 45 个标题帧后卸载。没有以人工点击模拟这项入口检查。
@@ -110,5 +110,5 @@ review/verification.json 和 SHA256SUMS.txt 覆盖本次交付所选运行。自
 <!-- R1_RESULT -->
 ## R1 最新试玩结果
 
-[整改报告](QUALITY_REWORK_REPORT.md) · [区域画面](chapter_complete/delivery_r1/regions-review.jpg) · [三波实机](chapter_complete/delivery_r1/battle-silent.mp4)。
+[整改报告](QUALITY_REWORK_REPORT.md) · 区域画面（旧版归档） · 战场中档实机定帧（旧版归档）。
 <!-- /R1_RESULT -->

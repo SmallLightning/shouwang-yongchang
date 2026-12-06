@@ -1,0 +1,82 @@
+{
+  "before": {
+    "dock": {
+      "frames": 960,
+      "p95_ms": 16.667,
+      "median_draws": 88,
+      "over_33_4_ms": 0
+    },
+    "market": {
+      "frames": 960,
+      "p95_ms": 16.667,
+      "median_draws": 122,
+      "over_33_4_ms": 0
+    },
+    "siege": {
+      "frames": 1110,
+      "p95_ms": 17.738,
+      "median_draws": 236,
+      "over_33_4_ms": 0
+    }
+  },
+  "whole_horizon_atlas": {
+    "dock": {
+      "frames": 960,
+      "p95_ms": 16.667,
+      "median_draws": 88,
+      "over_33_4_ms": 0
+    },
+    "market": {
+      "frames": 960,
+      "p95_ms": 16.667,
+      "median_draws": 122,
+      "over_33_4_ms": 0
+    },
+    "siege": {
+      "frames": 1110,
+      "p95_ms": 18.608,
+      "median_draws": 236,
+      "over_33_4_ms": 0
+    }
+  },
+  "local_final": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "median_draws": 89,
+      "over_33_4_ms": 0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "median_draws": 123,
+      "over_33_4_ms": 0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 17.275,
+      "median_draws": 237,
+      "over_33_4_ms": 0
+    }
+  },
+  "vertex_candidate": {
+    "dock": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "median_draws": 88,
+      "over_33_4_ms": 0
+    },
+    "market": {
+      "frames": 480,
+      "p95_ms": 16.667,
+      "median_draws": 122,
+      "over_33_4_ms": 0
+    },
+    "siege": {
+      "frames": 555,
+      "p95_ms": 18.462,
+      "median_draws": 236,
+      "over_33_4_ms": 1
+    }
+  }
+}

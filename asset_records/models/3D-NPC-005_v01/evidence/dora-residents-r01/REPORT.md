@@ -1,6 +1,6 @@
 # TEAM-ASSET-001-A · 四位居民 R1 装配与 Dora 验收 r01
 
-[Dora 实机演示](DORA_DEMO.mp4) · [同尺度截图](DORA_PREVIEW.png) · [实机记录](DORA_RUNTIME.json) · [验收录制日志摘录](DORA_ENGINE.txt)
+Dora 实机演示（旧版归档） · [同尺度截图](DORA_PREVIEW.png) · [实机记录](DORA_RUNTIME.json) · [验收录制日志摘录](DORA_ENGINE.txt)
 
 | 角色 | 模块数 | 装配源 | 引擎候选 | 检查记录 |
 | --- | --- | --- | --- | --- |

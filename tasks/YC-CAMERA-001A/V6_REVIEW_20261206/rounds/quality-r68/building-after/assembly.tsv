@@ -1,0 +1,11 @@
+case	pass	detail
+side-cutaway	true	left wall fades and the front recovers when viewed from the west
+rear-cutaway	true	back opacity 0.180, front 1.000
+door-needs-no-wall-fade	true	front wall opacity 1.000 along open doorway
+front-cutaway	true	front wall returns the correct near-panel cutaway
+separate-materials	true	floor and rear opaque while the front fades on the same draw model
+awning-cutaway	true	awning 0.150, main roof 0.090, opaque frame and floor
+normal-gameplay-orbit	true	ordinary camera eye z=-6.245 H; back 0.180, front 1.000
+walk-via-porch	true	player crossed the porch and room threshold, z=-1.617 and foot=0.140
+side-wall-standing	true	walk collider blocks the windowed side wall
+opaque-outside	true	wall opacity restored on departure

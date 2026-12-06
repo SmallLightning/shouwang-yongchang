@@ -10,9 +10,25 @@ function N.new(root,registry,doorHit)
     if not doorHit then for id in pairs(registry.data.buildings) do self:setDoor(id,false) end end
     return self
 end
-function N:box(x,y,z,w,h,d,yaw)
+function N:box(x,y,z,w,h,d,yaw,tilt)
     local def=D.BodyDef3D();def.type=D.PhysicsWorld3D.Static
-    assert(def:attach(D.FixtureDef3D:box(V(w/2,h/2,d/2))))
+    local shape=D.FixtureDef3D:box(V(w/2,h/2,d/2))
+    if tilt then
+        assert(def:attach(shape,V(0,0,0),V(0,0,tilt)))
+    else assert(def:attach(shape)) end
+    local body=D.Body3D(def,self.world,V(x,y,z),V(0,yaw,0));self.root:addChild(body);self.count=self.count+1
+    return body
+end
+function N:compound(x,y,z,yaw,parts,bodyType)
+    local c,s=math.cos(math.rad(yaw)),math.sin(math.rad(yaw))
+    local shape=D.FixtureDef3D:compound()
+    for _,b in ipairs(parts) do
+        local dx,dz=b.x-x,b.z-z
+        local box=D.FixtureDef3D:box(V((b.nativeWidth or b.w)/2,(b.nativeHeight or b.h)/2,b.d/2))
+        assert(shape:addChild(box,V(dx*c-dz*s,b.y-y,dx*s+dz*c),V(0,b.yaw-yaw,b.tilt or 0)))
+    end
+    assert(shape:build())
+    local def=D.BodyDef3D();def.type=bodyType or D.PhysicsWorld3D.Static;assert(def:attach(shape))
     local body=D.Body3D(def,self.world,V(x,y,z),V(0,yaw,0));self.root:addChild(body);self.count=self.count+1
     return body
 end

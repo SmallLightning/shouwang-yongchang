@@ -1,0 +1,23 @@
+asset	case	observed	detail
+A-NET	side_probe_-0.84	1.182/1.452 H flank 0.011 A-BASKET
+A-NET	net_stops_actor	true	0.488/1.452 H flank 0.011 A-NET
+A-NET	left_clear	true	u=-0.96 1.441/1.452 H flank 0.011 A-BASKET
+A-NET	right_clear	true	u=+0.84 1.444/1.452 H flank 0.000 -
+A-NET	rail_ray_solid	true	-
+A-NET	post_ray_solid	true	-
+A-NET	camera_through_open_net	true	-
+A-NET	open_space_under_net	true	-
+net-rack	side_probe_+0.84	entry blocked
+net-rack	side_probe_+0.96	entry blocked
+net-rack	side_probe_+1.08	entry blocked
+net-rack	side_probe_+1.20	entry blocked
+net-rack	side_probe_+1.32	0.020/1.088 H flank 0.000 basket
+net-rack	side_probe_+1.44	0.112/1.088 H flank 0.000 basket
+net-rack	side_probe_+1.56	0.260/1.088 H flank 0.000 basket
+net-rack	net_stops_actor	true	0.240/1.088 H flank 0.000 net-rack
+net-rack	left_clear	true	u=-0.84 1.077/1.088 H flank 0.000 -
+net-rack	right_clear	true	u=+1.68 1.077/1.088 H flank 0.000 -
+net-rack	rail_ray_solid	true	-
+net-rack	post_ray_solid	true	-
+net-rack	camera_through_open_net	true	-
+net-rack	open_space_under_net	true	-

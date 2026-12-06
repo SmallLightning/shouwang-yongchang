@@ -1,0 +1,229 @@
+{
+  "engine": "1.10.2.7",
+  "muted": true,
+  "resolution": [
+    1280,
+    720
+  ],
+  "entry": {
+    "entry-before": {
+      "cold": {
+        "setup": {
+          "frame_ms": 58.7455,
+          "lua_ms": 43.1392,
+          "model_ms": 11.0152,
+          "overview_ms": 0.0
+        },
+        "start": {
+          "frame_ms": 49.4787,
+          "lua_ms": 43.8183,
+          "model_ms": 18.5702,
+          "overview_ms": 11.8355
+        }
+      },
+      "ready_models": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "collision_queries": 333,
+      "rally_x": "148.29050000",
+      "rally_z": "34.61564000",
+      "samples": 555,
+      "peak": 186,
+      "p95_ms": 22.0967,
+      "max_frame_ms": 28.5717,
+      "over_33_4ms": 0
+    },
+    "entry-after": {
+      "cold": {
+        "setup": {
+          "frame_ms": 35.5363,
+          "lua_ms": 32.742,
+          "model_ms": 6.389,
+          "overview_ms": 0.0
+        },
+        "start": {
+          "frame_ms": 30.0478,
+          "lua_ms": 25.3412,
+          "model_ms": 3.4229,
+          "overview_ms": 1.8448
+        }
+      },
+      "ready_models": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "collision_queries": 50,
+      "rally_x": "148.29050000",
+      "rally_z": "34.61564000",
+      "samples": 555,
+      "peak": 186,
+      "p95_ms": 21.22,
+      "max_frame_ms": 26.7171,
+      "over_33_4ms": 0
+    },
+    "entry-direct-before": {
+      "cold": {
+        "setup": {
+          "frame_ms": 1024.512,
+          "lua_ms": 50.1746,
+          "model_ms": 13.1376,
+          "overview_ms": 0.0
+        },
+        "start": {
+          "frame_ms": 52.792,
+          "lua_ms": 41.9886,
+          "model_ms": 16.7259,
+          "overview_ms": 10.6212
+        }
+      },
+      "ready_models": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "collision_queries": 333,
+      "rally_x": "148.29050000",
+      "rally_z": "34.61564000",
+      "samples": 555,
+      "peak": 186,
+      "p95_ms": 20.6675,
+      "max_frame_ms": 27.1175,
+      "over_33_4ms": 0
+    },
+    "entry-direct-after": {
+      "cold": {
+        "setup": {
+          "frame_ms": 1051.7326,
+          "lua_ms": 49.4372,
+          "model_ms": 15.2823,
+          "overview_ms": 0.0
+        },
+        "start": {
+          "frame_ms": 50.429,
+          "lua_ms": 38.3571,
+          "model_ms": 14.2967,
+          "overview_ms": 8.8129
+        }
+      },
+      "ready_models": {
+        "before-entry": 0,
+        "before-combat": 0,
+        "after-first-frame": 26
+      },
+      "collision_queries": 50,
+      "rally_x": "148.29050000",
+      "rally_z": "34.61564000",
+      "samples": 555,
+      "peak": 186,
+      "p95_ms": 20.9004,
+      "max_frame_ms": 27.3638,
+      "over_33_4ms": 0
+    },
+    "entry-full": {
+      "cold": {
+        "setup": {
+          "frame_ms": 35.7383,
+          "lua_ms": 31.9722,
+          "model_ms": 6.8362,
+          "overview_ms": 0.0
+        },
+        "start": {
+          "frame_ms": 38.1158,
+          "lua_ms": 31.4725,
+          "model_ms": 4.929,
+          "overview_ms": 2.8908
+        }
+      },
+      "ready_models": {
+        "before-entry": 48,
+        "before-combat": 48,
+        "after-first-frame": 48
+      },
+      "collision_queries": 50,
+      "rally_x": "148.29050000",
+      "rally_z": "34.61564000",
+      "samples": 555,
+      "peak": 186,
+      "p95_ms": 17.3645,
+      "max_frame_ms": 25.9135,
+      "over_33_4ms": 0
+    }
+  },
+  "launch": {
+    "launch-before": {
+      "events_ms": {
+        "loading-visible": 373.1237,
+        "constructor-start": 376.3939,
+        "constructor-finish": 9074.2163,
+        "first-tick": 9213.5711,
+        "cover-content": 9230.2074,
+        "cover-visible": 9230.3569
+      },
+      "loading_frames": 273,
+      "loading_p95_ms": 108.3794,
+      "loading_longest_ms": 223.151
+    },
+    "launch-after": {
+      "events_ms": {
+        "loading-visible": 365.2897,
+        "constructor-start": 372.0002,
+        "constructor-finish": 9112.7327,
+        "first-tick": 9248.6859,
+        "cover-content": 9263.1161,
+        "cover-visible": 9263.259
+      },
+      "loading_frames": 267,
+      "loading_p95_ms": 110.0167,
+      "loading_longest_ms": 217.1845
+    }
+  },
+  "matching_combat_samples": {
+    "pairs": [
+      [
+        "entry-before",
+        "entry-after"
+      ],
+      [
+        "entry-direct-before",
+        "entry-direct-after"
+      ],
+      [
+        "entry-after",
+        "entry-full"
+      ]
+    ],
+    "fields": [
+      "round",
+      "frame",
+      "clock",
+      "allies",
+      "enemies",
+      "gates_down",
+      "arrows"
+    ],
+    "count_per_pair": 555
+  },
+  "relationship_checks": 31,
+  "access": {
+    "engine": "1.10.2.7",
+    "volume": "0.0",
+    "gate_route": "true",
+    "gate_surface": "true",
+    "gate_outside_H": "1.6011",
+    "dock_aboard": "true",
+    "dock_returned": "true",
+    "wet_frames": "0",
+    "max_foot_change_per_frame_H": "0.0313"
+  },
+  "campaign": {
+    "story_nodes": 32,
+    "waves": 18,
+    "rally_points_matching_prior_run": 8,
+    "kills": 1384,
+    "rescued": 43,
+    "autosave_sha256": "06dbb223d312f02a158d36bbe94fd19efdd571ee29625bfdd9edc6cb9712c802"
+  }
+}

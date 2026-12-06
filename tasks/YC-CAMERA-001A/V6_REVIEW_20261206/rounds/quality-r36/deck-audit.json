@@ -1,0 +1,157 @@
+{
+  "works": {
+    "surface_old": {
+      "samples": 1665,
+      "missing_expected_elevation": 1
+    },
+    "surface_new": {
+      "samples": 1665,
+      "no_contact": 0
+    },
+    "old_horizontal_ray_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_horizontal_ray_hits": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "old_top_mismatches": [
+      [
+        11,
+        22,
+        41.66445,
+        102.48598,
+        0.65,
+        0.3194
+      ]
+    ],
+    "new_top_mismatches": [],
+    "ray_heights_H": [
+      0.243,
+      0.3766666666666667,
+      0.5133333333333334
+    ],
+    "samples_per_ray_height": 3
+  },
+  "raised": {
+    "surface_old": {
+      "samples": 2574,
+      "missing_expected_elevation": 6,
+      "raised_surface_at_joint": 2
+    },
+    "surface_new": {
+      "samples": 2574,
+      "no_contact": 0
+    },
+    "old_horizontal_ray_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_horizontal_ray_hits": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "old_top_mismatches": [
+      [
+        1,
+        0,
+        30.08335,
+        33.9622,
+        1.55,
+        0.9009
+      ],
+      [
+        1,
+        0,
+        29.1722,
+        33.42654,
+        1.55,
+        0.8994
+      ],
+      [
+        4,
+        23,
+        154.99349,
+        27.67573,
+        0.9,
+        1.1007
+      ],
+      [
+        5,
+        0,
+        155.74171,
+        28.35405,
+        0.9,
+        1.0985
+      ],
+      [
+        7,
+        0,
+        158.24083,
+        73.51151,
+        1.55,
+        0.8988
+      ],
+      [
+        7,
+        0,
+        159.27865,
+        73.66212,
+        1.55,
+        0.9006
+      ],
+      [
+        11,
+        22,
+        41.66445,
+        102.48598,
+        1.55,
+        0.8994
+      ],
+      [
+        13,
+        0,
+        23.43647,
+        99.04363,
+        1.55,
+        0.8991
+      ]
+    ],
+    "new_top_mismatches": [],
+    "ray_heights_H": [
+      0.243,
+      0.45999999999999996,
+      0.6799999999999999
+    ],
+    "samples_per_ray_height": 3
+  }
+}
