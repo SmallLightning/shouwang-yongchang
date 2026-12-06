@@ -1,6 +1,6 @@
 local D=require("Dora")
-return function(mode,dir,root,probe)
- local options=require("LaunchOptions");local YC_INPUT_PROBE=options.input
+return function(mode,dir,root,probe,launchOptions)
+ local options=launchOptions or require("LaunchOptions");local YC_INPUT_PROBE=options.input
  local entry=mode
  if mode=="campaign" or mode:match("^chapter[1-4]$") or mode=="epilogue" or mode=="homestead" then mode="chapter" end
  local log={};local lastFlush=-1
@@ -14,12 +14,14 @@ return function(mode,dir,root,probe)
  end
  local A=D.App
  if mode=="chapter" or mode=="battle" then
-  local w=options.width
-  local m=require("DesktopMetrics")
-  A.fullScreen=(m.width==w and m.height==w*9/16)
-  if not A.fullScreen then
-   if w>m.workWidth-16 or w*9/16>m.workHeight-42 then w=1280 end
-   A.winSize=D.Size(w,w*9/16)
+  if not options.keepWindow then
+   local w=options.width
+   local m=require("DesktopMetrics")
+   A.fullScreen=(m.width==w and m.height==w*9/16)
+   if not A.fullScreen then
+    if w>m.workWidth-16 or w*9/16>m.workHeight-42 then w=1280 end
+    A.winSize=D.Size(w,w*9/16)
+   end
   end
   D.sleep(.35)
   D.Content:save(dir.."/window-ready.txt",tostring(A.bufferSize.width)..","..A.bufferSize.height)
